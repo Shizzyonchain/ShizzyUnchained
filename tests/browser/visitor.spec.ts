@@ -836,7 +836,8 @@ test("revenue distinguishes missing sales, estimates and buybacks with working f
  await page.getByRole('searchbox',{name:'Find a subnet'}).fill('');
  await page.getByLabel('With company figures only').uncheck();
  await page.getByLabel('Sort by').selectOption('buybacksAnnualized');
- await expect(page.locator('tbody tr').first()).toContainText('Lium');
+ const topBuyer=[...revenue.rows].sort((a,b)=>(b.buybacksAnnualized ?? -1)-(a.buybacksAnnualized ?? -1))[0];
+ await expect(page.locator('tbody tr').first()).toContainText(topBuyer.name);
  await expect(page.getByRole('link',{name:'Download this dated snapshot'})).toHaveAttribute('href',/\/evidence\/revenue\/\d{4}-\d{2}-\d{2}\.json$/);
  await noOverflow(page);
 });
