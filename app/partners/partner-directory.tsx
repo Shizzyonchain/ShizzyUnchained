@@ -2,6 +2,14 @@ import Image from "next/image";
 
 const partners = [
   {
+    key: "swarm",
+    name: "Swarm",
+    kicker: "AI crypto trading community · Shizzy Early Bird",
+    description: "Join Shizzy Unchained’s Swarm community for TAO and AI crypto market research, trade updates, watchlists, and weekly live calls. View the early-bird offer and current availability on Whop.",
+    href: "https://whop.com/swarmai/shizzyearlybird/",
+    cta: "View early-bird offer",
+  },
+  {
     key: "alphachaser",
     name: "AlphaChaser",
     kicker: "Automated subnet trading · By Gordon Frayne",
@@ -95,9 +103,11 @@ export function PartnerDirectory() { return (
           <div className="partner-grid">
             {partners.map((partner, index) => (
               <a id={partner.key} className={`partner-banner ${partner.key}`} href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name}>
-                <div className="partner-number">0{index + 1}</div>
+                <div className="partner-number">{String(index + 1).padStart(2, "0")}</div>
                 <div className="partner-logo" aria-hidden="true">
-                  {partner.key === "alphachaser" ? (
+                  {partner.key === "swarm" ? (
+                    <span>Swarm</span>
+                  ) : partner.key === "alphachaser" ? (
                     <>
                       <Image src="/partners/alphachaser.svg" alt="" width={44} height={44} unoptimized />
                       <span>AlphaChaser.</span>
