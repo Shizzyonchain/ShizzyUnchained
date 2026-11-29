@@ -21,7 +21,7 @@ export function SubnetNewsHeader() {
     { href: "/subnet-news/search", label: "News Search →", active: searchActive },
   ];
   return <><SiteHeader /><div className={styles.toolkit}><Link href="/subnet-news/toolkit" aria-current={toolkitActive ? "page" : undefined}>Bittensor Toolkit →</Link><span>Find the right tool for your question.</span></div><nav aria-label="Subnet news tools" className={styles.nav}>
-    {tabs.map(tab => <Link key={tab.href} href={tab.href} aria-current={tab.active ? "page" : undefined} style={{ padding: "12px 18px", border: `1px solid ${tab.active ? "#fff" : "#444"}`, background: tab.active ? "#fff" : "#000", color: tab.active ? "#000" : "#fff", fontWeight: 700, textDecoration: "none" }}>{tab.label}</Link>)}
+    {tabs.map(tab => <Link key={tab.href} href={tab.href} aria-label={tab.label} aria-current={tab.active ? "page" : undefined} style={{ padding: "12px 18px", border: `1px solid ${tab.active ? "#fff" : "#444"}`, background: tab.active ? "#fff" : "#000", color: tab.active ? "#000" : "#fff", fontWeight: 700, textDecoration: "none" }}><span className={styles.fullLabel}>{tab.label}</span><span className={styles.shortLabel}>{({"Daily news":"News", "eTAO Changes →":"eTAO", "TAO Returns →":"Returns", "News Search →":"Search"} as Record<string,string>)[tab.label] ?? tab.label.replace(" →", "")}</span></Link>)}
   </nav></>;
 }
 
