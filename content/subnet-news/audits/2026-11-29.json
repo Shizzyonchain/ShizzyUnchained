@@ -161,6 +161,27 @@
         }
       ],
       "finding": "In a November 27 announcement, SN66 Conjectures highlighted a result on the smallest maximal Sidon sets, collections whose unordered pair sums are all distinct and which cannot accept another number without breaking that rule. Its published result establishes cube-root growth in N for such sets within 1 through N, removing the logarithmic factor in the earlier upper bound. Conjectures credits miner JenW1N and publishes the Lean source and review record. The record dates verification to November 2 and certification to November 6, so this is a dated catch-up on the later public announcement, not a problem solved today. The platform records the proof as accepted; we have not independently rerun its verifier."
+    },
+    {
+      "netuid": 15,
+      "headline": "SN15 ORO studies how AI agents learn from delayed business consequences",
+      "status": "VERIFIED_PUBLISHED_RESEARCH",
+      "sources": [
+        {
+          "url": "https://x.com/oroagents/status/2125270469792206980",
+          "label": "ORO research announcement, November 24"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.28158",
+          "label": "Paper submission record, November 19"
+        },
+        {
+          "url": "https://arxiv.org/html/2611.28158v1",
+          "label": "Primary research methods, results and limitations"
+        }
+      ],
+      "finding": "In a dated research catch-up, ORO's November 24 announcement links a paper submitted November 19 on SMB Bench, a simulated 90-day wholesale business. The researchers evaluated 16 models across 859 runs and report that only three beat a fixed buying rule on average.\n\nThey then trained Qwen3.8-27B using continuations from recorded business states. In 12 test quarters on one unseen simulated business, quarters losing more than $10,000 fell from three to one, while customer-protection reversals also declined. These are the authors' experimental results, not independently reproduced performance.\n\nThe trained system still lost money on average. Its estimated profit improvement remained statistically uncertain, and comparisons with the wider leaderboard used different prompts. The result supports further research into consistent decision-making; it does not establish profitable autonomous operation of real companies.",
+      "mediaReview": "Attached image is the paper title/abstract page; inspected visually. Paper appendices not fully reviewed."
     }
   ],
   "pendingLeads": [
@@ -1439,6 +1460,19 @@
           "scope": "A specific maximal-Sidon-set asymptotic result, not general AI performance.",
           "uncertainty": "Verifier not independently rerun; platform certification dates precede public announcement.",
           "adjacentRatingReason": "Four stars: a substantive mathematical research result goes beyond a routine competition update. Three understates the established research contribution; broader exceptional impact needed for five is not established."
+        }
+      },
+      {
+        "headline": "SN15 ORO studies how AI agents learn from delayed business consequences",
+        "stars": 4,
+        "assessment": {
+          "rubricVersion": "2026-11-11",
+          "claimType": "research",
+          "consequence": "Released evidence on long-horizon agent decision failures and a training experiment.",
+          "evidence": "Original November 24 announcement and primary paper evaluation and limitations.",
+          "scope": "Simulated wholesale businesses, with one held-out business and 12 test quarters.",
+          "uncertainty": "Author-reported results, not independently reproduced; uncertain profit benefit and differing leaderboard prompts.",
+          "adjacentRatingReason": "Four stars for a substantive released benchmark and learning study. Three understates the inspectable research contribution; the narrow simulated test and uncertain profit effect do not establish exceptional five-star impact."
         }
       }
     ]

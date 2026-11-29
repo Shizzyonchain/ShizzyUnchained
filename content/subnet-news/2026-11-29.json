@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "title": "Bittensor Daily News: November 29, 2026",
   "coverageStart": "2026-11-28T15:10:27.215237+00:00",
-  "coverageEnd": "2026-11-29T15:19:30.530865+00:00",
+  "coverageEnd": "2026-11-29T15:56:34.688516+00:00",
   "subnets": [
     {
       "netuid": 51,
@@ -262,7 +262,39 @@
     {
       "netuid": 15,
       "name": "ORO",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN15 ORO studies how AI agents learn from delayed business consequences",
+          "summary": "In a dated research catch-up, ORO's November 24 announcement links a paper submitted November 19 on SMB Bench, a simulated 90-day wholesale business. The researchers evaluated 16 models across 859 runs and report that only three beat a fixed buying rule on average.\n\nThey then trained Qwen3.8-27B using continuations from recorded business states. In 12 test quarters on one unseen simulated business, quarters losing more than $10,000 fell from three to one, while customer-protection reversals also declined. These are the authors' experimental results, not independently reproduced performance.\n\nThe trained system still lost money on average. Its estimated profit improvement remained statistically uncertain, and comparisons with the wider leaderboard used different prompts. The result supports further research into consistent decision-making; it does not establish profitable autonomous operation of real companies.",
+          "rating": 4,
+          "ratingReason": "Four stars for a substantive released benchmark and learning study. Three understates the inspectable research contribution; the narrow simulated test and uncertain profit effect do not establish exceptional five-star impact.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/oroagents/status/2125270469792206980",
+              "label": "ORO research announcement, November 24"
+            },
+            {
+              "url": "https://arxiv.org/abs/2611.28158",
+              "label": "Paper submission record, November 19"
+            },
+            {
+              "url": "https://arxiv.org/html/2611.28158v1",
+              "label": "Primary research methods, results and limitations"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "research",
+            "consequence": "Released evidence on long-horizon agent decision failures and a training experiment.",
+            "evidence": "Original November 24 announcement and primary paper evaluation and limitations.",
+            "scope": "Simulated wholesale businesses, with one held-out business and 12 test quarters.",
+            "uncertainty": "Author-reported results, not independently reproduced; uncertain profit benefit and differing leaderboard prompts.",
+            "adjacentRatingReason": "Four stars for a substantive released benchmark and learning study. Three understates the inspectable research contribution; the narrow simulated test and uncertain profit effect do not establish exceptional five-star impact."
+          }
+        }
+      ]
     },
     {
       "netuid": 112,
@@ -931,6 +963,7 @@
     "SN44 Score plans a yuBot sub-subnet and profit-funded token burns",
     "SN105 Beam reports its first customer-funded alpha buyback",
     "SN66 Conjectures publishes its Lean-verified Erdős 156 result",
+    "SN15 ORO studies how AI agents learn from delayed business consequences",
     "SN105 Beam adds worker roles for calls, broadcasts and video delivery",
     "SN31 rec4ll updates miner startup handling and retries provider errors",
     "SN116 Carbon details proposed community-treasury spending controls",
@@ -951,6 +984,6 @@
     ]
   },
   "publishedAt": "2026-11-29T15:10:53.894936+00:00",
-  "correctedAt": "2026-11-29T15:19:30.530865+00:00",
-  "correctionNote": "Added a dated Conjectures research catch-up after checking the original announcement and certification record. Source review remains in progress."
+  "correctedAt": "2026-11-29T15:56:34.688516+00:00",
+  "correctionNote": "Added dated Conjectures and ORO research catch-ups after primary-source review. Source coverage remains in progress."
 }
