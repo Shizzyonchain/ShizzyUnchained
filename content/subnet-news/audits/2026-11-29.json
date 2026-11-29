@@ -141,6 +141,26 @@
         }
       ],
       "finding": "In a November 27 announcement, SN105 Beam said it bought 14 TAO worth of its alpha using credits customers purchased to transfer data through Studio. The team says the funding came from paid usage rather than emissions or treasury funds, and describes future credit purchases as a source of further buybacks. This is a dated catch-up on Beam’s first reported revenue-funded purchase. The original announcement is verified; the transaction amount and revenue provenance have not been independently reconciled here. A buyback is not a token burn."
+    },
+    {
+      "netuid": 66,
+      "headline": "SN66 Conjectures publishes its Lean-verified Erdős 156 result",
+      "status": "VERIFIED_PUBLIC_RESULT_RECORD",
+      "sources": [
+        {
+          "url": "https://x.com/conjectures_io/status/2126330208689230299",
+          "label": "Conjectures public announcement, November 27"
+        },
+        {
+          "url": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570",
+          "label": "Primary result, dated certification and verification record"
+        },
+        {
+          "url": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570/solution",
+          "label": "Published Lean proof source"
+        }
+      ],
+      "finding": "In a November 27 announcement, SN66 Conjectures highlighted a result on the smallest maximal Sidon sets, collections whose unordered pair sums are all distinct and which cannot accept another number without breaking that rule. Its published result establishes cube-root growth in N for such sets within 1 through N, removing the logarithmic factor in the earlier upper bound. Conjectures credits miner JenW1N and publishes the Lean source and review record. The record dates verification to November 2 and certification to November 6, so this is a dated catch-up on the later public announcement, not a problem solved today. The platform records the proof as accepted; we have not independently rerun its verifier."
     }
   ],
   "pendingLeads": [
@@ -1406,6 +1426,19 @@
           "scope": "SN105 customers and token holders; first reported 14-TAO purchase.",
           "uncertainty": "Purchase execution and source-of-funds reconciliation not independently performed.",
           "adjacentRatingReason": "Four stars: a first reported customer-funded buyback connects the service to token demand and merits more than a routine operator update. The bounded initial scale does not establish exceptional ecosystem-wide impact for five."
+        }
+      },
+      {
+        "headline": "SN66 Conjectures publishes its Lean-verified Erdős 156 result",
+        "stars": 4,
+        "assessment": {
+          "rubricVersion": "2026-11-11",
+          "claimType": "research",
+          "consequence": "Published formal result for Erdos problem 156 with inspectable proof and review.",
+          "evidence": "Original announcement, primary certification record and public Lean source.",
+          "scope": "A specific maximal-Sidon-set asymptotic result, not general AI performance.",
+          "uncertainty": "Verifier not independently rerun; platform certification dates precede public announcement.",
+          "adjacentRatingReason": "Four stars: a substantive mathematical research result goes beyond a routine competition update. Three understates the established research contribution; broader exceptional impact needed for five is not established."
         }
       }
     ]

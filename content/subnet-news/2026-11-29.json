@@ -3,7 +3,7 @@
   "date": "2026-11-29",
   "title": "Bittensor Daily News: November 29, 2026",
   "coverageStart": "2026-11-28T15:10:27.215237+00:00",
-  "coverageEnd": "2026-11-29T15:10:53.894936+00:00",
+  "coverageEnd": "2026-11-29T15:19:30.530865+00:00",
   "subnets": [
     {
       "netuid": 51,
@@ -501,7 +501,39 @@
     {
       "netuid": 66,
       "name": "conjectures",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN66 Conjectures publishes its Lean-verified Erdős 156 result",
+          "summary": "In a November 27 announcement, SN66 Conjectures highlighted a result on the smallest maximal Sidon sets, collections whose unordered pair sums are all distinct and which cannot accept another number without breaking that rule. Its published result establishes cube-root growth in N for such sets within 1 through N, removing the logarithmic factor in the earlier upper bound. Conjectures credits miner JenW1N and publishes the Lean source and review record. The record dates verification to November 2 and certification to November 6, so this is a dated catch-up on the later public announcement, not a problem solved today. The platform records the proof as accepted; we have not independently rerun its verifier.",
+          "rating": 4,
+          "ratingReason": "Four stars: a substantive mathematical research result goes beyond a routine competition update. Three understates the established research contribution; broader exceptional impact needed for five is not established.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/conjectures_io/status/2126330208689230299",
+              "label": "Conjectures public announcement, November 27"
+            },
+            {
+              "url": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570",
+              "label": "Primary result, dated certification and verification record"
+            },
+            {
+              "url": "https://conjectures.io/results/86a1df7c-3b48-45e9-b28c-1690a27a8570/solution",
+              "label": "Published Lean proof source"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "research",
+            "consequence": "Published formal result for Erdos problem 156 with inspectable proof and review.",
+            "evidence": "Original announcement, primary certification record and public Lean source.",
+            "scope": "A specific maximal-Sidon-set asymptotic result, not general AI performance.",
+            "uncertainty": "Verifier not independently rerun; platform certification dates precede public announcement.",
+            "adjacentRatingReason": "Four stars: a substantive mathematical research result goes beyond a routine competition update. Three understates the established research contribution; broader exceptional impact needed for five is not established."
+          }
+        }
+      ]
     },
     {
       "netuid": 105,
@@ -898,6 +930,7 @@
     "SN107 Minos releases its Mac mining app and announces active rewards",
     "SN44 Score plans a yuBot sub-subnet and profit-funded token burns",
     "SN105 Beam reports its first customer-funded alpha buyback",
+    "SN66 Conjectures publishes its Lean-verified Erdős 156 result",
     "SN105 Beam adds worker roles for calls, broadcasts and video delivery",
     "SN31 rec4ll updates miner startup handling and retries provider errors",
     "SN116 Carbon details proposed community-treasury spending controls",
@@ -917,5 +950,7 @@
       "Gamma event, lifecycle and remaining website checks are unfinished and will be reconciled separately."
     ]
   },
-  "publishedAt": "2026-11-29T15:10:53.894936+00:00"
+  "publishedAt": "2026-11-29T15:10:53.894936+00:00",
+  "correctedAt": "2026-11-29T15:19:30.530865+00:00",
+  "correctionNote": "Added a dated Conjectures research catch-up after checking the original announcement and certification record. Source review remains in progress."
 }
