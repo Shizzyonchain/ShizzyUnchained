@@ -14,6 +14,7 @@ export function SubnetNewsHeader() {
   const tabs = [
     { href: "/subnet-news", label: "Daily news", active: pathname === "/subnet-news" || /^\/subnet-news\/\d{4}-\d{2}-\d{2}$/.test(pathname) },
     { href: "/subnet-news/gamma", label: "Gamma →", active: pathname === "/subnet-news/gamma" },
+    { href: "/subnet-news/revenue", label: "Revenue →", active: pathname === "/subnet-news/revenue" },
     { href: "/subnet-news/etao", label: "eTAO Changes →", active: etaoActive },
     { href: "/subnet-news/burns", label: "Burns →", active: burnsActive },
     { href: "/subnet-news/tao-returns", label: "TAO Returns →", active: returnsActive },

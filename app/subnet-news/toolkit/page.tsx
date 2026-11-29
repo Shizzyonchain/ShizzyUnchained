@@ -14,6 +14,7 @@ const groups = [
     { href: "tao-returns", title: "TAO Returns", question: "How has TAO performed month by month?", detail: "Scan the monthly return calendar and year totals.", limit: "MEXC TAO/USDT candles. The current month is unfinished." },
   ] },
   { id: "chain", title: "Check what changed on chain", description: "Keep allocation rules, actual burns and investment performance separate.", tools: [
+    { href: "revenue", title: "Revenue", question: "Who reports revenue, and who buys back tokens?", detail: "Compare company sales, token buybacks and changes between dated snapshots.", limit: "Company reporting and estimates are attributed. Buybacks are not customer revenue." },
     { href: "gamma", title: "Gamma", question: "Which subnets accept Gamma, and for what?", detail: "Explore providers, payment flows, published terms and verified on-chain activity.", limit: "Enabled status, service listings and actual usage are reported separately." },
     { href: "etao", title: "eTAO Changes", question: "Which subnet allocation splits changed?", detail: "Review recorded five-slot allocation changes and their event evidence.", limit: "Read each archive's finalized cutoff and coverage notes. Allocations are not APY." },
     { href: "burns", title: "Transaction Burns", question: "Which qualifying token burns were verified?", detail: "Inspect recorded burn transactions, amounts and coverage.", limit: "At least 100 native tokens per individual event. Fees and recycling are excluded." },
@@ -25,7 +26,7 @@ const groups = [
 
 export default function ToolkitPage() {
   return <><SubnetNewsHeader /><main className={styles.page}>
-    <header className={styles.hero}><p className={styles.eyebrow}>SHIZZY UNCHAINED · BITTENSOR TOOLKIT</p><h1>A better question. A clearer view.</h1><p>Five tools for understanding TAO, checking subnet changes and keeping up with the projects you follow. Choose the question you want to answer.</p>
+    <header className={styles.hero}><p className={styles.eyebrow}>SHIZZY UNCHAINED · BITTENSOR TOOLKIT</p><h1>A better question. A clearer view.</h1><p>Six tools for understanding TAO, checking subnet changes and keeping up with the projects you follow. Choose the question you want to answer.</p>
       <nav aria-label="Toolkit categories" className={styles.categories}>{groups.map(group => <a key={group.id} href={`#${group.id}`}>{group.title} ↓</a>)}</nav>
     </header>
     {groups.map(group => <section key={group.id} id={group.id} className={styles.group} aria-labelledby={`${group.id}-title`}><header><h2 id={`${group.id}-title`}>{group.title}</h2><p>{group.description}</p></header><div className={styles.grid}>{group.tools.map(tool => <article key={tool.href} className={styles.card}><p className={styles.question}>{tool.question}</p><h3><Link href={`/subnet-news/${tool.href}`}>{tool.title} →</Link></h3><p>{tool.detail}</p><p className={styles.limit}>{tool.limit}</p></article>)}</div></section>)}

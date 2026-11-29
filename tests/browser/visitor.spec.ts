@@ -737,7 +737,7 @@ test("toolkit answers research questions and opens a working tool on mobile",asy
  await expect(page).toHaveURL(/\/subnet-news\/toolkit$/);
  await expect(page.getByRole('link',{name:'Bittensor Toolkit →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(page.getByRole('link',{name:'Daily news',exact:true})).not.toHaveAttribute('aria-current','page');
- await expect(page.getByRole('main').getByRole('article')).toHaveCount(5);
+ await expect(page.getByRole('main').getByRole('article')).toHaveCount(6);
  await expect(page.getByRole('main')).toContainText('Enabled status, service listings and actual usage are reported separately.');
  await page.getByRole('navigation',{name:'Toolkit categories'}).getByRole('link',{name:'Check what changed on chain ↓',exact:true}).click();
  await expect(page).toHaveURL(/#chain$/);
@@ -784,7 +784,7 @@ test("eTAO shows burn and recycle allocations alongside reward recipients", asyn
 test("Gamma separates service status from activity and simplifies news navigation",async({page})=>{
  await page.goto('/subnet-news/gamma');
  const nav=page.getByRole('navigation',{name:'Subnet news tools'});
- await expect(nav.getByRole('link')).toHaveCount(6);
+ await expect(nav.getByRole('link')).toHaveCount(7);
  await expect(nav.getByRole('link',{name:'Gamma →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(nav.getByRole('link',{name:/Watchlist|Recovery|Split|Seasonality|Holding/})).toHaveCount(0);
  const gamma=JSON.parse(readFileSync(new URL('../../app/data/gamma.json',import.meta.url),'utf8'));
@@ -818,4 +818,25 @@ test("trading scores never treat missing return history as a flat market", async
   await expect(signals).not.toContainText('Positive alignment');
   await expect(signals).not.toContainText('1d +0.00%');
   await noOverflow(page);
+});
+
+test("revenue distinguishes missing sales, estimates and buybacks with working filters",async({page})=>{
+ await page.goto('/subnet-news/revenue');
+ await expect(page.getByRole('heading',{name:'Bittensor revenue',exact:true})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Revenue →',exact:true})).toHaveAttribute('aria-current','page');
+ await page.getByRole('searchbox',{name:'Find a subnet'}).fill('chutes');
+ await expect(page.locator('tbody tr')).toHaveCount(1);
+ await expect(page.locator('tbody')).toContainText('Not reported');
+ await page.getByLabel('With company figures only').check();
+ await expect(page.locator('tbody tr')).toHaveCount(0);
+ await page.getByRole('searchbox',{name:'Find a subnet'}).fill('saygm');
+ await expect(page.locator('tbody')).toContainText('Source estimate');
+ const revenue=JSON.parse(readFileSync(new URL('../../app/data/revenue.json',import.meta.url),'utf8'));
+ if (!revenue.previous) await expect(page.locator('tbody')).toContainText('No comparison yet');
+ await page.getByRole('searchbox',{name:'Find a subnet'}).fill('');
+ await page.getByLabel('With company figures only').uncheck();
+ await page.getByLabel('Sort by').selectOption('buybacksAnnualized');
+ await expect(page.locator('tbody tr').first()).toContainText('Lium');
+ await expect(page.getByRole('link',{name:'Download this dated snapshot'})).toHaveAttribute('href',/\/evidence\/revenue\/\d{4}-\d{2}-\d{2}\.json$/);
+ await noOverflow(page);
 });
