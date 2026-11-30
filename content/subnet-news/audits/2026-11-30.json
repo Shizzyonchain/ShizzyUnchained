@@ -316,6 +316,32 @@
       ],
       "finding": "SN91 Cascade merged a November 30 trainer fix for jobs waiting on a particular GPU configuration. The commit describes an older entry repeatedly reserving shared capacity, failing to obtain its chosen GPUs and returning to the queue, while a later entry with available hardware could not proceed.\n\nThe revised planner considers runnable entries before those waiting for a miner-selected GPU with no fallback. Waiting entries remain queued and are not charged for waiting; they can resume when their required capacity is available. The repository includes regression cases covering shared targets and queue ordering. This verifies a published code change, not an independent production throughput test or confirmation that every validator has deployed it.",
       "uncertainty": "Production deployment and performance were not independently tested."
+    },
+    {
+      "netuid": 120,
+      "headline": "SN120 Affine publishes validator code and v4 miner submission tools",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/AffineFoundation/affine/commit/45baf7212de01b51c5ef65bb6142b242bc82a01b",
+          "label": "Affine v2 merge and miner guide, November 29 at 17:42 UTC"
+        }
+      ],
+      "finding": "Affine merged a November 29 update that publishes its validator GPU code on the miner-facing v2 branch and makes its check and replication tools accept the affine-batch-v4 submission format. The accompanying guide describes ordered reinforcement-learning and supervised fine-tuning stages, with examples for miners preparing submissions.\n\nThe practical purpose is to let miners work against the published validator implementation and check the format before submitting. The guide explicitly says a format check does not train the submitted data or measure its KL gate. This verifies the released code and documentation, not an independently tested training improvement or reward outcome.",
+      "uncertainty": "Independent deployment, performance and payout testing were not performed."
+    },
+    {
+      "netuid": 50,
+      "headline": "SN50 Synth revises scoring to reduce noise and stale-data effects",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://synth.arbos.life/llm.txt",
+          "label": "Synth rules version 1.18, generated November 30 at 15:41 UTC"
+        }
+      ],
+      "finding": "Synth published further changes to its validator scoring rules on November 30. Versions 1.16 through 1.18 increase the sampling used to estimate contributions, add a recent-data participation condition and adjust the baseline model after the operator identified overfitting.\n\nThe rules say unfinished scoring blocks are recalculated while finalized credits remain unchanged. The latest overfitting adjustment is based on two blocks and is due for further checks as more results mature. These are documented changes to this validator, not independently reproduced performance results or a claim that every SN50 validator uses the same implementation.",
+      "uncertainty": "Independent deployment, performance and payout testing were not performed."
     }
   ],
   "marketReview": {
@@ -2061,7 +2087,9 @@
       "SN108 ChipForge announces Quest 3 with power and full-stack design targets",
       "SN124 Swarm reports three field tests in its weekly update",
       "SN116 Carbon plans a holder pool to replace residual burns",
-      "SN91 Cascade fixes a GPU queue bottleneck in Lane B"
+      "SN91 Cascade fixes a GPU queue bottleneck in Lane B",
+      "SN120 Affine publishes validator code and v4 miner submission tools",
+      "SN50 Synth revises scoring to reduce noise and stale-data effects"
     ],
     "browserLayouts": "Initial five-story edition verified in native browser at 390px and 1440px; addition pending deployment."
   },
@@ -2079,6 +2107,18 @@
       }
     },
     {
+      "headline": "SN120 Affine publishes validator code and v4 miner submission tools",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "software-update",
+        "consequence": "Changes the tools or scoring conditions participating miners use.",
+        "evidence": "Affine v2 merge and miner guide, November 29 at 17:42 UTC",
+        "scope": "SN120 miners and the documented validator implementation.",
+        "uncertainty": "Independent deployment, performance and payout testing were not performed.",
+        "adjacentRatingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change."
+      }
+    },
+    {
       "headline": "SN124 Swarm reports three field tests in its weekly update",
       "assessment": {
         "rubricVersion": "2026-11-11",
@@ -2088,6 +2128,18 @@
         "scope": "SN124 participants and potential product customers",
         "uncertainty": "Field-test results and demand figures not independently verified; no contract announced.",
         "adjacentRatingReason": "Three stars: specific operating activity is more substantial than housekeeping, but no new contracted deployment is established for four."
+      }
+    },
+    {
+      "headline": "SN50 Synth revises scoring to reduce noise and stale-data effects",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "software-update",
+        "consequence": "Changes the tools or scoring conditions participating miners use.",
+        "evidence": "Synth rules version 1.18, generated November 30 at 15:41 UTC",
+        "scope": "SN50 miners and the documented validator implementation.",
+        "uncertainty": "Independent deployment, performance and payout testing were not performed.",
+        "adjacentRatingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change."
       }
     },
     {

@@ -3,7 +3,7 @@
   "date": "2026-11-30",
   "title": "Bittensor Daily News: November 30, 2026",
   "coverageStart": "2026-11-29T15:56:34.688516+00:00",
-  "coverageEnd": "2026-11-30T15:16:57.928226+00:00",
+  "coverageEnd": "2026-11-30T15:48:50.055404+00:00",
   "summary": "TAO Synergies launches AskLinus with Bittensor services. Ditto announces agent computers, NATIX documents driving datasets, ChipForge announces Quest 3, Swarm reports field tests and Carbon proposes a holder-reward pool.",
   "highlights": [],
   "ecosystem": [
@@ -55,7 +55,31 @@
     {
       "netuid": 120,
       "name": "Affine",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN120 Affine publishes validator code and v4 miner submission tools",
+          "summary": "Affine merged a November 29 update that publishes its validator GPU code on the miner-facing v2 branch and makes its check and replication tools accept the affine-batch-v4 submission format. The accompanying guide describes ordered reinforcement-learning and supervised fine-tuning stages, with examples for miners preparing submissions.\n\nThe practical purpose is to let miners work against the published validator implementation and check the format before submitting. The guide explicitly says a format check does not train the submitted data or measure its KL gate. This verifies the released code and documentation, not an independently tested training improvement or reward outcome.",
+          "rating": 3,
+          "ratingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://github.com/AffineFoundation/affine/commit/45baf7212de01b51c5ef65bb6142b242bc82a01b",
+              "label": "Affine v2 merge and miner guide, November 29 at 17:42 UTC"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-update",
+            "consequence": "Changes the tools or scoring conditions participating miners use.",
+            "evidence": "Affine v2 merge and miner guide, November 29 at 17:42 UTC",
+            "scope": "SN120 miners and the documented validator implementation.",
+            "uncertainty": "Independent deployment, performance and payout testing were not performed.",
+            "adjacentRatingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change."
+          }
+        }
+      ]
     },
     {
       "netuid": 53,
@@ -214,7 +238,31 @@
     {
       "netuid": 50,
       "name": "Synth",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN50 Synth revises scoring to reduce noise and stale-data effects",
+          "summary": "Synth published further changes to its validator scoring rules on November 30. Versions 1.16 through 1.18 increase the sampling used to estimate contributions, add a recent-data participation condition and adjust the baseline model after the operator identified overfitting.\n\nThe rules say unfinished scoring blocks are recalculated while finalized credits remain unchanged. The latest overfitting adjustment is based on two blocks and is due for further checks as more results mature. These are documented changes to this validator, not independently reproduced performance results or a claim that every SN50 validator uses the same implementation.",
+          "rating": 3,
+          "ratingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://synth.arbos.life/llm.txt",
+              "label": "Synth rules version 1.18, generated November 30 at 15:41 UTC"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-update",
+            "consequence": "Changes the tools or scoring conditions participating miners use.",
+            "evidence": "Synth rules version 1.18, generated November 30 at 15:41 UTC",
+            "scope": "SN50 miners and the documented validator implementation.",
+            "uncertainty": "Independent deployment, performance and payout testing were not performed.",
+            "adjacentRatingReason": "Three stars: a meaningful miner-facing scoring or tooling update with a bounded operational scope. Two understates the effect on participation; four would overstate the demonstrated reach of this change."
+          }
+        }
+      ]
     },
     {
       "netuid": 52,
@@ -842,7 +890,7 @@
       "Bounded Taosis, TAO Daily, SubnetRadar, AlphaGap and Grok discovery; prior editions checked for duplicate stories."
     ],
     "gaps": [
-      "Required account, fund, media and Discord coverage remains incomplete. Discord desktop capture failed and its web fallback requires login; this edition does not claim exhaustive coverage.",
+      "Required account, fund, media and Discord coverage remains incomplete. Desktop Discord is accessible and bounded SN3, SN24 and official-announcement checks have resumed; this edition does not claim exhaustive coverage.",
       "Full contiguous etao and burns review is blocked by a runtime metadata change; no claim of zero events is made.",
       "Gamma, lifecycle and remaining market-move investigations are still being reconciled.",
       "Final Grok omission review hit its usage limit. Earlier discovery and qualitative attention results were reviewed; remaining leads stay open."
@@ -855,11 +903,13 @@
     "SN108 ChipForge announces Quest 3 with power and full-stack design targets",
     "SN124 Swarm reports three field tests in its weekly update",
     "SN116 Carbon plans a holder pool to replace residual burns",
-    "SN91 Cascade fixes a GPU queue bottleneck in Lane B"
+    "SN91 Cascade fixes a GPU queue bottleneck in Lane B",
+    "SN120 Affine publishes validator code and v4 miner submission tools",
+    "SN50 Synth revises scoring to reduce noise and stale-data effects"
   ],
   "publishedAt": "2026-11-30T15:03:57.817790+00:00",
   "upcomingUnlocks": [],
-  "updatedAt": "2026-11-30T15:16:57.928226+00:00",
-  "correctionNote": "Added Ditto’s November 29 agent-computer launch and Cascade’s November 30 queue fix after original-source review. Required source checks remain in progress.",
-  "correctedAt": "2026-11-30T15:21:28.780038+00:00"
+  "updatedAt": "2026-11-30T15:48:50.055404+00:00",
+  "correctionNote": "Added Ditto, Cascade, Affine and Synth developments after original-source review. Discord desktop access has recovered; required source checks remain incomplete.",
+  "correctedAt": "2026-11-30T15:48:50.055404+00:00"
 }
