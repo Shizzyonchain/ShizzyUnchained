@@ -12,3 +12,13 @@ test("old schemas and invalid or future preparation timestamps trigger backgroun
   assert.equal(recommendationNeedsRefresh({ ...fresh, candidates: [{ operation: "delegated" }] }, now), true);
   for (const preparedAt of ["invalid", new Date(now + 3600000).toISOString()]) assert.equal(recommendationNeedsRefresh({ ...fresh, preparedAt }, now), true);
 });
+
+test("recent preparation cannot hide expired or incoherent operational evidence", () => {
+  const at = minutes => new Date(now - minutes * 60000).toISOString();
+  const snapshot = times => ({ preparedAt: at(5), candidates: [{ active: true, permit: true, timestamps: times.map(at) }] });
+  assert.equal(recommendationNeedsRefresh(snapshot([10, 20, 25, 15]), now), false);
+  assert.equal(recommendationNeedsRefresh(snapshot([121, 20, 25, 15]), now), true);
+  assert.equal(recommendationNeedsRefresh(snapshot([10, 80, 10, 15]), now), true);
+  assert.equal(recommendationNeedsRefresh({ ...snapshot([121, 20, 25, 15]), preparedAt: at(1) }, now), false);
+  assert.equal(recommendationNeedsRefresh({ preparedAt: at(5), candidates: [{ active: true, permit: true, timestamps: ["", at(10), at(15), at(20)] }] }, now), false);
+});

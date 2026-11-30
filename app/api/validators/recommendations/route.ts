@@ -16,7 +16,7 @@ export async function GET(request: NextRequest) {
     }
     const refreshing = recommendationNeedsRefresh(snapshot, Date.now());
     if (refreshing) after(async () => { try { await prepareSubnetRecommendations(netuid); } catch (error) { console.error("Subnet recommendation refresh failed", netuid, error instanceof Error ? error.message : "Unknown source failure"); } });
-    return NextResponse.json({ ...snapshot, refreshing }, { headers: { "Cache-Control": "public, s-maxage=15, stale-while-revalidate=15" } });
+    return NextResponse.json({ ...snapshot, refreshing }, { headers: { "Cache-Control": refreshing ? "no-store" : "public, s-maxage=15, stale-while-revalidate=15" } });
   } catch (error) {
     return NextResponse.json({ error: error instanceof Error ? error.message : "Recommendations unavailable." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   }
