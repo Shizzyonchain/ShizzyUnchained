@@ -3,8 +3,8 @@
   "date": "2026-11-30",
   "title": "Bittensor Daily News: November 30, 2026",
   "coverageStart": "2026-11-29T15:56:34.688516+00:00",
-  "coverageEnd": "2026-11-30T15:04:59.919636+00:00",
-  "summary": "TAO Synergies launches AskLinus with Bittensor services. NATIX documents its driving datasets, ChipForge reports simulated chip-design results, Swarm updates field testing, and Carbon proposes a holder-reward pool.",
+  "coverageEnd": "2026-11-30T15:16:57.928226+00:00",
+  "summary": "TAO Synergies launches AskLinus with Bittensor services. Ditto announces agent computers, NATIX documents driving datasets, ChipForge announces Quest 3, Swarm reports field tests and Carbon proposes a holder-reward pool.",
   "highlights": [],
   "ecosystem": [
     {
@@ -558,7 +558,31 @@
     {
       "netuid": 118,
       "name": "Ditto",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN118 Ditto launches cloud computers for its agents",
+          "summary": "SN118 Ditto announced on November 29 at 7:27 PM Eastern that agent computers are live. Its announcement describes each agent opening its own cloud desktop to interact with an application, with the user able to watch activity and take control. In the sign-in example described by the team, the agent enters an email address and asks the user to supply the sign-in link.\n\nThis adds a computer-interaction capability to Ditto’s agent service. The announcement links to its hosted app, but it does not disclose customer usage, reliability measurements or revenue. The launch claim and described workflow come from the team; this review did not independently complete an app task or audit credential handling.",
+          "rating": 4,
+          "ratingReason": "Four stars: a released cloud-desktop capability expands agents from conversation into app interaction, beyond a minor update. Exceptional adoption or deployment scale needed for five is not established.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/heydittoai/status/2127197732695638277",
+              "label": "Ditto launch announcement, November 29 at 7:27 PM Eastern"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Agents gain a cloud desktop for application interaction with user visibility and takeover.",
+            "evidence": "Original Ditto announcement, read in the native X interface.",
+            "scope": "Ditto agent users; no adoption count supplied.",
+            "uncertainty": "Team-announced availability; task completion, security properties and attached video were not independently verified.",
+            "adjacentRatingReason": "Four stars: a released cloud-desktop capability expands agents from conversation into app interaction, beyond a minor update. Exceptional adoption or deployment scale needed for five is not established."
+          }
+        }
+      ]
     },
     {
       "netuid": 125,
@@ -612,7 +636,31 @@
     {
       "netuid": 91,
       "name": "cascade",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN91 Cascade fixes a GPU queue bottleneck in Lane B",
+          "summary": "SN91 Cascade merged a November 30 trainer fix for jobs waiting on a particular GPU configuration. The commit describes an older entry repeatedly reserving shared capacity, failing to obtain its chosen GPUs and returning to the queue, while a later entry with available hardware could not proceed.\n\nThe revised planner considers runnable entries before those waiting for a miner-selected GPU with no fallback. Waiting entries remain queued and are not charged for waiting; they can resume when their required capacity is available. The repository includes regression cases covering shared targets and queue ordering. This verifies a published code change, not an independent production throughput test or confirmation that every validator has deployed it.",
+          "rating": 3,
+          "ratingReason": "Three stars: a specific contributor-facing scheduling fix addresses blocked training work. It is more useful than routine housekeeping, but does not establish a major product launch or measured network-wide improvement.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://github.com/TensorLink-AI/cascade/commit/f4321bb758d12af425306e3ff417e4d5878a9e63",
+              "label": "Cascade merged trainer fix, November 30 at 13:18 UTC"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-fix",
+            "consequence": "Jobs with available GPU capacity can proceed instead of waiting behind an unavailable hardware choice.",
+            "evidence": "Original commit message, code diff and regression cases inspected.",
+            "scope": "Lane B training queue and participating miners.",
+            "uncertainty": "Production deployment and performance were not independently tested.",
+            "adjacentRatingReason": "Three stars: a specific contributor-facing scheduling fix addresses blocked training work. It is more useful than routine housekeeping, but does not establish a major product launch or measured network-wide improvement."
+          }
+        }
+      ]
     },
     {
       "netuid": 126,
@@ -802,11 +850,15 @@
   },
   "storyOrder": [
     "TAO Synergies launches AskLinus using Bittensor subnet services",
+    "SN118 Ditto launches cloud computers for its agents",
     "SN72 NATIX details three driving datasets for AI research",
     "SN108 ChipForge announces Quest 3 with power and full-stack design targets",
     "SN124 Swarm reports three field tests in its weekly update",
-    "SN116 Carbon plans a holder pool to replace residual burns"
+    "SN116 Carbon plans a holder pool to replace residual burns",
+    "SN91 Cascade fixes a GPU queue bottleneck in Lane B"
   ],
   "publishedAt": "2026-11-30T15:03:57.817790+00:00",
-  "upcomingUnlocks": []
+  "upcomingUnlocks": [],
+  "updatedAt": "2026-11-30T15:16:57.928226+00:00",
+  "correctionNote": "Added Ditto’s November 29 agent-computer launch and Cascade’s November 30 queue fix after original-source review. Required source checks remain in progress."
 }

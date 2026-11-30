@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "coverageComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "pendingLeads": [
     {
       "headline": "Minos announces a miner-app launch, but its download page still says rewards are inactive",
@@ -290,6 +290,32 @@
       ],
       "finding": "SN116 Carbon said on November 30 that it is developing an Alpha Holder Loyalty Pool to replace the final burn stage of its emissions waterfall. This is a new proposed extension to the waterfall and treasury design covered in earlier editions, not a completed replacement.\n\nThe team says the current sequence directs decayed rewards toward bonuses for winning miners who retain earned alpha, then a community treasury capped at 50,000 alpha, with the excess burned. Its proposed long-term holder pool would sit alongside the treasury. Eligibility, distribution terms and an activation date were not supplied in this post.",
       "uncertainty": "New holder-pool mechanism is planned; eligibility and activation unconfirmed."
+    },
+    {
+      "netuid": 118,
+      "headline": "SN118 Ditto launches cloud computers for its agents",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/heydittoai/status/2127197732695638277",
+          "label": "Ditto launch announcement, November 29 at 7:27 PM Eastern"
+        }
+      ],
+      "finding": "SN118 Ditto announced on November 29 at 7:27 PM Eastern that agent computers are live. Its announcement describes each agent opening its own cloud desktop to interact with an application, with the user able to watch activity and take control. In the sign-in example described by the team, the agent enters an email address and asks the user to supply the sign-in link.\n\nThis adds a computer-interaction capability to Ditto’s agent service. The announcement links to its hosted app, but it does not disclose customer usage, reliability measurements or revenue. The launch claim and described workflow come from the team; this review did not independently complete an app task or audit credential handling.",
+      "uncertainty": "Team-announced availability; task completion, security properties and attached video were not independently verified."
+    },
+    {
+      "netuid": 91,
+      "headline": "SN91 Cascade fixes a GPU queue bottleneck in Lane B",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/TensorLink-AI/cascade/commit/f4321bb758d12af425306e3ff417e4d5878a9e63",
+          "label": "Cascade merged trainer fix, November 30 at 13:18 UTC"
+        }
+      ],
+      "finding": "SN91 Cascade merged a November 30 trainer fix for jobs waiting on a particular GPU configuration. The commit describes an older entry repeatedly reserving shared capacity, failing to obtain its chosen GPUs and returning to the queue, while a later entry with available hardware could not proceed.\n\nThe revised planner considers runnable entries before those waiting for a miner-selected GPU with no fallback. Waiting entries remain queued and are not charged for waiting; they can resume when their required capacity is available. The repository includes regression cases covering shared targets and queue ordering. This verifies a published code change, not an independent production throughput test or confirmation that every validator has deployed it.",
+      "uncertainty": "Production deployment and performance were not independently tested."
     }
   ],
   "marketReview": {
@@ -2022,7 +2048,7 @@
   },
   "dailyWorkflowComplete": false,
   "preparedAt": "2026-11-30T15:03:57.817790+00:00",
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_WITH_DISCLOSED_GAPS",
   "editorialReview": {
     "status": "DONE_COPY_REVIEW",
     "checkedAt": "2026-11-30T15:03:57.817790+00:00",
@@ -2030,12 +2056,14 @@
     "reason": "Fresh launched multi-subnet application has broader concrete consequences than bounded operations and future plans.",
     "orderedHeadlines": [
       "TAO Synergies launches AskLinus using Bittensor subnet services",
+      "SN118 Ditto launches cloud computers for its agents",
       "SN72 NATIX details three driving datasets for AI research",
       "SN108 ChipForge announces Quest 3 with power and full-stack design targets",
       "SN124 Swarm reports three field tests in its weekly update",
-      "SN116 Carbon plans a holder pool to replace residual burns"
+      "SN116 Carbon plans a holder pool to replace residual burns",
+      "SN91 Cascade fixes a GPU queue bottleneck in Lane B"
     ],
-    "browserLayouts": "Pending release verification"
+    "browserLayouts": "Initial five-story edition verified in native browser at 390px and 1440px; addition pending deployment."
   },
   "ratingReview": [
     {
@@ -2075,6 +2103,18 @@
       }
     },
     {
+      "headline": "SN118 Ditto launches cloud computers for its agents",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "Agents gain a cloud desktop for application interaction with user visibility and takeover.",
+        "evidence": "Original Ditto announcement, read in the native X interface.",
+        "scope": "Ditto agent users; no adoption count supplied.",
+        "uncertainty": "Team-announced availability; task completion, security properties and attached video were not independently verified.",
+        "adjacentRatingReason": "Four stars: a released cloud-desktop capability expands agents from conversation into app interaction, beyond a minor update. Exceptional adoption or deployment scale needed for five is not established."
+      }
+    },
+    {
       "headline": "SN116 Carbon plans a holder pool to replace residual burns",
       "assessment": {
         "rubricVersion": "2026-11-11",
@@ -2084,6 +2124,18 @@
         "scope": "SN116 miners and alpha holders",
         "uncertainty": "New holder-pool mechanism is planned; eligibility and activation unconfirmed.",
         "adjacentRatingReason": "Three stars: a specific proposed change to the destination of rewards matters to holders. Four is premature without a defined or activated mechanism."
+      }
+    },
+    {
+      "headline": "SN91 Cascade fixes a GPU queue bottleneck in Lane B",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "software-fix",
+        "consequence": "Jobs with available GPU capacity can proceed instead of waiting behind an unavailable hardware choice.",
+        "evidence": "Original commit message, code diff and regression cases inspected.",
+        "scope": "Lane B training queue and participating miners.",
+        "uncertainty": "Production deployment and performance were not independently tested.",
+        "adjacentRatingReason": "Three stars: a specific contributor-facing scheduling fix addresses blocked training work. It is more useful than routine housekeeping, but does not establish a major product launch or measured network-wide improvement."
       }
     },
     {
@@ -2118,5 +2170,39 @@
       "evidence": "grok-omissions.txt",
       "reason": "Submitted actual omission query, native response says included usage and available credits exhausted. No purchase authorized."
     }
-  }
+  },
+  "publicationEvidence": {
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-11-30",
+    "xUrl": "https://x.com/ShizzyUnchained/status/2127420768849949035",
+    "xPublishedAt": "2026-11-30T15:13:00Z",
+    "evidence": "site-audit-2026-11-30/x-published.txt",
+    "noSecondRoundup": true
+  },
+  "outletReview": [
+    {
+      "source": "https://www.alphagap.io/feed",
+      "status": "IN_PROGRESS",
+      "checkedAt": "2026-11-30T15:16:57.928226+00:00",
+      "scope": "Loaded feed cards through nine days ago and Cascade detail page.",
+      "evidence": "site-audit-2026-11-30/alphagap-feed.txt",
+      "finding": "Cascade queue fix verified in original repository. Other development, identity and price-causality claims remain discovery leads, not confirmed news.",
+      "gap": "Remaining team originals, Discord and repository claims pending."
+    },
+    {
+      "source": "https://taodaily.io/",
+      "status": "IN_PROGRESS",
+      "checkedAt": "2026-11-30T15:16:57.928226+00:00",
+      "scope": "Homepage and full Cathedral article dated November 29 read.",
+      "finding": "TPN, Bitts, Microtensor, Beam and Conjectures leads match previous coverage. Cathedral interview and current pricing require original media and dated-change reconciliation.",
+      "gap": "Remaining articles and original media review incomplete."
+    },
+    {
+      "source": "https://www.taooutsider.com/blog/",
+      "status": "IN_PROGRESS",
+      "checkedAt": "2026-11-30T15:16:57.928226+00:00",
+      "scope": "Newest-first index through November 22 and full November 27 market-close article read.",
+      "finding": "Latest November 29-28 general AI pieces are not Bittensor-specific. Synth scoring-rule lead retained for original dated changelog review.",
+      "gap": "Other older in-overlap originals pending."
+    }
+  ]
 }
