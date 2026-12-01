@@ -1,6 +1,15 @@
 export const emissionPrefix = "0x658faa385070e074c85bf6b568cf0555dc1c92ffdd636ce0bb9f5680dfb61d56";
 export const gammaEmissionPrefix = "0x658faa385070e074c85bf6b568cf0555c7799e9283216c7292c39d3abd3a8b45";
 export type GammaAllocation = { netuid: number; weight: string };
+export type EmissionChange = { netuid: number; block: number; hash: string; timestamp: number; extrinsic: number; name?: string; before: string[]; after: string[]; beforeGamma?: GammaAllocation[]; afterGamma?: GammaAllocation[] };
+export type IndexedEmissionReview = { checkedAt: string; throughTime: number; fromBlock: number; toBlock: number; eventCount: number; transactionCount: number; evidence: string };
+export function emissionHistoryIsStale(reviewedThrough: string | number | undefined, now = Date.now()) {
+  const stamp = typeof reviewedThrough === "number" ? reviewedThrough : Date.parse(reviewedThrough ?? "");
+  return !Number.isFinite(stamp) || stamp > now || now - stamp > 24 * 60 * 60_000;
+}
+export function mergeEmissionChanges(cached: EmissionChange[], reviewed: EmissionChange[]) {
+  return [...new Map([...cached, ...reviewed].map(row => [`${row.block}-${row.extrinsic}-${row.netuid}`, row])).values()];
+}
 export function decodeGammaEmission(value: string): GammaAllocation[] {
   if (!/^0x(?:[0-9a-f]{2})+$/i.test(value)) throw new Error("Invalid Gamma encoding");
   const data = Buffer.from(value.slice(2), "hex");
@@ -21,7 +30,7 @@ export function decodeEmission(value: string, gamma: GammaAllocation[] = []): st
   return weights.map(String);
 }
 export const emissionPercent = (value: string) => `${(Number(value) / 18446744073709551615 * 100).toFixed(2)}%`;
-export type EmissionObservation = { netuid: number; before: string[] | null; after: string[] | null; fromBlock: number; toBlock: number; detectedAt: string };
-export function observationIsResolved(row: EmissionObservation, verified: { netuid: number; block: number; after: string[] }[]) {
-  return verified.some(change => change.netuid === row.netuid && change.block > row.fromBlock && change.block <= row.toBlock && JSON.stringify(change.after) === JSON.stringify(row.after));
+export type EmissionObservation = { netuid: number; before: string[] | null; after: string[] | null; beforeGamma?: GammaAllocation[]; afterGamma?: GammaAllocation[]; fromBlock: number; toBlock: number; detectedAt: string };
+export function observationIsResolved(row: EmissionObservation, verified: { netuid: number; block: number; after: string[]; afterGamma?: GammaAllocation[] }[]) {
+  return verified.some(change => change.netuid === row.netuid && change.block > row.fromBlock && change.block <= row.toBlock && JSON.stringify(change.after) === JSON.stringify(row.after) && (row.afterGamma === undefined || JSON.stringify(change.afterGamma ?? []) === JSON.stringify(row.afterGamma)));
 }

@@ -112,6 +112,7 @@ October 19 outcome: primary May 23 post https://x.com/theminos_ai/status/2058303
 
 
 ## eTAO daily chain review (owner request October 20, 2026)
+- Execute `node scripts/check-etao-history.mjs <dated-health-receipt.json>` and follow `docs/etao-recovery.md`. A fresh snapshot cannot clear stale history. Recover and deploy independently verified missing changes, including Gamma, instead of ending at BLOCKED. Preserve indexed versus full-block coverage and the news deadline.
 - Read `app/data/etao.json` and the `/subnet-news/etao` background snapshot. Review every pending observation; the 15-minute cron detects snapshot differences, not a complete event stream.
 - Inspect finalized `SubnetEmissionWeightsSet` events since the last audited cutoff using our node where configured, with archive fallback for pruned blocks. Confirm full block-range coverage; record gaps honestly. A current-state comparison cannot rule out changes reversed between snapshots. No “zero changes today” badge without a complete event scan.
 - Verify each event's block hash, extrinsic index, execution UTC time, subnet number/name and before/after five-slot storage. Check successful execution. Preserve prior verified changes in `app/data/etao.json`; archive dated evidence in the daily audit. Never replace legacy migration settings with an invented owner action.

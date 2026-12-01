@@ -3,21 +3,23 @@ import { getCache } from "@vercel/functions";
 import seed from "../data/etao.json";
 import { ss58 } from "./child-hotkey-storage";
 import { decodeEmission, decodeGammaEmission, gammaEmissionPrefix, type GammaAllocation, emissionPrefix, observationIsResolved, type EmissionObservation } from "./etao";
-export type EtaoSnapshot = Omit<typeof seed, "weights" | "observations" | "names" | "ownerSnapshot"> & { ownerSnapshot: { block: number; hash: string; checkedAt: string; owners: Record<string, string> }; weights: Record<string, string[]>; gamma?: Record<string, GammaAllocation[]>; names: Record<string, string>; observations: EmissionObservation[] };
+import { emissionHistoryIsStale, mergeEmissionChanges, type EmissionChange, type IndexedEmissionReview } from "./etao";
+export type EtaoSnapshot = Omit<typeof seed, "weights" | "observations" | "names" | "ownerSnapshot" | "changes" | "gamma" | "indexedReview"> & { indexedReview?: IndexedEmissionReview; changes: EmissionChange[]; ownerSnapshot: { block: number; hash: string; checkedAt: string; owners: Record<string, string> }; weights: Record<string, string[]>; gamma?: Record<string, GammaAllocation[]>; names: Record<string, string>; observations: EmissionObservation[] };
 const cache = () => getCache({ namespace: "shizzy-etao-v1" });
 export async function getEtaoSnapshot(): Promise<EtaoSnapshot> {
   try {
     const cached = await cache().get("snapshot") as EtaoSnapshot | null;
     if (!cached) return seed;
     const latest = cached.block > seed.block ? cached : seed;
-    const changes = [...new Map([...cached.changes, ...seed.changes].map(row => [`${row.block}-${row.extrinsic}`, row])).values()];
+    const changes = mergeEmissionChanges(cached.changes, seed.changes);
     // Daily reviewed history takes precedence over an older cached manifest.
     const ownerSnapshot = cached.ownerSnapshot?.block > seed.ownerSnapshot.block ? cached.ownerSnapshot : seed.ownerSnapshot;
-    return { ...latest, eventReview: seed.eventReview, ownerSnapshot, changes, names: { ...cached.names, ...seed.names }, observations: cached.observations.filter(row => !observationIsResolved(row, [...seed.changes, ...seed.lifecycleResets])) };
+    const reviewed: EtaoSnapshot = seed;
+    return { ...latest, eventReview: seed.eventReview, indexedReview: reviewed.indexedReview, ownerSnapshot, changes, names: { ...cached.names, ...seed.names }, observations: cached.observations.filter(row => !observationIsResolved(row, [...seed.changes, ...seed.lifecycleResets])) };
   }
   catch { return seed; }
 }
-export async function getEtaoPageData() { const data = await getEtaoSnapshot(); return { data, stale: Date.now() - Date.parse(data.checkedAt) > 30 * 60_000 }; }
+export async function getEtaoPageData() { const data = await getEtaoSnapshot(); return { data, stale: Date.now() - Date.parse(data.checkedAt) > 30 * 60_000, historyStale: emissionHistoryIsStale(data.indexedReview?.throughTime ?? data.eventReview.checkedAt) }; }
 export async function refreshEtao() {
   const previous = await getEtaoSnapshot();
   const endpoint = process.env.ETAO_RPC_URL || "wss://archive.chain.opentensor.ai:443";
@@ -86,7 +88,7 @@ export async function refreshEtao() {
     } catch { console.warn("Subnet owner refresh failed; retaining its last verified snapshot"); }
     const observations = [...previous.observations];
     for (const netuid of new Set([...Object.keys(previous.weights), ...Object.keys(weights)])) {
-      if (JSON.stringify(previous.weights[netuid]) !== JSON.stringify(weights[netuid])) observations.push({ netuid: Number(netuid), before: previous.weights[netuid] || null, after: weights[netuid] || null, fromBlock: previous.block, toBlock: block, detectedAt: checkedAt });
+      if (JSON.stringify(previous.weights[netuid]) !== JSON.stringify(weights[netuid]) || JSON.stringify(previous.gamma?.[netuid] ?? []) !== JSON.stringify(gamma[netuid] ?? [])) observations.push({ netuid: Number(netuid), before: previous.weights[netuid] || null, after: weights[netuid] || null, beforeGamma: previous.gamma?.[netuid] ?? [], afterGamma: gamma[netuid] ?? [], fromBlock: previous.block, toBlock: block, detectedAt: checkedAt });
     }
     // This cache supplements the checked-in audit; it is not a permanent event archive.
     const snapshot: EtaoSnapshot = { ...previous, block, hash, runtime: runtime.specVersion, checkedAt, weights, gamma, ownerSnapshot, observations: observations.slice(-1000), source: process.env.ETAO_RPC_URL ? "Configured chain RPC" : "Opentensor archive RPC" };
