@@ -1,0 +1,2075 @@
+{
+  "date": "2026-12-01",
+  "publicationComplete": false,
+  "coverageComplete": false,
+  "dailyWorkflowComplete": false,
+  "sourceLedger": [
+    {
+      "netuid": 105,
+      "headline": "SN105 Beam launches calls, stages and livestreaming with Beam Media",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/b1m_ai/status/2127449329271242756",
+          "label": "SN105 Beam announcement, November 30"
+        },
+        {
+          "url": "https://media.b1m.ai/",
+          "label": "SN105 Beam Media public interface"
+        },
+        {
+          "url": "https://x.com/b1m_ai/status/2127449341166297322",
+          "label": "SN105 Beam developer setup"
+        }
+      ],
+      "finding": "SN105 Beam announced Beam Media on November 30, extending its distributed bandwidth network into on-demand calls, stages and livestreams. Developers can build their own interfaces on the network; the team also provides a browser-based interface that advertises access without an account.\n\nThe public site presents private calls, speaker-and-listener stages, and livestreaming from OBS or ffmpeg. The developer announcement specifies an API key, credits and a command to create a media session. This adds a concrete streaming service to the transfer infrastructure covered in earlier editions.\n\nThe announcement describes Gamma support as coming soon. It does not establish that Gamma payments for this service are already active. We verified the announcement and public interface, but did not run a call, measure streaming performance or establish paid usage.",
+      "uncertainty": "Public interface inspected; no streaming performance or paid adoption test. Gamma support is described as soon."
+    },
+    {
+      "netuid": 114,
+      "headline": "SN114 Bitts and SN64 Chutes confirm agent inference integration",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/bitts_io/status/2127733716466450895",
+          "label": "SN114 Bitts provider announcement, December 1"
+        },
+        {
+          "url": "https://x.com/chutes_ai/status/2127770943883804923",
+          "label": "SN64 Chutes confirmation, December 1"
+        }
+      ],
+      "finding": "SN114 Bitts and SN64 Chutes both confirmed on December 1 that Chutes supplies inference for Bitts agents. Bitts says users can select their provider; Chutes identifies the product as a personal AI team for planning, research and monitoring.\n\nThis is a specific provider relationship confirmed by both teams, following the Bitts launch covered on November 29. It explains which subnet performs the model inference behind an agent workflow. Neither announcement gives usage volumes, contract value or revenue attributable to the integration.",
+      "uncertainty": "No disclosed integration-specific usage or revenue; no independent agent execution test."
+    },
+    {
+      "netuid": 81,
+      "headline": "SN81 Reliquary adds Gamma payment controls, disabled by default",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/reliquadotai/reliquary/pull/622",
+          "label": "SN81 Reliquary merged payment implementation, December 1"
+        }
+      ],
+      "finding": "SN81 Reliquary merged a Gamma payment implementation on December 1. Its signer can be configured to spend its own Gamma deposit at one specified subnet service, with limits per payment and per day. The default mode leaves payments disabled.\n\nThe distinction matters: routing emissions into a Gamma deposit is not the same as paying a provider for service. This code adds the spending step, checks the destination against the on-chain service registry, and records a payment before signing it. An unsettled payment blocks another, while unexplained spending-counter changes require operator review.\n\nThe merge notes explicitly say no spend was submitted and no funded real payment was made. A live-chain validation check used an unfunded throwaway key and was rejected as expected. This is payment infrastructure prepared for use, not evidence of completed service purchases or new provider revenue.",
+      "uncertainty": "Payments disabled by default; no funded spend or provider-account link completed in the documented tests."
+    },
+    {
+      "netuid": 64,
+      "headline": "SN64 Chutes adds an uncensored DeepSeek variant and model trials",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/chutes_ai/status/2127440114162733469",
+          "label": "SN64 Chutes model announcement, November 30"
+        }
+      ],
+      "finding": "SN64 Chutes announced on November 30 that DeepSeek V4.1 Flash 1017 Uncensored is available on its platform. The team advertises native precision, full context, attested trusted execution environments and end-to-end encryption support. These are provider-described features, not an independent security assessment.\n\nThe same announcement lists trials of GLM 5.3 Flash Uncensored, Gemma 4 31B Heretic, Qwen3.8 27B Uncensored and Inkling 2 Mini Uncensored. Chutes says usage over the following week will determine which models remain. Trial listings should not be treated as permanent catalog commitments or partnerships with the original model developers.",
+      "uncertainty": "Availability and protections are team-described; no inference or security test performed. Trial retention is pending."
+    },
+    {
+      "netuid": 51,
+      "headline": "SN51 Lium adds GPU identity checks in observation mode",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/Datura-ai/lium-io/pull/2458",
+          "label": "SN51 Lium merged GPU identity checks, December 1"
+        }
+      ],
+      "finding": "SN51 Lium merged validator changes on December 1 that read GPU identity evidence from the machine-scrape record. The default shadow mode logs the result without changing the validator outcome. An optional enforcement mode can fail the check with a zero score.\n\nThe merge notes say enforcement should follow rollout of the updated machine software and a companion failure-handling change. This is preparation for stronger hardware verification, not proof that all miners are already being scored under the new rule. The executor implementation is private; the public validator change and its stated rollout conditions are the verified evidence.",
+      "uncertainty": "Default is shadow mode; fleet-wide enforcement not established. Executor implementation is private."
+    },
+    {
+      "netuid": 94,
+      "headline": "SN94 Cathedral prepares handover of prebuilt virtual machines",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/cathedralai/cathedral-sandbox/pull/884",
+          "label": "SN94 Cathedral merged VM handover route, December 1 UTC"
+        }
+      ],
+      "finding": "SN94 Cathedral merged a route for assigning an already-running pooled virtual machine to a customer on December 1 UTC. The feature is disabled by default. Its intended benefit is to reuse a prepared machine instead of creating one from scratch for each request.\n\nThe implementation checks the guest identity and signed assignment, records the handover, and makes repeated requests resolve to the same machine rather than allocate duplicates. The merge notes say live host, broker and guest behavior were not tested for this change, and the speed target was not verified. This is infrastructure development, not a confirmed general rollout or measured startup-speed improvement.",
+      "uncertainty": "Feature disabled by default; no live deployment or latency result established."
+    },
+    {
+      "netuid": 44,
+      "headline": "SN44 Score’s yuBot previews Map ahead of a limited beta",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/yubotHQ/status/2127747662875144403",
+          "label": "yuBot Map announcement, December 1"
+        },
+        {
+          "url": "https://x.com/webuildscore/status/2127757506885591258",
+          "label": "SN44 Score shares yuBot feature, December 1"
+        }
+      ],
+      "finding": "SN44 Score’s yuBot introduced Map on December 1, describing a way to revisit activity with bots and teammates using a time-navigation tool and search. The feature announcement is a new product detail beyond the incentive proposal covered on November 29.\n\nThe team reported 597 people on its waitlist and said a beta for 100 users would launch this week. Those figures describe interest and planned access, not paying customers or completed beta onboarding. The announcement establishes the feature preview; its full workflow has not been independently tested.",
+      "uncertainty": "Limited beta is planned; waitlist is team-reported and is not paid adoption. Full video demonstration review remains pending."
+    },
+    {
+      "netuid": 78,
+      "headline": "SN78 identifies as Sentinel, focused on confidential tools for AI agents",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/Ayoshiss/sentinel-subnet",
+          "label": "SN78 Sentinel project repository"
+        },
+        {
+          "url": "https://shizzyunchained.com/evidence/identity-2026-12-01.json",
+          "label": "Finalized SN78 and SN131 identity and registration storage"
+        },
+        {
+          "url": "https://x.com/TensiaBot/status/2127750684271395155",
+          "label": "SN78 identity discovery, December 1"
+        }
+      ],
+      "finding": "SN78 now identifies on chain as Sentinel, with a project repository focused on confidential tool access for AI agents. The slot was unnamed in our November 30 morning snapshot; Tensia reported the new name on December 1, and a finalized-chain check confirmed the name and repository. The recorded registration remains November 9, so this identity update should not be described as a new registration today.\n\nSentinel describes miners running Model Context Protocol servers inside Intel TDX protected environments, allowing agents to query databases or APIs with hardware-attested responses. Its repository still describes the demonstrated deployment as testnet SN554 and says payments and slashing are not built. It also states that its testnet miners are team-operated and that no external security review or design partners are established. A mainnet identity is not proof that independent paid production service has started.",
+      "uncertainty": "Exact identity-setting event not yet decoded; current identity verified. Repository documents testnet limitations, not a verified paid mainnet rollout."
+    },
+    {
+      "netuid": 131,
+      "headline": "SN131 Unidroid identifies its robotics-data and evaluation focus",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://unidroid.ai/",
+          "label": "SN131 Unidroid project website"
+        },
+        {
+          "url": "https://shizzyunchained.com/evidence/identity-2026-12-01.json",
+          "label": "Finalized SN131 identity and registration storage"
+        },
+        {
+          "url": "https://x.com/TensiaBot/status/2127516417658364190",
+          "label": "SN131 identity discovery, November 30"
+        }
+      ],
+      "finding": "SN131 now identifies as Unidroid, a robotics-data and model-evaluation project. Finalized storage records its registration at block 9,619,721 on November 30 at 12:12 UTC. Tensia reported the name later that day, and our December 1 chain check confirmed the identity and project links.\n\nThe project website describes real and synthetic robotics datasets, custom data generation and post-training challenges evaluated in GPU simulation. Those are the team’s stated offering and design. We have not verified customer purchases, active paid challenges or robot deployment results; the public homepage does not supply populated dataset or challenge totals.",
+      "uncertainty": "Identity and stored registration verified; commercial adoption and paid challenge execution unverified."
+    }
+  ],
+  "pendingLeads": [
+    {
+      "lead": "SN78 Sentinel identity/registration",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN131 Unidroid identity/registration",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN114 and SN7 emission changes",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN35 yuBot Map feature",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN124 moderation claim",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "Dissolution commit e97cb86 original date and activation",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN53 engy model pricing",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "Funds/principals and prior unresolved leads in November 30 audit",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    }
+  ],
+  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "previousAudit": "content/subnet-news/audits/2026-11-30.json",
+  "carriedLeadReview": "Previous unresolved leads retained in prior audit; reconciliation in progress.",
+  "marketReview": {
+    "observedAt": "2026-12-01T09:59:24-05:00",
+    "source": "https://shizzyunchained.com/api/backend/v1/screener",
+    "basis": "TAO snapshot; USD triggers and registration continuity incomplete",
+    "rows": [
+      {
+        "netuid": 51,
+        "change24hPct": -1.790500870862771,
+        "change7dPct": -7.483466625148665
+      },
+      {
+        "netuid": 64,
+        "change24hPct": -1.1770905476173437,
+        "change7dPct": -2.292316777073622
+      },
+      {
+        "netuid": 4,
+        "change24hPct": 0.3146492533607452,
+        "change7dPct": -2.527369443212018
+      },
+      {
+        "netuid": 8,
+        "change24hPct": 0.4686147153790567,
+        "change7dPct": 1.853256696943523
+      },
+      {
+        "netuid": 53,
+        "change24hPct": 7.965806053594428,
+        "change7dPct": -13.903728672827707
+      },
+      {
+        "netuid": 120,
+        "change24hPct": -1.4399143915036001,
+        "change7dPct": -0.2807175690905831
+      },
+      {
+        "netuid": 44,
+        "change24hPct": -1.8172891855896094,
+        "change7dPct": -7.594437589102461
+      },
+      {
+        "netuid": 9,
+        "change24hPct": -1.0502029090637128,
+        "change7dPct": 9.176072296064397
+      },
+      {
+        "netuid": 28,
+        "change24hPct": 7.816059437896702,
+        "change7dPct": -21.54746018251
+      },
+      {
+        "netuid": 3,
+        "change24hPct": -0.2024807500390441,
+        "change7dPct": -3.4141040672245317
+      },
+      {
+        "netuid": 75,
+        "change24hPct": 1.5846271382131891,
+        "change7dPct": -7.807827006917005
+      },
+      {
+        "netuid": 68,
+        "change24hPct": -0.7641380958778534,
+        "change7dPct": -4.260124379507937
+      },
+      {
+        "netuid": 56,
+        "change24hPct": 0.58563236762705,
+        "change7dPct": -0.7881098154560499
+      },
+      {
+        "netuid": 110,
+        "change24hPct": 7.719972877056258,
+        "change7dPct": -2.043610048845764
+      },
+      {
+        "netuid": 34,
+        "change24hPct": -1.1141548543180257,
+        "change7dPct": -2.916218999259491
+      },
+      {
+        "netuid": 24,
+        "change24hPct": -3.7020522955241106,
+        "change7dPct": 8.901402215918887
+      },
+      {
+        "netuid": 93,
+        "change24hPct": -0.21544159500936058,
+        "change7dPct": -7.429576230459746
+      },
+      {
+        "netuid": 95,
+        "change24hPct": -3.7209113387819372,
+        "change7dPct": -16.786040865989026
+      },
+      {
+        "netuid": 5,
+        "change24hPct": -0.5307107246340076,
+        "change7dPct": -1.761364880940519
+      },
+      {
+        "netuid": 48,
+        "change24hPct": -3.7391550767397903,
+        "change7dPct": -8.284509414176108
+      },
+      {
+        "netuid": 14,
+        "change24hPct": -0.8824328937292225,
+        "change7dPct": -2.619902059151864
+      },
+      {
+        "netuid": 19,
+        "change24hPct": 0.4649237971331148,
+        "change7dPct": -1.4166609278931397
+      },
+      {
+        "netuid": 39,
+        "change24hPct": -2.3578473078244233,
+        "change7dPct": 21.4782645654456
+      },
+      {
+        "netuid": 11,
+        "change24hPct": 0.036270051975779476,
+        "change7dPct": 13.31901205311265
+      },
+      {
+        "netuid": 107,
+        "change24hPct": 1.8935063262300156,
+        "change7dPct": -6.652580700401539
+      },
+      {
+        "netuid": 62,
+        "change24hPct": -1.3846702844887568,
+        "change7dPct": -6.350550884862662
+      },
+      {
+        "netuid": 41,
+        "change24hPct": -4.112566946849056,
+        "change7dPct": -21.480056454754003
+      },
+      {
+        "netuid": 114,
+        "change24hPct": 3.4485435028502693,
+        "change7dPct": 13.043983322568165
+      },
+      {
+        "netuid": 17,
+        "change24hPct": -1.6359611694224363,
+        "change7dPct": -3.507468775284031
+      },
+      {
+        "netuid": 80,
+        "change24hPct": 0.6471484376440905,
+        "change7dPct": -10.988459844338749
+      },
+      {
+        "netuid": 124,
+        "change24hPct": -0.33503331161454725,
+        "change7dPct": -2.5141411094531216
+      },
+      {
+        "netuid": 52,
+        "change24hPct": -1.3676369632796292,
+        "change7dPct": -4.6965003294790195
+      },
+      {
+        "netuid": 1,
+        "change24hPct": -1.293168195068598,
+        "change7dPct": -8.896083480937959
+      },
+      {
+        "netuid": 50,
+        "change24hPct": -4.36304409776034,
+        "change7dPct": 52.1590286554662
+      },
+      {
+        "netuid": 15,
+        "change24hPct": -1.544136702988101,
+        "change7dPct": -6.382982886690602
+      },
+      {
+        "netuid": 112,
+        "change24hPct": -4.947541014448357,
+        "change7dPct": 9.339591750707106
+      },
+      {
+        "netuid": 54,
+        "change24hPct": 3.026728479675704,
+        "change7dPct": 7.852626713402924
+      },
+      {
+        "netuid": 61,
+        "change24hPct": 6.661418544283932,
+        "change7dPct": -13.423552884659701
+      },
+      {
+        "netuid": 23,
+        "change24hPct": -4.1012522110113565,
+        "change7dPct": -11.136346676097558
+      },
+      {
+        "netuid": 12,
+        "change24hPct": -2.875881461707089,
+        "change7dPct": 4.3210182975338105
+      },
+      {
+        "netuid": 77,
+        "change24hPct": -1.0148862243684933,
+        "change7dPct": -3.0662098931167225
+      },
+      {
+        "netuid": 83,
+        "change24hPct": -1.915564237613643,
+        "change7dPct": -5.274579507070159
+      },
+      {
+        "netuid": 25,
+        "change24hPct": -0.037568330252493655,
+        "change7dPct": -5.810096752141488
+      },
+      {
+        "netuid": 81,
+        "change24hPct": -2.529076076271571,
+        "change7dPct": -7.870739594207564
+      },
+      {
+        "netuid": 104,
+        "change24hPct": 6.540701266929034,
+        "change7dPct": 12.727934373650774
+      },
+      {
+        "netuid": 43,
+        "change24hPct": -1.0550415134388607,
+        "change7dPct": -2.6210829964848834
+      },
+      {
+        "netuid": 13,
+        "change24hPct": -1.5401345292722857,
+        "change7dPct": -5.799513666171528
+      },
+      {
+        "netuid": 63,
+        "change24hPct": -1.2469069885065593,
+        "change7dPct": -6.079342629674966
+      },
+      {
+        "netuid": 10,
+        "change24hPct": -0.33802938875764393,
+        "change7dPct": -17.63432472774082
+      },
+      {
+        "netuid": 97,
+        "change24hPct": -4.176335469648403,
+        "change7dPct": -6.865313803431948
+      },
+      {
+        "netuid": 117,
+        "change24hPct": -0.5038458951266652,
+        "change7dPct": 7.9421735207103366
+      },
+      {
+        "netuid": 85,
+        "change24hPct": -6.186276890726969,
+        "change7dPct": -18.976937785900674
+      },
+      {
+        "netuid": 2,
+        "change24hPct": -3.5479152704970414,
+        "change7dPct": -6.350898356933168
+      },
+      {
+        "netuid": 30,
+        "change24hPct": -1.8770154601010407,
+        "change7dPct": -4.184787830366437
+      },
+      {
+        "netuid": 74,
+        "change24hPct": 1.0631318452933498,
+        "change7dPct": 2.2741271607024687
+      },
+      {
+        "netuid": 18,
+        "change24hPct": -1.4679567714922663,
+        "change7dPct": -13.479231371458297
+      },
+      {
+        "netuid": 32,
+        "change24hPct": -1.1087737057716338,
+        "change7dPct": -3.2762348245468154
+      },
+      {
+        "netuid": 90,
+        "change24hPct": -6.134205465768912,
+        "change7dPct": -10.153722311647819
+      },
+      {
+        "netuid": 111,
+        "change24hPct": -4.293102456928063,
+        "change7dPct": -9.625449903299376
+      },
+      {
+        "netuid": 21,
+        "change24hPct": -5.665101011247003,
+        "change7dPct": -15.984121434783166
+      },
+      {
+        "netuid": 79,
+        "change24hPct": -1.2203508776864491,
+        "change7dPct": -3.6481338012591196
+      },
+      {
+        "netuid": 22,
+        "change24hPct": -0.37246709949245993,
+        "change7dPct": -6.020622246969802
+      },
+      {
+        "netuid": 33,
+        "change24hPct": -1.1455645536628503,
+        "change7dPct": -8.202750477573494
+      },
+      {
+        "netuid": 128,
+        "change24hPct": 0.3842500902676684,
+        "change7dPct": 6.997047831063337
+      },
+      {
+        "netuid": 42,
+        "change24hPct": 2.5214352393826305,
+        "change7dPct": 6.9641562162035715
+      },
+      {
+        "netuid": 88,
+        "change24hPct": 3.9961321918507045,
+        "change7dPct": -1.639439898973727
+      },
+      {
+        "netuid": 89,
+        "change24hPct": -0.31073315031688037,
+        "change7dPct": -4.727184408981944
+      },
+      {
+        "netuid": 37,
+        "change24hPct": -0.9237240761207561,
+        "change7dPct": -8.77741394122611
+      },
+      {
+        "netuid": 29,
+        "change24hPct": -0.5186832946321233,
+        "change7dPct": -3.638109361474781
+      },
+      {
+        "netuid": 60,
+        "change24hPct": -1.0841748914930944,
+        "change7dPct": -8.049627601810519
+      },
+      {
+        "netuid": 92,
+        "change24hPct": 1.3987537271931891,
+        "change7dPct": -20.858456050162207
+      },
+      {
+        "netuid": 6,
+        "change24hPct": -0.5765119944723943,
+        "change7dPct": -8.471014879206443
+      },
+      {
+        "netuid": 71,
+        "change24hPct": -1.4936027263230198,
+        "change7dPct": -6.472014689069343
+      },
+      {
+        "netuid": 49,
+        "change24hPct": -2.0807243792015364,
+        "change7dPct": -7.175084130243522
+      },
+      {
+        "netuid": 65,
+        "change24hPct": -0.8508940179962153,
+        "change7dPct": -30.68740850951501
+      },
+      {
+        "netuid": 121,
+        "change24hPct": -0.5918940044014399,
+        "change7dPct": -4.236998249214199
+      },
+      {
+        "netuid": 46,
+        "change24hPct": -2.1183262283776285,
+        "change7dPct": -21.681804482182525
+      },
+      {
+        "netuid": 105,
+        "change24hPct": 7.428951946989418,
+        "change7dPct": -27.49046025367899
+      },
+      {
+        "netuid": 66,
+        "change24hPct": -2.2435102026844893,
+        "change7dPct": 0.31988074178521775
+      },
+      {
+        "netuid": 55,
+        "change24hPct": -0.41771862468665133,
+        "change7dPct": -11.297267374244814
+      },
+      {
+        "netuid": 45,
+        "change24hPct": -0.38905462734306473,
+        "change7dPct": -14.76006264380422
+      },
+      {
+        "netuid": 73,
+        "change24hPct": -1.1035814469306544,
+        "change7dPct": -19.589660855558517
+      },
+      {
+        "netuid": 27,
+        "change24hPct": 0.5805647949023347,
+        "change7dPct": -7.0259613811968515
+      },
+      {
+        "netuid": 38,
+        "change24hPct": -3.1080569551305155,
+        "change7dPct": -8.223880103419177
+      },
+      {
+        "netuid": 20,
+        "change24hPct": -1.419976827614418,
+        "change7dPct": -20.968110092802995
+      },
+      {
+        "netuid": 101,
+        "change24hPct": -2.4020430315682377,
+        "change7dPct": -6.7919709371721835
+      },
+      {
+        "netuid": 58,
+        "change24hPct": -2.5831124627111546,
+        "change7dPct": -19.71884288168085
+      },
+      {
+        "netuid": 72,
+        "change24hPct": 0.40526737762352966,
+        "change7dPct": -11.198647415536323
+      },
+      {
+        "netuid": 127,
+        "change24hPct": -0.5638623679072234,
+        "change7dPct": -7.275466651648996
+      },
+      {
+        "netuid": 106,
+        "change24hPct": -0.7412817738121515,
+        "change7dPct": -13.467521644762025
+      },
+      {
+        "netuid": 31,
+        "change24hPct": -9.872683078306867,
+        "change7dPct": -14.709999406195388
+      },
+      {
+        "netuid": 69,
+        "change24hPct": -2.0223800362829305,
+        "change7dPct": -5.049107929787662
+      },
+      {
+        "netuid": 82,
+        "change24hPct": -5.062833940770784,
+        "change7dPct": -30.310636045084365
+      },
+      {
+        "netuid": 94,
+        "change24hPct": -3.5931584444695845,
+        "change7dPct": -12.291860845304791
+      },
+      {
+        "netuid": 123,
+        "change24hPct": -2.0228235492146416,
+        "change7dPct": -16.70603648806
+      },
+      {
+        "netuid": 118,
+        "change24hPct": -0.24588141990552,
+        "change7dPct": -8.419134015463806
+      },
+      {
+        "netuid": 125,
+        "change24hPct": -0.10018868579763159,
+        "change7dPct": -15.68055113171157
+      },
+      {
+        "netuid": 98,
+        "change24hPct": -0.8749470125992642,
+        "change7dPct": -18.020305425471932
+      },
+      {
+        "netuid": 102,
+        "change24hPct": -2.968427880157668,
+        "change7dPct": -10.883918688340119
+      },
+      {
+        "netuid": 116,
+        "change24hPct": -3.738233086481137,
+        "change7dPct": -28.290307157126392
+      },
+      {
+        "netuid": 100,
+        "change24hPct": -2.431348361877765,
+        "change7dPct": -4.44113563073639
+      },
+      {
+        "netuid": 126,
+        "change24hPct": -1.091439015746468,
+        "change7dPct": -12.469301279137962
+      },
+      {
+        "netuid": 91,
+        "change24hPct": -7.249285542878335,
+        "change7dPct": -23.728788681860806
+      },
+      {
+        "netuid": 115,
+        "change24hPct": -0.08720197810515937,
+        "change7dPct": -13.199157611463686
+      },
+      {
+        "netuid": 119,
+        "change24hPct": -0.4493614925740635,
+        "change7dPct": -11.38480697384807
+      },
+      {
+        "netuid": 87,
+        "change24hPct": 1.1296973689686531,
+        "change7dPct": 3.131453690551549
+      },
+      {
+        "netuid": 67,
+        "change24hPct": -4.02806817050418,
+        "change7dPct": -9.360744594648738
+      },
+      {
+        "netuid": 96,
+        "change24hPct": -2.2535205244544416,
+        "change7dPct": -11.220533989689349
+      },
+      {
+        "netuid": 122,
+        "change24hPct": -2.445972851901879,
+        "change7dPct": -11.23658765295456
+      },
+      {
+        "netuid": 36,
+        "change24hPct": -3.205716410968093,
+        "change7dPct": -18.317576609603268
+      },
+      {
+        "netuid": 99,
+        "change24hPct": 9.198799287884738,
+        "change7dPct": -43.004185109852614
+      },
+      {
+        "netuid": 35,
+        "change24hPct": -22.625751196810118,
+        "change7dPct": 68.98039285942798
+      },
+      {
+        "netuid": 40,
+        "change24hPct": -4.135215709328255,
+        "change7dPct": -7.658529260197889
+      },
+      {
+        "netuid": 59,
+        "change24hPct": -0.9067059442875877,
+        "change7dPct": -17.161759893948137
+      },
+      {
+        "netuid": 26,
+        "change24hPct": -7.108465562686572,
+        "change7dPct": 1.8195296846437576
+      },
+      {
+        "netuid": 76,
+        "change24hPct": -3.4923472669766777,
+        "change7dPct": 0.7221258939257291
+      },
+      {
+        "netuid": 113,
+        "change24hPct": 12.44169943514144,
+        "change7dPct": 60.31638059445793
+      },
+      {
+        "netuid": 108,
+        "change24hPct": -2.1372022141138007,
+        "change7dPct": -19.3336116378799
+      },
+      {
+        "netuid": 103,
+        "change24hPct": -1.7098304001332143,
+        "change7dPct": -4.251146934509287
+      },
+      {
+        "netuid": 47,
+        "change24hPct": -9.773916654787204,
+        "change7dPct": -47.738877282357166
+      },
+      {
+        "netuid": 70,
+        "change24hPct": -5.954967123871059,
+        "change7dPct": -45.91327323776057
+      },
+      {
+        "netuid": 129,
+        "change24hPct": -20.470032186367533,
+        "change7dPct": null
+      },
+      {
+        "netuid": 84,
+        "change24hPct": 69.37691807835088,
+        "change7dPct": 1.2812268507876432
+      },
+      {
+        "netuid": 7,
+        "change24hPct": -46.023483191968886,
+        "change7dPct": 4.225000932975071
+      },
+      {
+        "netuid": 78,
+        "change24hPct": 279.131684908659,
+        "change7dPct": 279.3491580598079
+      },
+      {
+        "netuid": 86,
+        "change24hPct": -1.7391813321887073,
+        "change7dPct": -10.895668153628037
+      },
+      {
+        "netuid": 16,
+        "change24hPct": -4.082475303922741,
+        "change7dPct": -18.325594445794138
+      },
+      {
+        "netuid": 130,
+        "change24hPct": -17.45149356797006,
+        "change7dPct": null
+      },
+      {
+        "netuid": 57,
+        "change24hPct": 0.9094476082328389,
+        "change7dPct": 2.7659993874766826
+      },
+      {
+        "netuid": 109,
+        "change24hPct": 0.06714745817420172,
+        "change7dPct": 0.3096741525055454
+      },
+      {
+        "netuid": 131,
+        "change24hPct": 0.0,
+        "change7dPct": null
+      }
+    ],
+    "decisions": [
+      {
+        "netuid": 51,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 64,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 4,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 8,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 53,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 120,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 44,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 9,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 28,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 3,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 75,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 68,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 56,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 110,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 34,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 24,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 93,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 95,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 5,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 48,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 14,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 19,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 39,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 11,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 107,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 62,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 41,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 114,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 17,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 80,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 124,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 52,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 1,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 50,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 15,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 112,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 54,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 61,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 23,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 12,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 77,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 83,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 25,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 81,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 104,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 43,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 13,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 63,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 10,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 97,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 117,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 85,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 2,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 30,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 74,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 18,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 32,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 90,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 111,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 21,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 79,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 22,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 33,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 128,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 42,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 88,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 89,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 37,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 29,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 60,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 92,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 6,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 71,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 49,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 65,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 121,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 46,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 105,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 66,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 55,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 45,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 73,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 27,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 38,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 20,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 101,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 58,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 72,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 127,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 106,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 31,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 69,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 82,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 94,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 123,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 118,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 125,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 98,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 102,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 116,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 100,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 126,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 91,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 115,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 119,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 87,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 67,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 96,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 122,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 36,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 99,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 35,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 40,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 59,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 26,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 76,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 113,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 108,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 103,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 47,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 70,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 129,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 84,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 7,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 78,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 86,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 16,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 130,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 57,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 109,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 131,
+        "outcome": "excluded",
+        "reason": "Price or missing history alone does not establish a catalyst. Official-source and registration-continuity investigation remains incomplete; no causal market claim included.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      }
+    ]
+  },
+  "chainReviews": {
+    "etao": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+      "evidence": "site-audit-2026-12-01/chain-review-attempt.log",
+      "reason": "Actual current scan refused changed runtime metadata across interval beginning 9513319. Requires reviewed split decoding.",
+      "newsDisposition": "No unverified event or zero-events assertion published."
+    },
+    "burns": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+      "evidence": "site-audit-2026-12-01/chain-review-attempt.log",
+      "reason": "Actual current scan refused changed runtime metadata across interval beginning 9513319. Requires reviewed split decoding.",
+      "newsDisposition": "No unverified event or zero-events assertion published."
+    }
+  },
+  "ownerHoldings": {
+    "status": "DONE",
+    "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+    "block": 9627756,
+    "evidence": "public/evidence/owner-holdings-9627756.json",
+    "activeSlots": 131
+  },
+  "preparedAt": "2026-12-01T15:14:27.853010+00:00",
+  "workingChecklist": "site-audit-2026-12-01/news-10-to-11-checklist.json",
+  "editorialReview": {
+    "status": "DONE_COPY_REVIEW",
+    "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+    "lead": "SN105 Beam launches calls, stages and livestreaming with Beam Media",
+    "reason": "Public streaming offering leads confirmed inference integration and inactive operational implementations.",
+    "orderedHeadlines": [
+      "SN105 Beam launches calls, stages and livestreaming with Beam Media",
+      "SN114 Bitts and SN64 Chutes confirm agent inference integration",
+      "SN78 identifies as Sentinel, focused on confidential tools for AI agents",
+      "SN131 Unidroid identifies its robotics-data and evaluation focus",
+      "SN81 Reliquary adds Gamma payment controls, disabled by default",
+      "SN64 Chutes adds an uncensored DeepSeek variant and model trials",
+      "SN51 Lium adds GPU identity checks in observation mode",
+      "SN94 Cathedral prepares handover of prebuilt virtual machines",
+      "SN44 Score’s yuBot previews Map ahead of a limited beta"
+    ],
+    "browserLayouts": "Pending live release verification"
+  },
+  "ratingReview": [
+    {
+      "headline": "SN44 Score’s yuBot previews Map ahead of a limited beta",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-preview",
+        "consequence": "Three stars: a specific workflow feature and bounded beta plan are useful product news. Two understates the feature detail; four would overstate a preview ahead of limited access.",
+        "evidence": "yuBot Map announcement, December 1",
+        "scope": "SN44 ecosystem and prospective yuBot users",
+        "uncertainty": "Limited beta is planned; waitlist is team-reported and is not paid adoption. Full video demonstration review remains pending.",
+        "adjacentRatingReason": "Three stars: a specific workflow feature and bounded beta plan are useful product news. Two understates the feature detail; four would overstate a preview ahead of limited access."
+      }
+    },
+    {
+      "headline": "SN51 Lium adds GPU identity checks in observation mode",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "validator-update",
+        "consequence": "Three stars: hardware validation is a meaningful operational change for miners. Two understates its scoring relevance; four would overstate an observation-mode rollout.",
+        "evidence": "SN51 Lium merged GPU identity checks, December 1",
+        "scope": "SN51 GPU miners and validators",
+        "uncertainty": "Default is shadow mode; fleet-wide enforcement not established. Executor implementation is private.",
+        "adjacentRatingReason": "Three stars: hardware validation is a meaningful operational change for miners. Two understates its scoring relevance; four would overstate an observation-mode rollout."
+      }
+    },
+    {
+      "headline": "SN64 Chutes adds an uncensored DeepSeek variant and model trials",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "model-catalog",
+        "consequence": "Three stars: useful new model access and a defined trial period. Two understates the catalog expansion; a routine hosting addition is not a strategic partnership or exceptional release.",
+        "evidence": "SN64 Chutes model announcement, November 30",
+        "scope": "SN64 inference customers",
+        "uncertainty": "Availability and protections are team-described; no inference or security test performed. Trial retention is pending.",
+        "adjacentRatingReason": "Three stars: useful new model access and a defined trial period. Two understates the catalog expansion; a routine hosting addition is not a strategic partnership or exceptional release."
+      }
+    },
+    {
+      "headline": "SN78 identifies as Sentinel, focused on confidential tools for AI agents",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "substantive-identity-change",
+        "consequence": "Four stars: the substantive identity establishes which project occupies SN78 and what it builds. Three understates an identity change under the rubric; exceptional production impact supporting five is not established.",
+        "evidence": "SN78 Sentinel project repository",
+        "scope": "SN78 participants and AI-tool developers",
+        "uncertainty": "Exact identity-setting event not yet decoded; current identity verified. Repository documents testnet limitations, not a verified paid mainnet rollout.",
+        "adjacentRatingReason": "Four stars: the substantive identity establishes which project occupies SN78 and what it builds. Three understates an identity change under the rubric; exceptional production impact supporting five is not established."
+      }
+    },
+    {
+      "headline": "SN81 Reliquary adds Gamma payment controls, disabled by default",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "payment-infrastructure",
+        "consequence": "Three stars: a meaningful operational implementation connects deposits to controlled spending. Two understates the payment controls; four is not warranted for an inactive integration with no completed service payment.",
+        "evidence": "SN81 Reliquary merged payment implementation, December 1",
+        "scope": "SN81 operators and a configured Gamma service provider",
+        "uncertainty": "Payments disabled by default; no funded spend or provider-account link completed in the documented tests.",
+        "adjacentRatingReason": "Three stars: a meaningful operational implementation connects deposits to controlled spending. Two understates the payment controls; four is not warranted for an inactive integration with no completed service payment."
+      }
+    },
+    {
+      "headline": "SN94 Cathedral prepares handover of prebuilt virtual machines",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "infrastructure-update",
+        "consequence": "Three stars: meaningful VM provisioning work with explicit activation limits. Two understates the capability; four is premature for a disabled and not live-tested route.",
+        "evidence": "SN94 Cathedral merged VM handover route, December 1 UTC",
+        "scope": "SN94 virtual-machine infrastructure operators and future users",
+        "uncertainty": "Feature disabled by default; no live deployment or latency result established.",
+        "adjacentRatingReason": "Three stars: meaningful VM provisioning work with explicit activation limits. Two understates the capability; four is premature for a disabled and not live-tested route."
+      }
+    },
+    {
+      "headline": "SN105 Beam launches calls, stages and livestreaming with Beam Media",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "Four stars: a substantive new streaming offering expands what users can do with the network. Three understates the product scope; exceptional adoption or network-wide impact needed for five is not established.",
+        "evidence": "SN105 Beam announcement, November 30",
+        "scope": "Developers, streaming users and SN105 operators",
+        "uncertainty": "Public interface inspected; no streaming performance or paid adoption test. Gamma support is described as soon.",
+        "adjacentRatingReason": "Four stars: a substantive new streaming offering expands what users can do with the network. Three understates the product scope; exceptional adoption or network-wide impact needed for five is not established."
+      }
+    },
+    {
+      "headline": "SN114 Bitts and SN64 Chutes confirm agent inference integration",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "integration",
+        "consequence": "Four stars: both counterparties confirm a concrete cross-subnet product integration. Three understates the confirmed service relationship; exceptional scale supporting five is not shown.",
+        "evidence": "SN114 Bitts provider announcement, December 1",
+        "scope": "SN114 agent users and SN64 inference providers",
+        "uncertainty": "No disclosed integration-specific usage or revenue; no independent agent execution test.",
+        "adjacentRatingReason": "Four stars: both counterparties confirm a concrete cross-subnet product integration. Three understates the confirmed service relationship; exceptional scale supporting five is not shown."
+      }
+    },
+    {
+      "headline": "SN131 Unidroid identifies its robotics-data and evaluation focus",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "substantive-identity-change",
+        "consequence": "Four stars: the new slot now has a verified substantive project identity and defined robotics focus. Three understates that identity development; five is not supported by demonstrated adoption.",
+        "evidence": "SN131 Unidroid project website",
+        "scope": "SN131 participants and robotics model developers",
+        "uncertainty": "Identity and stored registration verified; commercial adoption and paid challenge execution unverified.",
+        "adjacentRatingReason": "Four stars: the new slot now has a verified substantive project identity and defined robotics focus. Three understates that identity development; five is not supported by demonstrated adoption."
+      }
+    }
+  ],
+  "grokReview": {
+    "status": "THREE_QUERIES_READ",
+    "identity": "@ShizzyUnchained",
+    "conversationUrl": "https://x.com/i/grok?conversation=d5517df2-6fc5-4d82-886c-7b71c628c780",
+    "evidence": "site-audit-2026-12-01/grok-all-three.txt",
+    "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+    "remaining": "All additional leads require primary verification and deduplication; Grok rankings are estimates."
+  }
+}
