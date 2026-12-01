@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
   "sourceLedger": [
@@ -152,18 +152,98 @@
       ],
       "finding": "SN131 now identifies as Unidroid, a robotics-data and model-evaluation project. Finalized storage records its registration at block 9,619,721 on November 30 at 12:12 UTC. Tensia reported the name later that day, and our December 1 chain check confirmed the identity and project links.\n\nThe project website describes real and synthetic robotics datasets, custom data generation and post-training challenges evaluated in GPU simulation. Those are the team’s stated offering and design. We have not verified customer purchases, active paid challenges or robot deployment results; the public homepage does not supply populated dataset or challenge totals.",
       "uncertainty": "Identity and stored registration verified; commercial adoption and paid challenge execution unverified."
+    },
+    {
+      "netuid": 65,
+      "headline": "SN65 TPN adds writing-quality judging to model comparisons",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/TPN_Labs/status/2127756779039687137",
+          "label": "TPN model-comparison announcement, December 1"
+        },
+        {
+          "url": "https://x.com/TPN_Labs/status/2127756802901082385",
+          "label": "TPN production-availability statement, December 1"
+        },
+        {
+          "url": "https://bench.trueperformancenetwork.com/",
+          "label": "TPN public workbench"
+        }
+      ],
+      "finding": "SN65 True Performance Network announced a new judging feature for TPN Bench on December 1. It compares answers from an original model and a compressed version to assess whether writing quality has deteriorated, rather than relying only on numerical differences between the models.\n\nThe team says a judge reads each answer pair in both orders and returns a win rate, a 95% confidence interval and a degradation verdict. Users can choose the supplied judge, their own OpenRouter provider or a locally hosted judge. The release also introduces strict and faster non-strict benchmark modes, plus checkpoints intended to let quantization jobs resume after a GPU interruption.\n\nTPN says the changes are live in production. Its public workbench is accessible, but running a comparison requires sign-in and a confirmed paid job. We verified the announcement and public service page, not the reported speed improvements, judge accuracy or a completed comparison.",
+      "uncertainty": "Production availability is team-reported; no paid run, speed benchmark or judge calibration independently tested. Demonstration videos remain unreviewed.",
+      "checkedAt": "2026-12-01T15:26:54.464545+00:00"
+    },
+    {
+      "netuid": 53,
+      "headline": "SN53 Engy lowers Kimi inference prices",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/engyai/status/2127123403639603354",
+          "label": "Engy pricing announcement, November 29"
+        },
+        {
+          "url": "https://engy.ai/pricing",
+          "label": "Engy public token-price catalog, checked December 1"
+        }
+      ],
+      "finding": "SN53 Engy announced lower Kimi K3 and K3.1 Pro pricing on November 29. Its December 1 catalog lists K3.1 Pro at $0.24 per million input tokens and $6 per million output tokens; K3 is $0.40 input and $8.25 output.\n\nThe catalog advertises 57% and 60% savings against its named comparison provider using a three-to-one input/output token mix. Those percentages are not uniform reductions on every token rate or a measured cut from Engy’s previous prices. The team describes the models as full-weight, without quantization; the pricing announcement does not establish a partnership with their developer.",
+      "uncertainty": "Current list prices verified; no historical-rate reconstruction, independent inference test or lowest-market-price survey.",
+      "checkedAt": "2026-12-01T15:26:54.464545+00:00"
+    },
+    {
+      "netuid": 25,
+      "headline": "SN25 URnetwork shares Cure53 audit with all nine findings marked fixed",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://cure53.de/pentest-report_urnetwork.pdf",
+          "label": "Cure53 URnetwork audit, November 29"
+        },
+        {
+          "url": "https://x.com/urnetwork/status/2127766584714575948",
+          "label": "URnetwork shares the audit, December 1"
+        }
+      ],
+      "finding": "SN25 URnetwork shared its Cure53 cryptography and protocol audit on December 1. The report, dated November 29, records eight high-severity findings and one medium-severity finding. Each includes a note saying URnetwork fixed the issue and Cure53 verified the remediation.\n\nThe review covered connection protocols, traffic handling, session encryption and peer identity. Findings concerned provider-network isolation, denial of service, certificate verification and authorization of long-running connections. The auditors considered the underlying cryptographic choices sound but identified weaknesses in how those components interacted.\n\nThe fix notes are essential context: this is disclosure of reviewed and remediated findings, not evidence of a new active attack. The assessment had a bounded scope, did not establish resistance to traffic analysis, and does not certify every deployed client or future release.",
+      "uncertainty": "All nine remediation notes verified in the published report; no independent deployed-client or exploitation assessment performed.",
+      "checkedAt": "2026-12-01T15:29:17.100957+00:00"
+    },
+    {
+      "netuid": 49,
+      "headline": "SN49 Nepher and SN131 Unidroid report improved robot-task results",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/nepher_robotics/status/2127756315178975618",
+          "label": "Nepher training-result announcement, December 1"
+        },
+        {
+          "url": "https://x.com/UnidroidAI/status/2127757457355366508",
+          "label": "Unidroid confirms collaboration, December 1"
+        },
+        {
+          "url": "https://unidroid.ai/datasets/franka-tabletop-v0-2294",
+          "label": "Unidroid V0 dataset specification and listing"
+        }
+      ],
+      "finding": "SN49 Nepher Robotics reported on December 1 that fine-tuning the pi0.5 robot model on 6.8 hours of synthetic training data increased success on its RoboLab tasks from 16% to 49% after one training pass. SN131 Unidroid confirmed the collaboration by sharing the announcement. These are team-reported results, not an independently reproduced benchmark.\n\nNepher says the data came from winning policies in its open robotics tournament. Unidroid’s V0 listing describes 2,294 instruction-labelled episodes, four synchronized camera views and LeRobot format. It dates the dataset to November 20, offers a free 100-episode preview and lists the complete package at 10 TAO. The new development is the reported training result, not a newly released dataset today.\n\nThe connection gives tournament output a concrete downstream use: training another robot model. The inspected listing showed zero purchases, so availability and reported model improvement should not be presented as demonstrated customer revenue or real-world deployment.",
+      "uncertainty": "Team-reported RoboLab result not independently reproduced; demonstration video unreviewed. Listing availability is not sales or physical robot deployment.",
+      "checkedAt": "2026-12-01T15:29:17.100957+00:00"
     }
   ],
   "pendingLeads": [
     {
       "lead": "SN78 Sentinel identity/registration",
-      "status": "unverified",
-      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
     },
     {
       "lead": "SN131 Unidroid identity/registration",
-      "status": "unverified",
-      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
     },
     {
       "lead": "SN114 and SN7 emission changes",
@@ -171,9 +251,9 @@
       "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
     },
     {
-      "lead": "SN35 yuBot Map feature",
-      "status": "unverified",
-      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+      "lead": "SN44 Score yuBot Map feature",
+      "status": "added",
+      "nextAction": "Included under verified SN44; full video review remains pending."
     },
     {
       "lead": "SN124 moderation claim",
@@ -187,8 +267,8 @@
     },
     {
       "lead": "SN53 engy model pricing",
-      "status": "unverified",
-      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
     },
     {
       "lead": "Funds/principals and prior unresolved leads in November 30 audit",
@@ -196,7 +276,7 @@
       "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
     }
   ],
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_WITH_DISCLOSED_GAPS",
   "previousAudit": "content/subnet-news/audits/2026-11-30.json",
   "carriedLeadReview": "Previous unresolved leads retained in prior audit; reconciliation in progress.",
   "marketReview": {
@@ -1938,23 +2018,39 @@
   "workingChecklist": "site-audit-2026-12-01/news-10-to-11-checklist.json",
   "editorialReview": {
     "status": "DONE_COPY_REVIEW",
-    "checkedAt": "2026-12-01T15:14:27.853010+00:00",
+    "checkedAt": "2026-12-01T15:29:41.357773+00:00",
     "lead": "SN105 Beam launches calls, stages and livestreaming with Beam Media",
-    "reason": "Public streaming offering leads confirmed inference integration and inactive operational implementations.",
+    "reason": "Preserve Beam lead and published roundup; insert substantive TPN capability among major products, keep pricing in operational coverage.",
     "orderedHeadlines": [
       "SN105 Beam launches calls, stages and livestreaming with Beam Media",
       "SN114 Bitts and SN64 Chutes confirm agent inference integration",
+      "SN65 TPN adds writing-quality judging to model comparisons",
+      "SN49 Nepher and SN131 Unidroid report improved robot-task results",
+      "SN25 URnetwork shares Cure53 audit with all nine findings marked fixed",
       "SN78 identifies as Sentinel, focused on confidential tools for AI agents",
       "SN131 Unidroid identifies its robotics-data and evaluation focus",
       "SN81 Reliquary adds Gamma payment controls, disabled by default",
       "SN64 Chutes adds an uncensored DeepSeek variant and model trials",
       "SN51 Lium adds GPU identity checks in observation mode",
       "SN94 Cathedral prepares handover of prebuilt virtual machines",
-      "SN44 Score’s yuBot previews Map ahead of a limited beta"
+      "SN44 Score’s yuBot previews Map ahead of a limited beta",
+      "SN53 Engy lowers Kimi inference prices"
     ],
     "browserLayouts": "Pending live release verification"
   },
   "ratingReview": [
+    {
+      "headline": "SN25 URnetwork shares Cure53 audit with all nine findings marked fixed",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "security-audit",
+        "consequence": "Four stars: an external security review and verified remediation of eight high-severity and one medium-severity findings materially inform users. Three understates the security scope; five is not justified by evidence of an exceptional ecosystem-wide incident.",
+        "evidence": "Cure53 URnetwork audit, November 29",
+        "scope": "SN25 network users and bandwidth providers",
+        "uncertainty": "All nine remediation notes verified in the published report; no independent deployed-client or exploitation assessment performed.",
+        "adjacentRatingReason": "Four stars: an external security review and verified remediation of eight high-severity and one medium-severity findings materially inform users. Three understates the security scope; five is not justified by evidence of an exceptional ecosystem-wide incident."
+      }
+    },
     {
       "headline": "SN44 Score’s yuBot previews Map ahead of a limited beta",
       "assessment": {
@@ -1965,6 +2061,18 @@
         "scope": "SN44 ecosystem and prospective yuBot users",
         "uncertainty": "Limited beta is planned; waitlist is team-reported and is not paid adoption. Full video demonstration review remains pending.",
         "adjacentRatingReason": "Three stars: a specific workflow feature and bounded beta plan are useful product news. Two understates the feature detail; four would overstate a preview ahead of limited access."
+      }
+    },
+    {
+      "headline": "SN49 Nepher and SN131 Unidroid report improved robot-task results",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "research-result",
+        "consequence": "Four stars: a specific reported training result connects tournament-generated data to a downstream model and both teams confirm the collaboration. Three understates the substantive research outcome; five lacks independently established exceptional reach or deployment.",
+        "evidence": "Nepher training-result announcement, December 1",
+        "scope": "Robotics model developers and SN49/SN131 participants",
+        "uncertainty": "Team-reported RoboLab result not independently reproduced; demonstration video unreviewed. Listing availability is not sales or physical robot deployment.",
+        "adjacentRatingReason": "Four stars: a specific reported training result connects tournament-generated data to a downstream model and both teams confirm the collaboration. Three understates the substantive research outcome; five lacks independently established exceptional reach or deployment."
       }
     },
     {
@@ -1980,6 +2088,18 @@
       }
     },
     {
+      "headline": "SN53 Engy lowers Kimi inference prices",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "pricing-update",
+        "consequence": "Three stars: a concrete inference-pricing change affects developer costs. Two understates the commercial relevance; four would overstate a catalog-price update without a broader consequential agreement.",
+        "evidence": "Engy pricing announcement, November 29",
+        "scope": "Developers buying Kimi inference through SN53",
+        "uncertainty": "Current list prices verified; no historical-rate reconstruction, independent inference test or lowest-market-price survey.",
+        "adjacentRatingReason": "Three stars: a concrete inference-pricing change affects developer costs. Two understates the commercial relevance; four would overstate a catalog-price update without a broader consequential agreement."
+      }
+    },
+    {
       "headline": "SN64 Chutes adds an uncensored DeepSeek variant and model trials",
       "assessment": {
         "rubricVersion": "2026-11-11",
@@ -1989,6 +2109,18 @@
         "scope": "SN64 inference customers",
         "uncertainty": "Availability and protections are team-described; no inference or security test performed. Trial retention is pending.",
         "adjacentRatingReason": "Three stars: useful new model access and a defined trial period. Two understates the catalog expansion; a routine hosting addition is not a strategic partnership or exceptional release."
+      }
+    },
+    {
+      "headline": "SN65 TPN adds writing-quality judging to model comparisons",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-capability",
+        "consequence": "Four stars: the announced capability adds a substantive quality assessment to a usable model-development service. Three understates the new comparison workflow; exceptional adoption or impact supporting five is not established.",
+        "evidence": "TPN model-comparison announcement, December 1",
+        "scope": "Developers comparing and compressing language models",
+        "uncertainty": "Production availability is team-reported; no paid run, speed benchmark or judge calibration independently tested. Demonstration videos remain unreviewed.",
+        "adjacentRatingReason": "Four stars: the announced capability adds a substantive quality assessment to a usable model-development service. Three understates the new comparison workflow; exceptional adoption or impact supporting five is not established."
       }
     },
     {
@@ -2047,7 +2179,7 @@
         "consequence": "Four stars: both counterparties confirm a concrete cross-subnet product integration. Three understates the confirmed service relationship; exceptional scale supporting five is not shown.",
         "evidence": "SN114 Bitts provider announcement, December 1",
         "scope": "SN114 agent users and SN64 inference providers",
-        "uncertainty": "No disclosed integration-specific usage or revenue; no independent agent execution test.",
+        "uncertainty": "No disclosed integration-specific usage or revenue; no independent agent execution test. Wallet creation is team-reported; custody and execution were not tested.",
         "adjacentRatingReason": "Four stars: both counterparties confirm a concrete cross-subnet product integration. Three understates the confirmed service relationship; exceptional scale supporting five is not shown."
       }
     },
@@ -2071,5 +2203,62 @@
     "evidence": "site-audit-2026-12-01/grok-all-three.txt",
     "checkedAt": "2026-12-01T15:14:27.853010+00:00",
     "remaining": "All additional leads require primary verification and deduplication; Grok rankings are estimates."
-  }
+  },
+  "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-01",
+  "xUrl": "https://x.com/ShizzyUnchained/status/2127784961084391608",
+  "followupReviews": [
+    {
+      "checkedAt": "2026-12-01T15:26:54.464545+00:00",
+      "evidence": [
+        "tpn-original.txt",
+        "tpn-thread-end.txt",
+        "tpn-workbench.txt",
+        "engy-original.txt",
+        "bitts-wallet-original.txt"
+      ],
+      "disposition": "Add TPN and Engy; augment Bitts. TPN010 competition already covered November 28, not repeated.",
+      "gaps": "URnetwork full audit, Unidroid/Nepher datasets, THOR, Endure, MVTRX, Attune media and remaining inventory still pending."
+    },
+    {
+      "checkedAt": "2026-12-01T15:29:17.100957+00:00",
+      "evidence": [
+        "tpn-original.txt",
+        "tpn-thread-end.txt",
+        "tpn-workbench.txt",
+        "engy-original.txt",
+        "bitts-wallet-original.txt"
+      ],
+      "disposition": "Add TPN and Engy; augment Bitts. TPN010 competition already covered November 28, not repeated.",
+      "gaps": "URnetwork full audit, Unidroid/Nepher datasets, THOR, Endure, MVTRX, Attune media and remaining inventory still pending."
+    },
+    {
+      "checkedAt": "2026-12-01T15:29:41.357773+00:00",
+      "evidence": [
+        "tpn-original.txt",
+        "tpn-thread-end.txt",
+        "tpn-workbench.txt",
+        "engy-original.txt",
+        "bitts-wallet-original.txt",
+        "ur-audit-announcement.txt",
+        "urnetwork-cure53.pdf",
+        "nepher-original.txt",
+        "unidroid-original.txt",
+        "unidroid-dataset-v0.txt"
+      ],
+      "disposition": "Add TPN, Engy, URnetwork audit and Nepher/Unidroid research; augment Bitts. TPN010 already covered November 28.",
+      "gaps": "THOR, Endure, MVTRX, Attune media, V1 dataset and remaining inventory still pending."
+    }
+  ],
+  "outletReview": [
+    {
+      "source": "Taosis",
+      "url": "https://taosis.com/",
+      "status": "IN_PROGRESS",
+      "checkedAt": "2026-12-01T15:29:41.357773+00:00",
+      "scope": "December 1 current feed through TPN and Nepher thread, followed selected originals and full Cure53 report.",
+      "findings": "TPN, Bitts wallet, URnetwork audit and Nepher/Unidroid verified. THOR, Endure and Telureo leads remain pending.",
+      "gap": "Older pagination and seven-day overlap not completed; no exhaustive no-news claim.",
+      "evidence": "site-audit-2026-12-01/followup-source-evidence.json"
+    }
+  ]
 }
