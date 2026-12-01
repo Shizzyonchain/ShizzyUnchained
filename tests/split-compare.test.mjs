@@ -12,4 +12,10 @@ test('split comparison preserves full-vector totals and reports percentage-point
 test('missing or invalid splits fail closed rather than zero filling',()=>{
  for(const v of [undefined,[],['0','0','0','0','0'],['-1','0','0','0','18446744073709551616'],['x','0','0','0','0']])assert.equal(compareSplits(a,v),null);
 });
+test('Gamma recipients reconcile and appear in comparison differences',()=>{
+ const w=['0','0','0','0','18446744073709551605'];
+ const rows=compareSplits(w,w,[{netuid:51,weight:'10'}],[{netuid:80,weight:'10'}]);
+ assert.equal(rows.length,7);assert.equal(rows[5].label,'Gamma to SN51');assert.ok(rows[5].difference<0);assert.ok(rows[6].difference>0);
+ assert.equal(compareSplits(w,w,[],[]),null);
+});
 

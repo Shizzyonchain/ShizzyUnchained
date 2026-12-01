@@ -15,3 +15,9 @@ test('screener sorts deterministically and preserves missing identity labels',()
  assert.equal(findSplits(weights,{8:'Vanta'},4,0,100,'vanta')[0].id,8);
  assert.equal(findSplits(weights,{},4,0,100,'SN3')[0].name,'Name not confirmed');
 });
+test('Gamma-funded subnets remain visible only when the entire allocation reconciles',()=>{
+ const weights={3:['0','0','0','0',String(total-10n)]};
+ assert.equal(findSplits(weights,{},4,0,100).length,0);
+ assert.equal(findSplits(weights,{},4,0,100,'',false,{3:[{netuid:51,weight:'10'}]}).length,1);
+ assert.equal(findSplits(weights,{},4,0,100,'',false,{3:[{netuid:51,weight:'9'}]}).length,0);
+});
