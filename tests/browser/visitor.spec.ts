@@ -717,8 +717,9 @@ test("holding returns switch periods and exclude filtered missing observations",
 });
 
 test("split finder retains exact filters in URL and displays reviewed vectors",async({page})=>{
+ const reviewed=JSON.parse(readFileSync(new URL('../../app/data/etao.json',import.meta.url),'utf8'));
  await page.goto('/subnet-news/split-finder');
- await expect(page.getByRole('heading',{name:'128 matching subnets',exact:true})).toBeVisible();
+ await expect(page.getByRole('heading',{name:`${Object.keys(reviewed.weights).length} matching subnets`,exact:true})).toBeVisible();
  await page.getByRole('combobox',{name:'Allocation',exact:true}).selectOption('2');
  await page.getByLabel('Maximum %',{exact:true}).fill('0');
  await page.getByRole('button',{name:'Find splits',exact:true}).click();
