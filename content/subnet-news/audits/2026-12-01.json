@@ -232,6 +232,23 @@
       "finding": "SN49 Nepher Robotics reported on December 1 that fine-tuning the pi0.5 robot model on 6.8 hours of synthetic training data increased success on its RoboLab tasks from 16% to 49% after one training pass. SN131 Unidroid confirmed the collaboration by sharing the announcement. These are team-reported results, not an independently reproduced benchmark.\n\nNepher says the data came from winning policies in its open robotics tournament. Unidroid’s V0 listing describes 2,294 instruction-labelled episodes, four synchronized camera views and LeRobot format. It dates the dataset to November 20, offers a free 100-episode preview and lists the complete package at 10 TAO. The new development is the reported training result, not a newly released dataset today.\n\nThe connection gives tournament output a concrete downstream use: training another robot model. The inspected listing showed zero purchases, so availability and reported model improvement should not be presented as demonstrated customer revenue or real-world deployment.",
       "uncertainty": "Team-reported RoboLab result not independently reproduced; demonstration video unreviewed. Listing availability is not sales or physical robot deployment.",
       "checkedAt": "2026-12-01T15:29:17.100957+00:00"
+    },
+    {
+      "netuid": 50,
+      "headline": "SN50 Synth validator changes forecast scoring and legacy debt rules",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://synth.arbos.life/llm.txt",
+          "label": "Synth validator rules version 2.2, captured December 1"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1311109830282313781/1577239849935700099",
+          "label": "Arbos BX 2.0 announcement in the SN50 channel, December 1"
+        }
+      ],
+      "finding": "The SN50 Synth validator operated through Arbos published versions 2.0 through 2.2 of its rules on December 1. Its new method combines miner forecasts as a weighted mixture, replacing a blend the operator says was overfitting. The stated aim is to reward distinct predictive information rather than multiply rewards when similar models run across several keys.\n\nThe follow-up rules stop older scoring blocks from adding carried-forward debt, because their credits used a much larger scale. A new participation condition removes positive credit from forecasts represented too sparsely in an evaluation block while retaining losses.\n\nThe operator also discloses a one-time change to an already-finalized November 29 scoring block: one affected key’s positive credit was reduced to zero. This changes the earlier blanket statement that finalized credits remain untouched. These are published rules and operator-reported changes for this validator, not proof that every SN50 validator uses them or an independently reproduced performance result.",
+      "checkedAt": "2026-12-01T15:38:36.639305+00:00"
     }
   ],
   "pendingLeads": [
@@ -2259,6 +2276,23 @@
       "findings": "TPN, Bitts wallet, URnetwork audit and Nepher/Unidroid verified. THOR, Endure and Telureo leads remain pending.",
       "gap": "Older pagination and seven-day overlap not completed; no exhaustive no-news claim.",
       "evidence": "site-audit-2026-12-01/followup-source-evidence.json"
+    }
+  ],
+  "discordReview": [
+    {
+      "netuid": 50,
+      "checkedAt": "2026-12-01T15:38:36.639305+00:00",
+      "surface": "Discord desktop",
+      "account": "shizzyunchained, Online verified in profile avatar",
+      "channelUrl": "https://discord.com/channels/799672011265015819/1311109830282313781",
+      "reviewedInterval": "November 30 09:32 ET through December 1 09:38 ET loaded messages",
+      "evidence": [
+        "discord-sn50-followup.txt",
+        "synth-llm-current.txt"
+      ],
+      "disposition": "Add separate December 1 scoring/debt update; November 30 changes already covered.",
+      "gap": "Older watermark continuity and later messages not yet reconciled; attached announcement not fully expanded, canonical current rules checked directly.",
+      "status": "IN_PROGRESS"
     }
   ]
 }
