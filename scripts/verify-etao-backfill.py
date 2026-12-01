@@ -6,6 +6,7 @@ import argparse,json,os
 from pathlib import Path
 from datetime import datetime,timezone
 from chain_archive_client import ArchiveClient
+from chain_runtime_layout import review_start
 
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def write(p,x):Path(p).write_text(json.dumps(x,indent=2,ensure_ascii=False,default=str)+'\n',encoding='utf-8')
@@ -17,7 +18,7 @@ def main():
  indexed=scan.get('coverageMethod')=='indexed-discovery-chain-verified'
  if not scan.get('complete') or scan['errors'] or (not indexed and scan['scannedThrough']!=scan['toBlock']):raise ValueError('Incomplete scan')
  old=read('app/data/etao.json')
- if old['eventReview']['toBlock']+1!=scan['fromBlock']:raise ValueError('Noncontiguous archive')
+ if review_start(old,indexed)!=scan['fromBlock']:raise ValueError('Noncontiguous archive')
  if Path('.env.local').exists():
   for line in Path('.env.local').read_text(encoding='utf-8-sig').splitlines():
    if line.startswith('ETAO_RPC_URL='):os.environ.setdefault('ETAO_RPC_URL',line.split('=',1)[1].strip().strip('"\''))

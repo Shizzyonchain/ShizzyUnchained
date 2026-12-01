@@ -2,6 +2,11 @@
 import hashlib
 import json
 
+def review_start(archive, indexed=False):
+    full=archive['eventReview']['toBlock']
+    latest=max(full,archive.get('indexedReview',{}).get('toBlock',full)) if indexed else full
+    return latest+1
+
 def normalized_type(types, ident, stack=()):
     if ident in stack:
         raise ValueError('Recursive target type requires review')

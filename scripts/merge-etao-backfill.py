@@ -1,6 +1,7 @@
 """Merge independently verified allocation history without overstating scan coverage."""
 import argparse,json
 from pathlib import Path
+from chain_runtime_layout import review_start
 
 def read(p):return json.loads(Path(p).read_text(encoding='utf-8-sig'))
 def save(p,v):
@@ -9,7 +10,7 @@ def main():
  p=argparse.ArgumentParser();p.add_argument('scan');p.add_argument('verified');p.add_argument('--evidence',required=True);a=p.parse_args()
  scan=read(a.scan);verified=read(a.verified);old=read('app/data/etao.json')
  if not scan.get('complete') or scan.get('errors') or not verified.get('complete') or verified['hash']!=scan['finalizedHash']:raise ValueError('Verification incomplete or cutoff mismatch')
- if verified['fromBlock']!=old['eventReview']['toBlock']+1:raise ValueError('Unexpected archive baseline')
+ if verified['fromBlock']!=review_start(old,verified['coverageMethod']=='indexed-discovery-chain-verified'):raise ValueError('Unexpected archive baseline')
  expected={(r['block'],r['event']['extrinsic_idx'],r['event']['attributes']['netuid']) for r in scan['events'] if r['event']['event_id'] in ['SubnetEmissionWeightsSet','SubnetGammaEmissionSet']}
  actual={(r['block'],r['extrinsic'],r['netuid']) for r in verified['changes']}
  if actual!=expected:raise ValueError('Missing verified transactions')

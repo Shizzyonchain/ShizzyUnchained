@@ -9,5 +9,5 @@ test('morning history check ignores a fresh snapshot over an old archive',()=>{
 test('indexed transaction recovery retains the full-scan gap',()=>{
  const now=Date.parse('2026-12-01T14:00:00Z');
  const r=historyCheck({eventReview:{toBlock:100,checkedAt:'2026-11-15T14:00:00Z'},indexedReview:{toBlock:200,throughTime:now-60000}},now);
- assert.equal(r.status,'RECENTLY_REVIEWED');assert.equal(r.fullScanThrough,100);assert.equal(r.indexedThrough,200);assert.equal(r.nextFullScanBlock,101);
+ assert.equal(r.status,'RECENTLY_REVIEWED');assert.equal(r.fullScanThrough,100);assert.equal(r.indexedThrough,200);assert.equal(r.nextFullScanBlock,101);assert.equal(r.nextIndexedReviewBlock,201);
 });

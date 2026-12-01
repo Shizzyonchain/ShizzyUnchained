@@ -1,9 +1,13 @@
 import sys,unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
-from chain_runtime_layout import normalized_type,signature,validate_layout
+from chain_runtime_layout import normalized_type,signature,validate_layout,review_start
 
 class RuntimeLayoutTests(unittest.TestCase):
+ def test_indexed_recovery_resumes_without_skipping_full_scan_gap(self):
+  a={'eventReview':{'toBlock':100},'indexedReview':{'toBlock':200}}
+  self.assertEqual(review_start(a,True),201);self.assertEqual(review_start(a),101)
+  self.assertEqual(review_start({'eventReview':{'toBlock':100}},True),101)
  def test_type_ids_are_not_schema(self):
   a={1:{'type':{'def':{'primitive':'u64'}}}}
   b={900:{'type':{'def':{'primitive':'u64'}}}}

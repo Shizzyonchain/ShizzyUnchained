@@ -11,6 +11,7 @@ export function historyCheck(data, now=Date.now()) {
   reviewedThrough:Number.isFinite(time)?new Date(time).toISOString():null,
   fullScanThrough:full?.toBlock??null,indexedThrough:indexed?.toBlock??null,
   nextFullScanBlock:full?.toBlock+1,
+  nextIndexedReviewBlock:Math.max(full?.toBlock??0,indexed?.toBlock??0)+1,
   action:stale?'Resume canonical collector. If the archive is rate-limited, enumerate both allocation event filters in TaoStats, independently verify and merge recovered transactions. Keep full-scan gaps explicit. Publish and verify the repair; a BLOCKED row is not a finished repair.':'Check new allocation events through today\'s finalized cutoff; recent does not mean no changes.',
   newsIndependent:true};
 }
