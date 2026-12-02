@@ -5,7 +5,7 @@
   "summary": "Chutes brings protected inference to NEAR AI Cloud, Horde outlines its software-factory direction, and REAX releases model weights. Also: Kilo Code provider access, NeverPlayAlone onboarding and Synth payment rules. Added: SN72 coldev identity change, SN132 Kitani registration and Thursday’s Novelty Search schedule.",
   "publishedAt": "2026-12-02T15:17:46.419447+00:00",
   "coverageStart": "2026-12-01T15:38:36.639305+00:00",
-  "coverageEnd": "2026-12-02T15:56:55.947464+00:00",
+  "coverageEnd": "2026-12-02T16:06:08.922757+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -984,10 +984,46 @@
         "uncertainty": "Scheduled discussion only; event content and any future announcements are not yet known.",
         "adjacentRatingReason": "Two stars: a useful confirmed upcoming discussion with limited immediate consequences. One understates its practical schedule value; three would overstate an event announcement without a new development."
       }
+    },
+    {
+      "headline": "Const says exploratory subnet dissolution code will not proceed as written",
+      "summary": "Const clarified on December 1 that code being discussed for subnet dissolution would not proceed in its current form. Responding in Bittensor’s Rao channel to questions about commit e97cb86, he said it came from an exploration group and later explicitly confirmed that it would not happen as written.\n\nHe also said many commits and pull requests are feature ideas from agent swarms and should not be treated as proposed upgrades until announced as such. The clarification matters to subnet owners and alpha holders assessing how a deregistered subnet might settle balances.\n\nThe original messages and their surrounding discussion were reviewed directly. The linked lending and dissolution pull request remains open at the time of this check. This is a clarification of development intent, not evidence that an existing mainnet payout rule was changed or reversed, and it does not establish a replacement formula or activation date.",
+      "rating": 4,
+      "ratingReason": "Four stars: a direct clarification about potential subnet settlement rules has broad consequences for owners and alpha holders. Three understates that scope; five is not justified without an exceptional implemented network change.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577344796308144199",
+          "label": "Const identifies exploratory code, December 1"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577344966726918225",
+          "label": "Const distinguishes feature ideas from announced upgrades"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577349565894369342",
+          "label": "Const confirms the change will not proceed as written"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3268",
+          "label": "Open Subtensor lending and dissolution proposal"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-development-clarification",
+        "consequence": "Clarifies the status of proposed subnet settlement changes for owners and alpha holders.",
+        "evidence": "Original December 1 Discord statements, surrounding replies and consttt Supermod profile inspected; primary GitHub PR status checked.",
+        "scope": "Network-wide subnet settlement expectations",
+        "uncertainty": "No replacement formula, activation date or implemented mainnet reversal established.",
+        "adjacentRatingReason": "Four stars: a direct clarification about potential subnet settlement rules has broad consequences for owners and alpha holders. Three understates that scope; five is not justified without an exceptional implemented network change."
+      }
     }
   ],
   "storyOrder": [
     "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
+    "Const says exploratory subnet dissolution code will not proceed as written",
     "SN12 ComputeHorde becomes Horde and prepares AI software factories",
     "SN92 releases REAX 1.4 model weights and inference engine",
     "SN72 StreetVision changes its identity to coldev",
@@ -1005,7 +1041,8 @@
       "AlphaGap and Taosis discovery feeds, three separate Grok research queries, current subnet roster and prior editions for duplicate checks.",
       "Kitani and OpenTensor original announcements, SN72 chain-linked coldev repositories, and finalized SN72/SN132 identity and registration storage.",
       "SN24 official X December 1 Missy preview and matching official-channel announcement; media review remains incomplete.",
-      "SN51 Lium primary December 2 commit metadata and diffs for GPU-loss and model-cache changes; no exploit or fleet rollout inferred."
+      "SN51 Lium primary December 2 commit metadata and diffs for GPU-loss and model-cache changes; no exploit or fleet rollout inferred.",
+      "Rao December 1 09:59-10:48 Eastern original dissolution clarification and speaker profile; targeted search, not full channel coverage."
     ],
     "gaps": [
       "This initial edition includes independently verified stories; complete outlet, required-account, fund/principal and all-subnet Discord coverage remains unfinished. Additional cleared stories may be added to this edition.",

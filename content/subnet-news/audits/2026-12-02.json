@@ -203,6 +203,31 @@
       ],
       "finding": "SN51 Lium added code changes on December 2 to handle rentals whose assigned GPUs disappear or change. The validator checks each rental separately and requests a node-wide reset only when every rental on that node has lost its required GPUs. An unaffected rental on a shared node is kept running rather than being reset alongside the affected one.\n\nA separate model-cache change adds a guard against placing Hugging Face credential paths in unencrypted cache storage, alongside cleanup of unsafe existing links. These are documented repository changes with accompanying test cases. We did not run Lium’s software or verify fleet-wide deployment. The reviewed commits do not establish that customer accounts were compromised or that an exploit occurred.",
       "uncertainty": "Production deployment and test execution not independently verified; no confirmed compromise established."
+    },
+    {
+      "headline": "Const says exploratory subnet dissolution code will not proceed as written",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "checkedAt": "2026-12-02T16:06:08.922757+00:00",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577344796308144199",
+          "label": "Const identifies exploratory code, December 1"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577344966726918225",
+          "label": "Const distinguishes feature ideas from announced upgrades"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1577349565894369342",
+          "label": "Const confirms the change will not proceed as written"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3268",
+          "label": "Open Subtensor lending and dissolution proposal"
+        }
+      ],
+      "finding": "Const clarified on December 1 that code being discussed for subnet dissolution would not proceed in its current form. Responding in Bittensor’s Rao channel to questions about commit e97cb86, he said it came from an exploration group and later explicitly confirmed that it would not happen as written.\n\nHe also said many commits and pull requests are feature ideas from agent swarms and should not be treated as proposed upgrades until announced as such. The clarification matters to subnet owners and alpha holders assessing how a deregistered subnet might settle balances.\n\nThe original messages and their surrounding discussion were reviewed directly. The linked lending and dissolution pull request remains open at the time of this check. This is a clarification of development intent, not evidence that an existing mainnet payout rule was changed or reversed, and it does not establish a replacement formula or activation date.",
+      "uncertainty": "No replacement formula, activation date or implemented mainnet reversal established."
     }
   ],
   "pendingLeads": [
@@ -233,8 +258,10 @@
     },
     {
       "lead": "Dissolution commit e97cb86 original date and activation",
-      "status": "unverified",
-      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+      "status": "RESOLVED_BOUNDED_CLARIFICATION",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion",
+      "disposition": "Const says exploratory subnet dissolution code will not proceed as written",
+      "remainingGap": "Historical code execution and any future formula remain unverified; not asserted in story."
     },
     {
       "lead": "SN53 engy model pricing",
@@ -271,8 +298,10 @@
     },
     {
       "lead": "Dissolution e97cb86 clarification from original Const replies",
-      "status": "unverified",
-      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+      "status": "RESOLVED_BOUNDED_CLARIFICATION",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff.",
+      "disposition": "Const says exploratory subnet dissolution code will not proceed as written",
+      "remainingGap": "Historical code execution and any future formula remain unverified; not asserted in story."
     },
     {
       "lead": "Yuma ASMR full research",
@@ -2048,11 +2077,12 @@
   "workingChecklist": "site-audit-2026-12-02/news-10-to-11-checklist.json",
   "editorialReview": {
     "status": "DONE_COPY_REVIEW",
-    "checkedAt": "2026-12-02T15:56:55.947464+00:00",
+    "checkedAt": "2026-12-02T16:06:08.922757+00:00",
     "lead": "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
     "reason": "Confirmed external inference distribution leads a substantive project reorganization, downloadable model release and operational updates.",
     "orderedHeadlines": [
       "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
+      "Const says exploratory subnet dissolution code will not proceed as written",
       "SN12 ComputeHorde becomes Horde and prepares AI software factories",
       "SN92 releases REAX 1.4 model weights and inference engine",
       "SN72 StreetVision changes its identity to coldev",
@@ -2198,6 +2228,18 @@
         "uncertainty": "Production deployment and test execution not independently verified; no confirmed compromise established.",
         "adjacentRatingReason": "Three stars: concrete reliability and credential-handling changes affect GPU renters and operators. Two understates their practical impact; four would overstate code changes without verified deployment or a confirmed incident."
       }
+    },
+    {
+      "headline": "Const says exploratory subnet dissolution code will not proceed as written",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-development-clarification",
+        "consequence": "Clarifies the status of proposed subnet settlement changes for owners and alpha holders.",
+        "evidence": "Original December 1 Discord statements, surrounding replies and consttt Supermod profile inspected; primary GitHub PR status checked.",
+        "scope": "Network-wide subnet settlement expectations",
+        "uncertainty": "No replacement formula, activation date or implemented mainnet reversal established.",
+        "adjacentRatingReason": "Four stars: a direct clarification about potential subnet settlement rules has broad consequences for owners and alpha holders. Three understates that scope; five is not justified without an exceptional implemented network change."
+      }
     }
   ],
   "grokReview": {
@@ -2273,6 +2315,17 @@
         "site-audit-2026-12-02/lium-primary-commits.json"
       ],
       "note": "AlphaGap lead narrowed to independently reviewed code changes. No account-compromise allegation, no second roundup."
+    },
+    {
+      "checkedAt": "2026-12-02T16:06:08.922757+00:00",
+      "added": [
+        "Const says exploratory subnet dissolution code will not proceed as written"
+      ],
+      "evidence": [
+        "site-audit-2026-12-02/rao-exploration-context.txt",
+        "site-audit-2026-12-02/rao-speaker-profile.txt"
+      ],
+      "note": "Original clarification verified. Preserve completed integration as lead; no duplicate roundup. No claim that exploratory code was deployed or mainnet policy reversed."
     }
   ]
 }
