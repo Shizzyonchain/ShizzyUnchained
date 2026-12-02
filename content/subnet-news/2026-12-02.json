@@ -5,7 +5,7 @@
   "summary": "Chutes brings protected inference to NEAR AI Cloud, Horde outlines its software-factory direction, and REAX releases model weights. Also: Kilo Code provider access, NeverPlayAlone onboarding and Synth payment rules. Added: SN72 coldev identity change, SN132 Kitani registration and Thursday’s Novelty Search schedule.",
   "publishedAt": "2026-12-02T15:17:46.419447+00:00",
   "coverageStart": "2026-12-01T15:38:36.639305+00:00",
-  "coverageEnd": "2026-12-02T15:52:05.968567+00:00",
+  "coverageEnd": "2026-12-02T15:56:55.947464+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -346,7 +346,35 @@
     {
       "netuid": 51,
       "name": "lium.io",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN51 Lium updates GPU-loss handling and model-cache safeguards",
+          "summary": "SN51 Lium added code changes on December 2 to handle rentals whose assigned GPUs disappear or change. The validator checks each rental separately and requests a node-wide reset only when every rental on that node has lost its required GPUs. An unaffected rental on a shared node is kept running rather than being reset alongside the affected one.\n\nA separate model-cache change adds a guard against placing Hugging Face credential paths in unencrypted cache storage, alongside cleanup of unsafe existing links. These are documented repository changes with accompanying test cases. We did not run Lium’s software or verify fleet-wide deployment. The reviewed commits do not establish that customer accounts were compromised or that an exploit occurred.",
+          "rating": 3,
+          "ratingReason": "Three stars: concrete reliability and credential-handling changes affect GPU renters and operators. Two understates their practical impact; four would overstate code changes without verified deployment or a confirmed incident.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://github.com/Datura-ai/lium-io/commit/6126cf9eae5cf9b4cad2b235f71690ebc68c68ad",
+              "label": "Lium rental GPU-loss handling change, December 2"
+            },
+            {
+              "url": "https://github.com/Datura-ai/lium-io/commit/0b2bbe29462b6a7748758f2798f958f6a28c6674",
+              "label": "Lium model-cache credential-path guard, December 2"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "repository-operational-update",
+            "consequence": "Rental continuity and credential-path handling.",
+            "evidence": "Dated primary commit metadata, implementation diffs and test cases reviewed.",
+            "scope": "SN51 GPU renters and operators",
+            "uncertainty": "Production deployment and test execution not independently verified; no confirmed compromise established.",
+            "adjacentRatingReason": "Three stars: concrete reliability and credential-handling changes affect GPU renters and operators. Two understates their practical impact; four would overstate code changes without verified deployment or a confirmed incident."
+          }
+        }
+      ]
     },
     {
       "netuid": 52,
@@ -968,6 +996,7 @@
     "SN50 Synth updates which scoring periods qualify for payment",
     "SN132 Kitani registers a subnet for uncensored language models",
     "SN24 ms.computer previews Missy AI assistant and plans beta access",
+    "SN51 Lium updates GPU-loss handling and model-cache safeguards",
     "Novelty Search schedules Bitts and yuBot discussion for Thursday"
   ],
   "coverage": {
@@ -975,7 +1004,8 @@
       "Original Chutes and Horde announcements; NEAR AI and Kilo provider documentation; REAX model card; NeverPlayAlone release notes; Synth public rules and official Discord discussion.",
       "AlphaGap and Taosis discovery feeds, three separate Grok research queries, current subnet roster and prior editions for duplicate checks.",
       "Kitani and OpenTensor original announcements, SN72 chain-linked coldev repositories, and finalized SN72/SN132 identity and registration storage.",
-      "SN24 official X December 1 Missy preview and matching official-channel announcement; media review remains incomplete."
+      "SN24 official X December 1 Missy preview and matching official-channel announcement; media review remains incomplete.",
+      "SN51 Lium primary December 2 commit metadata and diffs for GPU-loss and model-cache changes; no exploit or fleet rollout inferred."
     ],
     "gaps": [
       "This initial edition includes independently verified stories; complete outlet, required-account, fund/principal and all-subnet Discord coverage remains unfinished. Additional cleared stories may be added to this edition.",
