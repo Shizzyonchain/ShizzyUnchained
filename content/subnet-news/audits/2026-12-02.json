@@ -167,6 +167,24 @@
       ],
       "finding": "OpenTensor Foundation announced that Const and Mark Jeffrey will host the Bitts and yuBot teams on Novelty Search on Thursday, December 3, at 5 PM Eastern, or 10 PM UTC. The live X Spaces discussion will focus on the products the teams are building.\n\nBitts confirmed its participation in a reply and invited users to try a bitt before the session. This is an upcoming discussion, not a new product release or a completed event.",
       "uncertainty": "Scheduled discussion only; event content and any future announcements are not yet known."
+    },
+    {
+      "netuid": 24,
+      "headline": "SN24 ms.computer previews Missy AI assistant and plans beta access",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "checkedAt": "2026-12-02T15:52:05.968567+00:00",
+      "sources": [
+        {
+          "url": "https://x.com/ms_computer/status/2127817032494088315",
+          "label": "SN24 official Missy preview, December 1"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1537107963167383564/1577374251869274205",
+          "label": "SN24 subnet-channel beta announcement, December 1"
+        }
+      ],
+      "finding": "SN24 ms.computer previewed Missy on December 1, describing a personal AI assistant built into its workspace. The team said users would be able to bring their own API key or choose a model through SayGM.\n\nThe announcement targets beta access later that week, without a firm opening date. The official X post and subnet-channel announcement agree on those plans. This is a product preview, not confirmation that the beta has opened or that the integration is processing paid requests.",
+      "uncertainty": "Beta opening, functioning integration and paid usage not verified. Video not reviewed continuously; story relies only on explicit written announcements."
     }
   ],
   "pendingLeads": [
@@ -2012,7 +2030,7 @@
   "workingChecklist": "site-audit-2026-12-02/news-10-to-11-checklist.json",
   "editorialReview": {
     "status": "DONE_COPY_REVIEW",
-    "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+    "checkedAt": "2026-12-02T15:52:05.968567+00:00",
     "lead": "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
     "reason": "Confirmed external inference distribution leads a substantive project reorganization, downloadable model release and operational updates.",
     "orderedHeadlines": [
@@ -2024,6 +2042,7 @@
       "SN98 NeverPlayAlone adds subscriptions and email sign-in",
       "SN50 Synth updates which scoring periods qualify for payment",
       "SN132 Kitani registers a subnet for uncensored language models",
+      "SN24 ms.computer previews Missy AI assistant and plans beta access",
       "Novelty Search schedules Bitts and yuBot discussion for Thursday"
     ],
     "browserLayouts": "Pending live release verification"
@@ -2136,6 +2155,18 @@
         "uncertainty": "Scheduled discussion only; event content and any future announcements are not yet known.",
         "adjacentRatingReason": "Two stars: a useful confirmed upcoming discussion with limited immediate consequences. One understates its practical schedule value; three would overstate an event announcement without a new development."
       }
+    },
+    {
+      "headline": "SN24 ms.computer previews Missy AI assistant and plans beta access",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "announced-product-beta",
+        "consequence": "Planned workspace assistant access through BYOK or SayGM.",
+        "evidence": "Matching official X and subnet-channel announcements.",
+        "scope": "SN24 prospective workspace users",
+        "uncertainty": "Beta opening, functioning integration and paid usage not verified. Video not reviewed continuously; story relies only on explicit written announcements.",
+        "adjacentRatingReason": "Three stars: a concrete assistant preview and planned model-access options are useful to prospective users. Two understates the product direction; four would overstate a beta that has not been verified open."
+      }
     }
   ],
   "grokReview": {
@@ -2190,6 +2221,17 @@
       "finding": "In the original December 1 announcement, the team described coldev as an experiment in human-reviewed software development. Miners submit working code against project requirements. Its first project is a Dtaostats refresh split into a frontend, a Python data backend and native chain simulation. The team says human reviewers will initially score submissions and that testing the concept, rather than serving paying customers, is the immediate goal.",
       "evidence": "site-audit-2026-12-02/discord-coldev-original.txt",
       "scope": "Original announcement and first-project details. No completed delivery, payout or customer adoption asserted."
+    },
+    {
+      "checkedAt": "2026-12-02T15:52:05.968567+00:00",
+      "added": [
+        "SN24 ms.computer previews Missy AI assistant and plans beta access"
+      ],
+      "evidence": [
+        "site-audit-2026-12-02/missy-original-x.txt",
+        "site-audit-2026-12-02/discord-sn24-dec2.txt"
+      ],
+      "note": "Verified written preview only. Original publication and lead preserved. No second roundup."
     }
   ]
 }
