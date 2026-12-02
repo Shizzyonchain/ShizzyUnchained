@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
   "sourceLedger": [
@@ -97,6 +97,72 @@
       ],
       "finding": "SN50 Synth’s version 2.4, dated December 1, changes payment handling after its move to the 2.0 scoring system. Only blocks valued under the newer system qualify for payment. Earlier 1.x blocks had already been excluded from debt calculations, but some remained in the trailing payment window.\n\nThe update also recalculates entry debt once for registrations whose original amount used the older credit scale. The published rules retain the one-nat cap and preserve final block credits rather than rescoring them. These are payment-accounting changes, distinct from the model-scoring change covered in the previous edition.\n\nThe public rules and the official subnet-channel announcement describe the update. They do not establish an independently reproduced payout audit or guarantee any miner’s future earnings.",
       "uncertainty": "Canonical rules and moderator announcement verified; actual payouts not independently reproduced."
+    },
+    {
+      "netuid": 72,
+      "headline": "SN72 StreetVision changes its identity to coldev",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/identity-2026-12-02.json",
+          "label": "Finalized SN72 and SN132 identity and registration evidence"
+        },
+        {
+          "url": "https://x.com/TensiaBot/status/2127891989467213920",
+          "label": "December 1 name-change alert"
+        },
+        {
+          "url": "https://coldev.io",
+          "label": "SN72 chain-linked project domain and repositories"
+        }
+      ],
+      "finding": "SN72 now identifies itself as coldev, a collaborative development subnet, replacing the StreetVision by NATIX name. A finalized chain read on December 2 confirms the current name, description and coldev.io domain; the name-change alert was published on December 1. The registration remains the existing SN72 registration rather than a newly registered slot.\n\nThe new domain redirects to the coldev-io GitHub organization, which lists three public Dtaostats development repositories. The identity still retains the former StreetVision repository link, so the public references are not yet fully aligned.\n\nThis establishes the project identity change. It does not establish a sale, a change of beneficial owner, a completed migration or a production launch. Those details remain unconfirmed.",
+      "uncertainty": "Exact identity-change execution and ownership terms are not established; current finalized identity and unchanged registration are verified."
+    },
+    {
+      "netuid": 132,
+      "headline": "SN132 Kitani registers a subnet for uncensored language models",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+      "sources": [
+        {
+          "url": "https://x.com/kitaniai/status/2128101011508392276",
+          "label": "Kitani registration announcement, December 2"
+        },
+        {
+          "url": "https://shizzyunchained.com/evidence/identity-2026-12-02.json",
+          "label": "Finalized SN132 identity and registration evidence"
+        },
+        {
+          "url": "https://taostats.io/subnets/132",
+          "label": "SN132 explorer and activation status"
+        },
+        {
+          "url": "https://kitani.ai/",
+          "label": "Kitani existing hosted inference service"
+        }
+      ],
+      "finding": "Kitani announced its registration of SN132 on December 2 and said it is building a place for independent miners to run uncensored language models on kitani.ai. Finalized chain storage confirms the Kitani identity and registration at block 9,633,939.\n\nKitani already advertises an OpenAI-compatible hosted model API on its website, but that existing service should not be treated as proof that its new subnet is serving requests. At the time of review, the explorer marked SN132 inactive and trading unavailable. Miner participation, subnet-backed inference and paid subnet usage remain to be established.",
+      "uncertainty": "Registration is verified; independent miners serving the product and activation are not established."
+    },
+    {
+      "netuid": null,
+      "headline": "Novelty Search schedules Bitts and yuBot discussion for Thursday",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+      "sources": [
+        {
+          "url": "https://x.com/opentensor/status/2128047630588785079",
+          "label": "OpenTensor Foundation event announcement, December 2"
+        },
+        {
+          "url": "https://x.com/bitts_io/status/2128052567468859759",
+          "label": "Bitts participation confirmation"
+        }
+      ],
+      "finding": "OpenTensor Foundation announced that Const and Mark Jeffrey will host the Bitts and yuBot teams on Novelty Search on Thursday, December 3, at 5 PM Eastern, or 10 PM UTC. The live X Spaces discussion will focus on the products the teams are building.\n\nBitts confirmed its participation in a reply and invited users to try a bitt before the session. This is an upcoming discussion, not a new product release or a completed event.",
+      "uncertainty": "Scheduled discussion only; event content and any future announcements are not yet known."
     }
   ],
   "pendingLeads": [
@@ -142,13 +208,15 @@
     },
     {
       "lead": "SN132 kitani original registration and launch status",
-      "status": "unverified",
-      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
     },
     {
       "lead": "SN72 coldev identity and emission change",
-      "status": "unverified",
-      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
     },
     {
       "lead": "SN114 bitts.io identity; burn change already in archive",
@@ -157,8 +225,9 @@
     },
     {
       "lead": "Novelty Search scheduled event exact date",
-      "status": "unverified",
-      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
     },
     {
       "lead": "Dissolution e97cb86 clarification from original Const replies",
@@ -181,7 +250,7 @@
       "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
     }
   ],
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_WITH_DISCLOSED_GAPS",
   "previousAudit": "content/subnet-news/audits/2026-12-01.json",
   "earlyEvidence": [
     "early-alphagap.txt",
@@ -1915,9 +1984,9 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-02T15:17:46.419447+00:00",
-      "evidence": "site-audit-2026-12-02/chain-scan.json",
-      "reason": "Full historical interval not yet scanned. Canonical runtime decoder is repaired; archive budget and transport limits constrain full scan. eTAO indexed recovery through 9628414 is live but later events remain pending.",
+      "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+      "evidence": "site-audit-2026-12-02/etao-backfill/repair-receipt.json",
+      "reason": "All 47 indexed allocation events since November 15 independently verified through block 9635056 and published; exhaustive full-block scan incomplete.",
       "newsDisposition": "No unverified event or zero-events assertion published."
     },
     "burns": {
@@ -1939,16 +2008,19 @@
   "workingChecklist": "site-audit-2026-12-02/news-10-to-11-checklist.json",
   "editorialReview": {
     "status": "DONE_COPY_REVIEW",
-    "checkedAt": "2026-12-02T15:17:46.419447+00:00",
+    "checkedAt": "2026-12-02T15:39:18.744194+00:00",
     "lead": "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
     "reason": "Confirmed external inference distribution leads a substantive project reorganization, downloadable model release and operational updates.",
     "orderedHeadlines": [
       "SN64 Chutes brings protected DeepSeek inference to NEAR AI Cloud",
       "SN12 ComputeHorde becomes Horde and prepares AI software factories",
       "SN92 releases REAX 1.4 model weights and inference engine",
+      "SN72 StreetVision changes its identity to coldev",
       "SN64 Chutes is available as a provider in Kilo Code",
       "SN98 NeverPlayAlone adds subscriptions and email sign-in",
-      "SN50 Synth updates which scoring periods qualify for payment"
+      "SN50 Synth updates which scoring periods qualify for payment",
+      "SN132 Kitani registers a subnet for uncensored language models",
+      "Novelty Search schedules Bitts and yuBot discussion for Thursday"
     ],
     "browserLayouts": "Pending live release verification"
   },
@@ -2024,6 +2096,42 @@
         "uncertainty": "Team release notes verified; payment and login flows not independently completed; no revenue claim.",
         "adjacentRatingReason": "Three stars: meaningful payment and onboarding changes affect product access. Two understates the combined user impact; four is not supported for incremental releases without adoption evidence."
       }
+    },
+    {
+      "headline": "SN72 StreetVision changes its identity to coldev",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "substantive-identity-change",
+        "consequence": "Four stars: a verified substantive project identity change directly affects SN72 research and participation. Three understates the transition under the standing rubric; five is not supported by exceptional network-wide consequences.",
+        "evidence": "Finalized SN72 and SN132 identity and registration evidence",
+        "scope": "SN72 participants",
+        "uncertainty": "Exact identity-change execution and ownership terms are not established; current finalized identity and unchanged registration are verified.",
+        "adjacentRatingReason": "Four stars: a verified substantive project identity change directly affects SN72 research and participation. Three understates the transition under the standing rubric; five is not supported by exceptional network-wide consequences."
+      }
+    },
+    {
+      "headline": "SN132 Kitani registers a subnet for uncensored language models",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "subnet-registration",
+        "consequence": "Three stars: a new registered subnet and concrete participation direction are useful ecosystem news. Two understates the registration; four would overstate an unactivated subnet with its launch still ahead.",
+        "evidence": "Kitani registration announcement, December 2",
+        "scope": "SN132 participants",
+        "uncertainty": "Registration is verified; independent miners serving the product and activation are not established.",
+        "adjacentRatingReason": "Three stars: a new registered subnet and concrete participation direction are useful ecosystem news. Two understates the registration; four would overstate an unactivated subnet with its launch still ahead."
+      }
+    },
+    {
+      "headline": "Novelty Search schedules Bitts and yuBot discussion for Thursday",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "scheduled-discussion",
+        "consequence": "Two stars: a useful confirmed upcoming discussion with limited immediate consequences. One understates its practical schedule value; three would overstate an event announcement without a new development.",
+        "evidence": "OpenTensor Foundation event announcement, December 2",
+        "scope": "Bittensor ecosystem audience",
+        "uncertainty": "Scheduled discussion only; event content and any future announcements are not yet known.",
+        "adjacentRatingReason": "Two stars: a useful confirmed upcoming discussion with limited immediate consequences. One understates its practical schedule value; three would overstate an event announcement without a new development."
+      }
     }
   ],
   "grokReview": {
@@ -2050,5 +2158,27 @@
   "revenueReview": {
     "status": "IN_PROGRESS",
     "gap": "Prepared December 1 snapshot is not yet fully reviewed for this edition."
-  }
+  },
+  "publicationEvidence": {
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-02",
+    "xUrl": "https://x.com/ShizzyUnchained/status/2128150433973584279",
+    "xPublishedAt": "2026-12-02T15:32:00Z"
+  },
+  "postPublicationUpdates": [
+    {
+      "checkedAt": "2026-12-02T15:39:18.744194+00:00",
+      "added": [
+        "SN132 Kitani registers a subnet for uncensored language models",
+        "Novelty Search schedules Bitts and yuBot discussion for Thursday",
+        "SN72 StreetVision changes its identity to coldev"
+      ],
+      "evidence": [
+        "site-audit-2026-12-02/kitani-original.txt",
+        "site-audit-2026-12-02/novelty-original.txt",
+        "site-audit-2026-12-02/identity-chain.json",
+        "site-audit-2026-12-02/coldev-site.txt"
+      ],
+      "note": "Original publication time and lead preserved. No second roundup."
+    }
+  ]
 }
