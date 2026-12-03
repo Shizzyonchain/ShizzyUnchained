@@ -96,7 +96,7 @@ export function PartnerDirectory() { return (
             <h1>
               Power your journey.
               <br />
-              <span>Meet our partners.</span>
+              <span>Explore the tools.</span>
             </h1>
             <p>Research smarter, protect your assets, strengthen your privacy, and put your TAO to work with handpicked products from across the ecosystem.</p>
           </div>
