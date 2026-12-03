@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-03",
   "title": "Bittensor Daily News: December 3, 2026",
-  "summary": "Runtime 498 adds Gamma transfers and EVM access, while SN18 Zeus announces agent-platform integrations and SN105 Beam announces Gamma payments. Also: wallet security explanations, SN53 engy pricing, SN71 Leadpoet’s accelerator selection and Tensia alert controls.",
+  "summary": "Runtime 498 adds Gamma transfers and EVM access, while SN18 Zeus announces agent-platform integrations and SN105 Beam announces Gamma payments. SN132 Kitani opens mining. Also: wallet security explanations, SN53 engy pricing, SN71 Leadpoet’s accelerator selection and Tensia alert controls.",
   "publishedAt": "2026-12-03T15:12:50.058976+00:00",
   "coverageStart": "2026-12-02T16:06:08.922757+00:00",
-  "coverageEnd": "2026-12-03T15:12:50.058976+00:00",
+  "coverageEnd": "2026-12-03T15:23:49.758242+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -774,14 +774,46 @@
     },
     {
       "netuid": 132,
-      "name": "kitani",
-      "updates": []
+      "name": "Kitani",
+      "updates": [
+        {
+          "headline": "SN132 Kitani opens mining for two uncensored language models",
+          "summary": "SN132 Kitani announced the start of mining late on December 2, opening operator onboarding for GLM 5.3 Flash Uncensored and Qwen 3.8 27B Uncensored. Its public miner repository confirms the subnet and models, and explains how operators connect model servers to the Kitani gateway.\n\nThe team reported 23 miners online at the announcement. At 10:22 AM Eastern on December 3, its live dashboard showed 54 miners online and 339 requests in the current epoch. These are the operator’s dashboard figures, not independently audited customers or revenue. The documentation weights rewards toward paid traffic, with additional components for uptime and verification. It also says access to zero-data-retention traffic requires separate operator approval; simply connecting does not guarantee that traffic.",
+          "rating": 4,
+          "ratingReason": "Four stars: a new operational subnet mining path with public software and a live leaderboard is a substantive launch. Three understates the launch; five is not supported by demonstrated exceptional scale.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://discord.com/channels/799672011265015819/1577691066482823278/1577909553922711603",
+              "label": "Kitani owner mining-launch announcement, December 2"
+            },
+            {
+              "url": "https://github.com/kitani-inc/kitani-subnet-miner",
+              "label": "Official SN132 miner documentation"
+            },
+            {
+              "url": "https://subnet.kitani.ai/",
+              "label": "Kitani live leaderboard, checked December 3"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-mining-launch",
+            "consequence": "Operators can join the launched inference mining network.",
+            "evidence": "Official owner announcement, public miner repository and live leaderboard.",
+            "scope": "SN132 miners and Kitani API users",
+            "uncertainty": "Dashboard activity is provider-reported; no independent revenue audit or inference execution.",
+            "adjacentRatingReason": "Four stars: a new operational subnet mining path with public software and a live leaderboard is a substantive launch. Three understates the launch; five is not supported by demonstrated exceptional scale."
+          }
+        }
+      ]
     }
   ],
   "ecosystem": [
     {
       "headline": "Bittensor Runtime 498 release adds Gamma transfers and EVM access",
-      "summary": "The Subtensor Runtime 498 release, published December 2, adds transfers of Gamma between coldkeys and exposes Gamma functionality to EVM applications. These are changes to how developers and account holders can work with subnet service credits, rather than evidence of new customer spending.\n\nThe release also fixes weight commitments that could not be revealed after hotkey swaps and updates command-line tools for service access, stake sweeping and subnet metrics. The published release and its linked changes establish the delivered software. This review has not independently pinned the mainnet activation block, so release availability should not be read as a verified activation timestamp.",
+      "summary": "The Subtensor Runtime 498 release, published December 2, adds transfers of Gamma between coldkeys and exposes Gamma functionality to EVM applications. These are changes to how developers and account holders can work with subnet service credits, rather than evidence of new customer spending.\n\nThe release also fixes weight commitments that could not be revealed after hotkey swaps and updates command-line tools for service access, stake sweeping and subnet metrics. The published release and its linked changes establish the delivered software. Rao Foundation subsequently announced in the official release channel that the upgrade was live at 10:50 PM Eastern on December 2. That activation time is attributed to the official announcement; this review has not independently pinned its block.",
       "rating": 4,
       "ratingReason": "Four stars: a network software release extends Gamma account and application capabilities. Three understates its protocol scope; exceptional adoption or impact needed for five is not established.",
       "status": "verified",
@@ -790,6 +822,14 @@
         {
           "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v498",
           "label": "Subtensor Runtime 498 official release, December 2"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v498-upgrade",
+          "label": "Official Runtime 498 upgrade notes"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1359587876563718144/1577894895283212448",
+          "label": "Rao Foundation official activation announcement, December 2"
         }
       ],
       "ratingAssessment": {
@@ -798,7 +838,7 @@
         "consequence": "Four stars: a network software release extends Gamma account and application capabilities. Three understates its protocol scope; exceptional adoption or impact needed for five is not established.",
         "evidence": "Subtensor Runtime 498 official release, December 2",
         "scope": "Bittensor network participants",
-        "uncertainty": "Software release verified; mainnet activation block and usage not independently established.",
+        "uncertainty": "Official activation announcement verified; exact activation block and usage not independently established.",
         "adjacentRatingReason": "Four stars: a network software release extends Gamma account and application capabilities. Three understates its protocol scope; exceptional adoption or impact needed for five is not established."
       }
     },
@@ -865,6 +905,7 @@
     "Bittensor Runtime 498 release adds Gamma transfers and EVM access",
     "SN18 Zeus announces Gamma access through Bitts and DeBot",
     "SN105 Beam announces live Gamma payments for network services",
+    "SN132 Kitani opens mining for two uncensored language models",
     "Const explains a conditional migration plan for vulnerable wallets",
     "SN53 engy lists Amazon Ergo with published token pricing",
     "SN71 Leadpoet announces selection for Apollo accelerator cohort two",

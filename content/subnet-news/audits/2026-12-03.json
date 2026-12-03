@@ -1,24 +1,30 @@
 {
   "date": "2026-12-03",
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
   "sourceLedger": [
     {
       "headline": "Bittensor Runtime 498 release adds Gamma transfers and EVM access",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v498",
           "label": "Subtensor Runtime 498 official release, December 2"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v498-upgrade",
+          "label": "Official Runtime 498 upgrade notes"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1359587876563718144/1577894895283212448",
+          "label": "Rao Foundation official activation announcement, December 2"
         }
       ],
-      "finding": "The Subtensor Runtime 498 release, published December 2, adds transfers of Gamma between coldkeys and exposes Gamma functionality to EVM applications. These are changes to how developers and account holders can work with subnet service credits, rather than evidence of new customer spending.\n\nThe release also fixes weight commitments that could not be revealed after hotkey swaps and updates command-line tools for service access, stake sweeping and subnet metrics. The published release and its linked changes establish the delivered software. This review has not independently pinned the mainnet activation block, so release availability should not be read as a verified activation timestamp.",
-      "uncertainty": "Software release verified; mainnet activation block and usage not independently established."
+      "finding": "The Subtensor Runtime 498 release, published December 2, adds transfers of Gamma between coldkeys and exposes Gamma functionality to EVM applications. These are changes to how developers and account holders can work with subnet service credits, rather than evidence of new customer spending.\n\nThe release also fixes weight commitments that could not be revealed after hotkey swaps and updates command-line tools for service access, stake sweeping and subnet metrics. The published release and its linked changes establish the delivered software. Rao Foundation subsequently announced in the official release channel that the upgrade was live at 10:50 PM Eastern on December 2. That activation time is attributed to the official announcement; this review has not independently pinned its block.",
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "Const explains a conditional migration plan for vulnerable wallets",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://x.com/opentensor/status/2128491346772238338",
@@ -38,11 +44,10 @@
         }
       ],
       "finding": "OpenTensor Foundation reiterated on December 3 that Bittensor offers quantum-resistant wallet options using ML-DSA-65 and Falcon signatures for transfers, staking and validator weights. It said existing wallets continue to work. This is a current official clarification of capabilities announced in November, not a claim that every existing wallet automatically uses the new signatures.\n\nConst outlined on December 3 how he expects Bittensor to respond if the signature cryptography behind existing wallets were broken. In his explanation, governance would halt transactions from vulnerable accounts and holders would migrate using their mnemonic to a new account type. This was a hypothetical contingency discussion, not an announcement that such an attack or migration is underway.\n\nHe said holders do not need to take action now and specifically did not recommend immediate migration. His post follows the layered-wallet and quantum-resistant account announcement from November 6. The verified news is his stated approach and guidance; this report does not independently prove the security guarantees in that explanation or imply that every existing wallet has already changed cryptography.",
-      "uncertainty": "Attributed contingency explanation, not an executed migration or independent security audit."
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "Tensia adds separate controls for buyback and emission-burn alerts",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://x.com/TensiaFDN/status/2128060043786436649",
@@ -50,11 +55,10 @@
         }
       ],
       "finding": "Tensia announced on December 2 that its bot now lets users choose which burn alerts to receive. Its monitor separates buybacks, wallet burn or recycling activity, programmed emission burns and miner-emission burns. All categories are on by default, and users can turn off miner-burn notices while retaining buyback alerts.\n\nThis is a catch-up on a useful monitoring change, not a new burn transaction. The categories describe different mechanisms: TAO spent to buy and burn alpha is not TAO itself being burned, and recycling should not be treated as identical to permanent destruction. The announcement establishes the new controls; alert delivery was not independently tested.",
-      "uncertainty": "Published controls verified; no independent bot-delivery test or new transaction claim."
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "SN18 Zeus announces Gamma access through Bitts and DeBot",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://x.com/zeussubnet/status/2128179613167931451",
@@ -70,11 +74,10 @@
         }
       ],
       "finding": "SN18 Zeus announced on December 2 that its weather service is live in Bitts and DeBot, describing the integrations as a new step for Gamma. Bitts replied to welcome the integration, and its public product page lists SN18 Zeus among the tools available to its agents.\n\nFor users, the concrete access path is weather information inside an agent workflow, such as planning a trip. Bitts shows Zeus in that example and lists forecasts up to 15 days ahead. This confirms the Bitts listing alongside the team announcement; DeBot availability is attributed to Zeus. Neither a listing nor the announcement establishes completed Gamma spending, customer counts or revenue.",
-      "uncertainty": "Bitts listing and counterparty reply verified; DeBot claim is team-reported, with no paid-use measurement."
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "SN53 engy lists Amazon Ergo with published token pricing",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://engy.ai/pricing?model=ergo-1.0",
@@ -82,11 +85,10 @@
         }
       ],
       "finding": "SN53 engy now lists Amazon Ergo 1.0 in its inference catalog. Its pricing page, checked December 3, quotes $0.65 per million input tokens, $1.95 per million output tokens and $0.02 per million cached tokens, with a 1,048,576-token context window.\n\nThe listing gives developers another model option on the existing service. Engy advertises a 35% discount against the Amazon prices shown on its own comparison page; that comparison is provider-reported, not an independently verified Amazon price audit. We verified the public listing and rates, rather than executing a model request or treating the listing as a partnership.",
-      "uncertainty": "Public listing verified; availability not independently exercised and comparative discount is provider-reported."
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "SN71 Leadpoet announces selection for Apollo accelerator cohort two",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://x.com/LeadpoetAI/status/2128164809736937898",
@@ -98,11 +100,10 @@
         }
       ],
       "finding": "SN71 Leadpoet announced on December 2 that it is joining Apollo accelerator cohort two, run by 0G and xBuilders. The team says it was one of 10 selected from more than 1,200 applicants and plans to use the program to train sales-focused foundation models through February.\n\nApollo’s own site confirms a three-month December-to-February program for 10 teams, ending with an in-person graduation in Palo Alto. Leadpoet’s selection and application count are team-reported; the program page reviewed still displayed its earlier cohort’s project list. Mentor affiliations do not make their employers commercial partners of the subnet, and the announcement does not establish an investment amount or a completed model release.",
-      "uncertainty": "Selection and application count attributed to Leadpoet; no investment or completed model release established."
+      "status": "VERIFIED_SELECTED_CLAIM"
     },
     {
       "headline": "SN105 Beam announces live Gamma payments for network services",
-      "status": "VERIFIED_SELECTED_CLAIM",
       "sources": [
         {
           "url": "https://x.com/b1m_ai/status/2127855956142981164",
@@ -110,7 +111,26 @@
         }
       ],
       "finding": "SN105 Beam announced on December 1 that Gamma payments are live for its network services. The team says other Bittensor subnets can pay from a hotkey without creating an account or supplying an API key, covering data transfers, Beam Live sessions and peer-to-peer transfers.\n\nThis follows the Beam Media launch covered in the December 1 report, when Gamma support was still described as coming soon. The newer announcement changes that stated availability. Beam says minting Gamma burns SN105 alpha; the post does not establish transaction totals, revenue or how many customers have used that path. This is a dated catch-up on the team’s launch announcement, not an independently executed payment test.",
-      "uncertainty": "Live availability is team-announced; payment execution and adoption totals not independently measured."
+      "status": "VERIFIED_SELECTED_CLAIM"
+    },
+    {
+      "headline": "SN132 Kitani opens mining for two uncensored language models",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1577691066482823278/1577909553922711603",
+          "label": "Kitani owner mining-launch announcement, December 2"
+        },
+        {
+          "url": "https://github.com/kitani-inc/kitani-subnet-miner",
+          "label": "Official SN132 miner documentation"
+        },
+        {
+          "url": "https://subnet.kitani.ai/",
+          "label": "Kitani live leaderboard, checked December 3"
+        }
+      ],
+      "finding": "SN132 Kitani announced the start of mining late on December 2, opening operator onboarding for GLM 5.3 Flash Uncensored and Qwen 3.8 27B Uncensored. Its public miner repository confirms the subnet and models, and explains how operators connect model servers to the Kitani gateway.\n\nThe team reported 23 miners online at the announcement. At 10:22 AM Eastern on December 3, its live dashboard showed 54 miners online and 339 requests in the current epoch. These are the operator’s dashboard figures, not independently audited customers or revenue. The documentation weights rewards toward paid traffic, with additional components for uptime and verification. It also says access to zero-data-retention traffic requires separate operator approval; simply connecting does not guarantee that traffic.",
+      "status": "VERIFIED_SELECTED_CLAIM"
     }
   ],
   "pendingLeads": [
@@ -238,7 +258,7 @@
       "nextAction": "Verify finalized execution and configuration against chain before publication."
     }
   ],
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_WITH_DISCLOSED_GAPS",
   "previousAudit": "content/subnet-news/audits/2026-12-02.json",
   "earlyEvidence": [
     "early-sources/alphagap.txt",
@@ -2002,6 +2022,7 @@
       "Bittensor Runtime 498 release adds Gamma transfers and EVM access",
       "SN18 Zeus announces Gamma access through Bitts and DeBot",
       "SN105 Beam announces live Gamma payments for network services",
+      "SN132 Kitani opens mining for two uncensored language models",
       "Const explains a conditional migration plan for vulnerable wallets",
       "SN53 engy lists Amazon Ergo with published token pricing",
       "SN71 Leadpoet announces selection for Apollo accelerator cohort two",
@@ -2018,7 +2039,7 @@
         "consequence": "Four stars: a network software release extends Gamma account and application capabilities. Three understates its protocol scope; exceptional adoption or impact needed for five is not established.",
         "evidence": "Subtensor Runtime 498 official release, December 2",
         "scope": "Bittensor network participants",
-        "uncertainty": "Software release verified; mainnet activation block and usage not independently established.",
+        "uncertainty": "Official activation announcement verified; exact activation block and usage not independently established.",
         "adjacentRatingReason": "Four stars: a network software release extends Gamma account and application capabilities. Three understates its protocol scope; exceptional adoption or impact needed for five is not established."
       }
     },
@@ -2092,6 +2113,18 @@
         "scope": "SN105 participants and product users",
         "uncertainty": "Live availability is team-announced; payment execution and adoption totals not independently measured.",
         "adjacentRatingReason": "Four stars: an announced operational payment path connects subnet service credits to data and streaming usage. Three understates the new capability; five is not justified by demonstrated scale."
+      }
+    },
+    {
+      "headline": "SN132 Kitani opens mining for two uncensored language models",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "subnet-mining-launch",
+        "consequence": "Operators can join the launched inference mining network.",
+        "evidence": "Official owner announcement, public miner repository and live leaderboard.",
+        "scope": "SN132 miners and Kitani API users",
+        "uncertainty": "Dashboard activity is provider-reported; no independent revenue audit or inference execution.",
+        "adjacentRatingReason": "Four stars: a new operational subnet mining path with public software and a live leaderboard is a substantive launch. Three understates the launch; five is not supported by demonstrated exceptional scale."
       }
     }
   ],
@@ -4075,5 +4108,55 @@
   "marketMoveInvestigations": {
     "status": "IN_PROGRESS",
     "reason": "Full 10% multi-window USD/TAO trigger and Discord investigation unfinished. No causal market claims included."
+  },
+  "editorialUpdates": [
+    {
+      "checkedAt": "2026-12-03T15:23:49.758242+00:00",
+      "changes": [
+        "Added verified Kitani launch and attributed dashboard snapshot.",
+        "Added official Runtime 498 activation announcement; preserved independent block-verification gap."
+      ],
+      "evidence": [
+        "discord-kitani-earlier.txt",
+        "kitani-leaderboard.txt",
+        "discord-releases.txt",
+        "runtime498-notes.txt"
+      ],
+      "publishedAtPreserved": "2026-12-03T15:12:50.058976+00:00"
+    }
+  ],
+  "publicationEvidence": {
+    "coverageComplete": false,
+    "dailyWorkflowComplete": false,
+    "startedAt": "2026-12-03T09:03:06.6973371-05:00",
+    "editionDate": "2026-12-03",
+    "blockers": [],
+    "earlyPreparationGap": "Early source captures exist, but no completed early-news-prep.json or candidate ledger. Reconstruct from saved evidence and preserve missing source rows.",
+    "chartReview": {
+      "commit": "22eec47",
+      "evidence": "chart-audit.json",
+      "checkout": "gamma-redesign-release",
+      "session": 73234,
+      "status": "RUNNING"
+    },
+    "etaoReview": {
+      "nextIndexedReviewBlock": 9635057,
+      "evidence": "etao-health.json",
+      "nextFullScanBlock": 9513319,
+      "status": "DISCOVERY_REQUIRED"
+    },
+    "storyCount": 7,
+    "researchCutoff": "2026-12-03T10:12:50.058976-05:00",
+    "reportVerifiedAt": "2026-12-03T15:20:00Z",
+    "xPublishedAt": "2026-12-03T15:21:00Z",
+    "currentStage": "PUBLISHED_WITH_DISCLOSED_GAPS",
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-03",
+    "xVerifiedAt": "2026-12-03T15:21:34.8078386Z",
+    "updatedAt": "2026-12-03T15:21:34.8108118Z",
+    "deployment": "dpl_D5vTAnTa1xj5hhgxvgufm5VonqPx",
+    "commit": "9ce24bbf91b1a672a712bc61b540988e79440650",
+    "nextStep": "Continue missing source coverage, verify Kitani launch and official runtime activation; update the same edition without another roundup.",
+    "publicationComplete": true,
+    "xUrl": "https://x.com/ShizzyUnchained/status/2128509838191960148"
   }
 }
