@@ -33,7 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/deep-dives/arbos-root-basket",
     "/video",
     "/university",
-    "/partners",
+    "/tools",
     "/about",
     "/privacy",
     "/tao-heads",

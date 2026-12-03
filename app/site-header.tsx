@@ -38,7 +38,7 @@ const navigation: readonly NavItem[] = [
   { href: "/validators", label: "Validators" },
   { href: "/tao-heads", label: "TAO Heads" },
   { href: "/about", label: "About" },
-  { href: "/partners", label: "Tools" },
+  { href: "/tools", label: "Tools" },
 ];
 
 export function SiteHeader({ brandArtwork = "redrawn", currency, onCurrencyChange, currencyTitle, dataState, lastUpdated, hideCurrency = false }: SiteHeaderProps) {

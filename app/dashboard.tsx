@@ -493,7 +493,7 @@ export function Dashboard({
 
   useEffect(() => {
     const requested = new URLSearchParams(window.location.search).get("view");
-    if (requested === "videos" || requested === "partners" || requested === "university") { router.replace(requested === "videos" ? "/video" : requested === "partners" ? "/partners" : "/university"); return; }
+    if (requested === "videos" || requested === "partners" || requested === "university") { router.replace(requested === "videos" ? "/video" : requested === "partners" ? "/tools" : "/university"); return; }
     if (requested === "wallets" || requested === "screener" || requested === "activity" || requested === "bubbles") queueMicrotask(() => setView(requested));
   }, [router]);
 
