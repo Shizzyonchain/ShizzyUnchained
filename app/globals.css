@@ -500,6 +500,7 @@ html,body{overflow-x:clip}
 .partner-banner.kraken .partner-logo img{width:182px;height:30px}
 
 /* Swarm artwork fills both partner columns without cropping the offer. */
-.swarm-feature{grid-column:1/-1;display:block;width:100%;overflow:hidden;background:#000;scroll-margin-top:100px}
+.partner-banner.swarm-feature{grid-column:1/-1;display:block;width:100%;min-height:0;padding:0;border:0;overflow:hidden;background:#000;scroll-margin-top:100px}
+.partner-banner.swarm-feature:before{display:none}
 .swarm-feature img{display:block;width:100%;height:auto}
 .swarm-feature:focus-visible{outline:3px solid #ffd34d;outline-offset:4px}

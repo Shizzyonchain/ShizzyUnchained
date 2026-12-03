@@ -102,7 +102,7 @@ export function PartnerDirectory() { return (
           </div>
           <div className="partner-grid">
             {partners.map((partner, index) => partner.key === "swarm" ? (
-              <a id="swarm" className="swarm-feature" href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name} aria-label="Swarm: view Shizzy’s early-bird offer on Whop">
+              <a id="swarm" className="partner-banner swarm-feature" href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name} aria-label="Swarm: view Shizzy’s early-bird offer on Whop">
                 <Image src="/partners/swarm-early-bird.webp" alt="Swarm with Shizzy Unchained: live trade alerts, custom AI tools, my watch list, weekly live calls, and trade with veterans. Early bird $49, reduced from $99." width={1672} height={941} sizes="100vw" priority />
               </a>
             ) : (
