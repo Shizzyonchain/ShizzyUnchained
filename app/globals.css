@@ -499,8 +499,24 @@ html,body{overflow-x:clip}
 .partner-banner.kraken{color:#b7a1ff;scroll-margin-top:100px}
 .partner-banner.kraken .partner-logo img{width:182px;height:30px}
 
-/* Swarm artwork fills both partner columns without cropping the offer. */
-.partner-banner.swarm-feature{grid-column:1/-1;display:block;width:100%;min-height:0;padding:0;border:0;overflow:hidden;background:#000;scroll-margin-top:100px}
+/* Compact desktop artwork with readable native offer text on phones. */
+.partner-banner.swarm-feature{grid-column:1/-1;display:block;width:100%;max-width:760px;justify-self:center;min-height:0;padding:0;border:1px solid #55451b;overflow:hidden;background:#000;scroll-margin-top:100px}
 .partner-banner.swarm-feature:before{display:none}
 .swarm-feature img{display:block;width:100%;height:auto}
 .swarm-feature:focus-visible{outline:3px solid #ffd34d;outline-offset:4px}
+
+.swarm-mobile-copy{display:none}
+@media(max-width:600px){
+  .swarm-feature>img{display:none}
+  .swarm-mobile-copy{display:block;padding:24px;background:radial-gradient(circle at 100% 0,rgba(255,193,7,.14),transparent 65%),#080806;color:#fff}
+  .swarm-mobile-kicker{font-size:13px;color:#e9c975}
+  .swarm-mobile-copy h2{font-size:32px;line-height:1.1;margin:8px 0 20px;letter-spacing:.04em}
+  .swarm-mobile-copy ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+  .swarm-mobile-copy li{font-size:16px;line-height:1.4;display:flex;gap:10px}
+  .swarm-mobile-copy li:before{content:"✓";color:#ffd34d}
+  .swarm-mobile-price{margin-top:22px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .swarm-mobile-price>span{color:#ffd34d;font-size:14px;font-weight:700}
+  .swarm-mobile-price del{font-size:22px;color:#aaa}
+  .swarm-mobile-price strong{font-size:36px;color:#ffd34d;line-height:1}
+  .swarm-mobile-cta{display:block;margin-top:20px;padding:13px 16px;background:#ffd34d;color:#111;font-size:15px;font-weight:800;text-align:center;border-radius:4px}
+}

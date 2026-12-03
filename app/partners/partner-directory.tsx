@@ -104,6 +104,19 @@ export function PartnerDirectory() { return (
             {partners.map((partner, index) => partner.key === "swarm" ? (
               <a id="swarm" className="partner-banner swarm-feature" href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name} aria-label="Swarm: view Shizzy’s early-bird offer on Whop">
                 <Image src="/partners/swarm-early-bird.webp" alt="Swarm with Shizzy Unchained: live trade alerts, custom AI tools, my watch list, weekly live calls, and trade with veterans. Early bird $49, reduced from $99." width={1672} height={941} sizes="100vw" priority />
+                <div className="swarm-mobile-copy">
+                  <span className="swarm-mobile-kicker">Shizzy Unchained × Swarm</span>
+                  <h2>SWARM</h2>
+                  <ul>
+                    <li>Live Trade Alerts</li>
+                    <li>Custom AI Tools</li>
+                    <li>My Watch List</li>
+                    <li>Weekly Live Calls</li>
+                    <li>Trade With Veterans</li>
+                  </ul>
+                  <div className="swarm-mobile-price"><span>Early bird</span> <del>$99</del> <strong>$49</strong></div>
+                  <span className="swarm-mobile-cta">View early-bird offer ↗</span>
+                </div>
               </a>
             ) : (
               <a id={partner.key} className={`partner-banner ${partner.key}`} href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name}>
