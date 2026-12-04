@@ -151,6 +151,31 @@
       ],
       "finding": "SOMA announced on December 3 that it is becoming bitts, shifting miner incentives from further compression research toward the app and its service providers. The team describes a 20% growth allocation, 40% for API providers and 40% for hardware providers. These percentages describe the use of miner emissions, not the entire subnet emission split.\n\nThe team says the first stage is live and uses emissions to purchase Gamma or credits from other subnets according to app usage. Gamma-pool automation and referrals remain planned. Separately, it says paid app revenue can fund buybacks and burns; this report has not independently measured those purchases or burn totals. The live creator rules require advertising disclosure and organic views, with credits-only rewards below 2,000 views. Cash rewards begin at that threshold, subject to review and program limits. The official announcement resolves the previously pending SOMA/bitts identity lead.",
       "uncertainty": "Team-reported first-stage activity; automation and referrals planned; spending and burns not independently measured."
+    },
+    {
+      "netuid": 54,
+      "headline": "SN54 Yanez announces BioWallet with biometric transaction approvals",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/yanez__ai/status/2128541204262601102",
+          "label": "Yanez BioWallet launch announcement, December 3"
+        },
+        {
+          "url": "https://x.com/josercaldera/status/2128527370403590546",
+          "label": "Founder technical article, including server and recovery limits"
+        },
+        {
+          "url": "https://biowallet.yanez.ai/app/",
+          "label": "Live BioWallet public entry screen"
+        },
+        {
+          "url": "https://www.yanez.ai/wallet",
+          "label": "Official BioWallet product documentation"
+        }
+      ],
+      "finding": "Yanez announced BioWallet on December 3, describing a self-custody wallet that reconstructs a signing key for a live face approval and discards it afterward. Its public app is accessible and displays a Base wallet entry screen. The team reports support for Ethereum, Base, Arbitrum, Polygon, BNB Chain and Bittensor, including Base swaps and subnet staking. Those broader functions were not transaction-tested in this review.\n\nThe founder describes approvals bound to a specific transaction, spending limits and agent requests that require human approval. He also states a dependency: normal transactions need the wallet server signature and wait if the server is unavailable. A recovery wallet configured in advance can move funds after a cancellable waiting period of at least one day, including if the server disappears. The review confirms the announcement, documentation and public entry screen, not an independent security audit or biometric enrollment test.",
+      "uncertainty": "No enrollment, transfer, staking or independent contract audit performed; normal server dependence and prior recovery setup retained."
     }
   ],
   "pendingLeads": [
@@ -3774,5 +3799,5 @@
     "xUrl": "https://x.com/ShizzyUnchained/status/2128872274178847180",
     "xVerifiedAt": "2026-12-04T15:21:42.0913175Z"
   },
-  "updatedAt": "2026-12-04T15:27:36.190926+00:00"
+  "updatedAt": "2026-12-04T15:38:55.689776+00:00"
 }

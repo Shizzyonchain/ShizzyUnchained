@@ -333,7 +333,43 @@
     {
       "netuid": 54,
       "name": "Yanez",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN54 Yanez announces BioWallet with biometric transaction approvals",
+          "summary": "Yanez announced BioWallet on December 3, describing a self-custody wallet that reconstructs a signing key for a live face approval and discards it afterward. Its public app is accessible and displays a Base wallet entry screen. The team reports support for Ethereum, Base, Arbitrum, Polygon, BNB Chain and Bittensor, including Base swaps and subnet staking. Those broader functions were not transaction-tested in this review.\n\nThe founder describes approvals bound to a specific transaction, spending limits and agent requests that require human approval. He also states a dependency: normal transactions need the wallet server signature and wait if the server is unavailable. A recovery wallet configured in advance can move funds after a cancellable waiting period of at least one day, including if the server disappears. The review confirms the announcement, documentation and public entry screen, not an independent security audit or biometric enrollment test.",
+          "rating": 4,
+          "ratingReason": "Four stars: a substantive wallet launch creates a new user-facing application for biometric authorization. Three understates the released capability; five is not established by the documented launch scope.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/yanez__ai/status/2128541204262601102",
+              "label": "Yanez BioWallet launch announcement, December 3"
+            },
+            {
+              "url": "https://x.com/josercaldera/status/2128527370403590546",
+              "label": "Founder technical article, including server and recovery limits"
+            },
+            {
+              "url": "https://biowallet.yanez.ai/app/",
+              "label": "Live BioWallet public entry screen"
+            },
+            {
+              "url": "https://www.yanez.ai/wallet",
+              "label": "Official BioWallet product documentation"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "A new biometric-approval wallet is announced and publicly accessible.",
+            "evidence": "Official dated announcement, full founder article, official documentation and public app screen.",
+            "scope": "SN54 ecosystem and wallet users; multi-chain capabilities attributed to the team.",
+            "uncertainty": "No enrollment, transfer, staking or independent contract audit performed; normal server dependence and prior recovery setup retained.",
+            "adjacentRatingReason": "Four stars: a substantive wallet launch creates a new user-facing application for biometric authorization. Three understates the released capability; five is not established by the documented launch scope."
+          }
+        }
+      ]
     },
     {
       "netuid": 55,
@@ -915,6 +951,7 @@
     "SN92 REAX 1.4 posts the highest displayed Decision Index score",
     "SN75 Hippius rebuilds its Hub and sets a December 15 client deadline",
     "SN116 Carbon publishes protocol-vault source and verification tools",
+    "SN54 Yanez announces BioWallet with biometric transaction approvals",
     "SN114 SOMA becomes bitts and redirects miner incentives toward app growth",
     "SN92 REAX opens paid inference mining v2 with five model pots",
     "SN2 DANI reports more than 500 million inference tokens",
