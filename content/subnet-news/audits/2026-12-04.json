@@ -176,6 +176,26 @@
       ],
       "finding": "Yanez announced BioWallet on December 3, describing a self-custody wallet that reconstructs a signing key for a live face approval and discards it afterward. Its public app is accessible and displays a Base wallet entry screen. The team reports support for Ethereum, Base, Arbitrum, Polygon, BNB Chain and Bittensor, including Base swaps and subnet staking. Those broader functions were not transaction-tested in this review.\n\nThe founder describes approvals bound to a specific transaction, spending limits and agent requests that require human approval. He also states a dependency: normal transactions need the wallet server signature and wait if the server is unavailable. A recovery wallet configured in advance can move funds after a cancellable waiting period of at least one day, including if the server disappears. The review confirms the announcement, documentation and public entry screen, not an independent security audit or biometric enrollment test.",
       "uncertainty": "No enrollment, transfer, staking or independent contract audit performed; normal server dependence and prior recovery setup retained."
+    },
+    {
+      "headline": "Yuma reports a 32% November USD decline for its Composite Fund",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/YumaGroup/status/2128542971633013096",
+          "label": "Yuma Composite Fund November performance update, December 3"
+        },
+        {
+          "url": "https://x.com/YumaGroup/status/2128865472124682476",
+          "label": "Yuma Total Market Fund November update, December 4"
+        },
+        {
+          "url": "https://www.yumaai.com/asset-management",
+          "label": "Official fund strategies and dated factsheets"
+        }
+      ],
+      "finding": "On December 4, Yuma separately reported that its Total Market Fund fell 26% in USD during November and less than 2% in TAO terms. That fund combines TAO and subnet exposure, unlike the subnet-focused Composite Fund. These are separate issuer-reported results, not interchangeable fund or index returns. The linked factsheet covers Q3 through September 30, so it does not independently establish the November numbers or their fee treatment.",
+      "uncertainty": "November performance attributed to issuer; Q3 factsheet is not November verification."
     }
   ],
   "pendingLeads": [
@@ -3799,5 +3819,5 @@
     "xUrl": "https://x.com/ShizzyUnchained/status/2128872274178847180",
     "xVerifiedAt": "2026-12-04T15:21:42.0913175Z"
   },
-  "updatedAt": "2026-12-04T15:38:55.689776+00:00"
+  "updatedAt": "2026-12-04T15:47:41.000367+00:00"
 }
