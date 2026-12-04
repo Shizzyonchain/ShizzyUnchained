@@ -1,0 +1,3734 @@
+{
+  "date": "2026-12-04",
+  "publicationComplete": false,
+  "coverageComplete": false,
+  "dailyWorkflowComplete": false,
+  "sourceLedger": [
+    {
+      "netuid": 92,
+      "headline": "SN92 REAX 1.4 posts the highest displayed Decision Index score",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/reaxlabs/status/2128606088647860274",
+          "label": "REAX result announcement, December 3"
+        },
+        {
+          "url": "https://huggingface.co/spaces/multimodalart/jev-decision-index",
+          "label": "Decision Index v0.4.1 ranking and methodology"
+        },
+        {
+          "url": "https://decisionmodels.io/",
+          "label": "REAX official product page"
+        }
+      ],
+      "finding": "SN92 REAX announced its Decision Index result on December 3. The benchmark’s December 4 table shows REAX 1.4 at 74.8 on the Full score, ahead of Duumvir at 74.3 and karpo at 73.9. The table marks both REAX and Duumvir with a shared first-place rank, so the precise result is the highest displayed score, not an uncontested ranking across every measure of AI capability.\n\nThe Full score combines 60% private equivalent-skill tests and 40% private new-domain tests. Public benchmark scores are shown separately and do not contribute to that total. The benchmark’s methodology describes REAX 1.4 as an ensemble of existing components, with no new training by the submitter. That makes this an evaluated model-combination result, rather than evidence that REAX trained a new foundation model. REAX advertises access as free for now; the score is not a measure of paid demand or subnet revenue.",
+      "uncertainty": "Benchmark-specific result; shared rank and ensemble methodology retained. No general superiority or paid-adoption claim."
+    },
+    {
+      "netuid": 75,
+      "headline": "SN75 Hippius rebuilds its Hub and sets a December 15 client deadline",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/Hippius_cloud/status/2128836734725333411",
+          "label": "Hippius rebuilt Hub thread, December 4"
+        },
+        {
+          "url": "https://x.com/Hippius_cloud/status/2128836735828447603",
+          "label": "Hippius client migration deadline"
+        },
+        {
+          "url": "https://x.com/Hippius_cloud/status/2128836736243601848",
+          "label": "Hippius Gamma payment-path announcement"
+        },
+        {
+          "url": "https://hub.hippius.com/",
+          "label": "Live Hippius Hub catalog"
+        }
+      ],
+      "finding": "SN75 Hippius announced its rebuilt Hub on December 4, with a registry for AI models and containers and a Hugging Face-compatible download path. The live Hub displayed 1,978 models, 15.3 TB stored and 12 containers when checked. Those are service-displayed figures, not an independent audit of usage or revenue. Public model downloads are available without an account, while private access and uploads require a key.\n\nExisting users have a concrete migration deadline: Hippius says version 0.8.0 is the final hippius_hub client release, with the old client stopping on December 15. Its replacement uses huggingface_hub and a Hippius key. The team also says Gamma now underlies every product surface, including Stripe card payments. That payment-path claim is attributed to Hippius; this review did not execute a payment or verify new on-chain spending totals.",
+      "uncertainty": "Catalog directly inspected; storage figures and payment behavior are provider-reported. Payment execution not tested."
+    },
+    {
+      "netuid": 116,
+      "headline": "SN116 Carbon publishes protocol-vault source and verification tools",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/carbonphysicsai/Carbon/pull/1438",
+          "label": "Carbon merged protocol-vault publication, December 3"
+        },
+        {
+          "url": "https://github.com/carbonphysicsai/Carbon/blob/ad2b2c6198723d1eaf4ca427b60540e6d51e6c3a/docs/PROTOCOL_VAULTS.md",
+          "label": "Carbon protocol-vault documentation at the published commit"
+        }
+      ],
+      "finding": "SN116 Carbon merged its protocol-vault publication on December 3. The repository now exposes Treasury and Loyalty vault Solidity source, a registry and a tool for comparing live bytecode with the published contracts. This gives reviewers concrete implementation material rather than relying only on a description of how funds are governed.\n\nThe documentation describes a Treasury Council vote with a 48-hour delay, plus an 18-hour root delay and a drip cap for Loyalty vaults. These are documented controls, not a security guarantee from this report. We verified the publication and merged change, but did not independently compile the contracts, run the bytecode comparison or audit every withdrawal path. The update should not be read as a newly verified deployment or payout.",
+      "uncertainty": "Source publication verified; compilation, live-bytecode matching and security audit not independently performed."
+    },
+    {
+      "netuid": 2,
+      "headline": "SN2 DANI reports more than 500 million inference tokens",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/danilabsai/status/2128716063642988589",
+          "label": "DaniLabs inference-token milestone, December 4"
+        },
+        {
+          "url": "https://danilabs.ai/passage/network/",
+          "label": "DANI network dashboard linked by the team"
+        }
+      ],
+      "finding": "SN2 DaniLabs reported on December 4 that DANI has recorded more than 500 million inference tokens. The team points to its network dashboard for daily and model-level breakdowns and invites developers to trial the service with existing workloads.\n\nThis is a team-reported usage milestone. The original announcement was checked, but the linked dashboard was not independently retrieved in this review. Token volume alone does not establish customer count, paid revenue, profitability or how much of the activity was testing. Those distinctions remain important when comparing usage milestones across subnet services.",
+      "uncertainty": "Team-reported aggregate; dashboard breakdown and paid-use share not independently verified."
+    },
+    {
+      "netuid": 3,
+      "headline": "SN3 Teutonic outlines a filtered Nemotron math evaluation dataset",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1493243812263362660/1578063926288187482",
+          "label": "Teutonic team announcement, December 3"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/Nemotron-CC-Math-v1",
+          "label": "NVIDIA source dataset"
+        }
+      ],
+      "finding": "SN3 Teutonic’s team said on December 3 that a filtered, decontaminated version of NVIDIA’s Nemotron-CC-Math-v1 dataset will be added to MAIN3. The team described a private bucket for the dataset under its licensing arrangement, alongside a manifest and reconstruction script intended to make the evaluation pool reproducible.\n\nThe announcement also says stack-edu was added to the public bucket and that evaluation packages will identify which samples were used after each evaluation. This is an operational update for miners and evaluation reproducibility, not an NVIDIA partnership announcement. The original team message was reviewed; the retained-documents manifest could not be independently retrieved, and the planned MAIN3 addition is not presented as a completed activation. This is a catch-up on an item absent from yesterday’s report.",
+      "uncertainty": "Team message verified; manifest retrieval and MAIN3 activation not independently confirmed."
+    },
+    {
+      "netuid": null,
+      "headline": "Yuma reports a 32% November USD decline for its Composite Fund",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/YumaGroup/status/2128542971633013096",
+          "label": "Yuma Composite Fund November performance update, December 3"
+        }
+      ],
+      "finding": "Yuma published its November Composite Fund update on December 3. It reports a 32% decline in USD terms for the fund, alongside a 24% decline for TAO, and a 12% decline for YCX when measured in TAO. These are different comparison bases, so the USD and TAO figures should not be treated as interchangeable returns.\n\nThe update also reports a 26% gain in TAO terms since inception. That longer-window figure does not undo the November drawdown and is not a USD return. These figures are attributed to Yuma’s public update, not an independent fund-performance audit; the full underlying return series and fee treatment were not established by this review.",
+      "uncertainty": "Issuer-reported returns; underlying series and fee treatment not independently audited."
+    }
+  ],
+  "pendingLeads": [
+    {
+      "lead": "SN78 Sentinel identity/registration",
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
+    },
+    {
+      "lead": "SN131 Unidroid identity/registration",
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
+    },
+    {
+      "lead": "SN114 and SN7 emission changes",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN44 Score yuBot Map feature",
+      "status": "added",
+      "nextAction": "Included under verified SN44; full video review remains pending."
+    },
+    {
+      "lead": "SN124 moderation claim",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "Dissolution commit e97cb86 original date and activation",
+      "status": "RESOLVED_BOUNDED_CLARIFICATION",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion",
+      "disposition": "Const says exploratory subnet dissolution code will not proceed as written",
+      "remainingGap": "Historical code execution and any future formula remain unverified; not asserted in story."
+    },
+    {
+      "lead": "SN53 engy model pricing",
+      "status": "added",
+      "nextAction": "Included in December 1 edition; broader source review remains incomplete."
+    },
+    {
+      "lead": "Funds/principals and prior unresolved leads in November 30 audit",
+      "status": "unverified",
+      "nextAction": "Verify original sources, dates, prior coverage and execution before inclusion"
+    },
+    {
+      "lead": "SN132 kitani original registration and launch status",
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
+    },
+    {
+      "lead": "SN72 coldev identity and emission change",
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
+    },
+    {
+      "lead": "SN114 bitts.io identity; burn change already in archive",
+      "status": "unverified",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+    },
+    {
+      "lead": "Novelty Search scheduled event exact date",
+      "status": "updated",
+      "nextAction": "Continue remaining source coverage; do not duplicate the published story.",
+      "disposition": "Verified bounded story added; broader source and lifecycle gaps retained."
+    },
+    {
+      "lead": "Dissolution e97cb86 clarification from original Const replies",
+      "status": "RESOLVED_BOUNDED_CLARIFICATION",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff.",
+      "disposition": "Const says exploratory subnet dissolution code will not proceed as written",
+      "remainingGap": "Historical code execution and any future formula remain unverified; not asserted in story."
+    },
+    {
+      "lead": "Yuma ASMR full research",
+      "status": "unverified",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+    },
+    {
+      "lead": "AlphaGap operational leads and alias mismatches recorded in alphagap-current.txt",
+      "status": "unverified",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+    },
+    {
+      "lead": "Remaining fund/principal and owner bookmark review",
+      "status": "unverified",
+      "nextAction": "Check original evidence and prior coverage; add cleared material story to same edition before cutoff."
+    },
+    {
+      "lead": "SN132 kitani registration and current product identity",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "SN114 Bitts versus SOMA identity mismatch in discovery results",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "SN36 Leoma identity change lead",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "TAO.app shutdown notice",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "Remaining AlphaGap operational updates, source inventories, booksmarks, Discord and fund research",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "Grok attention: SN74 price/volume, Bitts demos, SN53/SN64 comparisons and SN51 outflows; no catalyst inferred",
+      "status": "unverified",
+      "nextAction": "Check original evidence and previous coverage; add material cleared story to this edition before cutoff."
+    },
+    {
+      "lead": "SN90 KubeTEE Gamma at reported block 9640655",
+      "status": "unverified",
+      "source": "https://x.com/subnetradarcom/status/2128488975002136632",
+      "nextAction": "Verify finalized execution and configuration against chain before publication."
+    },
+    {
+      "lead": "SN133 registration identity",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN10 ownership change",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN49 incident lead",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN55 V4",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN84 Quest3",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN96 handover",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN121 Sundaebar Engy",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "SN123 Mantis stop loss",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    },
+    {
+      "lead": "Remaining AlphaGap, bookmarks, outlets, account, fund/person and Discord inventory",
+      "status": "unverified",
+      "nextAction": "Verify original sources and prior coverage, then add material cleared update to this edition before cutoff."
+    }
+  ],
+  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "previousAudit": "content/subnet-news/audits/2026-12-03.json",
+  "earlyEvidence": [
+    "early-alphagap.txt",
+    "early-bookmarks.txt",
+    "early-outlets.json"
+  ],
+  "marketReview": {
+    "observedAt": "2026-12-04T14:03:48+00:00",
+    "source": "https://shizzyunchained.com/api/backend/v1/screener",
+    "basis": "Initial snapshot; complete multi-window USD/TAO investigations unfinished",
+    "rows": [
+      {
+        "netuid": 51,
+        "change24hPct": 0.4584085372981758,
+        "change7dPct": -6.881183573309854
+      },
+      {
+        "netuid": 64,
+        "change24hPct": -0.5579395800297468,
+        "change7dPct": -3.1100025268904945
+      },
+      {
+        "netuid": 4,
+        "change24hPct": 2.238708439895681,
+        "change7dPct": 2.355534308661574
+      },
+      {
+        "netuid": 8,
+        "change24hPct": -1.1978033794373137,
+        "change7dPct": -2.291424579751697
+      },
+      {
+        "netuid": 53,
+        "change24hPct": 6.251857823136828,
+        "change7dPct": -10.148013900031636
+      },
+      {
+        "netuid": 120,
+        "change24hPct": -0.042095581368087075,
+        "change7dPct": 1.2760728836058872
+      },
+      {
+        "netuid": 44,
+        "change24hPct": -1.1306045067650148,
+        "change7dPct": -3.6877232873597947
+      },
+      {
+        "netuid": 9,
+        "change24hPct": -1.7955885582010096,
+        "change7dPct": -3.1152148427154636
+      },
+      {
+        "netuid": 28,
+        "change24hPct": -2.7248061405331194,
+        "change7dPct": -22.686576022760907
+      },
+      {
+        "netuid": 3,
+        "change24hPct": -0.23083845868495595,
+        "change7dPct": -1.0032001613928447
+      },
+      {
+        "netuid": 75,
+        "change24hPct": -1.1909091668068905,
+        "change7dPct": -8.054571261752804
+      },
+      {
+        "netuid": 68,
+        "change24hPct": -0.08874919147104736,
+        "change7dPct": -3.3625745149976884
+      },
+      {
+        "netuid": 56,
+        "change24hPct": -0.0755010096714723,
+        "change7dPct": -0.8993107967446072
+      },
+      {
+        "netuid": 110,
+        "change24hPct": -4.336572755362494,
+        "change7dPct": 4.393046515027792
+      },
+      {
+        "netuid": 24,
+        "change24hPct": 3.463030704876937,
+        "change7dPct": -12.078358686018218
+      },
+      {
+        "netuid": 34,
+        "change24hPct": -5.321841247317658,
+        "change7dPct": -7.07828847608413
+      },
+      {
+        "netuid": 93,
+        "change24hPct": 0.24718443156887548,
+        "change7dPct": -6.437252149291851
+      },
+      {
+        "netuid": 5,
+        "change24hPct": -0.05490848277035556,
+        "change7dPct": -1.2184661089346653
+      },
+      {
+        "netuid": 95,
+        "change24hPct": -0.05326511397609072,
+        "change7dPct": -6.525216686620184
+      },
+      {
+        "netuid": 48,
+        "change24hPct": 1.49750362148758,
+        "change7dPct": -4.633867317014321
+      },
+      {
+        "netuid": 14,
+        "change24hPct": -0.06605330155288898,
+        "change7dPct": -0.6911775101107998
+      },
+      {
+        "netuid": 19,
+        "change24hPct": -1.5088299662767748,
+        "change7dPct": -1.4019108519495
+      },
+      {
+        "netuid": 114,
+        "change24hPct": 1.7239961148304261,
+        "change7dPct": 33.501239694552446
+      },
+      {
+        "netuid": 39,
+        "change24hPct": 0.9589340357049194,
+        "change7dPct": 16.799910587884657
+      },
+      {
+        "netuid": 11,
+        "change24hPct": 0.18917526242378818,
+        "change7dPct": 11.978781374546152
+      },
+      {
+        "netuid": 107,
+        "change24hPct": -0.17268471910031913,
+        "change7dPct": -4.941221643843335
+      },
+      {
+        "netuid": 62,
+        "change24hPct": -0.30761406342086345,
+        "change7dPct": -3.6555501009628264
+      },
+      {
+        "netuid": 17,
+        "change24hPct": -0.19789981115303362,
+        "change7dPct": -3.480250605977418
+      },
+      {
+        "netuid": 41,
+        "change24hPct": -3.773841329379525,
+        "change7dPct": -20.18156122363032
+      },
+      {
+        "netuid": 80,
+        "change24hPct": -4.003080202509513,
+        "change7dPct": -7.480291048052632
+      },
+      {
+        "netuid": 52,
+        "change24hPct": 0.05482702427563774,
+        "change7dPct": -2.492293399771969
+      },
+      {
+        "netuid": 50,
+        "change24hPct": 3.029049026477817,
+        "change7dPct": -4.963404912433621
+      },
+      {
+        "netuid": 1,
+        "change24hPct": 0.0868219040521108,
+        "change7dPct": -5.681213954841776
+      },
+      {
+        "netuid": 124,
+        "change24hPct": -2.7134537446251445,
+        "change7dPct": -2.5510321930099504
+      },
+      {
+        "netuid": 15,
+        "change24hPct": -0.025794263377586397,
+        "change7dPct": -2.9490918386020155
+      },
+      {
+        "netuid": 112,
+        "change24hPct": 2.779065657009972,
+        "change7dPct": 1.9164396641616708
+      },
+      {
+        "netuid": 54,
+        "change24hPct": -0.7452605838076677,
+        "change7dPct": 6.897914657865355
+      },
+      {
+        "netuid": 74,
+        "change24hPct": -4.483605705733331,
+        "change7dPct": 53.80394832180706
+      },
+      {
+        "netuid": 61,
+        "change24hPct": -0.43333216702926364,
+        "change7dPct": -12.6628630895155
+      },
+      {
+        "netuid": 23,
+        "change24hPct": -0.732423059711837,
+        "change7dPct": -15.41909329525151
+      },
+      {
+        "netuid": 77,
+        "change24hPct": -0.33951383777531197,
+        "change7dPct": -2.3723235031713155
+      },
+      {
+        "netuid": 12,
+        "change24hPct": -1.0801495388679114,
+        "change7dPct": -5.141674560944162
+      },
+      {
+        "netuid": 25,
+        "change24hPct": 5.131183983000179,
+        "change7dPct": -4.391692085052128
+      },
+      {
+        "netuid": 83,
+        "change24hPct": -0.6083523132578588,
+        "change7dPct": -3.527936259403073
+      },
+      {
+        "netuid": 81,
+        "change24hPct": -0.07519822215238939,
+        "change7dPct": -9.691592655840989
+      },
+      {
+        "netuid": 104,
+        "change24hPct": 0.8385974884187118,
+        "change7dPct": 9.26069838127043
+      },
+      {
+        "netuid": 43,
+        "change24hPct": -0.18548388990239792,
+        "change7dPct": -1.5566276703561743
+      },
+      {
+        "netuid": 13,
+        "change24hPct": -0.26950095701377796,
+        "change7dPct": -3.0567268204899465
+      },
+      {
+        "netuid": 63,
+        "change24hPct": 1.4287970043536127,
+        "change7dPct": 0.9654852785051385
+      },
+      {
+        "netuid": 10,
+        "change24hPct": 5.829498096123287,
+        "change7dPct": -9.096976777563315
+      },
+      {
+        "netuid": 97,
+        "change24hPct": -1.0980645468997372,
+        "change7dPct": -4.249175043615869
+      },
+      {
+        "netuid": 30,
+        "change24hPct": 0.199935511127665,
+        "change7dPct": -2.6370614887738015
+      },
+      {
+        "netuid": 2,
+        "change24hPct": 0.1228844733914462,
+        "change7dPct": -3.8965480375451795
+      },
+      {
+        "netuid": 85,
+        "change24hPct": -2.525202606080305,
+        "change7dPct": -4.57090344963195
+      },
+      {
+        "netuid": 18,
+        "change24hPct": 0.1445407468137883,
+        "change7dPct": -6.280850754301489
+      },
+      {
+        "netuid": 90,
+        "change24hPct": 2.8328317044056175,
+        "change7dPct": -10.591231194837523
+      },
+      {
+        "netuid": 32,
+        "change24hPct": 0.06583328661920511,
+        "change7dPct": -3.1057413724822656
+      },
+      {
+        "netuid": 92,
+        "change24hPct": 24.03075988245074,
+        "change7dPct": 10.949789043644378
+      },
+      {
+        "netuid": 117,
+        "change24hPct": -7.34986181381612,
+        "change7dPct": -28.457631044271956
+      },
+      {
+        "netuid": 111,
+        "change24hPct": -0.6958483716892045,
+        "change7dPct": -6.574376338598182
+      },
+      {
+        "netuid": 79,
+        "change24hPct": 0.0401882757643792,
+        "change7dPct": -1.525044881392494
+      },
+      {
+        "netuid": 128,
+        "change24hPct": 1.222340337749028,
+        "change7dPct": 9.041088248147355
+      },
+      {
+        "netuid": 22,
+        "change24hPct": -0.11231953746745914,
+        "change7dPct": -2.877318452967309
+      },
+      {
+        "netuid": 33,
+        "change24hPct": -0.04552571936912078,
+        "change7dPct": -6.347493594563486
+      },
+      {
+        "netuid": 21,
+        "change24hPct": -7.99690523294433,
+        "change7dPct": -12.904006449280732
+      },
+      {
+        "netuid": 42,
+        "change24hPct": -1.2933431698415023,
+        "change7dPct": 17.577978808597287
+      },
+      {
+        "netuid": 88,
+        "change24hPct": 3.0220653356727674,
+        "change7dPct": 4.956079020915892
+      },
+      {
+        "netuid": 89,
+        "change24hPct": 0.268481504313328,
+        "change7dPct": -3.005792443007563
+      },
+      {
+        "netuid": 37,
+        "change24hPct": 0.17642544839545146,
+        "change7dPct": -4.160674153244306
+      },
+      {
+        "netuid": 29,
+        "change24hPct": 0.3105112843798999,
+        "change7dPct": -2.49391771599057
+      },
+      {
+        "netuid": 60,
+        "change24hPct": -5.880069718175801,
+        "change7dPct": -7.455937562382881
+      },
+      {
+        "netuid": 6,
+        "change24hPct": 0.5892211115893227,
+        "change7dPct": -7.317221695509353
+      },
+      {
+        "netuid": 71,
+        "change24hPct": -2.6757092758358234,
+        "change7dPct": -4.318719516985487
+      },
+      {
+        "netuid": 46,
+        "change24hPct": 1.591657360281151,
+        "change7dPct": -15.733350199734755
+      },
+      {
+        "netuid": 121,
+        "change24hPct": -1.3349006718251886,
+        "change7dPct": -2.682095608617602
+      },
+      {
+        "netuid": 65,
+        "change24hPct": 1.2562915868044193,
+        "change7dPct": -25.211862049597723
+      },
+      {
+        "netuid": 105,
+        "change24hPct": -3.3423200047670294,
+        "change7dPct": -9.525168703503429
+      },
+      {
+        "netuid": 66,
+        "change24hPct": 0.6243111612568775,
+        "change7dPct": -4.530772592899515
+      },
+      {
+        "netuid": 58,
+        "change24hPct": 8.848264052153892,
+        "change7dPct": -7.348410332902486
+      },
+      {
+        "netuid": 55,
+        "change24hPct": -2.6049963042106814,
+        "change7dPct": -15.35507586978992
+      },
+      {
+        "netuid": 45,
+        "change24hPct": 0.9534718484736897,
+        "change7dPct": -11.988844141064714
+      },
+      {
+        "netuid": 38,
+        "change24hPct": -0.07566484401701509,
+        "change7dPct": -5.733929927576861
+      },
+      {
+        "netuid": 27,
+        "change24hPct": 0.8436592304237162,
+        "change7dPct": -4.867374881990792
+      },
+      {
+        "netuid": 73,
+        "change24hPct": -2.426925091394733,
+        "change7dPct": -5.480673428199167
+      },
+      {
+        "netuid": 101,
+        "change24hPct": -0.6599821485578771,
+        "change7dPct": -4.721618359473921
+      },
+      {
+        "netuid": 72,
+        "change24hPct": -0.07997629758154,
+        "change7dPct": -5.561256425680515
+      },
+      {
+        "netuid": 20,
+        "change24hPct": -0.28735306024388124,
+        "change7dPct": -12.320945979664055
+      },
+      {
+        "netuid": 116,
+        "change24hPct": 4.136792273875041,
+        "change7dPct": 25.222214614507305
+      },
+      {
+        "netuid": 31,
+        "change24hPct": 1.31480559670387,
+        "change7dPct": -4.685157446666376
+      },
+      {
+        "netuid": 106,
+        "change24hPct": 0.3350109263883702,
+        "change7dPct": -9.961468399495285
+      },
+      {
+        "netuid": 69,
+        "change24hPct": -0.402590176731299,
+        "change7dPct": -3.2645777866658885
+      },
+      {
+        "netuid": 127,
+        "change24hPct": -3.1214901983619674,
+        "change7dPct": -8.957359194386141
+      },
+      {
+        "netuid": 82,
+        "change24hPct": 0.4264039773128472,
+        "change7dPct": -22.045092143071383
+      },
+      {
+        "netuid": 94,
+        "change24hPct": -1.7576502155835094,
+        "change7dPct": -2.945021043064725
+      },
+      {
+        "netuid": 123,
+        "change24hPct": 1.8710955572384524,
+        "change7dPct": -18.068753413687176
+      },
+      {
+        "netuid": 118,
+        "change24hPct": 0.17394476475193965,
+        "change7dPct": -3.2099854369015506
+      },
+      {
+        "netuid": 125,
+        "change24hPct": 1.9760460638070256,
+        "change7dPct": -9.500960145944282
+      },
+      {
+        "netuid": 98,
+        "change24hPct": -0.11960596669581819,
+        "change7dPct": -7.620047325066273
+      },
+      {
+        "netuid": 100,
+        "change24hPct": -0.6760625312037669,
+        "change7dPct": -4.933930887982416
+      },
+      {
+        "netuid": 102,
+        "change24hPct": -13.048599463512415,
+        "change7dPct": -17.305933002227626
+      },
+      {
+        "netuid": 126,
+        "change24hPct": 0.09581423484456648,
+        "change7dPct": -10.445455781736136
+      },
+      {
+        "netuid": 91,
+        "change24hPct": -3.349965424750199,
+        "change7dPct": -20.530881083267808
+      },
+      {
+        "netuid": 115,
+        "change24hPct": 0.8373911269579408,
+        "change7dPct": -8.859832263876509
+      },
+      {
+        "netuid": 87,
+        "change24hPct": 11.0857725840527,
+        "change7dPct": 12.052501268272286
+      },
+      {
+        "netuid": 35,
+        "change24hPct": -3.4102582007368665,
+        "change7dPct": 57.74224886475447
+      },
+      {
+        "netuid": 119,
+        "change24hPct": -0.04446771966534436,
+        "change7dPct": -9.571088144488314
+      },
+      {
+        "netuid": 67,
+        "change24hPct": -0.936561961083784,
+        "change7dPct": -9.076093859516238
+      },
+      {
+        "netuid": 49,
+        "change24hPct": -26.835072555667686,
+        "change7dPct": -70.21062855640547
+      },
+      {
+        "netuid": 96,
+        "change24hPct": -0.43977516574794084,
+        "change7dPct": -18.10497132450871
+      },
+      {
+        "netuid": 36,
+        "change24hPct": -3.431012713254269,
+        "change7dPct": -0.19357424387853045
+      },
+      {
+        "netuid": 122,
+        "change24hPct": 0.06600834909487387,
+        "change7dPct": -2.546802048958815
+      },
+      {
+        "netuid": 99,
+        "change24hPct": 2.0595150631500214,
+        "change7dPct": -35.4419246336151
+      },
+      {
+        "netuid": 26,
+        "change24hPct": -1.7450383713867261,
+        "change7dPct": 6.429664218680407
+      },
+      {
+        "netuid": 59,
+        "change24hPct": 4.020919217097544,
+        "change7dPct": -2.498344831263282
+      },
+      {
+        "netuid": 113,
+        "change24hPct": 8.615273425899812,
+        "change7dPct": 27.23033622707932
+      },
+      {
+        "netuid": 40,
+        "change24hPct": -0.4931661163834581,
+        "change7dPct": -5.142064199931475
+      },
+      {
+        "netuid": 76,
+        "change24hPct": -2.0147508544702286,
+        "change7dPct": 0.3455718484229918
+      },
+      {
+        "netuid": 84,
+        "change24hPct": -1.2857099691431146,
+        "change7dPct": 146.43116674462053
+      },
+      {
+        "netuid": 108,
+        "change24hPct": -1.5819390321678173,
+        "change7dPct": -11.936490786948404
+      },
+      {
+        "netuid": 47,
+        "change24hPct": 23.647749918914993,
+        "change7dPct": -6.903661461097702
+      },
+      {
+        "netuid": 103,
+        "change24hPct": -0.6235823653680438,
+        "change7dPct": -9.147581043155533
+      },
+      {
+        "netuid": 70,
+        "change24hPct": 6.949531982370135,
+        "change7dPct": -9.060356794112737
+      },
+      {
+        "netuid": 7,
+        "change24hPct": -6.170968321122779,
+        "change7dPct": -63.943340285159344
+      },
+      {
+        "netuid": 132,
+        "change24hPct": 14.520728248573604,
+        "change7dPct": null
+      },
+      {
+        "netuid": 129,
+        "change24hPct": -4.775099099713933,
+        "change7dPct": -50.483910438161004
+      },
+      {
+        "netuid": 78,
+        "change24hPct": -9.355481725393004,
+        "change7dPct": 158.48210283312994
+      },
+      {
+        "netuid": 57,
+        "change24hPct": 0.1753650833005373,
+        "change7dPct": 56.23608560990247
+      },
+      {
+        "netuid": 86,
+        "change24hPct": -0.5941309638951183,
+        "change7dPct": -8.055626896245787
+      },
+      {
+        "netuid": 130,
+        "change24hPct": 18.343991087527897,
+        "change7dPct": null
+      },
+      {
+        "netuid": 131,
+        "change24hPct": 101.24602200924278,
+        "change7dPct": null
+      },
+      {
+        "netuid": 16,
+        "change24hPct": -2.7883119898475757,
+        "change7dPct": -12.325808209747281
+      },
+      {
+        "netuid": 133,
+        "change24hPct": null,
+        "change7dPct": null
+      },
+      {
+        "netuid": 109,
+        "change24hPct": 0.003878630368641485,
+        "change7dPct": 0.3395641399324079
+      }
+    ],
+    "decisions": [
+      {
+        "netuid": 51,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 64,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 4,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 8,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 53,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 120,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 44,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 9,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 28,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 3,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 75,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 68,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 56,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 110,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 24,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 34,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 93,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 5,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 95,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 48,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 14,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 19,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 114,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 39,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 11,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 107,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 62,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 17,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 41,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 80,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 52,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 50,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 1,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 124,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 15,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 112,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 54,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 74,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 61,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 23,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 77,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 12,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 25,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 83,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 81,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 104,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 43,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 13,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 63,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 10,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 97,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 30,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 2,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 85,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 18,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 90,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 32,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 92,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 117,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 111,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 79,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 128,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 22,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 33,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 21,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 42,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 88,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 89,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 37,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 29,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 60,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 6,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 71,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 46,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 121,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 65,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 105,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 66,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 58,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 55,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 45,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 38,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 27,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 73,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 101,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 72,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 20,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 116,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 31,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 106,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 69,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 127,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 82,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 94,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 123,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 118,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 125,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 98,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 100,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 102,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 126,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 91,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 115,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 87,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 35,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 119,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 67,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 49,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 96,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 36,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 122,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 99,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 26,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 59,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 113,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 40,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 76,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 84,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 108,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 47,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 103,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 70,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 7,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 132,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 129,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 78,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 57,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 86,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 130,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 131,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 16,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 133,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 109,
+        "outcome": "excluded",
+        "reason": "Move or missing history does not establish cause. Registration continuity and official-source investigation remain unfinished; no causal price claim published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      }
+    ]
+  },
+  "chainReviews": {
+    "etao": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-04T15:12:44.782572+00:00",
+      "evidence": "site-audit-2026-12-04/etao-health.json",
+      "reason": "Contiguous full-block recovery remains incomplete after block 9513318. Indexed eTAO review ends at block 9635056; later discovery is unfinished.",
+      "newsDisposition": "No unsupported event or zero-events claim published."
+    },
+    "burns": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-04T15:12:44.782572+00:00",
+      "evidence": "site-audit-2026-12-04/burn-health.json",
+      "reason": "Contiguous full-block recovery remains incomplete after block 9513318. Indexed eTAO review ends at block 9635056; later discovery is unfinished.",
+      "newsDisposition": "No unsupported event or zero-events claim published."
+    }
+  },
+  "ownerHoldings": {
+    "status": "BLOCKED",
+    "checkedAt": "2026-12-04T15:12:44.782572+00:00",
+    "evidence": "public/evidence/owner-holdings-refresh-2026-12-04.json",
+    "reason": "ValueError: Review runtime holdings schema before publishing this version"
+  },
+  "preparedAt": "2026-12-04T15:12:44.782572+00:00",
+  "workingChecklist": "site-audit-2026-12-04/news-10-to-11-checklist.json",
+  "editorialReview": {
+    "status": "DONE_COPY_REVIEW",
+    "checkedAt": "2026-12-04T15:12:44.782572+00:00",
+    "lead": "SN92 REAX 1.4 posts the highest displayed Decision Index score",
+    "reason": "Directly checked benchmark result leads delivered product and transparency updates, followed by bounded usage and operational reports.",
+    "orderedHeadlines": [
+      "SN92 REAX 1.4 posts the highest displayed Decision Index score",
+      "SN75 Hippius rebuilds its Hub and sets a December 15 client deadline",
+      "SN116 Carbon publishes protocol-vault source and verification tools",
+      "SN2 DANI reports more than 500 million inference tokens",
+      "SN3 Teutonic outlines a filtered Nemotron math evaluation dataset",
+      "Yuma reports a 32% November USD decline for its Composite Fund"
+    ],
+    "browserLayouts": "Pending live verification"
+  },
+  "ratingReview": [
+    {
+      "headline": "Yuma reports a 32% November USD decline for its Composite Fund",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "fund-performance",
+        "consequence": "Three stars: a dated fund report adds a useful market comparison. Two understates its relevance; four would overstate routine performance reporting as a new ecosystem development.",
+        "evidence": "Yuma Composite Fund November performance update, December 3",
+        "scope": "Bittensor ecosystem participants",
+        "uncertainty": "Issuer-reported returns; underlying series and fee treatment not independently audited.",
+        "adjacentRatingReason": "Three stars: a dated fund report adds a useful market comparison. Two understates its relevance; four would overstate routine performance reporting as a new ecosystem development."
+      }
+    },
+    {
+      "headline": "SN2 DANI reports more than 500 million inference tokens",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "usage-report",
+        "consequence": "Three stars: a concrete usage milestone is useful evidence to follow. Two understates its scale; four would overstate the unaudited aggregate as demonstrated commercial adoption.",
+        "evidence": "DaniLabs inference-token milestone, December 4",
+        "scope": "SN2 participants and product users",
+        "uncertainty": "Team-reported aggregate; dashboard breakdown and paid-use share not independently verified.",
+        "adjacentRatingReason": "Three stars: a concrete usage milestone is useful evidence to follow. Two understates its scale; four would overstate the unaudited aggregate as demonstrated commercial adoption."
+      }
+    },
+    {
+      "headline": "SN3 Teutonic outlines a filtered Nemotron math evaluation dataset",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "evaluation-update",
+        "consequence": "Three stars: evaluation-data handling materially informs miners. Two understates that operational relevance; four would overstate a planned dataset addition as a new partnership or delivered major capability.",
+        "evidence": "Teutonic team announcement, December 3",
+        "scope": "SN3 participants and product users",
+        "uncertainty": "Team message verified; manifest retrieval and MAIN3 activation not independently confirmed.",
+        "adjacentRatingReason": "Three stars: evaluation-data handling materially informs miners. Two understates that operational relevance; four would overstate a planned dataset addition as a new partnership or delivered major capability."
+      }
+    },
+    {
+      "headline": "SN75 Hippius rebuilds its Hub and sets a December 15 client deadline",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-release",
+        "consequence": "Four stars: a working product rebuild and a dated client migration materially affect users. Three understates the operational change; five is not supported by measured adoption.",
+        "evidence": "Hippius rebuilt Hub thread, December 4",
+        "scope": "SN75 participants and product users",
+        "uncertainty": "Catalog directly inspected; storage figures and payment behavior are provider-reported. Payment execution not tested.",
+        "adjacentRatingReason": "Four stars: a working product rebuild and a dated client migration materially affect users. Three understates the operational change; five is not supported by measured adoption."
+      }
+    },
+    {
+      "headline": "SN92 REAX 1.4 posts the highest displayed Decision Index score",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "benchmark-result",
+        "consequence": "Four stars: a directly checked leading benchmark score is a material research result. Three understates the result; five would require broader demonstrated impact beyond this evaluation.",
+        "evidence": "REAX result announcement, December 3",
+        "scope": "SN92 participants and product users",
+        "uncertainty": "Benchmark-specific result; shared rank and ensemble methodology retained. No general superiority or paid-adoption claim.",
+        "adjacentRatingReason": "Four stars: a directly checked leading benchmark score is a material research result. Three understates the result; five would require broader demonstrated impact beyond this evaluation."
+      }
+    },
+    {
+      "headline": "SN116 Carbon publishes protocol-vault source and verification tools",
+      "assessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "source-publication",
+        "consequence": "Four stars: source and verification tooling materially improve treasury transparency. Three understates that consequence; five would overstate publication as independently proven security.",
+        "evidence": "Carbon merged protocol-vault publication, December 3",
+        "scope": "SN116 participants and product users",
+        "uncertainty": "Source publication verified; compilation, live-bytecode matching and security audit not independently performed.",
+        "adjacentRatingReason": "Four stars: source and verification tooling materially improve treasury transparency. Three understates that consequence; five would overstate publication as independently proven security."
+      }
+    }
+  ],
+  "grokReview": {
+    "status": "THREE_QUERIES_READ",
+    "identity": "@ShizzyUnchained",
+    "conversationUrl": "https://x.com/i/grok?conversation=0a9ce262-f524-4cef-9e6d-680ebe930b64",
+    "evidence": [
+      "grok-all-three.txt"
+    ],
+    "gap": "Returned leads require originals; qualitative attention is not a measured ranking.",
+    "checkedAt": "2026-12-04T15:14:53.625533+00:00"
+  },
+  "discordReview": {
+    "status": "IN_PROGRESS",
+    "surface": "Windows Discord desktop",
+    "evidence": "discord-sn3.txt",
+    "scope": "SN3 team announcement checked; other mapped channels and interval remain incomplete.",
+    "gap": "No unseen-message watermark advanced."
+  },
+  "gammaReview": {
+    "status": "IN_PROGRESS",
+    "gap": "Hippius payment-path announcement checked; actual spending and full inventory unfinished."
+  },
+  "revenueReview": {
+    "status": "IN_PROGRESS",
+    "gap": "No new revenue claim; snapshot reconciliation unfinished."
+  },
+  "burnsReview": {
+    "status": "REPAIR_REQUIRED",
+    "evidence": "burn-health.json",
+    "toBlock": 9513318,
+    "throughTime": "2026-11-15T17:26:00.000Z",
+    "newEventCount": null,
+    "nextAction": "Resume canonical recovery separately from publication; verify and merge new events before advancing coverage."
+  },
+  "taoStatsReview": {
+    "status": "IN_PROGRESS",
+    "gap": "Daily API use is required; no API requests claimed by this assembly step. Preserve quota and obtain targeted indexed evidence."
+  },
+  "outletReview": [
+    {
+      "id": "outlet:tao-daily",
+      "group": "outlet",
+      "label": "TAO Daily",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:subnetradar",
+      "group": "outlet",
+      "label": "SubnetRadar",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:alphagap",
+      "group": "outlet",
+      "label": "AlphaGap",
+      "sourceUrls": [
+        "https://www.alphagap.io/feed"
+      ],
+      "status": "IN_PROGRESS",
+      "evidence": [
+        "C:\\Users\\srl12\\Documents\\Codex\\2026-09-02\\update-subnet-news-on-site-and\\site-audit-2026-12-04\\early-alphagap.txt"
+      ],
+      "reason": "Morning refresh and complete lead reconciliation unfinished.",
+      "required": true,
+      "checkedAt": "2026-12-04T15:14:53.625533+00:00",
+      "scope": "Saved early feed capture preserved; surfaced leads carried forward.",
+      "disposition": "Selected leads followed to originals.",
+      "gap": "Morning refresh and complete lead reconciliation unfinished."
+    },
+    {
+      "id": "outlet:tao-com",
+      "group": "outlet",
+      "label": "TAO.com",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:taosis",
+      "group": "outlet",
+      "label": "Taosis",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:1t1b-ai",
+      "group": "outlet",
+      "label": "1t1b.ai",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:coinasia",
+      "group": "outlet",
+      "label": "CoinAsia",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "outlet:tao-outsider",
+      "group": "outlet",
+      "label": "Tao Outsider",
+      "sourceUrls": [
+        "https://www.taooutsider.com/blog/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    }
+  ],
+  "requiredAccountReview": [
+    {
+      "id": "account:opentensor",
+      "group": "account",
+      "label": "@opentensor",
+      "sourceUrls": [
+        "https://x.com/opentensor"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:bittensor",
+      "group": "account",
+      "label": "@bittensor",
+      "sourceUrls": [
+        "https://x.com/bittensor"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:const_reborn",
+      "group": "account",
+      "label": "@const_reborn",
+      "sourceUrls": [
+        "https://x.com/const_reborn"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:taostats",
+      "group": "account",
+      "label": "@taostats",
+      "sourceUrls": [
+        "https://x.com/taostats"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:taodotcom",
+      "group": "account",
+      "label": "@taodotcom",
+      "sourceUrls": [
+        "https://x.com/taodotcom"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:tensorplexlabs",
+      "group": "account",
+      "label": "@TensorplexLabs",
+      "sourceUrls": [
+        "https://x.com/TensorplexLabs"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:yumagroup",
+      "group": "account",
+      "label": "@YumaGroup",
+      "sourceUrls": [
+        "https://x.com/YumaGroup"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:dcgco",
+      "group": "account",
+      "label": "@DCGco",
+      "sourceUrls": [
+        "https://x.com/DCGco"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:grayscale",
+      "group": "account",
+      "label": "@Grayscale",
+      "sourceUrls": [
+        "https://x.com/Grayscale"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:xtaohq",
+      "group": "account",
+      "label": "@xtaohq",
+      "sourceUrls": [
+        "https://x.com/xtaohq"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:dsvfund",
+      "group": "account",
+      "label": "@dsvfund",
+      "sourceUrls": [
+        "https://x.com/dsvfund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:stillcorecap",
+      "group": "account",
+      "label": "@stillcorecap",
+      "sourceUrls": [
+        "https://x.com/stillcorecap"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:tensiafdn",
+      "group": "account",
+      "label": "@TensiaFDN",
+      "sourceUrls": [
+        "https://x.com/TensiaFDN"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:tensiabot",
+      "group": "account",
+      "label": "@TensiaBot",
+      "sourceUrls": [
+        "https://x.com/TensiaBot"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:subnetradarcom",
+      "group": "account",
+      "label": "@subnetradarcom",
+      "sourceUrls": [
+        "https://x.com/subnetradarcom"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:taodaily_io",
+      "group": "account",
+      "label": "@taodaily_io",
+      "sourceUrls": [
+        "https://x.com/taodaily_io"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:markjeffrey",
+      "group": "account",
+      "label": "@markjeffrey",
+      "sourceUrls": [
+        "https://x.com/markjeffrey"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "account:barrysilbert",
+      "group": "account",
+      "label": "@BarrySilbert",
+      "sourceUrls": [
+        "https://x.com/BarrySilbert"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    }
+  ],
+  "fundPeopleReview": [
+    {
+      "id": "fund:stillcore-capital",
+      "group": "fund",
+      "label": "Stillcore Capital",
+      "sourceUrls": [
+        "https://x.com/stillcorecap",
+        "https://stillcorecapital.com/",
+        "https://stillcorecapital.com/wp-content/uploads/2025/12/Stillcore-Capital-Fund-Overview_vF-Q4-25.pdf"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:dsv-fund",
+      "group": "fund",
+      "label": "DSV Fund",
+      "sourceUrls": [
+        "https://x.com/dsvfund",
+        "https://dsvfund.com/about-us/",
+        "https://dsvfund.com/team/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:unsupervised-capital",
+      "group": "fund",
+      "label": "Unsupervised Capital",
+      "sourceUrls": [
+        "https://x.com/UnsupervisedCap",
+        "https://www.unsupervised.capital/",
+        "https://www.unsupervised.capital/team"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:yuma-yuma-asset-management",
+      "group": "fund",
+      "label": "Yuma / Yuma Asset Management",
+      "sourceUrls": [
+        "https://x.com/YumaGroup",
+        "https://www.yumaai.com/asset-management",
+        "https://www.yumaai.com/team",
+        "https://www.yumaai.com/updates/yuma-asset-management-launch"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:dcg",
+      "group": "fund",
+      "label": "DCG",
+      "sourceUrls": [
+        "https://x.com/DCGco",
+        "https://www.yumaai.com/updates/yuma-asset-management-launch"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:oss-capital",
+      "group": "fund",
+      "label": "OSS Capital",
+      "sourceUrls": [
+        "https://x.com/OSSCapital",
+        "https://oss.capital/portfolio/Bittensor/",
+        "https://oss.capital/team/",
+        "https://oss.capital/team/joseph-jacks/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:polychain-capital",
+      "group": "fund",
+      "label": "Polychain Capital",
+      "sourceUrls": [
+        "https://polychain.capital/",
+        "https://jobs.polychain.capital/companies/bittensor",
+        "https://offthechain.capital/about/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:dao5-tao5",
+      "group": "fund",
+      "label": "dao5 / tao5",
+      "sourceUrls": [
+        "https://www.dao5.com/",
+        "https://tao5.com/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:contango-digital-assets-blockchain-x-ai-fund",
+      "group": "fund",
+      "label": "Contango Digital Assets / Blockchain x AI Fund",
+      "sourceUrls": [
+        "https://www.newsfilecorp.com/release/205635/Contango-Reaches-5M-Close-on-10M-Blockchain-x-AI-Seed-Fund",
+        "https://www.generaltensor.io/about"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:blockchain-assets-blockchain-early-opportunities-fund",
+      "group": "fund",
+      "label": "Blockchain Assets / Blockchain Early Opportunities Fund",
+      "sourceUrls": [
+        "https://bca.fund/",
+        "https://bca.fund/wp-content/uploads/2024/10/October-2024_BEOF_-Investor-Bulletin_Bittensor.pdf"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:collab-currency",
+      "group": "fund",
+      "label": "Collab+Currency",
+      "sourceUrls": [
+        "https://x.com/collab_currency",
+        "https://www.collabcurrency.com/",
+        "https://www.collabcurrency.com/portfolio/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:off-the-chain-capital",
+      "group": "fund",
+      "label": "Off the Chain Capital",
+      "sourceUrls": [
+        "https://www.newswire.ca/news-releases/xtao-announces-us-7-3m-investment-by-off-the-chain-capital-860435759.html",
+        "https://offthechain.capital/about/",
+        "https://www.xtao.co/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:borderless-capital",
+      "group": "fund",
+      "label": "Borderless Capital",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://www.borderlesscapital.io/team"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:escape-velocity-ev3",
+      "group": "fund",
+      "label": "Escape Velocity / EV3",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://ev3.xyz/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:hypersphere-capital-ventures",
+      "group": "fund",
+      "label": "Hypersphere Capital / Ventures",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://www.hypersphere.capital/team"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:canonical",
+      "group": "fund",
+      "label": "Canonical",
+      "sourceUrls": [
+        "https://www.canonical.cc/",
+        "https://www.canonical.cc/faqs",
+        "https://www.tensorplex.ai/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:yzi-labs",
+      "group": "fund",
+      "label": "YZi Labs",
+      "sourceUrls": [
+        "https://www.yzilabs.com/blog/yzi-labs-invests-in-tensorplex-labs-to-supercharge-the-development-of-decentralized-ai"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:grayscale",
+      "group": "fund",
+      "label": "Grayscale",
+      "sourceUrls": [
+        "https://x.com/Grayscale",
+        "https://www.grayscale.com/funds/grayscale-bittensor-trust",
+        "https://www.grayscale.com/the-stack",
+        "https://www.grayscale.com/the-stack/is-hyperliquid-the-next-financial-services-juggernaut"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:general-tensor-formerly-general-tao-ventures",
+      "group": "fund",
+      "label": "General Tensor, formerly General TAO Ventures",
+      "sourceUrls": [
+        "https://www.generaltensor.io/about"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:arca",
+      "group": "fund",
+      "label": "Arca",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://www.ar.ca/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:cadenza",
+      "group": "fund",
+      "label": "Cadenza",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://cadenza.vc/team"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:stratos",
+      "group": "fund",
+      "label": "Stratos",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://www.stratos.xyz/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund:animoca-brands",
+      "group": "fund",
+      "label": "Animoca Brands",
+      "sourceUrls": [
+        "https://www.xtao.co/",
+        "https://www.animocabrands.com/leadership"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:mark-jeffrey",
+      "group": "fund-person",
+      "label": "Mark Jeffrey",
+      "sourceUrls": [
+        "https://x.com/markjeffrey"
+      ],
+      "organizations": [
+        "Stillcore Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:rob-greer",
+      "group": "fund-person",
+      "label": "Rob Greer",
+      "sourceUrls": [
+        "https://x.com/rob_svrn"
+      ],
+      "organizations": [
+        "Stillcore Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:jason-calacanis",
+      "group": "fund-person",
+      "label": "Jason Calacanis",
+      "sourceUrls": [
+        "https://x.com/jason"
+      ],
+      "organizations": [
+        "Stillcore Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:siam-kidd",
+      "group": "fund-person",
+      "label": "Siam Kidd",
+      "sourceUrls": [
+        "https://x.com/SiamKidd"
+      ],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:mark-creaser",
+      "group": "fund-person",
+      "label": "Mark Creaser",
+      "sourceUrls": [
+        "https://x.com/MarkCreaser"
+      ],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:john-moran",
+      "group": "fund-person",
+      "label": "John Moran",
+      "sourceUrls": [],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:rob-comer",
+      "group": "fund-person",
+      "label": "Rob Comer",
+      "sourceUrls": [],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:davina-james",
+      "group": "fund-person",
+      "label": "Davina James",
+      "sourceUrls": [],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:bob-o-brien",
+      "group": "fund-person",
+      "label": "Bob O’Brien",
+      "sourceUrls": [],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:ellie-payne",
+      "group": "fund-person",
+      "label": "Ellie Payne",
+      "sourceUrls": [],
+      "organizations": [
+        "DSV Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:sami-kassab",
+      "group": "fund-person",
+      "label": "Sami Kassab",
+      "sourceUrls": [
+        "https://x.com/Old_Samster"
+      ],
+      "organizations": [
+        "Unsupervised Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:seth-bloomberg",
+      "group": "fund-person",
+      "label": "Seth Bloomberg",
+      "sourceUrls": [
+        "https://x.com/bloomberg_seth"
+      ],
+      "organizations": [
+        "Unsupervised Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:barry-silbert",
+      "group": "fund-person",
+      "label": "Barry Silbert",
+      "sourceUrls": [
+        "https://x.com/BarrySilbert"
+      ],
+      "organizations": [
+        "Yuma / Yuma Asset Management",
+        "DCG"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:evan-malanga",
+      "group": "fund-person",
+      "label": "Evan Malanga",
+      "sourceUrls": [
+        "https://x.com/EvanMalanga"
+      ],
+      "organizations": [
+        "Yuma / Yuma Asset Management"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:greg-schvey",
+      "group": "fund-person",
+      "label": "Greg Schvey",
+      "sourceUrls": [
+        "https://x.com/GSchvey"
+      ],
+      "organizations": [
+        "Yuma / Yuma Asset Management"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:jeff-schvey",
+      "group": "fund-person",
+      "label": "Jeff Schvey",
+      "sourceUrls": [],
+      "organizations": [
+        "Yuma / Yuma Asset Management"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:joseph-jacks",
+      "group": "fund-person",
+      "label": "Joseph Jacks",
+      "sourceUrls": [
+        "https://x.com/JosephJacks_"
+      ],
+      "organizations": [
+        "OSS Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:chelsea-wei",
+      "group": "fund-person",
+      "label": "Chelsea Wei",
+      "sourceUrls": [],
+      "organizations": [
+        "OSS Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:olaf-carlson-wee",
+      "group": "fund-person",
+      "label": "Olaf Carlson-Wee",
+      "sourceUrls": [],
+      "organizations": [
+        "Polychain Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:tekin-salimi",
+      "group": "fund-person",
+      "label": "Tekin Salimi",
+      "sourceUrls": [],
+      "organizations": [
+        "dao5 / tao5"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:mike-grantis",
+      "group": "fund-person",
+      "label": "Mike Grantis",
+      "sourceUrls": [],
+      "organizations": [
+        "Contango Digital Assets / Blockchain x AI Fund",
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:joshua-field",
+      "group": "fund-person",
+      "label": "Joshua Field",
+      "sourceUrls": [],
+      "organizations": [
+        "Contango Digital Assets / Blockchain x AI Fund",
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:ian-love",
+      "group": "fund-person",
+      "label": "Ian Love",
+      "sourceUrls": [],
+      "organizations": [
+        "Blockchain Assets / Blockchain Early Opportunities Fund"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:steve-mckeon",
+      "group": "fund-person",
+      "label": "Steve McKeon",
+      "sourceUrls": [
+        "https://x.com/sbmckeon"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:derek-edwards",
+      "group": "fund-person",
+      "label": "Derek Edwards",
+      "sourceUrls": [
+        "https://x.com/derekedws"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:ronan",
+      "group": "fund-person",
+      "label": "Ronan",
+      "sourceUrls": [
+        "https://x.com/ronangmi"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:arjun",
+      "group": "fund-person",
+      "label": "Arjun",
+      "sourceUrls": [
+        "https://x.com/overminn"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:arad",
+      "group": "fund-person",
+      "label": "Arad",
+      "sourceUrls": [
+        "https://x.com/aradtski"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:amanda",
+      "group": "fund-person",
+      "label": "Amanda",
+      "sourceUrls": [
+        "https://x.com/amanda0x"
+      ],
+      "organizations": [
+        "Collab+Currency"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:brian-estes",
+      "group": "fund-person",
+      "label": "Brian Estes",
+      "sourceUrls": [],
+      "organizations": [
+        "Off the Chain Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:brian-dixon",
+      "group": "fund-person",
+      "label": "Brian Dixon",
+      "sourceUrls": [],
+      "organizations": [
+        "Off the Chain Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:david-garcia",
+      "group": "fund-person",
+      "label": "David Garcia",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:arul-murugan",
+      "group": "fund-person",
+      "label": "Arul Murugan",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:alpen-sheth",
+      "group": "fund-person",
+      "label": "Alpen Sheth",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:amit-mehra",
+      "group": "fund-person",
+      "label": "Amit Mehra",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:lvaro-gracia",
+      "group": "fund-person",
+      "label": "Álvaro Gracia",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:hernan-yellati",
+      "group": "fund-person",
+      "label": "Hernan Yellati",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:siddharth-rao",
+      "group": "fund-person",
+      "label": "Siddharth Rao",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:dhagash-shah",
+      "group": "fund-person",
+      "label": "Dhagash Shah",
+      "sourceUrls": [],
+      "organizations": [
+        "Borderless Capital"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:mahesh",
+      "group": "fund-person",
+      "label": "Mahesh",
+      "sourceUrls": [],
+      "organizations": [
+        "Escape Velocity / EV3"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:salvador",
+      "group": "fund-person",
+      "label": "Salvador",
+      "sourceUrls": [],
+      "organizations": [
+        "Escape Velocity / EV3"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:john-platts",
+      "group": "fund-person",
+      "label": "John Platts",
+      "sourceUrls": [],
+      "organizations": [
+        "Hypersphere Capital / Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:benoit-robert",
+      "group": "fund-person",
+      "label": "Benoit Robert",
+      "sourceUrls": [],
+      "organizations": [
+        "Hypersphere Capital / Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:anand-iyer",
+      "group": "fund-person",
+      "label": "Anand Iyer",
+      "sourceUrls": [],
+      "organizations": [
+        "Canonical"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:anthony-avedissian",
+      "group": "fund-person",
+      "label": "Anthony Avedissian",
+      "sourceUrls": [],
+      "organizations": [
+        "Canonical"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:andy-chang",
+      "group": "fund-person",
+      "label": "Andy Chang",
+      "sourceUrls": [],
+      "organizations": [
+        "YZi Labs"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:zach-pandl",
+      "group": "fund-person",
+      "label": "Zach Pandl",
+      "sourceUrls": [],
+      "organizations": [
+        "Grayscale"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:michael-zhao",
+      "group": "fund-person",
+      "label": "Michael Zhao",
+      "sourceUrls": [],
+      "organizations": [
+        "Grayscale"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:jordan-kotsopoulos",
+      "group": "fund-person",
+      "label": "Jordan Kotsopoulos",
+      "sourceUrls": [],
+      "organizations": [
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:victor-teixeira",
+      "group": "fund-person",
+      "label": "Victor Teixeira",
+      "sourceUrls": [],
+      "organizations": [
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:allan-cassis",
+      "group": "fund-person",
+      "label": "Allan Cassis",
+      "sourceUrls": [],
+      "organizations": [
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:lok-lee",
+      "group": "fund-person",
+      "label": "Lok Lee",
+      "sourceUrls": [],
+      "organizations": [
+        "General Tensor, formerly General TAO Ventures"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:kumar-dandapani",
+      "group": "fund-person",
+      "label": "Kumar Dandapani",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:max-shapiro",
+      "group": "fund-person",
+      "label": "Max Shapiro",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:harris-wellner",
+      "group": "fund-person",
+      "label": "Harris Wellner",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:aniruddh-chittabathini",
+      "group": "fund-person",
+      "label": "Aniruddh Chittabathini",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:raghav-raj-mehta",
+      "group": "fund-person",
+      "label": "Raghav Raj Mehta",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:alex-acero",
+      "group": "fund-person",
+      "label": "Alex Acero",
+      "sourceUrls": [],
+      "organizations": [
+        "Cadenza"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:yat-siu",
+      "group": "fund-person",
+      "label": "Yat Siu",
+      "sourceUrls": [],
+      "organizations": [
+        "Animoca Brands"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-person:evan-auyang",
+      "group": "fund-person",
+      "label": "Evan Auyang",
+      "sourceUrls": [],
+      "organizations": [
+        "Animoca Brands"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:arche-capital",
+      "group": "fund-identity",
+      "label": "Arche Capital",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:republic",
+      "group": "fund-identity",
+      "label": "Republic",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:lvna-capital",
+      "group": "fund-identity",
+      "label": "Lvna Capital",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:good-morning-holdings",
+      "group": "fund-identity",
+      "label": "Good Morning Holdings",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:outliers-fund",
+      "group": "fund-identity",
+      "label": "Outliers Fund",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:dna-fund",
+      "group": "fund-identity",
+      "label": "DNA Fund",
+      "sourceUrls": [
+        "https://dna.fund/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:tensor-suisse",
+      "group": "fund-identity",
+      "label": "Tensor Suisse",
+      "sourceUrls": [
+        "https://www.tensorsuisse.com/"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:taobase",
+      "group": "fund-identity",
+      "label": "TaoBase",
+      "sourceUrls": [
+        "https://x.com/taobase_"
+      ],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:northtensor",
+      "group": "fund-identity",
+      "label": "NorthTensor",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    },
+    {
+      "id": "fund-identity:hack-vc",
+      "group": "fund-identity",
+      "label": "Hack VC",
+      "sourceUrls": [],
+      "status": "MISSING",
+      "evidence": [],
+      "reason": "No source-specific completed review is established.",
+      "required": true
+    }
+  ],
+  "marketMoveInvestigations": {
+    "status": "IN_PROGRESS",
+    "initialEvidence": "market-initial.json",
+    "prereleaseEvidence": "market-prerelease.json",
+    "gap": "Complete 10m/1h/24h TAO and USD triggers, registration checks and channel investigations unfinished; no causal market story published."
+  }
+}
