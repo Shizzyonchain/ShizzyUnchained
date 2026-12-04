@@ -20,7 +20,7 @@
       "updates": [
         {
           "headline": "SN2 DANI reports more than 500 million inference tokens",
-          "summary": "SN2 DaniLabs reported on December 4 that DANI has recorded more than 500 million inference tokens. The team points to its network dashboard for daily and model-level breakdowns and invites developers to trial the service with existing workloads.\n\nThis is a team-reported usage milestone. The original announcement was checked, but the linked dashboard was not independently retrieved in this review. Token volume alone does not establish customer count, paid revenue, profitability or how much of the activity was testing. Those distinctions remain important when comparing usage milestones across subnet services.",
+          "summary": "SN2 DaniLabs reported on December 4 that DANI has recorded more than 500 million inference tokens. The team points to its network dashboard for daily and model-level breakdowns and invites developers to trial the service with existing workloads.\n\nThe public dashboard, checked at 10:54 AM Eastern on December 4, displayed 535,028,188 measured tokens, including 23,111,218 output tokens, across 38,784 recorded requests. It explicitly says the totals include customer traffic, testing, diagnostics and recovered historical runs. The dashboard therefore corroborates the team’s recorded-usage claim, not paid demand. Its daily chart labels missing measurements as gaps rather than zero and marks the current day partial. Customer count, paid revenue and profitability are not established by these totals.",
           "rating": 3,
           "ratingReason": "Three stars: a concrete usage milestone is useful evidence to follow. Two understates its scale; four would overstate the unaudited aggregate as demonstrated commercial adoption.",
           "status": "verified",
@@ -953,6 +953,37 @@
         "uncertainty": "Issuer-reported returns; underlying series and fee treatment not independently audited.",
         "adjacentRatingReason": "Three stars: a dated fund report adds a useful market comparison. Two understates its relevance; four would overstate routine performance reporting as a new ecosystem development."
       }
+    },
+    {
+      "headline": "Subnet Summer refreshes its validator site and explains advisory voting",
+      "summary": "Subnet Summer announced its upgraded website on December 4, adding a refreshed public experience around its validator, community voting and reports. The live site describes a division of responsibilities: Subnet Summer gathers community input, while Medulla Labs operates infrastructure, holds validator keys and sets on-chain weights.\n\nThe published voting guide says stake weight ramps from zero to its base weight over seven days, with loyalty multipliers reaching twice the base weight after one year. Each new stake lot ages separately. Final voting weight uses stake still held when a proposal closes; moving stake resets that lot’s age. Alpha is valued in TAO using the lower of its recorded moving price and current pool price.\n\nThe important limit is that these votes are advisory. An option needs more than half of the non-abstaining power cast, and the validator team must publish its decision afterward. This is not direct community control of Bittensor emissions. The announcement, public site and voting rules were checked; no wallet connection, vote, staking transaction or on-chain implementation test was performed.",
+      "rating": 3,
+      "ratingReason": "Three stars: a refreshed public site and detailed participation rules are useful operational updates. Two understates the governance detail; four would overstate advisory voting as a new protocol-level control.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "url": "https://x.com/SubnetSummerTAO/status/2128824174147698983",
+          "label": "Subnet Summer website announcement, December 4"
+        },
+        {
+          "url": "https://subnetsummer.com/",
+          "label": "Refreshed validator website and operator roles"
+        },
+        {
+          "url": "https://subnetsummer.com/governance/how-it-works",
+          "label": "Published advisory voting and stake-age rules"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product",
+        "consequence": "Clearer public participation and validator accountability rules.",
+        "evidence": "Dated original announcement, live homepage and full voting guide.",
+        "scope": "Subnet Summer validator participants, not network-wide governance.",
+        "uncertainty": "No wallet or chain execution test; votes explicitly advisory.",
+        "adjacentRatingReason": "Three stars: a refreshed public site and detailed participation rules are useful operational updates. Two understates the governance detail; four would overstate advisory voting as a new protocol-level control."
+      }
     }
   ],
   "storyOrder": [
@@ -964,7 +995,8 @@
     "SN92 REAX opens paid inference mining v2 with five model pots",
     "SN2 DANI reports more than 500 million inference tokens",
     "SN3 Teutonic outlines a filtered Nemotron math evaluation dataset",
-    "Yuma reports a 32% November USD decline for its Composite Fund"
+    "Yuma reports a 32% November USD decline for its Composite Fund",
+    "Subnet Summer refreshes its validator site and explains advisory voting"
   ],
   "coverage": {
     "searched": [

@@ -196,6 +196,43 @@
       ],
       "finding": "On December 4, Yuma separately reported that its Total Market Fund fell 26% in USD during November and less than 2% in TAO terms. That fund combines TAO and subnet exposure, unlike the subnet-focused Composite Fund. These are separate issuer-reported results, not interchangeable fund or index returns. The linked factsheet covers Q3 through September 30, so it does not independently establish the November numbers or their fee treatment.",
       "uncertainty": "November performance attributed to issuer; Q3 factsheet is not November verification."
+    },
+    {
+      "headline": "Subnet Summer refreshes its validator site and explains advisory voting",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/SubnetSummerTAO/status/2128824174147698983",
+          "label": "Subnet Summer website announcement, December 4"
+        },
+        {
+          "url": "https://subnetsummer.com/",
+          "label": "Refreshed validator website and operator roles"
+        },
+        {
+          "url": "https://subnetsummer.com/governance/how-it-works",
+          "label": "Published advisory voting and stake-age rules"
+        }
+      ],
+      "finding": "Subnet Summer announced its upgraded website on December 4, adding a refreshed public experience around its validator, community voting and reports. The live site describes a division of responsibilities: Subnet Summer gathers community input, while Medulla Labs operates infrastructure, holds validator keys and sets on-chain weights.\n\nThe published voting guide says stake weight ramps from zero to its base weight over seven days, with loyalty multipliers reaching twice the base weight after one year. Each new stake lot ages separately. Final voting weight uses stake still held when a proposal closes; moving stake resets that lot’s age. Alpha is valued in TAO using the lower of its recorded moving price and current pool price.\n\nThe important limit is that these votes are advisory. An option needs more than half of the non-abstaining power cast, and the validator team must publish its decision afterward. This is not direct community control of Bittensor emissions. The announcement, public site and voting rules were checked; no wallet connection, vote, staking transaction or on-chain implementation test was performed.",
+      "uncertainty": "No wallet or chain execution test; votes explicitly advisory."
+    },
+    {
+      "netuid": 2,
+      "headline": "SN2 DANI reports more than 500 million inference tokens",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/danilabsai/status/2128716063642988589",
+          "label": "DaniLabs inference-token milestone, December 4"
+        },
+        {
+          "url": "https://danilabs.ai/passage/network/",
+          "label": "DANI network dashboard linked by the team"
+        }
+      ],
+      "finding": "Public dashboard retrieved Dec4 10:54 ET: 535028188 measured tokens, 23111218 output tokens, 38784 recorded requests. Includes customer traffic, testing, diagnostics and recovered historical runs.",
+      "uncertainty": "Provider-reported usage; not independent paid-demand audit."
     }
   ],
   "pendingLeads": [
@@ -3819,5 +3856,5 @@
     "xUrl": "https://x.com/ShizzyUnchained/status/2128872274178847180",
     "xVerifiedAt": "2026-12-04T15:21:42.0913175Z"
   },
-  "updatedAt": "2026-12-04T15:47:41.000367+00:00"
+  "updatedAt": "2026-12-04T15:55:05.093348+00:00"
 }
