@@ -5,7 +5,7 @@
   "summary": "Gamma service keys join proposed Runtime 499. Kitani adds token payments, Bitts redirects incentives, Signet launches, and Engy reports revenue and GPU supply constraints. Also: Ms. Computer usage, Chutes Gamma discounts, Carbon, Desearch, TPN and REAX.",
   "publishedAt": "2026-12-05T15:10:17.960527+00:00",
   "coverageStart": "2026-12-04T15:12:44.782572+00:00",
-  "coverageEnd": "2026-12-05T15:49:34.635817+00:00",
+  "coverageEnd": "2026-12-05T15:53:17.577939+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -1061,6 +1061,45 @@
         "uncertainty": "Team-reported integrations and beta figures; no independent application or security test, completed onboarding or buyback verification.",
         "adjacentRatingReason": "Three stars: the teams provide substantive product and rollout details beyond an event listing. Two understates the practical information; four would overstate this discussion as a newly verified broad public launch."
       }
+    },
+    {
+      "headline": "Taoswap adds a post-quantum wallet interface; TaoStats defaults new multisigs to v2",
+      "summary": "Taoswap announced on December 4 that its built-in wallet supports post-quantum accounts without a terminal. Its public tool, checked December 5, offers account creation and a migration assistant. This is an application rollout using existing Bittensor capabilities, not a new network activation.\n\nThe documented assistant first tests the new account, then transfers eligible TAO and staked positions without selling them. It creates a new account rather than converting the old address in place. The guide identifies exceptions, including stake-transfer restrictions, and says Ledger users should wait because the device cannot sign these accounts. Larger proofs increase network fees; message signing is unavailable. No wallet was created or funds moved during this review, and the interface is not an independent security audit.\n\nSeparately, TaoStats announced on December 3 that new multisigs in Actions default to v2, with legacy v1 still selectable. Its follow-up explicitly says the multisig is not fully quantum-resistant until a threshold of signers uses quantum-resistant wallets. Merely choosing v2 does not make classical signer keys resistant. These developments concern account tools, not universal protection for EVM accounts, consensus keys or every wallet application.",
+      "rating": 4,
+      "ratingReason": "Four stars: usable wallet interfaces bring existing protocol protection to ordinary account workflows. Three understates this substantive access change; five is not established by a product rollout without wider demonstrated consequences.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "url": "https://x.com/taoswap_org/status/2128861349740429605",
+          "label": "Taoswap rollout announcement, December 4"
+        },
+        {
+          "url": "https://taoswap.org/tools/post-quantum",
+          "label": "Live public wallet tool, checked December 5"
+        },
+        {
+          "url": "https://docs.taoswap.org/blog/quantum-resistant-wallets/",
+          "label": "Taoswap migration guide and limitations"
+        },
+        {
+          "url": "https://x.com/taostats/status/2128528311617773579",
+          "label": "TaoStats multisig v2 announcement, December 3"
+        },
+        {
+          "url": "https://x.com/taostats/status/2128528313467408774",
+          "label": "TaoStats signer-threshold qualification"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "wallet-product-rollout",
+        "consequence": "Four stars: usable wallet interfaces bring existing protocol protection to ordinary account workflows. Three understates this substantive access change; five is not established by a product rollout without wider demonstrated consequences.",
+        "evidence": "Native original announcements and full follow-up, public Taoswap product screen and migration guide inspected.",
+        "scope": "Users of Taoswap built-in accounts and TaoStats multisig Actions.",
+        "uncertainty": "No account creation, asset movement, independent security audit or adoption measurement. Compatibility and signer requirements remain material.",
+        "adjacentRatingReason": "Four stars: usable wallet interfaces bring existing protocol protection to ordinary account workflows. Three understates this substantive access change; five is not established by a product rollout without wider demonstrated consequences."
+      }
     }
   ],
   "coverage": {
@@ -1081,6 +1120,7 @@
     "SN114 Bitts redirects miner incentives toward app growth and service providers",
     "SN133 Signet announces a sign-language translation subnet",
     "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth",
+    "Taoswap adds a post-quantum wallet interface; TaoStats defaults new multisigs to v2",
     "yuBot and RoboTensor outline shared-agent products on Novelty Search",
     "SN116 Carbon opens physics-exam and scoring code for review",
     "SN22 Desearch releases a Wox desktop search plugin",
