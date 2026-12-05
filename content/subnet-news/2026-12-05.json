@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-05",
   "title": "Subnet News - December 5, 2026",
-  "summary": "Gamma service keys move into the proposed Runtime 499 release. Kitani adds TAO and alpha payments, Carbon publishes evaluation code, and Desearch releases a desktop search plugin. Also: TPN benchmarks, Chutes Ergo access and REAX competition updates.",
+  "summary": "Gamma service keys join proposed Runtime 499. Kitani adds token payments, Bitts redirects incentives, and Signet announces its sign-language translation subnet. Also: Ms. Computer usage figures, Chutes Gamma discounts, Carbon, Desearch, TPN and REAX updates.",
   "publishedAt": "2026-12-05T15:10:17.960527+00:00",
   "coverageStart": "2026-12-04T15:12:44.782572+00:00",
-  "coverageEnd": "2026-12-05T15:10:17.960527+00:00",
+  "coverageEnd": "2026-12-05T15:25:59.134130+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -19,10 +19,10 @@
       "name": "Chutes",
       "updates": [
         {
-          "headline": "SN64 Chutes adds Amazon Ergo to its TEE model catalog",
-          "summary": "Chutes announced Amazon Ergo availability on December 3. Its live model listing was checked on December 5 and displays the Amazon-FMR/Ergo-TEE identifier, an OpenAI-compatible access path and a roughly one-million-token context limit. This is a catch-up item from the earlier announcement, not a new December 5 launch.\n\nThe displayed prices are $0.85 per million input tokens, $2.65 per million output tokens and $0.085 per million cached input tokens. Chutes labels the endpoint as TEE-backed. This review verified the catalog and announcement, not the security implementation or a paid inference request. Availability of an Amazon model does not by itself establish an Amazon commercial partnership.",
+          "headline": "SN64 Chutes offers half-price Ergo access for Gamma accounts",
+          "summary": "Chutes announced on December 4 that Ergo requests from Gamma accounts receive an automatic 50% discount: $0.425 per million input tokens and $1.325 per million output tokens. The discount adds a concrete pricing benefit to funding model access through Gamma.\n\nErgo originally joined the catalog on December 3. The live listing checked December 5 shows the Amazon-FMR/Ergo-TEE identifier, OpenAI-compatible access and roughly one million tokens of context. Standard displayed input and output prices are $0.85 and $2.65 per million tokens. Chutes describes the endpoint as TEE-backed; the discount announcement and catalog were verified, but no paid request or security audit was performed. Hosting the model does not itself establish an Amazon partnership.",
           "rating": 3,
-          "ratingReason": "Three stars: an available model expands the inference catalog with clear published access and pricing. Two understates the customer-facing addition; four would overstate a catalog listing as a major partnership.",
+          "ratingReason": "Three stars: a clear 50% Gamma-account discount changes the cost of an available model. Two understates the customer benefit; four would overstate a bounded pricing offer as a major partnership.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -33,16 +33,20 @@
             {
               "url": "https://chutes.ai/app/chute/chutes-amazon-fmr-ergo-tee",
               "label": "Live Ergo endpoint and pricing"
+            },
+            {
+              "url": "https://x.com/chutes_ai/status/2128955907383992632",
+              "label": "Chutes Gamma discount announcement, December 4"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
-            "claimType": "model-availability",
-            "consequence": "Three stars: an available model expands the inference catalog with clear published access and pricing. Two understates the customer-facing addition; four would overstate a catalog listing as a major partnership.",
-            "evidence": "Chutes Ergo announcement, December 3; Live Ergo endpoint and pricing",
+            "claimType": "model-pricing",
+            "consequence": "Three stars: a clear 50% Gamma-account discount changes the cost of an available model. Two understates the customer benefit; four would overstate a bounded pricing offer as a major partnership.",
+            "evidence": "Original Gamma discount announcement and live Ergo catalog listing.",
             "scope": "SN64 participants and product users",
             "uncertainty": "Catalog availability verified; provider TEE claims not independently audited.",
-            "adjacentRatingReason": "Three stars: an available model expands the inference catalog with clear published access and pricing. Two understates the customer-facing addition; four would overstate a catalog listing as a major partnership."
+            "adjacentRatingReason": "Three stars: a clear 50% Gamma-account discount changes the cost of an available model. Two understates the customer benefit; four would overstate a bounded pricing offer as a major partnership."
           }
         }
       ]
@@ -115,7 +119,39 @@
     {
       "netuid": 24,
       "name": "ms.computer",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN24 Ms. Computer publishes sandbox usage and Gamma spending figures",
+          "summary": "Ms. Computer shared its public usage dashboard on December 4, separating Gamma-funded sandbox activity from free usage. The December 5 snapshot reports 46,260.6 Gamma sandbox-hours and 51.6 free sandbox-hours for December 4. A sandbox-hour means one sandbox running for an hour, regardless of its size.\n\nThe same dashboard reports 2,840.12 Gamma converted and 2,726.07 Gamma spent, with its Gamma source labelled finalized block 9,656,623. Converted balances include unused funds; they are not the same as service spending. These are provider-published figures, not independently reconciled revenue or a count of unique outside customers. The page exposes its usage and Gamma data for further inspection.",
+          "rating": 3,
+          "ratingReason": "Three stars: a public dashboard makes usage and service spending more inspectable. Two understates the useful operating detail; four would require a more consequential verified development than publication of these provider-reported figures.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://stats.ms.computer/",
+              "label": "Ms. Computer usage dashboard, checked December 5"
+            },
+            {
+              "url": "https://stats.ms.computer/data.json",
+              "label": "Provider usage dataset"
+            },
+            {
+              "url": "https://stats.ms.computer/gamma.json",
+              "label": "Provider Gamma dataset"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "usage-transparency",
+            "consequence": "Three stars: a public dashboard makes usage and service spending more inspectable. Two understates the useful operating detail; four would require a more consequential verified development than publication of these provider-reported figures.",
+            "evidence": "Ms. Computer usage dashboard, checked December 5; Provider usage dataset; Provider Gamma dataset",
+            "scope": "Subnet participants and service users",
+            "uncertainty": "Provider-published snapshot at 15:15 UTC; not independently reconciled or proof of unique external customers.",
+            "adjacentRatingReason": "Three stars: a public dashboard makes usage and service spending more inspectable. Two understates the useful operating detail; four would require a more consequential verified development than publication of these provider-reported figures."
+          }
+        }
+      ]
     },
     {
       "netuid": 93,
@@ -859,7 +895,39 @@
     {
       "netuid": 133,
       "name": "signet",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN133 Signet announces a sign-language translation subnet",
+          "summary": "Signet announced its SN133 launch on December 4, targeting translation of American Sign Language video into English. Its published repository describes a fixed model architecture: miners submit trained weights, and validators evaluate the resulting translations. This brings a specific accessibility-focused task to the subnet roster.\n\nThe documented competition uses 24-hour rounds and burns the submission fee in Signet alpha. The team scheduled the first round for December 4 at 19:00 UTC. The launch announcement and public code were reviewed; completed rounds, translation quality and reward payments were not independently verified.",
+          "rating": 4,
+          "ratingReason": "Four stars: a newly announced subnet introduces a substantive sign-language translation project. Three understates the project launch; five is not supported by demonstrated wider adoption or results.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://discord.com/channels/799672011265015819/1578406416761364662/1578473951233974272",
+              "label": "Signet owner launch announcement, December 4"
+            },
+            {
+              "url": "https://github.com/Signtech-Lab/signet-subnet",
+              "label": "Signet architecture and competition documentation"
+            },
+            {
+              "url": "https://discord.com/channels/799672011265015819/1578406416761364662/1578479600164405383",
+              "label": "Team first-round schedule"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-launch",
+            "consequence": "Four stars: a newly announced subnet introduces a substantive sign-language translation project. Three understates the project launch; five is not supported by demonstrated wider adoption or results.",
+            "evidence": "Signet owner launch announcement, December 4; Signet architecture and competition documentation; Team first-round schedule",
+            "scope": "Subnet participants and service users",
+            "uncertainty": "Announcement and code verified; round execution, quality and payouts not independently established.",
+            "adjacentRatingReason": "Four stars: a newly announced subnet introduces a substantive sign-language translation project. Three understates the project launch; five is not supported by demonstrated wider adoption or results."
+          }
+        }
+      ]
     },
     {
       "netuid": 109,
@@ -912,10 +980,12 @@
     "Gamma service-key specification joins proposed Runtime 499",
     "SN132 Kitani announces TAO and alpha payments with a seven-day burn campaign",
     "SN114 Bitts redirects miner incentives toward app growth and service providers",
+    "SN133 Signet announces a sign-language translation subnet",
     "SN116 Carbon opens physics-exam and scoring code for review",
     "SN22 Desearch releases a Wox desktop search plugin",
     "SN65 TPN Bench broadens tool-use and long-context evaluation",
-    "SN64 Chutes adds Amazon Ergo to its TEE model catalog",
+    "SN24 Ms. Computer publishes sandbox usage and Gamma spending figures",
+    "SN64 Chutes offers half-price Ergo access for Gamma accounts",
     "SN92 REAX resets the podium each window under updated competition rules"
   ]
 }
