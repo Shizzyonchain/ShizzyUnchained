@@ -23,9 +23,13 @@
         {
           "url": "https://x.com/chutes_ai/status/2128955907383992632",
           "label": "Chutes Gamma discount announcement, December 4"
+        },
+        {
+          "url": "https://x.com/chutes_ai/status/2129232536983269531",
+          "label": "Chutes TEE-model removal notice, December 5"
         }
       ],
-      "finding": "Chutes announced on December 4 that Ergo requests from Gamma accounts receive an automatic 50% discount: $0.425 per million input tokens and $1.325 per million output tokens. The discount adds a concrete pricing benefit to funding model access through Gamma.\n\nErgo originally joined the catalog on December 3. The live listing checked December 5 shows the Amazon-FMR/Ergo-TEE identifier, OpenAI-compatible access and roughly one million tokens of context. Standard displayed input and output prices are $0.85 and $2.65 per million tokens. Chutes describes the endpoint as TEE-backed; the discount announcement and catalog were verified, but no paid request or security audit was performed. Hosting the model does not itself establish an Amazon partnership."
+      "finding": "Chutes announced on December 4 that Ergo requests from Gamma accounts receive an automatic 50% discount: $0.425 per million input tokens and $1.325 per million output tokens. The discount adds a concrete pricing benefit to funding model access through Gamma.\n\nErgo originally joined the catalog on December 3. The live listing checked December 5 shows the Amazon-FMR/Ergo-TEE identifier, OpenAI-compatible access and roughly one million tokens of context. Standard displayed input and output prices are $0.85 and $2.65 per million tokens. Chutes describes the endpoint as TEE-backed; the discount announcement and catalog were verified, but no paid request or security audit was performed. Hosting the model does not itself establish an Amazon partnership.\n\nIn a separate December 5 notice, Chutes scheduled five TEE models for removal on December 11: Kimi K2.6, GLM 5.1, DeepSeek V3.2, Qwen3.5-397B-A17B and DeepSeek-V4-Flash-0731. The team says instances will gradually decrease as it reallocates compute. Non-TEE models are excluded from this notice. Users of the listed endpoints should account for that announced availability change."
     },
     {
       "netuid": 53,
@@ -1274,6 +1278,16 @@
         "site-audit-2026-12-05/opentensor-quantum-followup.txt"
       ],
       "note": "December 3 event and December 4 upload distinguished. Full transcript reviewed; continuous playback and app tests not performed. Existing wallet cryptography discussion not repeated as a new activation; speculative external allegations excluded. No second roundup."
+    },
+    {
+      "at": "2026-12-05T15:44:30.169303+00:00",
+      "updated": [
+        "SN64 Chutes offers half-price Ergo access for Gamma accounts"
+      ],
+      "evidence": [
+        "site-audit-2026-12-05/chutes-removal-original.txt"
+      ],
+      "note": "Native notice timestamp December 5 at 10:12 AM Eastern verified; removal is planned for December 11, not already complete."
     }
   ]
 }
