@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-05",
   "title": "Subnet News - December 5, 2026",
-  "summary": "Gamma service keys join proposed Runtime 499. Kitani adds token payments, Bitts redirects incentives, and Signet announces its sign-language translation subnet. Also: Ms. Computer usage figures, Chutes Gamma discounts, Carbon, Desearch, TPN and REAX updates.",
+  "summary": "Gamma service keys join proposed Runtime 499. Kitani adds token payments, Bitts redirects incentives, Signet launches, and Engy reports revenue and GPU supply constraints. Also: Ms. Computer usage, Chutes Gamma discounts, Carbon, Desearch, TPN and REAX.",
   "publishedAt": "2026-12-05T15:10:17.960527+00:00",
   "coverageStart": "2026-12-04T15:12:44.782572+00:00",
-  "coverageEnd": "2026-12-05T15:25:59.134130+00:00",
+  "coverageEnd": "2026-12-05T15:32:10.480837+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -69,7 +69,31 @@
     {
       "netuid": 53,
       "name": "engy",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth",
+          "summary": "In a December 3 Hash Rate interview, reviewed for this edition, Engy founder Ning reported roughly $200,000 in monthly revenue and an average of 100 billion tokens served per day in November. He also reported about 700 active users, including roughly 200 resellers. These are his operating figures, not audited financial results.\n\nNing said available capacity was equivalent to around 10 to 15 B300 nodes, while some prospective customers wanted 30 to 60. He described discussions with data centres and possible arrangements beginning in January 2027, not completed partnerships. He also said actual receipts, after a small testing-credit adjustment, go toward alpha buybacks and burns; that statement was not independently reconciled to chain transactions.\n\nThe practical issue is capacity: the team says it has demand it cannot yet serve. Its 2027 volume targets remain forecasts, and token counts across different model sizes are not directly comparable measures of revenue or useful work.",
+          "rating": 4,
+          "ratingReason": "Four stars: the founder reports material service revenue and a capacity constraint affecting expansion. Three understates the commercial substance; five is not supported by independently established exceptional scale. The figures remain attributed.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://www.youtube.com/watch?v=ZI5_5RtLV24",
+              "label": "Ning on Hash Rate episode 194, published December 3"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "reported-commercial-activity",
+            "consequence": "Four stars: the founder reports material service revenue and a capacity constraint affecting expansion. Three understates the commercial substance; five is not supported by independently established exceptional scale. The figures remain attributed.",
+            "evidence": "Original interview publication date and complete auto-generated transcript reviewed; figures attributed to Ning.",
+            "scope": "SN53 inference users, GPU providers and subnet participants",
+            "uncertainty": "Unaudited founder-reported figures; no independent customer or buyback reconciliation; partnerships and growth remain plans.",
+            "adjacentRatingReason": "Four stars: the founder reports material service revenue and a capacity constraint affecting expansion. Three understates the commercial substance; five is not supported by independently established exceptional scale. The figures remain attributed."
+          }
+        }
+      ]
     },
     {
       "netuid": 44,
@@ -459,7 +483,7 @@
       "updates": [
         {
           "headline": "SN92 REAX resets the podium each window under updated competition rules",
-          "summary": "REAX’s competition rules, updated December 4 at 14:30 UTC, specify a fresh podium from Window 3 onward rather than an incumbent champion bonus. Qualified entries must meet the documented parent-comparison requirements across two draws. The published schedule lists a December 8 cutoff at 15:00 UTC and a target result time of December 10 at 13:00 UTC.\n\nThis changes the competitive setup for miners entering the next window. Dates remain the team’s published schedule, not a guarantee that evaluation finishes at that time. The updated rules were reviewed directly; this report does not claim that the next window’s winners or payouts are already known.",
+          "summary": "REAX’s competition rules, updated December 4 at 14:30 UTC, specify a fresh podium from Window 3 onward rather than an incumbent champion bonus. Qualified entries must meet the documented parent-comparison requirements across two draws. The published schedule lists a December 8 cutoff at 15:00 UTC and a target result time of December 10 at 13:00 UTC.\n\nThis changes the competitive setup for miners entering the next window. Dates remain the team’s published schedule, not a guarantee that evaluation finishes at that time. The updated rules were reviewed directly; this report does not claim that the next window’s winners or payouts are already known.\n\nSeparately, on December 5 owner Florian said inference mining is moving toward mandatory trusted execution environments (TEEs). The current published Global rules still say TEE is optional, with the next coverage check on December 7. His comments describe the intended direction, not an already-active universal requirement. A proposed case-by-case exception for vetted EU operators has not been established as a change to the published rules, which currently require TEE for that layer.",
           "rating": 3,
           "ratingReason": "Three stars: competition rules and submission timing directly affect participating miners. Two understates the competitive change; four would overstate its ecosystem-wide impact.",
           "status": "verified",
@@ -468,6 +492,14 @@
             {
               "url": "https://reax.co/competitions/rules/v2.15/",
               "label": "REAX v2.15 competition rules, December 4"
+            },
+            {
+              "url": "https://discord.com/channels/799672011265015819/1551633427038736454/1578728818288492615",
+              "label": "REAX owner describes TEE transition, December 5"
+            },
+            {
+              "url": "https://reax.co/mining/v2/",
+              "label": "Current Global and EU inference rules"
             }
           ],
           "ratingAssessment": {
@@ -938,7 +970,7 @@
   "ecosystem": [
     {
       "headline": "Gamma service-key specification joins proposed Runtime 499",
-      "summary": "Bittensor merged an optional service-key specification on December 4 into the release-499 branch. A customer can sign a request with a hotkey to obtain a provider credential, then use that credential in clients that cannot sign Bittensor requests. The provider still associates usage with the customer’s service account and balance. This is an integration path for ordinary API clients, not a transfer of TAO or Gamma when a key is issued.\n\nProviders advertise the feature through a keys section in their service manifest. Key creation is required when that section is offered; listing and revoking keys are optional. The change includes examples and test results, but these do not establish that every named provider has deployed it. Runtime 499 was still labelled proposed and pre-release when reviewed on December 5. A merged specification is not confirmation of on-chain activation.",
+      "summary": "Bittensor merged an optional service-key specification on December 4 into the release-499 branch. A customer can sign a request with a hotkey to obtain a provider credential, then use that credential in clients that cannot sign Bittensor requests. The provider still associates usage with the customer’s service account and balance. This is an integration path for ordinary API clients, not a transfer of TAO or Gamma when a key is issued.\n\nProviders advertise the feature through a keys section in their service manifest. Key creation is required when that section is offered; listing and revoking keys are optional. The change includes examples and test results, but these do not establish that every named provider has deployed it. Runtime 499 was still labelled proposed and pre-release when reviewed on December 5. A merged specification is not confirmation of on-chain activation.\n\nThe broader proposed release also lets coldkeys release unused hotkeys and fixes stored emission reporting on multi-mechanism Yuma subnets. The release notes explicitly say actual miner and validator payouts are unchanged by that reporting fix. They also describe tighter post-quantum admission, delegation and limit-order checks. These are proposed release changes; the notes do not establish activation on their own.",
       "rating": 4,
       "ratingReason": "Four stars: a concrete cross-provider integration specification addresses a practical barrier to using Gamma-funded services. Three understates the ecosystem scope; five would require a larger demonstrated network-level outcome.",
       "status": "verified",
@@ -951,6 +983,10 @@
         {
           "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v499",
           "label": "Runtime 499 proposed release status"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v499-upgrade",
+          "label": "Official V499 scope and unchanged-payout clarification"
         }
       ],
       "ratingAssessment": {
@@ -981,6 +1017,7 @@
     "SN132 Kitani announces TAO and alpha payments with a seven-day burn campaign",
     "SN114 Bitts redirects miner incentives toward app growth and service providers",
     "SN133 Signet announces a sign-language translation subnet",
+    "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth",
     "SN116 Carbon opens physics-exam and scoring code for review",
     "SN22 Desearch releases a Wox desktop search plugin",
     "SN65 TPN Bench broadens tool-use and long-context evaluation",

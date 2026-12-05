@@ -28,6 +28,18 @@
       "finding": "Chutes announced on December 4 that Ergo requests from Gamma accounts receive an automatic 50% discount: $0.425 per million input tokens and $1.325 per million output tokens. The discount adds a concrete pricing benefit to funding model access through Gamma.\n\nErgo originally joined the catalog on December 3. The live listing checked December 5 shows the Amazon-FMR/Ergo-TEE identifier, OpenAI-compatible access and roughly one million tokens of context. Standard displayed input and output prices are $0.85 and $2.65 per million tokens. Chutes describes the endpoint as TEE-backed; the discount announcement and catalog were verified, but no paid request or security audit was performed. Hosting the model does not itself establish an Amazon partnership."
     },
     {
+      "netuid": 53,
+      "headline": "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=ZI5_5RtLV24",
+          "label": "Ning on Hash Rate episode 194, published December 3"
+        }
+      ],
+      "finding": "In a December 3 Hash Rate interview, reviewed for this edition, Engy founder Ning reported roughly $200,000 in monthly revenue and an average of 100 billion tokens served per day in November. He also reported about 700 active users, including roughly 200 resellers. These are his operating figures, not audited financial results.\n\nNing said available capacity was equivalent to around 10 to 15 B300 nodes, while some prospective customers wanted 30 to 60. He described discussions with data centres and possible arrangements beginning in January 2027, not completed partnerships. He also said actual receipts, after a small testing-credit adjustment, go toward alpha buybacks and burns; that statement was not independently reconciled to chain transactions.\n\nThe practical issue is capacity: the team says it has demand it cannot yet serve. Its 2027 volume targets remain forecasts, and token counts across different model sizes are not directly comparable measures of revenue or useful work."
+    },
+    {
       "netuid": 24,
       "headline": "SN24 Ms. Computer publishes sandbox usage and Gamma spending figures",
       "status": "VERIFIED_SELECTED_CLAIM",
@@ -91,9 +103,17 @@
         {
           "url": "https://reax.co/competitions/rules/v2.15/",
           "label": "REAX v2.15 competition rules, December 4"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1551633427038736454/1578728818288492615",
+          "label": "REAX owner describes TEE transition, December 5"
+        },
+        {
+          "url": "https://reax.co/mining/v2/",
+          "label": "Current Global and EU inference rules"
         }
       ],
-      "finding": "REAX’s competition rules, updated December 4 at 14:30 UTC, specify a fresh podium from Window 3 onward rather than an incumbent champion bonus. Qualified entries must meet the documented parent-comparison requirements across two draws. The published schedule lists a December 8 cutoff at 15:00 UTC and a target result time of December 10 at 13:00 UTC.\n\nThis changes the competitive setup for miners entering the next window. Dates remain the team’s published schedule, not a guarantee that evaluation finishes at that time. The updated rules were reviewed directly; this report does not claim that the next window’s winners or payouts are already known."
+      "finding": "REAX’s competition rules, updated December 4 at 14:30 UTC, specify a fresh podium from Window 3 onward rather than an incumbent champion bonus. Qualified entries must meet the documented parent-comparison requirements across two draws. The published schedule lists a December 8 cutoff at 15:00 UTC and a target result time of December 10 at 13:00 UTC.\n\nThis changes the competitive setup for miners entering the next window. Dates remain the team’s published schedule, not a guarantee that evaluation finishes at that time. The updated rules were reviewed directly; this report does not claim that the next window’s winners or payouts are already known.\n\nSeparately, on December 5 owner Florian said inference mining is moving toward mandatory trusted execution environments (TEEs). The current published Global rules still say TEE is optional, with the next coverage check on December 7. His comments describe the intended direction, not an already-active universal requirement. A proposed case-by-case exception for vetted EU operators has not been established as a change to the published rules, which currently require TEE for that layer."
     },
     {
       "netuid": 65,
@@ -171,9 +191,13 @@
         {
           "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v499",
           "label": "Runtime 499 proposed release status"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v499-upgrade",
+          "label": "Official V499 scope and unchanged-payout clarification"
         }
       ],
-      "finding": "Bittensor merged an optional service-key specification on December 4 into the release-499 branch. A customer can sign a request with a hotkey to obtain a provider credential, then use that credential in clients that cannot sign Bittensor requests. The provider still associates usage with the customer’s service account and balance. This is an integration path for ordinary API clients, not a transfer of TAO or Gamma when a key is issued.\n\nProviders advertise the feature through a keys section in their service manifest. Key creation is required when that section is offered; listing and revoking keys are optional. The change includes examples and test results, but these do not establish that every named provider has deployed it. Runtime 499 was still labelled proposed and pre-release when reviewed on December 5. A merged specification is not confirmation of on-chain activation."
+      "finding": "Bittensor merged an optional service-key specification on December 4 into the release-499 branch. A customer can sign a request with a hotkey to obtain a provider credential, then use that credential in clients that cannot sign Bittensor requests. The provider still associates usage with the customer’s service account and balance. This is an integration path for ordinary API clients, not a transfer of TAO or Gamma when a key is issued.\n\nProviders advertise the feature through a keys section in their service manifest. Key creation is required when that section is offered; listing and revoking keys are optional. The change includes examples and test results, but these do not establish that every named provider has deployed it. Runtime 499 was still labelled proposed and pre-release when reviewed on December 5. A merged specification is not confirmation of on-chain activation.\n\nThe broader proposed release also lets coldkeys release unused hotkeys and fixes stored emission reporting on multi-mechanism Yuma subnets. The release notes explicitly say actual miner and validator payouts are unchanged by that reporting fix. They also describe tighter post-quantum admission, delegation and limit-order checks. These are proposed release changes; the notes do not establish activation on their own."
     }
   ],
   "chainReviews": {
@@ -1178,6 +1202,7 @@
       "SN132 Kitani announces TAO and alpha payments with a seven-day burn campaign",
       "SN114 Bitts redirects miner incentives toward app growth and service providers",
       "SN133 Signet announces a sign-language translation subnet",
+      "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth",
       "SN116 Carbon opens physics-exam and scoring code for review",
       "SN22 Desearch releases a Wox desktop search plugin",
       "SN65 TPN Bench broadens tool-use and long-context evaluation",
@@ -1185,7 +1210,7 @@
       "SN64 Chutes offers half-price Ergo access for Gamma accounts",
       "SN92 REAX resets the podium each window under updated competition rules"
     ],
-    "reviewedAt": "2026-12-05T15:25:59.134130+00:00"
+    "reviewedAt": "2026-12-05T15:32:10.480837+00:00"
   },
   "postPublicationUpdates": [
     {
@@ -1203,6 +1228,23 @@
         "site-audit-2026-12-05/chutes-gamma-original.txt"
       ],
       "note": "First publication time and lead preserved. No second roundup. Full source coverage remains incomplete."
+    },
+    {
+      "at": "2026-12-05T15:32:10.480837+00:00",
+      "added": [
+        "SN53 Engy reports roughly $200,000 monthly revenue as GPU supply limits growth"
+      ],
+      "updated": [
+        "Gamma service-key specification joins proposed Runtime 499",
+        "SN92 REAX resets the podium each window under updated competition rules"
+      ],
+      "evidence": [
+        "site-audit-2026-12-05/engy-interview-transcript.txt",
+        "site-audit-2026-12-05/engy-interview-page.txt",
+        "site-audit-2026-12-05/v499-release-notes.txt",
+        "site-audit-2026-12-05/reax-desktop-1013.txt"
+      ],
+      "note": "Original December 3 interview date preserved. Commercial figures attributed; no misconduct or unverified comparative claims repeated. No second roundup."
     }
   ]
 }
