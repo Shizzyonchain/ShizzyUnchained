@@ -18,7 +18,9 @@ log = logging.getLogger("shizzy.trading")
 # GammaEmissionMinted routes existing alpha through TAO, not external TAO flow.
 # v494/495: paid Gamma mint omits spender; native amount semantics unchanged.
 # Review: public/evidence/2026-11-25-trade-runtime-review.json.
-REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495})
+# v498: stake/basket and paid Gamma mint amounts unchanged; new Gamma transfers
+# move existing credits only. Evidence: public/evidence/2026-12-05-trade-runtime-review.json.
+REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495, 498})
 
 
 def require_trade_runtime(version):
@@ -137,7 +139,7 @@ async def run_trading(db, settings, parse):
                 raise
             except Exception as exc:
                 log.warning(
-                    "trade %s lane paused: %s", "history" if history else "live", type(exc).__name__
+                    "trade %s lane paused: %s: %s", "history" if history else "live", type(exc).__name__, str(exc)[:240]
                 )
                 endpoint = (endpoint + 1) % len(endpoints)
                 await asyncio.sleep(15)

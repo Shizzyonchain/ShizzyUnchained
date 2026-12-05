@@ -1,0 +1,41 @@
+{
+  "runtime": 498,
+  "sourceCompare": "https://github.com/RaoFoundation/subtensor/compare/v495...v498",
+  "headCommit": "24df82f16984c684f0380344c27c3715995cb1dd",
+  "review": [
+    "StakeAdded/StakeRemoved, BasketSwapped and GammaMinted event definitions unchanged.",
+    "No changes in staking add/remove/move implementations in compare.",
+    "Gamma mint implementations unchanged; added deposit/withdraw/transfer operations move existing credits without TAO swap legs.",
+    "Unknown runtime versions still fail closed."
+  ],
+  "liveValidation": [
+    {
+      "block": 9657834,
+      "hash": "0xdd953fee13d77b80c0080e1357ebd092bf7aff51319c5cbfe43d4bdfdf46a037",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9657835,
+      "hash": "0xf1cef28fc1d7325e2ba7dc2a858a56d8f231425aa72b256c3180e68e99550d75",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9657836,
+      "hash": "0x5a5e3df268757c3785c9ea9d88053e548ec19d82352bab3f138fb4eab497d1e1",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    }
+  ],
+  "limitation": "Existing market metric scope remains subnets 1-128. Recovery requires a complete contiguous 24-hour window."
+}
