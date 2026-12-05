@@ -1,0 +1,1143 @@
+{
+  "date": "2026-12-05",
+  "publicationComplete": false,
+  "coverageComplete": false,
+  "dailyWorkflowComplete": false,
+  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "preparedAt": "2026-12-05T15:10:17.960527+00:00",
+  "workingChecklist": "site-audit-2026-12-05/news-10-to-11-checklist.json",
+  "sourceLedger": [
+    {
+      "netuid": 64,
+      "headline": "SN64 Chutes adds Amazon Ergo to its TEE model catalog",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/chutes_ai/status/2128522151896490347",
+          "label": "Chutes Ergo announcement, December 3"
+        },
+        {
+          "url": "https://chutes.ai/app/chute/chutes-amazon-fmr-ergo-tee",
+          "label": "Live Ergo endpoint and pricing"
+        }
+      ],
+      "finding": "Chutes announced Amazon Ergo availability on December 3. Its live model listing was checked on December 5 and displays the Amazon-FMR/Ergo-TEE identifier, an OpenAI-compatible access path and a roughly one-million-token context limit. This is a catch-up item from the earlier announcement, not a new December 5 launch.\n\nThe displayed prices are $0.85 per million input tokens, $2.65 per million output tokens and $0.085 per million cached input tokens. Chutes labels the endpoint as TEE-backed. This review verified the catalog and announcement, not the security implementation or a paid inference request. Availability of an Amazon model does not by itself establish an Amazon commercial partnership."
+    },
+    {
+      "netuid": 114,
+      "headline": "SN114 Bitts redirects miner incentives toward app growth and service providers",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/SomaSubnet/status/2128594128430936333",
+          "label": "SOMA/Bitts incentive thread, December 3"
+        },
+        {
+          "url": "https://x.com/SomaSubnet/status/2128594164824899722",
+          "label": "Provider allocation and automation distinction"
+        },
+        {
+          "url": "https://bitts.io/creators/rules",
+          "label": "Live Bitts creator-program rules"
+        }
+      ],
+      "finding": "In a December 3 announcement reviewed for this edition, SOMA described SN114’s transition toward Bitts and a new use for miner emissions: 20% for growth, 40% for API providers and 40% for hardware providers. The team says the first stage is live and that provider allocations buy Gamma or credits according to app usage. Gamma-pool automation is explicitly planned, not already delivered.\n\nThe live creator-program rules require a real task, an X post with the Paid partnership label and #ad, and review of organic views after seven days. Lower tiers pay promotional credits; cash options begin at 2,000 views. The program has a $20,000 monthly total cap and can change or pause. These are published incentive terms, not verified payout totals or proof of customer revenue. Referrals mentioned in the announcement remain a planned addition."
+    },
+    {
+      "netuid": 22,
+      "headline": "SN22 Desearch releases a Wox desktop search plugin",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/Desearch-ai/desearch-wox/releases/tag/v0.1.0",
+          "label": "Desearch Wox v0.1.0 release"
+        },
+        {
+          "url": "https://github.com/Desearch-ai/desearch-wox",
+          "label": "Plugin requirements and usage documentation"
+        }
+      ],
+      "finding": "Desearch’s v0.1.0 Wox plugin, released December 4, brings its web search into the desktop launcher. Users can search from Wox, inspect matching passages and open source pages in their browser. The repository supplies installation instructions and the plugin source.\n\nThe plugin requires Wox 2.5.1 or newer, Node.js 20.18.1 or newer and a Desearch API key. Its documented platforms are macOS and Linux, and searches use the account’s metered API access. The release was inspected, but the plugin was not installed or independently benchmarked during this review."
+    },
+    {
+      "netuid": 92,
+      "headline": "SN92 REAX resets the podium each window under updated competition rules",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://reax.co/competitions/rules/v2.15/",
+          "label": "REAX v2.15 competition rules, December 4"
+        }
+      ],
+      "finding": "REAX’s competition rules, updated December 4 at 14:30 UTC, specify a fresh podium from Window 3 onward rather than an incumbent champion bonus. Qualified entries must meet the documented parent-comparison requirements across two draws. The published schedule lists a December 8 cutoff at 15:00 UTC and a target result time of December 10 at 13:00 UTC.\n\nThis changes the competitive setup for miners entering the next window. Dates remain the team’s published schedule, not a guarantee that evaluation finishes at that time. The updated rules were reviewed directly; this report does not claim that the next window’s winners or payouts are already known."
+    },
+    {
+      "netuid": 65,
+      "headline": "SN65 TPN Bench broadens tool-use and long-context evaluation",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://bench.trueperformancenetwork.com/",
+          "label": "TPN Bench live evaluation workbench"
+        },
+        {
+          "url": "https://x.com/TPN_Labs/status/2128436584945250502",
+          "label": "TPN benchmark expansion announcement, December 3"
+        }
+      ],
+      "finding": "TPN Bench now exposes evaluation choices covering simple tool calling through BFCL, long-context work through RULER, and reasoning or knowledge tests including MATH-500, MGSM, Global MMLU Lite and GPQA Diamond. TPN announced the expansion on December 3; the public workbench was checked directly on December 5. This is a catch-up item from that announcement.\n\nThe service lets users configure a model and quantization run and compare evaluation results. These tests address different tradeoffs, so a compressed model’s size or speed alone should not be confused with preserved tool-use or reasoning quality. The available test menu was verified; no paid GPU job was launched and no new model-performance result is claimed here."
+    },
+    {
+      "netuid": 116,
+      "headline": "SN116 Carbon opens physics-exam and scoring code for review",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/carbonphysicsai/Carbon/commit/41e50d1e3c41e444516d66ccf72a5b9d3b4fd2cf",
+          "label": "Carbon exam and scoring publication"
+        }
+      ],
+      "finding": "Carbon published a substantial evaluation-code update covering physics exams, scoring, training material, registry tooling and miner guidance. The change makes more of the competition’s evaluation process inspectable, including material for bracket, chip-cooling and motor tasks. It also adds submission and validator tooling and fixes fee-handling issues.\n\nThe publication separates public training material from hidden exam sets and answers, which are not included in the repository. The change explicitly leaves reward and weight-setting rules unchanged. This is an evaluation-transparency and tooling update, not evidence that a submitted design has already achieved a new real-world engineering result."
+    },
+    {
+      "netuid": 132,
+      "headline": "SN132 Kitani announces TAO and alpha payments with a seven-day burn campaign",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/kitaniai/status/2129110909222322207",
+          "label": "Kitani payment and seven-day campaign announcement"
+        },
+        {
+          "url": "https://x.com/kitaniai/status/2129113731082682835",
+          "label": "Kitani clarification on buybacks after the opening week"
+        }
+      ],
+      "finding": "Kitani announced on December 5 that users can pay for its service with TAO or Kitani alpha. The team says that for the first seven days, 100% of TAO top-ups will be used to buy back and burn alpha, while alpha payments are burned directly. Customers receive the full corresponding API credits under the announced offer.\n\nThis connects a service-payment route to a stated token-burn policy. The seven-day 100% allocation is a temporary campaign, not a permanent promise that all TAO payments will always be burned. Kitani says buybacks continue afterward, but the opening percentage should not be extrapolated. The payment announcement was verified; this review did not execute a purchase or independently confirm the campaign’s aggregate burns on-chain."
+    },
+    {
+      "netuid": null,
+      "headline": "Gamma service-key specification joins proposed Runtime 499",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3383",
+          "label": "Merged service-key specification, December 4"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v499",
+          "label": "Runtime 499 proposed release status"
+        }
+      ],
+      "finding": "Bittensor merged an optional service-key specification on December 4 into the release-499 branch. A customer can sign a request with a hotkey to obtain a provider credential, then use that credential in clients that cannot sign Bittensor requests. The provider still associates usage with the customer’s service account and balance. This is an integration path for ordinary API clients, not a transfer of TAO or Gamma when a key is issued.\n\nProviders advertise the feature through a keys section in their service manifest. Key creation is required when that section is offered; listing and revoking keys are optional. The change includes examples and test results, but these do not establish that every named provider has deployed it. Runtime 499 was still labelled proposed and pre-release when reviewed on December 5. A merged specification is not confirmation of on-chain activation."
+    }
+  ],
+  "chainReviews": {
+    "etao": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-05T15:10:17.960527+00:00",
+      "evidence": "site-audit-2026-12-05/etao-health.json",
+      "reason": "Full archive recovery lost its connection; checkpoint retained. Indexed eTAO recovery is not yet merged. Public cutoffs remain disclosed.",
+      "newsDisposition": "No unsupported event total or zero-events claim published."
+    },
+    "burns": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-05T15:10:17.960527+00:00",
+      "evidence": "site-audit-2026-12-05/burn-health.json",
+      "reason": "Full archive recovery lost its connection; checkpoint retained. Indexed eTAO recovery is not yet merged. Public cutoffs remain disclosed.",
+      "newsDisposition": "No unsupported event total or zero-events claim published."
+    }
+  },
+  "ownerHoldings": {
+    "status": "BLOCKED",
+    "checkedAt": "2026-12-05T15:10:17.960527+00:00",
+    "reason": "Refresh failed: Review runtime holdings schema before publishing this version. Last-good data retained.",
+    "evidence": "public/evidence/owner-holdings-refresh-2026-12-05.json"
+  },
+  "marketReview": {
+    "observedAt": "2026-12-05T15:10:17.960527+00:00",
+    "source": "https://shizzyunchained.com/api/backend/v1/screener",
+    "basis": "Current TAO snapshot; complete dual-currency source investigations unfinished",
+    "rows": [
+      {
+        "netuid": 51,
+        "change24hPct": -2.8423234244801954,
+        "change7dPct": -5.815888736964997
+      },
+      {
+        "netuid": 64,
+        "change24hPct": 0.4509602182397233,
+        "change7dPct": -2.3110464291861335
+      },
+      {
+        "netuid": 4,
+        "change24hPct": -0.7273188622119378,
+        "change7dPct": -1.9684328904023558
+      },
+      {
+        "netuid": 8,
+        "change24hPct": -0.4728685705022012,
+        "change7dPct": -3.1801781018430786
+      },
+      {
+        "netuid": 120,
+        "change24hPct": 0.9040976687932504,
+        "change7dPct": 2.35953285242013
+      },
+      {
+        "netuid": 53,
+        "change24hPct": -5.198914610058162,
+        "change7dPct": 0.6051118896117824
+      },
+      {
+        "netuid": 44,
+        "change24hPct": -0.6435769282951463,
+        "change7dPct": -6.008390683060627
+      },
+      {
+        "netuid": 9,
+        "change24hPct": -0.7210054035498138,
+        "change7dPct": -3.2445890497535173
+      },
+      {
+        "netuid": 28,
+        "change24hPct": -6.00539012340832,
+        "change7dPct": -7.689179751429357
+      },
+      {
+        "netuid": 3,
+        "change24hPct": -0.29929516129668904,
+        "change7dPct": 0.373754839240267
+      },
+      {
+        "netuid": 75,
+        "change24hPct": -0.030454429961934933,
+        "change7dPct": -4.289990862492187
+      },
+      {
+        "netuid": 68,
+        "change24hPct": 2.0076944728828696,
+        "change7dPct": -1.3120225722933547
+      },
+      {
+        "netuid": 56,
+        "change24hPct": -0.1636386047599324,
+        "change7dPct": -1.0333530429838815
+      },
+      {
+        "netuid": 110,
+        "change24hPct": 1.7215056223409841,
+        "change7dPct": 8.774162666998143
+      },
+      {
+        "netuid": 34,
+        "change24hPct": 0.10316650179902183,
+        "change7dPct": -6.894599671812461
+      },
+      {
+        "netuid": 24,
+        "change24hPct": -2.329743131587825,
+        "change7dPct": -9.743662866657695
+      },
+      {
+        "netuid": 93,
+        "change24hPct": -0.4822351311018749,
+        "change7dPct": -2.660011138503012
+      },
+      {
+        "netuid": 95,
+        "change24hPct": 1.5392623527579998,
+        "change7dPct": -7.378208144763677
+      },
+      {
+        "netuid": 5,
+        "change24hPct": 0.2531551602402148,
+        "change7dPct": -1.1799633237338214
+      },
+      {
+        "netuid": 11,
+        "change24hPct": 28.974414591542143,
+        "change7dPct": 44.97305338109292
+      },
+      {
+        "netuid": 48,
+        "change24hPct": -0.042609672726586466,
+        "change7dPct": -3.253354019070257
+      },
+      {
+        "netuid": 14,
+        "change24hPct": -0.15785170294887405,
+        "change7dPct": -1.5217366039811673
+      },
+      {
+        "netuid": 19,
+        "change24hPct": -0.11323399607476865,
+        "change7dPct": -1.3277235721799259
+      },
+      {
+        "netuid": 114,
+        "change24hPct": -4.180215263241881,
+        "change7dPct": 29.180670341836482
+      },
+      {
+        "netuid": 39,
+        "change24hPct": -1.2633585205578015,
+        "change7dPct": -3.0748646359258682
+      },
+      {
+        "netuid": 107,
+        "change24hPct": -0.06463525215419293,
+        "change7dPct": -2.8749894948992654
+      },
+      {
+        "netuid": 62,
+        "change24hPct": -0.36006823515320496,
+        "change7dPct": -3.7372432660221357
+      },
+      {
+        "netuid": 80,
+        "change24hPct": 11.193168417361445,
+        "change7dPct": 1.6926925365546486
+      },
+      {
+        "netuid": 17,
+        "change24hPct": -0.18306228341327754,
+        "change7dPct": -3.4553270854053943
+      },
+      {
+        "netuid": 41,
+        "change24hPct": -1.3500072416855853,
+        "change7dPct": -15.140561289490549
+      },
+      {
+        "netuid": 50,
+        "change24hPct": 9.735143936539254,
+        "change7dPct": 9.455597635824079
+      },
+      {
+        "netuid": 52,
+        "change24hPct": -0.019108240848681644,
+        "change7dPct": -2.3786067608103583
+      },
+      {
+        "netuid": 1,
+        "change24hPct": -0.7238171832506164,
+        "change7dPct": -4.344412578765593
+      },
+      {
+        "netuid": 124,
+        "change24hPct": -3.609530961202907,
+        "change7dPct": -5.788393282570662
+      },
+      {
+        "netuid": 15,
+        "change24hPct": -7.643828975159846,
+        "change7dPct": -10.15380358309521
+      },
+      {
+        "netuid": 112,
+        "change24hPct": -5.561120256780616,
+        "change7dPct": -7.225783799652453
+      },
+      {
+        "netuid": 61,
+        "change24hPct": -0.5953627545263329,
+        "change7dPct": 3.513414357516351
+      },
+      {
+        "netuid": 54,
+        "change24hPct": -7.393750492701563,
+        "change7dPct": -0.5485034973967249
+      },
+      {
+        "netuid": 23,
+        "change24hPct": -0.20603633770409732,
+        "change7dPct": -2.5246652798954567
+      },
+      {
+        "netuid": 77,
+        "change24hPct": -0.07900652267019243,
+        "change7dPct": -2.2570701470493924
+      },
+      {
+        "netuid": 12,
+        "change24hPct": -0.14939141928732722,
+        "change7dPct": -7.303850569248971
+      },
+      {
+        "netuid": 83,
+        "change24hPct": -0.3179714699364871,
+        "change7dPct": -3.637016056039272
+      },
+      {
+        "netuid": 81,
+        "change24hPct": -0.05499043880291644,
+        "change7dPct": -4.6789884547071185
+      },
+      {
+        "netuid": 104,
+        "change24hPct": 0.4776926977011326,
+        "change7dPct": 8.337415494548134
+      },
+      {
+        "netuid": 74,
+        "change24hPct": -12.75738279859939,
+        "change7dPct": 34.63242114345057
+      },
+      {
+        "netuid": 43,
+        "change24hPct": -0.047019084155012957,
+        "change7dPct": -1.5638863185043237
+      },
+      {
+        "netuid": 13,
+        "change24hPct": -0.17123988593104014,
+        "change7dPct": -3.065386220556769
+      },
+      {
+        "netuid": 25,
+        "change24hPct": -11.8523836509936,
+        "change7dPct": -11.079751760322626
+      },
+      {
+        "netuid": 33,
+        "change24hPct": 39.78331754347917,
+        "change7dPct": 34.3863280052615
+      },
+      {
+        "netuid": 63,
+        "change24hPct": -0.6759952448744366,
+        "change7dPct": 0.7647990864406775
+      },
+      {
+        "netuid": 10,
+        "change24hPct": -0.5084260794659851,
+        "change7dPct": 3.825646595033107
+      },
+      {
+        "netuid": 97,
+        "change24hPct": -0.7659369150828749,
+        "change7dPct": -4.597439548421866
+      },
+      {
+        "netuid": 30,
+        "change24hPct": -0.624970049358657,
+        "change7dPct": -1.7192590052270897
+      },
+      {
+        "netuid": 2,
+        "change24hPct": -1.0485580346370105,
+        "change7dPct": -4.817822571298382
+      },
+      {
+        "netuid": 85,
+        "change24hPct": -0.3334078645127156,
+        "change7dPct": -4.4284034113113275
+      },
+      {
+        "netuid": 18,
+        "change24hPct": -1.2451514320416879,
+        "change7dPct": -6.6522147360312305
+      },
+      {
+        "netuid": 117,
+        "change24hPct": -0.6519037941836451,
+        "change7dPct": -29.98731331951365
+      },
+      {
+        "netuid": 32,
+        "change24hPct": -0.43280323116721076,
+        "change7dPct": -3.1796793387522113
+      },
+      {
+        "netuid": 111,
+        "change24hPct": -0.24372987654617076,
+        "change7dPct": -6.153854397783926
+      },
+      {
+        "netuid": 90,
+        "change24hPct": -4.470995108867277,
+        "change7dPct": -13.597295012483038
+      },
+      {
+        "netuid": 79,
+        "change24hPct": -0.24920639095319913,
+        "change7dPct": -0.738182271866185
+      },
+      {
+        "netuid": 128,
+        "change24hPct": 0.1212218783319815,
+        "change7dPct": 5.708364318626648
+      },
+      {
+        "netuid": 22,
+        "change24hPct": -0.3192306739038838,
+        "change7dPct": -1.9936926446429093
+      },
+      {
+        "netuid": 21,
+        "change24hPct": -0.08105557190849186,
+        "change7dPct": -12.192625296253283
+      },
+      {
+        "netuid": 92,
+        "change24hPct": -8.500255759924215,
+        "change7dPct": -0.060134602769671926
+      },
+      {
+        "netuid": 42,
+        "change24hPct": -3.405800235243038,
+        "change7dPct": 21.10141977376382
+      },
+      {
+        "netuid": 88,
+        "change24hPct": -1.492598880890934,
+        "change7dPct": 5.104199880978634
+      },
+      {
+        "netuid": 89,
+        "change24hPct": -0.06254632537510829,
+        "change7dPct": -1.4683612622933393
+      },
+      {
+        "netuid": 37,
+        "change24hPct": -0.05679096273465041,
+        "change7dPct": -1.4185775198829882
+      },
+      {
+        "netuid": 29,
+        "change24hPct": -0.018095186630780358,
+        "change7dPct": -0.6253458471487413
+      },
+      {
+        "netuid": 6,
+        "change24hPct": -0.07467717346364268,
+        "change7dPct": -0.9397343579717498
+      },
+      {
+        "netuid": 60,
+        "change24hPct": -4.3579106262545295,
+        "change7dPct": -9.265519070011024
+      },
+      {
+        "netuid": 71,
+        "change24hPct": -1.2736984632170778,
+        "change7dPct": -7.872034537646185
+      },
+      {
+        "netuid": 121,
+        "change24hPct": -0.5971179356118965,
+        "change7dPct": -3.1101413526939816
+      },
+      {
+        "netuid": 46,
+        "change24hPct": -2.2895013879656387,
+        "change7dPct": -12.11593746712251
+      },
+      {
+        "netuid": 66,
+        "change24hPct": -0.4935905206376144,
+        "change7dPct": -1.7872289058811213
+      },
+      {
+        "netuid": 105,
+        "change24hPct": -0.5181172044978074,
+        "change7dPct": -1.8129829708996823
+      },
+      {
+        "netuid": 58,
+        "change24hPct": -1.1043337220146314,
+        "change7dPct": 1.2798064951255996
+      },
+      {
+        "netuid": 45,
+        "change24hPct": -0.13906913121251446,
+        "change7dPct": -1.369912841049233
+      },
+      {
+        "netuid": 38,
+        "change24hPct": -0.2096028401028647,
+        "change7dPct": -4.023767361663125
+      },
+      {
+        "netuid": 73,
+        "change24hPct": 0.3638063987761401,
+        "change7dPct": -3.1304180864890303
+      },
+      {
+        "netuid": 27,
+        "change24hPct": -1.3643317488484572,
+        "change7dPct": -0.17790439441885064
+      },
+      {
+        "netuid": 101,
+        "change24hPct": -0.3854526903161872,
+        "change7dPct": -4.634940944263929
+      },
+      {
+        "netuid": 65,
+        "change24hPct": -18.3180073820302,
+        "change7dPct": -25.848721667989466
+      },
+      {
+        "netuid": 55,
+        "change24hPct": -4.786029520614848,
+        "change7dPct": -12.320720920223376
+      },
+      {
+        "netuid": 72,
+        "change24hPct": 0.06892893988324071,
+        "change7dPct": -0.7559405626596499
+      },
+      {
+        "netuid": 20,
+        "change24hPct": -0.26547827511213895,
+        "change7dPct": -8.401234327691583
+      },
+      {
+        "netuid": 106,
+        "change24hPct": -0.06229742710411685,
+        "change7dPct": -1.9983054208075985
+      },
+      {
+        "netuid": 31,
+        "change24hPct": -1.8862095202957805,
+        "change7dPct": -11.401073489586278
+      },
+      {
+        "netuid": 69,
+        "change24hPct": -0.138950436188128,
+        "change7dPct": -3.2541580393512497
+      },
+      {
+        "netuid": 116,
+        "change24hPct": -5.3999606485170055,
+        "change7dPct": 27.379455685560263
+      },
+      {
+        "netuid": 127,
+        "change24hPct": -2.707760018953546,
+        "change7dPct": -10.800809364162912
+      },
+      {
+        "netuid": 123,
+        "change24hPct": -0.1517878040751188,
+        "change7dPct": -7.4469855227718105
+      },
+      {
+        "netuid": 118,
+        "change24hPct": -0.3249029976254014,
+        "change7dPct": 1.1385808902984274
+      },
+      {
+        "netuid": 82,
+        "change24hPct": -5.029669907225997,
+        "change7dPct": -22.089059542015498
+      },
+      {
+        "netuid": 94,
+        "change24hPct": -2.383097097094287,
+        "change7dPct": -4.640195503657193
+      },
+      {
+        "netuid": 125,
+        "change24hPct": -0.05575689991636465,
+        "change7dPct": -3.150391720870306
+      },
+      {
+        "netuid": 98,
+        "change24hPct": 0.49694883731167533,
+        "change7dPct": -0.6493064952408669
+      },
+      {
+        "netuid": 100,
+        "change24hPct": -0.4527703888165714,
+        "change7dPct": -2.362929644598375
+      },
+      {
+        "netuid": 126,
+        "change24hPct": -0.4549438098285692,
+        "change7dPct": -10.26869385470526
+      },
+      {
+        "netuid": 102,
+        "change24hPct": -2.9962108588965695,
+        "change7dPct": -14.764903949542946
+      },
+      {
+        "netuid": 91,
+        "change24hPct": -2.801175490990804,
+        "change7dPct": -13.200908025516815
+      },
+      {
+        "netuid": 35,
+        "change24hPct": 1.475425867971062,
+        "change7dPct": 21.63614589260468
+      },
+      {
+        "netuid": 115,
+        "change24hPct": -0.2324850113411345,
+        "change7dPct": -1.2031592115907441
+      },
+      {
+        "netuid": 87,
+        "change24hPct": 0.8492120546351866,
+        "change7dPct": 13.398905922604424
+      },
+      {
+        "netuid": 119,
+        "change24hPct": -0.04985369901175428,
+        "change7dPct": -3.25163019953363
+      },
+      {
+        "netuid": 67,
+        "change24hPct": -1.259881915948773,
+        "change7dPct": -9.367890816575187
+      },
+      {
+        "netuid": 49,
+        "change24hPct": -13.814646408635541,
+        "change7dPct": -73.70406115978543
+      },
+      {
+        "netuid": 96,
+        "change24hPct": -0.8114104721487566,
+        "change7dPct": -16.4866821765305
+      },
+      {
+        "netuid": 36,
+        "change24hPct": -1.5719374643820327,
+        "change7dPct": -0.9070115950041241
+      },
+      {
+        "netuid": 122,
+        "change24hPct": -0.6050853297548533,
+        "change7dPct": -5.322990879520689
+      },
+      {
+        "netuid": 26,
+        "change24hPct": -6.736655902672391,
+        "change7dPct": -8.635195361366483
+      },
+      {
+        "netuid": 99,
+        "change24hPct": -12.291886714348562,
+        "change7dPct": -22.41552855816723
+      },
+      {
+        "netuid": 113,
+        "change24hPct": 5.168642158418518,
+        "change7dPct": 59.28125024911393
+      },
+      {
+        "netuid": 59,
+        "change24hPct": 0.04046673154553193,
+        "change7dPct": -2.735736471480846
+      },
+      {
+        "netuid": 40,
+        "change24hPct": -0.2746407555588693,
+        "change7dPct": -6.058399187722001
+      },
+      {
+        "netuid": 76,
+        "change24hPct": -0.4639712220865134,
+        "change7dPct": -4.569927350587111
+      },
+      {
+        "netuid": 84,
+        "change24hPct": 7.209500314199679,
+        "change7dPct": 114.74430922666981
+      },
+      {
+        "netuid": 108,
+        "change24hPct": 1.2464613308153392,
+        "change7dPct": -10.115249258624633
+      },
+      {
+        "netuid": 47,
+        "change24hPct": -11.2247700077526,
+        "change7dPct": -8.349250048162173
+      },
+      {
+        "netuid": 103,
+        "change24hPct": -2.0131361136327226,
+        "change7dPct": -6.476228142959368
+      },
+      {
+        "netuid": 132,
+        "change24hPct": -4.754695379596517,
+        "change7dPct": null
+      },
+      {
+        "netuid": 7,
+        "change24hPct": -6.386244334491571,
+        "change7dPct": -69.16172096286449
+      },
+      {
+        "netuid": 70,
+        "change24hPct": -8.160210222596916,
+        "change7dPct": -17.00891655817945
+      },
+      {
+        "netuid": 129,
+        "change24hPct": -25.443123897304314,
+        "change7dPct": -62.95746033234449
+      },
+      {
+        "netuid": 78,
+        "change24hPct": -20.2559533569532,
+        "change7dPct": 106.0235233981841
+      },
+      {
+        "netuid": 86,
+        "change24hPct": -1.7909147163739056,
+        "change7dPct": -6.037085391537186
+      },
+      {
+        "netuid": 57,
+        "change24hPct": -16.781160091417682,
+        "change7dPct": 30.01648042047916
+      },
+      {
+        "netuid": 130,
+        "change24hPct": -15.8870091473079,
+        "change7dPct": 12.70195308013153
+      },
+      {
+        "netuid": 131,
+        "change24hPct": -16.16154600083053,
+        "change7dPct": null
+      },
+      {
+        "netuid": 16,
+        "change24hPct": -3.8105997347610394,
+        "change7dPct": -14.412415990054777
+      },
+      {
+        "netuid": 133,
+        "change24hPct": -5.0918011283441285,
+        "change7dPct": null
+      },
+      {
+        "netuid": 109,
+        "change24hPct": 0.004442548330342253,
+        "change7dPct": 0.28809965957001443
+      }
+    ],
+    "decisions": [
+      {
+        "netuid": 11,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 33,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 65,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 84,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 132,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 129,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 78,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 57,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 130,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 131,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 133,
+        "outcome": "excluded",
+        "reason": "A market move or missing history does not establish a news cause. Official-source and registration-continuity investigation remains pending; no causal price story published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      }
+    ]
+  },
+  "marketMoveInvestigations": [
+    {
+      "netuid": 11,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 28.974414591542143
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 80,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 11.193168417361445
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 74,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -12.75738279859939
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 25,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -11.8523836509936
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 33,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 39.78331754347917
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 65,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -18.3180073820302
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 49,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -13.814646408635541
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 99,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -12.291886714348562
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 47,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -11.2247700077526
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 129,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -25.443123897304314
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 78,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -20.2559533569532
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 57,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -16.781160091417682
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 130,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -15.8870091473079
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    },
+    {
+      "netuid": 131,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -16.16154600083053
+      },
+      "currency": "TAO",
+      "reason": "Official Discord/X and registration continuity investigation pending; USD triggers remain to reconcile."
+    }
+  ],
+  "pendingLeads": [
+    {
+      "subject": "SN114 Bitts provider funding and competition changes",
+      "status": "added",
+      "reason": "Original December 3 incentive thread and live creator rules verified; competition cancellation remains unverified."
+    },
+    {
+      "subject": "SN129 Microtensor rerun",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    },
+    {
+      "subject": "SN133 Signet identity and launch",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    },
+    {
+      "subject": "SN11 TrajectoryRL sandbox",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    },
+    {
+      "subject": "SN55 NIOME model releases",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    },
+    {
+      "subject": "SN84 Soren identity",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    },
+    {
+      "subject": "Const quantum-wallet commentary",
+      "status": "unverified",
+      "reason": "Discovery lead pending original-source and prior-edition reconciliation"
+    }
+  ],
+  "grokReview": {
+    "status": "IN_PROGRESS",
+    "identity": "ShizzyUnchained",
+    "conversationUrl": "https://x.com/i/grok?conversation=d63e8b07-bae4-400a-913e-3a61f31c3e44",
+    "discoveryEvidence": "site-audit-2026-12-05/grok-discovery-1007.txt",
+    "attention": "Response received; estimated ranking, not a verified census",
+    "omissions": "Response received; Bitts original verified and added; remaining primary-source leads pending",
+    "attentionEvidence": "site-audit-2026-12-05/grok-attention-1010.txt",
+    "omissionsEvidence": "site-audit-2026-12-05/grok-omissions-1012.txt"
+  },
+  "discordReview": {
+    "status": "IN_PROGRESS",
+    "surface": "Discord desktop",
+    "evidence": "site-audit-2026-12-05/reax-desktop-1000.txt",
+    "scope": "Bounded REAX channel review only; full account identifier and all remaining channels not yet reconciled"
+  },
+  "outletReview": [
+    {
+      "source": "AlphaGap",
+      "url": "https://www.alphagap.io/feed",
+      "status": "IN_PROGRESS",
+      "checkedAt": "2026-12-05T15:11:15.467428+00:00",
+      "evidence": "site-audit-2026-12-05/alphagap-feed.txt",
+      "scope": "Saved early feed capture reviewed; complete original-source and overlap reconciliation pending",
+      "disposition": "Kitani and TPN leads verified; remaining cards pending"
+    }
+  ],
+  "requiredAccountReview": [],
+  "fundPeopleReview": [],
+  "gammaReview": {
+    "status": "IN_PROGRESS",
+    "reason": "See dated morning evidence and public coverage gaps; not a completion claim."
+  },
+  "revenueReview": {
+    "status": "IN_PROGRESS",
+    "reason": "See dated morning evidence and public coverage gaps; not a completion claim."
+  },
+  "burnsReview": {
+    "status": "IN_PROGRESS",
+    "reason": "See dated morning evidence and public coverage gaps; not a completion claim."
+  },
+  "taoStatsReview": {
+    "status": "IN_PROGRESS",
+    "reason": "See dated morning evidence and public coverage gaps; not a completion claim."
+  },
+  "editorialReview": {
+    "lead": "Gamma service-key specification joins proposed Runtime 499",
+    "reason": "Cross-provider Gamma integration is the broadest verified development; proposed status retained.",
+    "storyOrder": [
+      "Gamma service-key specification joins proposed Runtime 499",
+      "SN132 Kitani announces TAO and alpha payments with a seven-day burn campaign",
+      "SN114 Bitts redirects miner incentives toward app growth and service providers",
+      "SN116 Carbon opens physics-exam and scoring code for review",
+      "SN22 Desearch releases a Wox desktop search plugin",
+      "SN65 TPN Bench broadens tool-use and long-context evaluation",
+      "SN64 Chutes adds Amazon Ergo to its TEE model catalog",
+      "SN92 REAX resets the podium each window under updated competition rules"
+    ]
+  }
+}
