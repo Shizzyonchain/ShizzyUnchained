@@ -272,6 +272,27 @@
       ],
       "finding": "Bitts reported on December 6 that its platform reached 1,000 signups in its first week. The team also promoted 500 free credits for the first month.\n\nThe figure is an early registration milestone reported by the project. It does not establish 1,000 paying customers, active users or retained users, and no independent audit of the count was provided in the checked announcement.",
       "uncertainty": "Team-reported signup count; paying use, retention and independent count verification not established."
+    },
+    {
+      "netuid": 111,
+      "headline": "SN111 Claims announces a rescore after fixing a judging deadline issue",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/DeSciClaims/Claims/commit/3bce307e1c7ebb6c5cb0a28962dbdbe2c6d2ecb8",
+          "label": "December 4 judging-policy change"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1515007366016401599/1578443836970111048",
+          "label": "Claims team rescore announcement, December 4"
+        },
+        {
+          "url": "https://github.com/DeSciClaims/Claims/blob/main/experiments/ct-open-evidence-test/ANALYSIS_PLAN.md",
+          "label": "Clinical-trial experiment draft, December 1"
+        }
+      ],
+      "finding": "Claims said on December 4 that a shared judging deadline had left later entries in its current mainnet competition with less evaluation time. The team reported that 49 mechanically valid outputs entered evaluation after the deadline and received zero scores. It announced a rescore of every entry, including the baseline, using saved extraction outputs.\n\nThe December 4 code change removes the overall validator judging deadline for the revised policy while retaining model-call timeouts and miner execution limits. Earlier results remain archived, and participants do not need to resubmit. The code change and announcement are verified; completion of the rescore was not established in the checked sources.\n\nSeparately, the team's clinical-trial forecasting work remains a draft experiment. Its December 1 analysis plan explicitly says no forecasts had been requested, so it is not evidence of a launched prediction service or demonstrated results.",
+      "uncertainty": "Rescore completion not verified; clinical forecasting remains a draft experiment."
     }
   ],
   "chainReviews": {
@@ -1505,6 +1526,17 @@
         "scope": "SN114 product users",
         "uncertainty": "Team-reported signup count; paying use, retention and independent count verification not established.",
         "adjacentRatingReason": "Three stars: a quantified first-week registration milestone is a meaningful early participation update. Two understates the concrete milestone; four is not supported by signup count alone without evidence of sustained adoption."
+      },
+      {
+        "headline": "SN111 Claims announces a rescore after fixing a judging deadline issue",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "competition-operations",
+        "consequence": "Current-round evaluation timing and advancement are being recalculated.",
+        "evidence": "Native Bittensor SN111 discussion and original dated repository amendment reviewed.",
+        "scope": "Claims mainnet competition participants",
+        "uncertainty": "Rescore completion not verified; clinical forecasting remains a draft experiment.",
+        "adjacentRatingReason": "Three stars: a confirmed competition-operation fix and announced rescore directly affect participants. Two understates the scoring consequence; four would overstate the bounded round issue as a wider protocol incident."
       }
     ]
   },
@@ -1526,6 +1558,7 @@
       "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
       "SN114 Bitts reports 1,000 signups in its first week",
       "SN22 Desearch releases a Home Assistant search component",
+      "SN111 Claims announces a rescore after fixing a judging deadline issue",
       "SubConnect keeps November annualized revenue estimate at $70 million after revising coverage",
       "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
       "SN116 Carbon announces a flat submission fee tied to alpha burns",
@@ -1627,6 +1660,12 @@
         "classification": "News",
         "section": "Product and participation updates",
         "disposition": "selected"
+      },
+      {
+        "headline": "SN111 Claims announces a rescore after fixing a judging deadline issue",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected dated catch-up"
       }
     ]
   },
