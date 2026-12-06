@@ -242,6 +242,36 @@
       ],
       "finding": "SubConnect’s December 4 update puts estimated annualized commercial revenue for November at $70 million, the same headline figure as October. Its attached chart labels the figures as unaudited estimates. This is an annualized pace, not $70 million earned during November, and it is not a profit figure.\n\nThe researcher says it removed $7.5 million from its index, while growth among existing projects and eight newly included revenue-generating subnets offset that adjustment. SubConnect attributes the removals to its treatment of Chutes and Synth: it says Chutes was not then reporting revenue or executing buybacks, while Synth’s contribution restarted from zero after its leadership transition. Those are SubConnect’s stated indexing decisions, not independent findings that either business had no customer revenue.\n\nSubConnect also distinguishes this commercial estimate from its newer dashboard of on-chain activity. The two products should not be added together or forced to match other trackers with different dates and coverage. It says a full report is due in early January. An itemized, same-date reconciliation and independent verification remain outstanding.",
       "uncertainty": "Unaudited annualized estimate; per-subnet reconciliation and independent sales verification remain unavailable."
+    },
+    {
+      "netuid": 22,
+      "headline": "SN22 Desearch releases a Home Assistant search component",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/Desearch-ai/home-assistant-desearch/releases/tag/0.1.0",
+          "label": "Desearch Home Assistant release, December 4"
+        },
+        {
+          "url": "https://github.com/Desearch-ai/home-assistant-desearch",
+          "label": "Installation, usage and requirements"
+        }
+      ],
+      "finding": "Desearch published version 0.1.0 of its Home Assistant component on December 4. It gives scripts and automations a search action that returns ranked web results with source links and an optional cited summary.\n\nThe custom component requires Home Assistant 2026.11.3 or later, a Desearch API key and manual installation from its repository. Its documentation explains usage charges and includes an example automation. This creates another way to use Desearch inside existing workflows; it does not establish an official Home Assistant partnership. The release and documentation were reviewed, but installation and live searches were not independently tested.",
+      "uncertainty": "Release and documentation verified; runtime operation not independently tested. No official Home Assistant partnership established."
+    },
+    {
+      "netuid": 114,
+      "headline": "SN114 Bitts reports 1,000 signups in its first week",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/bitts_io/status/2129564429335568457",
+          "label": "Bitts original signup announcement, December 6"
+        }
+      ],
+      "finding": "Bitts reported on December 6 that its platform reached 1,000 signups in its first week. The team also promoted 500 free credits for the first month.\n\nThe figure is an early registration milestone reported by the project. It does not establish 1,000 paying customers, active users or retained users, and no independent audit of the count was provided in the checked announcement.",
+      "uncertainty": "Team-reported signup count; paying use, retention and independent count verification not established."
     }
   ],
   "chainReviews": {
@@ -1453,6 +1483,28 @@
         "scope": "Estimated commercial revenue across covered Bittensor subnets",
         "uncertainty": "Unaudited annualized estimate; per-subnet reconciliation and independent sales verification remain unavailable.",
         "adjacentRatingReason": "Three stars: an updated commercial-revenue estimate and disclosed coverage changes improve understanding of ecosystem activity. Two understates the substantive revision; four would overstate an unaudited aggregate without a published itemized reconciliation."
+      },
+      {
+        "headline": "SN22 Desearch releases a Home Assistant search component",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-integration",
+        "consequence": "Three stars: a released integration adds a useful automation workflow. Two understates the functional addition; four would overstate this bounded custom component as a major commercial integration.",
+        "evidence": "Original release or written team announcement reviewed directly.",
+        "scope": "SN22 product users",
+        "uncertainty": "Release and documentation verified; runtime operation not independently tested. No official Home Assistant partnership established.",
+        "adjacentRatingReason": "Three stars: a released integration adds a useful automation workflow. Two understates the functional addition; four would overstate this bounded custom component as a major commercial integration."
+      },
+      {
+        "headline": "SN114 Bitts reports 1,000 signups in its first week",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "adoption",
+        "consequence": "Three stars: a quantified first-week registration milestone is a meaningful early participation update. Two understates the concrete milestone; four is not supported by signup count alone without evidence of sustained adoption.",
+        "evidence": "Original release or written team announcement reviewed directly.",
+        "scope": "SN114 product users",
+        "uncertainty": "Team-reported signup count; paying use, retention and independent count verification not established.",
+        "adjacentRatingReason": "Three stars: a quantified first-week registration milestone is a meaningful early participation update. Two understates the concrete milestone; four is not supported by signup count alone without evidence of sustained adoption."
       }
     ]
   },
@@ -1472,6 +1524,8 @@
       "SN82 Noah has emissions re-enabled in a finalized chain change",
       "OpenTensor identifies full-chain post-quantum protection as its next step",
       "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
+      "SN114 Bitts reports 1,000 signups in its first week",
+      "SN22 Desearch releases a Home Assistant search component",
       "SubConnect keeps November annualized revenue estimate at $70 million after revising coverage",
       "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
       "SN116 Carbon announces a flat submission fee tied to alpha burns",
@@ -1560,6 +1614,18 @@
         "headline": "SubConnect keeps November annualized revenue estimate at $70 million after revising coverage",
         "classification": "News",
         "section": "Research",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN22 Desearch releases a Home Assistant search component",
+        "classification": "News",
+        "section": "Product and participation updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN114 Bitts reports 1,000 signups in its first week",
+        "classification": "News",
+        "section": "Product and participation updates",
         "disposition": "selected"
       }
     ]
