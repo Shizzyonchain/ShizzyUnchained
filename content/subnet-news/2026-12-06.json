@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-06",
   "title": "Subnet News - December 6, 2026",
-  "summary": "Green Compute adds Gamma-funded GPU rentals and wallet access. yuBot opens a reviewed marketplace, Kitani adds SillyTavern support, and Ditto runs benchmark v19. Also: Carbon submission fees and verified allocation changes at Synth, Lium, Ormas and Bitcast.",
+  "summary": "Green Compute adds Gamma-funded GPU rentals and wallet access. yuBot opens a reviewed marketplace, Kitani adds SillyTavern support, and Ditto runs benchmark v19. Also: Carbon submission fees and verified allocation changes at Synth, Lium, Ormas and Bitcast. SN82 Noah also has emissions re-enabled in a finalized chain change.",
   "publishedAt": "2026-12-06T15:12:54.242052+00:00",
   "coverageStart": "2026-12-05T15:53:17.577939+00:00",
-  "coverageEnd": "2026-12-06T15:12:54.242052+00:00",
+  "coverageEnd": "2026-12-06T15:22:16.942185+00:00",
   "highlights": [],
   "ecosystem": [
     {
@@ -598,7 +598,35 @@
     {
       "netuid": 82,
       "name": "Noah",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN82 Noah has emissions re-enabled in a finalized chain change",
+          "summary": "Noah had its subnet-emission switch re-enabled on December 6 at finalized block 9,663,718. The successful administrative transaction emitted SubnetEmissionEnabledSet for SN82, and storage changed from false immediately before the block to true afterward.\n\nThis restores the subnet’s eligibility to receive emissions under the network’s allocation rules. It does not establish a particular emission share or prove that rewards had already been distributed. The chain identity at the checked block identifies SN82 as Noah.\n\nThe verified event does not explain why emissions were previously disabled, how long that state lasted, or whether it caused a market-price move. Those questions require separate evidence.",
+          "rating": 3,
+          "ratingReason": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://shizzyunchained.com/evidence/2026-12-06-noah-emissions.json",
+              "label": "Finalized event, execution and before/after storage evidence"
+            },
+            {
+              "url": "https://taostats.io/block/9663718",
+              "label": "Finalized block 9663718"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-operations",
+            "consequence": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption.",
+            "evidence": "Successful administrative execution and false-to-true storage transition",
+            "scope": "SN82 participants",
+            "uncertainty": "Reason for prior disabled state and subsequent reward distributions not established.",
+            "adjacentRatingReason": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption."
+          }
+        }
+      ]
     },
     {
       "netuid": 20,
@@ -626,7 +654,7 @@
       "updates": [
         {
           "headline": "SN116 Carbon announces a flat submission fee tied to alpha burns",
-          "summary": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries or resolve the separate grading-issue lead still under review.",
+          "summary": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries.",
           "rating": 3,
           "ratingReason": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims.",
           "status": "verified",
@@ -969,6 +997,7 @@
     "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
     "yuBot launches a reviewed marketplace for bots, skills and teams",
     "SN132 Kitani adds a SillyTavern extension and referral access",
+    "SN82 Noah has emissions re-enabled in a finalized chain change",
     "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
     "SN116 Carbon announces a flat submission fee tied to alpha burns",
     "SN50 Synth removes its owner allocation in a verified split change",

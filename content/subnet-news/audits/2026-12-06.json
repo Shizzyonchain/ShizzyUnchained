@@ -1,9 +1,9 @@
 {
   "date": "2026-12-06",
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_WITH_DISCLOSED_GAPS",
   "preparedAt": "2026-12-06T15:12:54.242052+00:00",
   "workingChecklist": "site-audit-2026-12-06/news-10-to-11-checklist.json",
   "sourceLedger": [
@@ -109,7 +109,7 @@
           "label": "Carbon fee and burn-policy announcement, December 4"
         }
       ],
-      "finding": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries or resolve the separate grading-issue lead still under review.",
+      "finding": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries.",
       "uncertainty": "Announcement verified; modeled buying pressure and historical submission count are team claims, not an independently reconciled burn total."
     },
     {
@@ -179,6 +179,23 @@
       ],
       "finding": "Bitcast increased its Gamma allocation to SN127 from 0.1% to 0.2% at block 9,661,802 on December 6, then removed that destination at block 9,662,218. The final checked state retained 0.1% each for SN28 SayGM and SN53 Engy, alongside 18% owner, 41% validator and 40.8% miner allocations.\n\nThe transaction sequence matters: reporting only the earlier increase would miss the later removal. Both changes were verified against finalized execution and before/after storage. These small configuration changes do not establish actual service usage or explain Bitcast’s price action.",
       "uncertainty": "Both finalized changes verified; later activity and service spending remain distinct."
+    },
+    {
+      "netuid": 82,
+      "headline": "SN82 Noah has emissions re-enabled in a finalized chain change",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/2026-12-06-noah-emissions.json",
+          "label": "Finalized event, execution and before/after storage evidence"
+        },
+        {
+          "url": "https://taostats.io/block/9663718",
+          "label": "Finalized block 9663718"
+        }
+      ],
+      "finding": "Noah had its subnet-emission switch re-enabled on December 6 at finalized block 9,663,718. The successful administrative transaction emitted SubnetEmissionEnabledSet for SN82, and storage changed from false immediately before the block to true afterward.\n\nThis restores the subnet’s eligibility to receive emissions under the network’s allocation rules. It does not establish a particular emission share or prove that rewards had already been distributed. The chain identity at the checked block identifies SN82 as Noah.\n\nThe verified event does not explain why emissions were previously disabled, how long that state lasted, or whether it caused a market-price move. Those questions require separate evidence.",
+      "uncertainty": "Reason for prior disabled state and subsequent reward distributions not established."
     }
   ],
   "chainReviews": {
@@ -1346,6 +1363,17 @@
         "scope": "SN93 users and participants",
         "uncertainty": "Both finalized changes verified; later activity and service spending remain distinct.",
         "adjacentRatingReason": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact."
+      },
+      {
+        "headline": "SN82 Noah has emissions re-enabled in a finalized chain change",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "subnet-operations",
+        "consequence": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption.",
+        "evidence": "Successful administrative execution and false-to-true storage transition",
+        "scope": "SN82 participants",
+        "uncertainty": "Reason for prior disabled state and subsequent reward distributions not established.",
+        "adjacentRatingReason": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption."
       }
     ]
   },
@@ -1362,6 +1390,7 @@
       "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
       "yuBot launches a reviewed marketplace for bots, skills and teams",
       "SN132 Kitani adds a SillyTavern extension and referral access",
+      "SN82 Noah has emissions re-enabled in a finalized chain change",
       "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
       "SN116 Carbon announces a flat submission fee tied to alpha burns",
       "SN50 Synth removes its owner allocation in a verified split change",
@@ -1371,7 +1400,7 @@
     ],
     "copyReviewed": true,
     "sourceGapsDisclosed": true,
-    "desktopPhoneReview": "Pending live release verification",
+    "desktopPhoneReview": "Live desktop report and homepage news navigation checked. Phone viewport override did not visibly apply, so phone review remains unverified.",
     "stories": [
       {
         "headline": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
@@ -1426,7 +1455,19 @@
         "classification": "News",
         "section": "Operational updates",
         "disposition": "selected"
+      },
+      {
+        "headline": "SN82 Noah has emissions re-enabled in a finalized chain change",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
       }
     ]
+  },
+  "publicationReceipt": {
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-06",
+    "xUrl": "https://x.com/ShizzyUnchained/status/2129596762448920892",
+    "xPublishedAt": "2026-12-06T15:20:00Z",
+    "note": "Initial nine-story edition and native roundup verified; same-edition Noah addition follows, no second roundup."
   }
 }
