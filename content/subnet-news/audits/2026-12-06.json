@@ -196,6 +196,40 @@
       ],
       "finding": "Noah had its subnet-emission switch re-enabled on December 6 at finalized block 9,663,718. The successful administrative transaction emitted SubnetEmissionEnabledSet for SN82, and storage changed from false immediately before the block to true afterward.\n\nThis restores the subnet’s eligibility to receive emissions under the network’s allocation rules. It does not establish a particular emission share or prove that rewards had already been distributed. The chain identity at the checked block identifies SN82 as Noah.\n\nThe verified event does not explain why emissions were previously disabled, how long that state lasted, or whether it caused a market-price move. Those questions require separate evidence.",
       "uncertainty": "Reason for prior disabled state and subsequent reward distributions not established."
+    },
+    {
+      "netuid": 117,
+      "headline": "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/xeveryframe/status/2128934783908819189",
+          "label": "EveryFrame original announcement, December 4"
+        },
+        {
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "label": "Black Forest Labs model introduction, December 3"
+        },
+        {
+          "url": "https://docs.everyframe.studio/studio/models/",
+          "label": "EveryFrame catalog documentation and snapshot date"
+        }
+      ],
+      "finding": "EveryFrame announced FLUX 3.1 Image availability on December 4. Its original post describes support for ten reference photos, output up to 4K and targeted image editing. The team lists a starting price of 15 credits per image, or 11 during its holiday sale.\n\nThis is a dated catch-up on a model added to an existing creative platform, not a new partnership announcement. Black Forest Labs published its model introduction on December 3. EveryFrame’s public model documentation still identifies its catalog as an October 31 snapshot and does not independently confirm this newer listing. Current prices and availability should therefore be checked in the application; this report verified the announcement, not a completed generation or the promotional video’s performance comparisons.",
+      "uncertainty": "Team-announced availability and price; no completed generation or independent video benchmark review."
+    },
+    {
+      "netuid": null,
+      "headline": "OpenTensor identifies full-chain post-quantum protection as its next step",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/opentensor/status/2129320891284627885",
+          "label": "OpenTensor chain-level direction, December 5"
+        }
+      ],
+      "finding": "OpenTensor said on December 5 that holders can already use post-quantum wallets and that making the chain itself fully post-quantum is the next step. The statement separates existing wallet options from a broader network security objective.\n\nThe new point is the chain-level direction, following the wallet-interface coverage in yesterday’s report. The checked announcement gives no activation date, implementation specification or completed network upgrade. It should not be read as evidence that every part of Bittensor is already quantum-resistant. This report verifies the foundation’s written statement; it does not establish additional technical claims from the accompanying promotional video.",
+      "uncertainty": "No activation date or implementation milestone in the checked written statement; video technical claims not independently reviewed."
     }
   ],
   "chainReviews": {
@@ -1374,6 +1408,28 @@
         "scope": "SN82 participants",
         "uncertainty": "Reason for prior disabled state and subsequent reward distributions not established.",
         "adjacentRatingReason": "Three stars: restoring emission eligibility materially changes operations for this subnet. Two understates the operational consequence; four would overstate an eligibility change as a new product or demonstrated adoption."
+      },
+      {
+        "headline": "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "model-catalog",
+        "consequence": "Three stars: another capable image model expands an existing creative catalog. Two understates the useful workflow addition; four would overstate a routine model listing as a consequential partnership.",
+        "evidence": "Original team statement inspected directly; sources listed with original dates.",
+        "scope": "SN117 creative users",
+        "uncertainty": "Team-announced availability and price; no completed generation or independent video benchmark review.",
+        "adjacentRatingReason": "Three stars: another capable image model expands an existing creative catalog. Two understates the useful workflow addition; four would overstate a routine model listing as a consequential partnership."
+      },
+      {
+        "headline": "OpenTensor identifies full-chain post-quantum protection as its next step",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-plan",
+        "consequence": "Three stars: the foundation identifies a meaningful network-security direction beyond wallet interfaces. Two understates that scope; four is not established by a direction statement without a specified implementation or activation milestone.",
+        "evidence": "Original team statement inspected directly; sources listed with original dates.",
+        "scope": "Bittensor network participants",
+        "uncertainty": "No activation date or implementation milestone in the checked written statement; video technical claims not independently reviewed.",
+        "adjacentRatingReason": "Three stars: the foundation identifies a meaningful network-security direction beyond wallet interfaces. Two understates that scope; four is not established by a direction statement without a specified implementation or activation milestone."
       }
     ]
   },
@@ -1391,6 +1447,8 @@
       "yuBot launches a reviewed marketplace for bots, skills and teams",
       "SN132 Kitani adds a SillyTavern extension and referral access",
       "SN82 Noah has emissions re-enabled in a finalized chain change",
+      "OpenTensor identifies full-chain post-quantum protection as its next step",
+      "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
       "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
       "SN116 Carbon announces a flat submission fee tied to alpha burns",
       "SN50 Synth removes its owner allocation in a verified split change",
@@ -1461,6 +1519,18 @@
         "classification": "News",
         "section": "Operational updates",
         "disposition": "selected"
+      },
+      {
+        "headline": "SN117 EveryFrame announces FLUX 3.1 image generation and editing",
+        "classification": "News",
+        "section": "Product and protocol updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "OpenTensor identifies full-chain post-quantum protection as its next step",
+        "classification": "News",
+        "section": "Product and protocol updates",
+        "disposition": "selected"
       }
     ]
   },
@@ -1468,6 +1538,7 @@
     "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-06",
     "xUrl": "https://x.com/ShizzyUnchained/status/2129596762448920892",
     "xPublishedAt": "2026-12-06T15:20:00Z",
-    "note": "Initial nine-story edition and native roundup verified; same-edition Noah addition follows, no second roundup."
+    "note": "Initial report and one roundup verified before 11; subsequent additions update this same edition only.",
+    "xPublishedAtPrecision": "minute, observed in native X UI"
   }
 }
