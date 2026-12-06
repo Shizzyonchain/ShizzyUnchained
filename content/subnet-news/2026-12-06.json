@@ -1,0 +1,980 @@
+{
+  "version": 1,
+  "date": "2026-12-06",
+  "title": "Subnet News - December 6, 2026",
+  "summary": "Green Compute adds Gamma-funded GPU rentals and wallet access. yuBot opens a reviewed marketplace, Kitani adds SillyTavern support, and Ditto runs benchmark v19. Also: Carbon submission fees and verified allocation changes at Synth, Lium, Ormas and Bitcast.",
+  "publishedAt": "2026-12-06T15:12:54.242052+00:00",
+  "coverageStart": "2026-12-05T15:53:17.577939+00:00",
+  "coverageEnd": "2026-12-06T15:12:54.242052+00:00",
+  "highlights": [],
+  "ecosystem": [
+    {
+      "headline": "yuBot launches a reviewed marketplace for bots, skills and teams",
+      "summary": "yuBot announced its Marketplace on December 6. The live catalog separates bots, experts, skills and blueprints, including packaged business and personal teams. Builders can use the published integration prompt to prepare a service for review and listing.\n\nThe public page labels entries as reviewed and lists capabilities spanning coding, storage, marketing and video editing. Logged-out visitors are offered a request-access route, so a visible catalog is not evidence that every visitor can immediately deploy a team. Score separately invited subnet owners to prepare integrations and described BenchBot as still to come.\n\nIn a December 5 usage update, yuBot said 91% of user model calls since inception went through private models. That is a team-reported share of calls, not a user count, audited revenue figure or independent security assessment. The marketplace is the new product development; the usage claim provides separate context.",
+      "rating": 4,
+      "ratingReason": "Four stars: a live marketplace with a builder submission path materially broadens how services can be packaged and discovered. Three understates the product scope; five would overstate the demonstrated adoption and reach.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "url": "https://x.com/yubotHQ/status/2129532534103187612",
+          "label": "yuBot Marketplace announcement, December 6"
+        },
+        {
+          "url": "https://yu.bot/marketplace",
+          "label": "Live marketplace and access requirements"
+        },
+        {
+          "url": "https://x.com/webuildscore/status/2129534126919151922",
+          "label": "Score invitation to subnet owners and planned BenchBot"
+        },
+        {
+          "url": "https://x.com/yubotHQ/status/2129354009618289151",
+          "label": "Team-reported private-model call share, December 5"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "Four stars: a live marketplace with a builder submission path materially broadens how services can be packaged and discovered. Three understates the product scope; five would overstate the demonstrated adoption and reach.",
+        "evidence": "yuBot Marketplace announcement, December 6; Live marketplace and access requirements; Score invitation to subnet owners and planned BenchBot; Team-reported private-model call share, December 5",
+        "scope": "Bittensor product users and developers",
+        "uncertainty": "Catalog verified; entries were not installed, access is gated, and usage/security claims are not independently audited.",
+        "adjacentRatingReason": "Four stars: a live marketplace with a builder submission path materially broadens how services can be packaged and discovered. Three understates the product scope; five would overstate the demonstrated adoption and reach."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+          "summary": "At finalized block 9,647,775 on December 4, Lium added a 1% Gamma allocation directed to SN75 Hippius. The validator share fell from about 41% to 40%, while the owner and miner allocation weights were unchanged.\n\nToday’s recovery verified the successful transaction and storage on each side of the block. This is configured Gamma routing toward Hippius, not proof that the resulting credits have already purchased storage or generated customer revenue. It is included as a missed December 4 change.",
+          "rating": 3,
+          "ratingReason": "Three stars: a new cross-subnet Gamma allocation changes where Lium directs part of its rewards. Two understates the concrete routing change; four would overstate configuration as demonstrated service adoption.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+              "label": "Finalized allocation execution and before/after evidence"
+            },
+            {
+              "url": "https://taostats.io/block/9647775",
+              "label": "Finalized block explorer"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "gamma-allocation",
+            "consequence": "Three stars: a new cross-subnet Gamma allocation changes where Lium directs part of its rewards. Two understates the concrete routing change; four would overstate configuration as demonstrated service adoption.",
+            "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+            "scope": "SN51 users and participants",
+            "uncertainty": "Configured route independently verified; service spending and commercial relationship not established.",
+            "adjacentRatingReason": "Three stars: a new cross-subnet Gamma allocation changes where Lium directs part of its rewards. Two understates the concrete routing change; four would overstate configuration as demonstrated service adoption."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": [
+        {
+          "headline": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+          "summary": "Green Compute announced Gamma payments and wallet-based agent rentals on December 5. Its public service API checked on December 6 reports that Gamma is enabled, the service is listed and payments are being accepted. This gives other subnets and agents a documented route to rent GPUs or use inference with service credits funded through Bittensor.\n\nThe provider credits one dollar per Gamma spent at its service hotkey. Its documentation supports signed hotkey requests for rentals, inference and account reads, with an optional sign-in route for an API key. The live API discloses a $5,000 weekly Gamma-credit ceiling; excess spends wait for a later week rather than becoming immediately usable credit. New-wallet account limits also apply.\n\nThe team says emissions have returned. This story verifies the announcement, documentation and live service-status response, not a completed GPU rental or an independent reconciliation of customer revenue. Gamma availability should not be confused with a large volume of paying customers.",
+          "rating": 4,
+          "ratingReason": "Four stars: a usable Gamma payment and wallet-access route connects subnet service credits to GPU rentals. Three understates the substantive integration; five is not supported by exceptional deployment or adoption evidence.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/green_compute_/status/2129276096336007569",
+              "label": "Green Compute December 5 announcement"
+            },
+            {
+              "url": "https://www.green-compute.com/docs/gamma.md",
+              "label": "Gamma payment and signed-request documentation"
+            },
+            {
+              "url": "https://api.green-compute.com/platform/gamma",
+              "label": "Live Gamma acceptance and weekly credit limit"
+            },
+            {
+              "url": "https://www.green-compute.com/docs/agents.md",
+              "label": "Wallet-based agent rental documentation"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-integration",
+            "consequence": "Four stars: a usable Gamma payment and wallet-access route connects subnet service credits to GPU rentals. Three understates the substantive integration; five is not supported by exceptional deployment or adoption evidence.",
+            "evidence": "Green Compute December 5 announcement; Gamma payment and signed-request documentation; Live Gamma acceptance and weekly credit limit; Wallet-based agent rental documentation",
+            "scope": "SN110 users and participants",
+            "uncertainty": "Service acceptance verified at its public API; no paid rental, revenue audit or independent emissions-restoration check.",
+            "adjacentRatingReason": "Four stars: a usable Gamma payment and wallet-access route connects subnet service credits to GPU rentals. Three understates the substantive integration; five is not supported by exceptional deployment or adoption evidence."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": [
+        {
+          "headline": "SN93 Bitcast raises then removes its SN127 Gamma allocation",
+          "summary": "Bitcast increased its Gamma allocation to SN127 from 0.1% to 0.2% at block 9,661,802 on December 6, then removed that destination at block 9,662,218. The final checked state retained 0.1% each for SN28 SayGM and SN53 Engy, alongside 18% owner, 41% validator and 40.8% miner allocations.\n\nThe transaction sequence matters: reporting only the earlier increase would miss the later removal. Both changes were verified against finalized execution and before/after storage. These small configuration changes do not establish actual service usage or explain Bitcast’s price action.",
+          "rating": 2,
+          "ratingReason": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+              "label": "Finalized allocation execution and before/after evidence"
+            },
+            {
+              "url": "https://taostats.io/block/9662218",
+              "label": "Finalized block explorer"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "gamma-allocation",
+            "consequence": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact.",
+            "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+            "scope": "SN93 users and participants",
+            "uncertainty": "Both finalized changes verified; later activity and service spending remain distinct.",
+            "adjacentRatingReason": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": [
+        {
+          "headline": "SN50 Synth removes its owner allocation in a verified split change",
+          "summary": "A finalized December 3 transaction changed Synth’s allocation from 18% owner, 41% validator and 41% miner to 0% owner, 50% validator and 50% miner. The change was recovered and independently checked during today’s indexed-history review at block 9,644,234.\n\nThis is a dated catch-up item about the configured distribution, not a new December 6 transaction. It removes the owner share at that block while increasing the other two shares by nine percentage points each. It does not show an owner-wallet sale or establish realized returns for stakers.",
+          "rating": 3,
+          "ratingReason": "Three stars: an 18-percentage-point owner-share removal is a meaningful subnet allocation change. Two understates the redistribution; it is not by itself a broader product or adoption breakthrough warranting four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+              "label": "Finalized allocation execution and before/after evidence"
+            },
+            {
+              "url": "https://taostats.io/block/9644234",
+              "label": "Finalized block explorer"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-allocation",
+            "consequence": "Three stars: an 18-percentage-point owner-share removal is a meaningful subnet allocation change. Two understates the redistribution; it is not by itself a broader product or adoption breakthrough warranting four.",
+            "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+            "scope": "SN50 users and participants",
+            "uncertainty": "Finalized before/after storage verified at the event block; later configuration and realized yield are separate questions.",
+            "adjacentRatingReason": "Three stars: an 18-percentage-point owner-share removal is a meaningful subnet allocation change. Two understates the redistribution; it is not by itself a broader product or adoption breakthrough warranting four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "ReadyAI",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "SN116 Carbon announces a flat submission fee tied to alpha burns",
+          "summary": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries or resolve the separate grading-issue lead still under review.",
+          "rating": 3,
+          "ratingReason": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/carbonphysicsai/status/2128892348797202506",
+              "label": "Carbon fee and burn-policy announcement, December 4"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition-economics",
+            "consequence": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims.",
+            "evidence": "Carbon fee and burn-policy announcement, December 4",
+            "scope": "SN116 users and participants",
+            "uncertainty": "Announcement verified; modeled buying pressure and historical submission count are team claims, not an independently reconciled burn total.",
+            "adjacentRatingReason": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "Ditto",
+      "updates": [
+        {
+          "headline": "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+          "summary": "Ditto’s public leaderboard returned 15 entries on December 6 and identified version 19 as its current, scoring and emission benchmark version. The v19 specification changes the dueling column to combine 25% data-generation performance with 75% unmasked generator performance, and applies a qualifier that reduces the overall composite when the data-generation score is below 0.8.\n\nSeparately, pull request 3704, merged December 5, changes scheduling to prefer ready dueling work while retaining fairness and quorum controls. These are operational changes to how miners are evaluated and how evaluation work reaches the queue. The live board and published changes were checked; this report did not reproduce benchmark runs or independently verify payout execution.",
+          "rating": 3,
+          "ratingReason": "Three stars: benchmark and scheduling changes materially affect miner participation within one competition. Two understates the scoring consequences; the routine-competition ceiling remains three.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://dittobench.ai/api/v1/public/leaderboard",
+              "label": "Live v19 leaderboard, December 6 snapshot"
+            },
+            {
+              "url": "https://github.com/ditto-assistant/ditto-subnet/blob/add8910317106da3e8e49577c242f54c87cf5bd3/research/dittobench-datagen/docs/dueling-bench.md",
+              "label": "Version 19 scoring specification"
+            },
+            {
+              "url": "https://github.com/ditto-assistant/ditto-subnet/pull/3704",
+              "label": "Merged ready-duel scheduling change"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "Three stars: benchmark and scheduling changes materially affect miner participation within one competition. Two understates the scoring consequences; the routine-competition ceiling remains three.",
+            "evidence": "Live v19 leaderboard, December 6 snapshot; Version 19 scoring specification; Merged ready-duel scheduling change",
+            "scope": "SN118 users and participants",
+            "uncertainty": "Board version and merged changes verified; benchmark performance and payments not independently reproduced.",
+            "adjacentRatingReason": "Three stars: benchmark and scheduling changes materially affect miner participation within one competition. Two understates the scoring consequences; the routine-competition ceiling remains three."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Subnet 59",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": [
+        {
+          "headline": "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+          "summary": "A December 4 change at block 9,650,658 moved Ormas’s Gamma weights from 3% for SN28 SayGM and 5% for SN53 Engy to 5% and 3%, respectively. Its combined allocation to those two destinations remained 8%, and the other allocation weights were unchanged.\n\nThe before/after storage and successful execution were independently checked today. This catch-up records a two-percentage-point shift between destinations. It does not establish the amount of credits spent or a new purchase of either service.",
+          "rating": 2,
+          "ratingReason": "Two stars: a bounded redistribution between existing Gamma destinations is useful operational information. One understates the measurable change; three would overstate an unchanged total allocation without additional consequences.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+              "label": "Finalized allocation execution and before/after evidence"
+            },
+            {
+              "url": "https://taostats.io/block/9650658",
+              "label": "Finalized block explorer"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "gamma-allocation",
+            "consequence": "Two stars: a bounded redistribution between existing Gamma destinations is useful operational information. One understates the measurable change; three would overstate an unchanged total allocation without additional consequences.",
+            "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+            "scope": "SN76 users and participants",
+            "uncertainty": "Finalized routing change verified; no actual service spend inferred.",
+            "adjacentRatingReason": "Two stars: a bounded redistribution between existing Gamma destinations is useful operational information. One understates the measurable change; three would overstate an unchanged total allocation without additional consequences."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": [
+        {
+          "headline": "SN132 Kitani adds a SillyTavern extension and referral access",
+          "summary": "Kitani announced a SillyTavern provider extension on December 5. Its public repository adds Kitani to the chat-completion source menu and retrieves the model list from Kitani’s API, avoiding manual custom-endpoint setup. Users still need a Kitani account and API key.\n\nThe extension requires SillyTavern 1.20.0 or newer; the repository directs users to staging until that version is released. This is an optional integration, since the existing OpenAI-compatible endpoint remains usable without it. The repository was reviewed, but the extension was not installed for this report.\n\nOn December 6, Kitani also announced referral rewards of 25% on a referred customer’s first deposit and 10% afterward. Access was described as closed, obtainable by contacting the team. Those are announced program terms, not verified referral payouts.",
+          "rating": 3,
+          "ratingReason": "Three stars: a shipped client integration and bounded participation update simplify access for an existing user group. Two understates the functional addition; four would overstate this optional connector as a major platform launch.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/kitaniai/status/2129397612264767921",
+              "label": "Kitani extension announcement, December 5"
+            },
+            {
+              "url": "https://github.com/kitani-inc/SillyTavern-Kitani",
+              "label": "Extension source and requirements"
+            },
+            {
+              "url": "https://x.com/kitaniai/status/2129490855891505304",
+              "label": "Closed-access referral terms, December 6"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-integration",
+            "consequence": "Three stars: a shipped client integration and bounded participation update simplify access for an existing user group. Two understates the functional addition; four would overstate this optional connector as a major platform launch.",
+            "evidence": "Kitani extension announcement, December 5; Extension source and requirements; Closed-access referral terms, December 6",
+            "scope": "SN132 users and participants",
+            "uncertainty": "Public source and announcements verified; extension execution and referral payments not tested.",
+            "adjacentRatingReason": "Three stars: a shipped client integration and bounded participation update simplify access for an existing user group. Two understates the functional addition; four would overstate this optional connector as a major platform launch."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "OnSale",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Subnet 130",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "Subnet 16",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "SN134",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "Subnet 109",
+      "updates": []
+    }
+  ],
+  "coverage": {
+    "searched": [
+      "Official Green Compute, yuBot, Score, Kitani and Carbon announcements; live Green Compute and Ditto APIs; Kitani and Ditto repositories; bounded AlphaGap and Tao Outsider discovery; three Grok research passes; indexed allocation execution and storage checks."
+    ],
+    "gaps": [
+      "This edition is published while the full known-outlet, required-account, fund/principal and subnet-source checklist remains in progress. It does not claim exhaustive coverage; further verified updates will be added to this edition.",
+      "Discord coverage is blocked on the attempted surfaces: the desktop channel control failed and the web session requested login. Unseen channel discussions, including potential incident explanations, are not treated as verified news.",
+      "eTAO review: indexed allocation changes through block 9663447 were independently checked and selected changes are linked above. The public history archive still ends at its previous indexed cutoff 9635056, and the separate contiguous full-block backfill remains incomplete.",
+      "Burns review: the public contiguous archive is still verified only through block 9513318, November 15 at 17:26 UTC. Recovery remains incomplete, so no claim of zero new qualifying burns is made. Current history and coverage labels: https://shizzyunchained.com/subnet-news/burns.",
+      "Owner holdings refresh again stopped at the runtime-schema compatibility guard. The last verified balances are retained; fresh owner holdings and transfer claims are not asserted.",
+      "Full 10% move investigations across both USD and TAO, identity transitions, Gamma spending totals and the revenue snapshot remain unfinished. Price changes are not assigned a cause from speculation."
+    ]
+  },
+  "storyOrder": [
+    "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+    "yuBot launches a reviewed marketplace for bots, skills and teams",
+    "SN132 Kitani adds a SillyTavern extension and referral access",
+    "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+    "SN116 Carbon announces a flat submission fee tied to alpha burns",
+    "SN50 Synth removes its owner allocation in a verified split change",
+    "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+    "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+    "SN93 Bitcast raises then removes its SN127 Gamma allocation"
+  ],
+  "upcomingUnlocks": []
+}

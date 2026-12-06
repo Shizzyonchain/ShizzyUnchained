@@ -1,0 +1,1432 @@
+{
+  "date": "2026-12-06",
+  "publicationComplete": false,
+  "coverageComplete": false,
+  "dailyWorkflowComplete": false,
+  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "preparedAt": "2026-12-06T15:12:54.242052+00:00",
+  "workingChecklist": "site-audit-2026-12-06/news-10-to-11-checklist.json",
+  "sourceLedger": [
+    {
+      "netuid": 110,
+      "headline": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/green_compute_/status/2129276096336007569",
+          "label": "Green Compute December 5 announcement"
+        },
+        {
+          "url": "https://www.green-compute.com/docs/gamma.md",
+          "label": "Gamma payment and signed-request documentation"
+        },
+        {
+          "url": "https://api.green-compute.com/platform/gamma",
+          "label": "Live Gamma acceptance and weekly credit limit"
+        },
+        {
+          "url": "https://www.green-compute.com/docs/agents.md",
+          "label": "Wallet-based agent rental documentation"
+        }
+      ],
+      "finding": "Green Compute announced Gamma payments and wallet-based agent rentals on December 5. Its public service API checked on December 6 reports that Gamma is enabled, the service is listed and payments are being accepted. This gives other subnets and agents a documented route to rent GPUs or use inference with service credits funded through Bittensor.\n\nThe provider credits one dollar per Gamma spent at its service hotkey. Its documentation supports signed hotkey requests for rentals, inference and account reads, with an optional sign-in route for an API key. The live API discloses a $5,000 weekly Gamma-credit ceiling; excess spends wait for a later week rather than becoming immediately usable credit. New-wallet account limits also apply.\n\nThe team says emissions have returned. This story verifies the announcement, documentation and live service-status response, not a completed GPU rental or an independent reconciliation of customer revenue. Gamma availability should not be confused with a large volume of paying customers.",
+      "uncertainty": "Service acceptance verified at its public API; no paid rental, revenue audit or independent emissions-restoration check."
+    },
+    {
+      "netuid": null,
+      "headline": "yuBot launches a reviewed marketplace for bots, skills and teams",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/yubotHQ/status/2129532534103187612",
+          "label": "yuBot Marketplace announcement, December 6"
+        },
+        {
+          "url": "https://yu.bot/marketplace",
+          "label": "Live marketplace and access requirements"
+        },
+        {
+          "url": "https://x.com/webuildscore/status/2129534126919151922",
+          "label": "Score invitation to subnet owners and planned BenchBot"
+        },
+        {
+          "url": "https://x.com/yubotHQ/status/2129354009618289151",
+          "label": "Team-reported private-model call share, December 5"
+        }
+      ],
+      "finding": "yuBot announced its Marketplace on December 6. The live catalog separates bots, experts, skills and blueprints, including packaged business and personal teams. Builders can use the published integration prompt to prepare a service for review and listing.\n\nThe public page labels entries as reviewed and lists capabilities spanning coding, storage, marketing and video editing. Logged-out visitors are offered a request-access route, so a visible catalog is not evidence that every visitor can immediately deploy a team. Score separately invited subnet owners to prepare integrations and described BenchBot as still to come.\n\nIn a December 5 usage update, yuBot said 91% of user model calls since inception went through private models. That is a team-reported share of calls, not a user count, audited revenue figure or independent security assessment. The marketplace is the new product development; the usage claim provides separate context.",
+      "uncertainty": "Catalog verified; entries were not installed, access is gated, and usage/security claims are not independently audited."
+    },
+    {
+      "netuid": 132,
+      "headline": "SN132 Kitani adds a SillyTavern extension and referral access",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/kitaniai/status/2129397612264767921",
+          "label": "Kitani extension announcement, December 5"
+        },
+        {
+          "url": "https://github.com/kitani-inc/SillyTavern-Kitani",
+          "label": "Extension source and requirements"
+        },
+        {
+          "url": "https://x.com/kitaniai/status/2129490855891505304",
+          "label": "Closed-access referral terms, December 6"
+        }
+      ],
+      "finding": "Kitani announced a SillyTavern provider extension on December 5. Its public repository adds Kitani to the chat-completion source menu and retrieves the model list from Kitani’s API, avoiding manual custom-endpoint setup. Users still need a Kitani account and API key.\n\nThe extension requires SillyTavern 1.20.0 or newer; the repository directs users to staging until that version is released. This is an optional integration, since the existing OpenAI-compatible endpoint remains usable without it. The repository was reviewed, but the extension was not installed for this report.\n\nOn December 6, Kitani also announced referral rewards of 25% on a referred customer’s first deposit and 10% afterward. Access was described as closed, obtainable by contacting the team. Those are announced program terms, not verified referral payouts.",
+      "uncertainty": "Public source and announcements verified; extension execution and referral payments not tested."
+    },
+    {
+      "netuid": 118,
+      "headline": "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://dittobench.ai/api/v1/public/leaderboard",
+          "label": "Live v19 leaderboard, December 6 snapshot"
+        },
+        {
+          "url": "https://github.com/ditto-assistant/ditto-subnet/blob/add8910317106da3e8e49577c242f54c87cf5bd3/research/dittobench-datagen/docs/dueling-bench.md",
+          "label": "Version 19 scoring specification"
+        },
+        {
+          "url": "https://github.com/ditto-assistant/ditto-subnet/pull/3704",
+          "label": "Merged ready-duel scheduling change"
+        }
+      ],
+      "finding": "Ditto’s public leaderboard returned 15 entries on December 6 and identified version 19 as its current, scoring and emission benchmark version. The v19 specification changes the dueling column to combine 25% data-generation performance with 75% unmasked generator performance, and applies a qualifier that reduces the overall composite when the data-generation score is below 0.8.\n\nSeparately, pull request 3704, merged December 5, changes scheduling to prefer ready dueling work while retaining fairness and quorum controls. These are operational changes to how miners are evaluated and how evaluation work reaches the queue. The live board and published changes were checked; this report did not reproduce benchmark runs or independently verify payout execution.",
+      "uncertainty": "Board version and merged changes verified; benchmark performance and payments not independently reproduced."
+    },
+    {
+      "netuid": 116,
+      "headline": "SN116 Carbon announces a flat submission fee tied to alpha burns",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/carbonphysicsai/status/2128892348797202506",
+          "label": "Carbon fee and burn-policy announcement, December 4"
+        }
+      ],
+      "finding": "In a December 4 announcement included here as catch-up coverage, Carbon set out a flat 0.025 TAO submission fee across its Physics AI challenges. The team says the full fee buys and burns SN116 alpha through the native add_stake_burn call, while local research remains free and infrastructure failures receive a free retry credit.\n\nCarbon described roughly 10 TAO per day of modeled buying pressure and reported nearly 7,000 submissions over 12 days in its first challenge. The daily amount is a model, not verified realized revenue or completed burns. This updates the competition’s stated economics; it does not establish that every challenge is currently accepting entries or resolve the separate grading-issue lead still under review.",
+      "uncertainty": "Announcement verified; modeled buying pressure and historical submission count are team claims, not an independently reconciled burn total."
+    },
+    {
+      "netuid": 50,
+      "headline": "SN50 Synth removes its owner allocation in a verified split change",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+          "label": "Finalized allocation execution and before/after evidence"
+        },
+        {
+          "url": "https://taostats.io/block/9644234",
+          "label": "Finalized block explorer"
+        }
+      ],
+      "finding": "A finalized December 3 transaction changed Synth’s allocation from 18% owner, 41% validator and 41% miner to 0% owner, 50% validator and 50% miner. The change was recovered and independently checked during today’s indexed-history review at block 9,644,234.\n\nThis is a dated catch-up item about the configured distribution, not a new December 6 transaction. It removes the owner share at that block while increasing the other two shares by nine percentage points each. It does not show an owner-wallet sale or establish realized returns for stakers.",
+      "uncertainty": "Finalized before/after storage verified at the event block; later configuration and realized yield are separate questions."
+    },
+    {
+      "netuid": 51,
+      "headline": "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+          "label": "Finalized allocation execution and before/after evidence"
+        },
+        {
+          "url": "https://taostats.io/block/9647775",
+          "label": "Finalized block explorer"
+        }
+      ],
+      "finding": "At finalized block 9,647,775 on December 4, Lium added a 1% Gamma allocation directed to SN75 Hippius. The validator share fell from about 41% to 40%, while the owner and miner allocation weights were unchanged.\n\nToday’s recovery verified the successful transaction and storage on each side of the block. This is configured Gamma routing toward Hippius, not proof that the resulting credits have already purchased storage or generated customer revenue. It is included as a missed December 4 change.",
+      "uncertainty": "Configured route independently verified; service spending and commercial relationship not established."
+    },
+    {
+      "netuid": 76,
+      "headline": "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+          "label": "Finalized allocation execution and before/after evidence"
+        },
+        {
+          "url": "https://taostats.io/block/9650658",
+          "label": "Finalized block explorer"
+        }
+      ],
+      "finding": "A December 4 change at block 9,650,658 moved Ormas’s Gamma weights from 3% for SN28 SayGM and 5% for SN53 Engy to 5% and 3%, respectively. Its combined allocation to those two destinations remained 8%, and the other allocation weights were unchanged.\n\nThe before/after storage and successful execution were independently checked today. This catch-up records a two-percentage-point shift between destinations. It does not establish the amount of credits spent or a new purchase of either service.",
+      "uncertainty": "Finalized routing change verified; no actual service spend inferred."
+    },
+    {
+      "netuid": 93,
+      "headline": "SN93 Bitcast raises then removes its SN127 Gamma allocation",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://shizzyunchained.com/evidence/2026-12-06-indexed-allocation-verification.json",
+          "label": "Finalized allocation execution and before/after evidence"
+        },
+        {
+          "url": "https://taostats.io/block/9662218",
+          "label": "Finalized block explorer"
+        }
+      ],
+      "finding": "Bitcast increased its Gamma allocation to SN127 from 0.1% to 0.2% at block 9,661,802 on December 6, then removed that destination at block 9,662,218. The final checked state retained 0.1% each for SN28 SayGM and SN53 Engy, alongside 18% owner, 41% validator and 40.8% miner allocations.\n\nThe transaction sequence matters: reporting only the earlier increase would miss the later removal. Both changes were verified against finalized execution and before/after storage. These small configuration changes do not establish actual service usage or explain Bitcast’s price action.",
+      "uncertainty": "Both finalized changes verified; later activity and service spending remain distinct."
+    }
+  ],
+  "chainReviews": {
+    "etao": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+      "evidence": "site-audit-2026-12-06/etao-health.json",
+      "reason": "Contiguous full-block backfill remains incomplete and public archives are not yet refreshed. Indexed allocation proofs are separately verified.",
+      "newsDisposition": "Selected finalized allocation changes published with permanent proof; no full-history completion or zero-burn claim."
+    },
+    "burns": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+      "evidence": "site-audit-2026-12-06/burn-health.json",
+      "reason": "Contiguous full-block backfill remains incomplete and public archives are not yet refreshed. Indexed allocation proofs are separately verified.",
+      "newsDisposition": "Selected finalized allocation changes published with permanent proof; no full-history completion or zero-burn claim."
+    }
+  },
+  "ownerHoldings": {
+    "status": "BLOCKED",
+    "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+    "reason": "Actual refresh attempt failed: Review runtime holdings schema before publishing this version. Last-good snapshot retained.",
+    "evidence": "public/evidence/owner-holdings-refresh-2026-12-06.json"
+  },
+  "marketReview": {
+    "observedAt": "2026-12-06T15:12:54.242052+00:00",
+    "source": "https://shizzyunchained.com/api/backend/v1/screener",
+    "basis": "Captured TAO snapshot; remaining dual-currency and causal-source checks disclosed",
+    "rows": [
+      {
+        "netuid": 51,
+        "change24hPct": -0.4872333538620398,
+        "change7dPct": -8.699338242049183
+      },
+      {
+        "netuid": 64,
+        "change24hPct": -0.11984868801268712,
+        "change7dPct": -2.381785728221334
+      },
+      {
+        "netuid": 4,
+        "change24hPct": -0.05910078301677533,
+        "change7dPct": -2.2161526300286205
+      },
+      {
+        "netuid": 8,
+        "change24hPct": 0.2700537074608747,
+        "change7dPct": -2.2829584285489632
+      },
+      {
+        "netuid": 53,
+        "change24hPct": 3.2008231158047216,
+        "change7dPct": 14.204920205728007
+      },
+      {
+        "netuid": 120,
+        "change24hPct": -0.5848932090321081,
+        "change7dPct": 1.306304893656198
+      },
+      {
+        "netuid": 44,
+        "change24hPct": 0.7134573281068863,
+        "change7dPct": -0.6843458586161649
+      },
+      {
+        "netuid": 9,
+        "change24hPct": -0.06878227034501425,
+        "change7dPct": -2.560556546232738
+      },
+      {
+        "netuid": 28,
+        "change24hPct": 1.7602145866980672,
+        "change7dPct": -1.0335697685627219
+      },
+      {
+        "netuid": 3,
+        "change24hPct": 0.03287717071806552,
+        "change7dPct": 0.4706797762774166
+      },
+      {
+        "netuid": 75,
+        "change24hPct": -1.13012215480876,
+        "change7dPct": -3.9785113671753347
+      },
+      {
+        "netuid": 110,
+        "change24hPct": 17.49034048785369,
+        "change7dPct": 27.716682113043788
+      },
+      {
+        "netuid": 68,
+        "change24hPct": 2.3067627884994346,
+        "change7dPct": 1.7394608825722797
+      },
+      {
+        "netuid": 56,
+        "change24hPct": 0.273283637527559,
+        "change7dPct": -0.7711202495370892
+      },
+      {
+        "netuid": 24,
+        "change24hPct": 3.27852409159328,
+        "change7dPct": -4.074665960030854
+      },
+      {
+        "netuid": 34,
+        "change24hPct": -0.029266460240075336,
+        "change7dPct": -7.069885351102445
+      },
+      {
+        "netuid": 93,
+        "change24hPct": 0.08912593294457943,
+        "change7dPct": -3.013841009154175
+      },
+      {
+        "netuid": 5,
+        "change24hPct": 0.2016917198018187,
+        "change7dPct": -1.0335656398159998
+      },
+      {
+        "netuid": 11,
+        "change24hPct": -1.9786828006835036,
+        "change7dPct": 42.124721680235666
+      },
+      {
+        "netuid": 48,
+        "change24hPct": -0.2413228474036339,
+        "change7dPct": -1.6249070444555698
+      },
+      {
+        "netuid": 14,
+        "change24hPct": 0.07927073782103457,
+        "change7dPct": -1.20304476835625
+      },
+      {
+        "netuid": 19,
+        "change24hPct": 0.03199343592642072,
+        "change7dPct": -1.4128826337341323
+      },
+      {
+        "netuid": 39,
+        "change24hPct": 0.9528857126318923,
+        "change7dPct": -9.639587525092733
+      },
+      {
+        "netuid": 114,
+        "change24hPct": -2.7387478401132106,
+        "change7dPct": 9.276042877642332
+      },
+      {
+        "netuid": 62,
+        "change24hPct": -0.37659789221666706,
+        "change7dPct": -4.234673874377194
+      },
+      {
+        "netuid": 107,
+        "change24hPct": -2.9614818554135103,
+        "change7dPct": -4.8527171728703395
+      },
+      {
+        "netuid": 80,
+        "change24hPct": 0.2085908616822812,
+        "change7dPct": 4.379156694028044
+      },
+      {
+        "netuid": 95,
+        "change24hPct": -35.75433417167977,
+        "change7dPct": -40.24228815317155
+      },
+      {
+        "netuid": 50,
+        "change24hPct": 7.839866239420034,
+        "change7dPct": 13.870836578811385
+      },
+      {
+        "netuid": 41,
+        "change24hPct": 2.598195327131045,
+        "change7dPct": -10.575987666216998
+      },
+      {
+        "netuid": 17,
+        "change24hPct": 0.10612487276709714,
+        "change7dPct": -2.933130435986926
+      },
+      {
+        "netuid": 74,
+        "change24hPct": 40.56197471254208,
+        "change7dPct": 87.75179960078563
+      },
+      {
+        "netuid": 52,
+        "change24hPct": -0.005639864756396738,
+        "change7dPct": -1.6412244472775732
+      },
+      {
+        "netuid": 1,
+        "change24hPct": -0.13562475471551846,
+        "change7dPct": -4.444296089836133
+      },
+      {
+        "netuid": 124,
+        "change24hPct": -0.2574200299158583,
+        "change7dPct": -6.256099227925977
+      },
+      {
+        "netuid": 112,
+        "change24hPct": 4.473987876094886,
+        "change7dPct": -2.717507251985811
+      },
+      {
+        "netuid": 15,
+        "change24hPct": 0.1281576540161575,
+        "change7dPct": -9.942535636164065
+      },
+      {
+        "netuid": 61,
+        "change24hPct": 1.18455990031978,
+        "change7dPct": 4.42939969292094
+      },
+      {
+        "netuid": 54,
+        "change24hPct": 1.8677947775422568,
+        "change7dPct": 1.5282781696980432
+      },
+      {
+        "netuid": 23,
+        "change24hPct": 1.09642333170793,
+        "change7dPct": 1.6233368722067159
+      },
+      {
+        "netuid": 77,
+        "change24hPct": -0.010864239559097303,
+        "change7dPct": -2.0952891724382905
+      },
+      {
+        "netuid": 12,
+        "change24hPct": -0.02395907307689656,
+        "change7dPct": -6.541218042414139
+      },
+      {
+        "netuid": 83,
+        "change24hPct": -0.18085884721758697,
+        "change7dPct": -3.5238667657544473
+      },
+      {
+        "netuid": 81,
+        "change24hPct": -0.004701843235573423,
+        "change7dPct": -3.0713291702428505
+      },
+      {
+        "netuid": 104,
+        "change24hPct": -0.1611931425895652,
+        "change7dPct": 8.44023371158712
+      },
+      {
+        "netuid": 43,
+        "change24hPct": -0.01851315807020723,
+        "change7dPct": -1.5765111803717216
+      },
+      {
+        "netuid": 13,
+        "change24hPct": 0.060908103084188155,
+        "change7dPct": -2.9337646176518115
+      },
+      {
+        "netuid": 33,
+        "change24hPct": 0.19774717921066076,
+        "change7dPct": 35.550712929051755
+      },
+      {
+        "netuid": 63,
+        "change24hPct": -1.002099973548812,
+        "change7dPct": -0.6330597046680287
+      },
+      {
+        "netuid": 25,
+        "change24hPct": -5.742505930798011,
+        "change7dPct": -15.088944281788928
+      },
+      {
+        "netuid": 10,
+        "change24hPct": 1.8120808015966892,
+        "change7dPct": 6.800126528783389
+      },
+      {
+        "netuid": 97,
+        "change24hPct": -0.7669999080154902,
+        "change7dPct": -9.651371394015364
+      },
+      {
+        "netuid": 30,
+        "change24hPct": -0.046146159420581055,
+        "change7dPct": -1.7430097566146345
+      },
+      {
+        "netuid": 85,
+        "change24hPct": 0.7431638609304368,
+        "change7dPct": -7.4753021422179735
+      },
+      {
+        "netuid": 2,
+        "change24hPct": -1.2824853988555278,
+        "change7dPct": -6.0256888658821435
+      },
+      {
+        "netuid": 18,
+        "change24hPct": -0.2617373739205742,
+        "change7dPct": -7.059726969667522
+      },
+      {
+        "netuid": 117,
+        "change24hPct": 6.073086701426623,
+        "change7dPct": -16.83222091403214
+      },
+      {
+        "netuid": 90,
+        "change24hPct": 1.8707644354902202,
+        "change7dPct": -10.229642215689035
+      },
+      {
+        "netuid": 32,
+        "change24hPct": -0.31027033985697766,
+        "change7dPct": -2.890717319004054
+      },
+      {
+        "netuid": 111,
+        "change24hPct": -0.7414508659576322,
+        "change7dPct": -7.035803590829615
+      },
+      {
+        "netuid": 79,
+        "change24hPct": -0.1456643457167892,
+        "change7dPct": -3.4880518219256653
+      },
+      {
+        "netuid": 22,
+        "change24hPct": -0.059100682698954125,
+        "change7dPct": -1.9839280890783038
+      },
+      {
+        "netuid": 128,
+        "change24hPct": -2.3149737954491565,
+        "change7dPct": 1.708216635878402
+      },
+      {
+        "netuid": 92,
+        "change24hPct": 0.2470895685260792,
+        "change7dPct": 3.5576497348789613
+      },
+      {
+        "netuid": 21,
+        "change24hPct": -0.20986395341107134,
+        "change7dPct": -14.698658339056212
+      },
+      {
+        "netuid": 88,
+        "change24hPct": -0.6216689148614286,
+        "change7dPct": 4.480004720970946
+      },
+      {
+        "netuid": 42,
+        "change24hPct": -1.1436596043469704,
+        "change7dPct": -4.091303770047853
+      },
+      {
+        "netuid": 89,
+        "change24hPct": -0.08544670898133565,
+        "change7dPct": -1.4237945722065652
+      },
+      {
+        "netuid": 37,
+        "change24hPct": -0.025539002964034038,
+        "change7dPct": -1.4110257685892926
+      },
+      {
+        "netuid": 29,
+        "change24hPct": -0.025437015866152702,
+        "change7dPct": -0.63745337990743
+      },
+      {
+        "netuid": 6,
+        "change24hPct": 0.8584670651000181,
+        "change7dPct": 0.02921266822467564
+      },
+      {
+        "netuid": 60,
+        "change24hPct": -0.10534760343902692,
+        "change7dPct": -3.6721594246822393
+      },
+      {
+        "netuid": 71,
+        "change24hPct": -1.6661728511755232,
+        "change7dPct": -4.650681161930017
+      },
+      {
+        "netuid": 121,
+        "change24hPct": -0.22739768801037205,
+        "change7dPct": -3.291728897866265
+      },
+      {
+        "netuid": 46,
+        "change24hPct": -0.14311936963241534,
+        "change7dPct": -10.135170347921862
+      },
+      {
+        "netuid": 105,
+        "change24hPct": 1.487709992608307,
+        "change7dPct": 4.701634042614903
+      },
+      {
+        "netuid": 66,
+        "change24hPct": -0.9973531176054389,
+        "change7dPct": -3.307590163063685
+      },
+      {
+        "netuid": 58,
+        "change24hPct": 0.9936782985186274,
+        "change7dPct": 7.83873904181426
+      },
+      {
+        "netuid": 82,
+        "change24hPct": 23.504101764748597,
+        "change7dPct": 0.8673085922049755
+      },
+      {
+        "netuid": 45,
+        "change24hPct": -0.13668711412232531,
+        "change7dPct": -1.4130283397393777
+      },
+      {
+        "netuid": 38,
+        "change24hPct": -0.31386469645616183,
+        "change7dPct": -4.204941779213985
+      },
+      {
+        "netuid": 27,
+        "change24hPct": 1.243455930830807,
+        "change7dPct": -1.6795966862975316
+      },
+      {
+        "netuid": 65,
+        "change24hPct": 2.558277461296842,
+        "change7dPct": -24.20326777436075
+      },
+      {
+        "netuid": 73,
+        "change24hPct": 0.15323586203924885,
+        "change7dPct": -2.9732718095678394
+      },
+      {
+        "netuid": 101,
+        "change24hPct": -0.19310825635684106,
+        "change7dPct": -4.6126084477116285
+      },
+      {
+        "netuid": 55,
+        "change24hPct": 0.15995839452285077,
+        "change7dPct": -11.830332862772849
+      },
+      {
+        "netuid": 72,
+        "change24hPct": -0.039185610682242786,
+        "change7dPct": -0.6208186359832206
+      },
+      {
+        "netuid": 20,
+        "change24hPct": -0.027518881186279365,
+        "change7dPct": -8.404629657063085
+      },
+      {
+        "netuid": 31,
+        "change24hPct": 1.6685263042657115,
+        "change7dPct": -10.00415222781676
+      },
+      {
+        "netuid": 106,
+        "change24hPct": 0.27534886433782607,
+        "change7dPct": -1.5221769080912078
+      },
+      {
+        "netuid": 94,
+        "change24hPct": 7.41486579126562,
+        "change7dPct": 0.9148027468396458
+      },
+      {
+        "netuid": 69,
+        "change24hPct": -0.08398724277985986,
+        "change7dPct": -3.2207905271846298
+      },
+      {
+        "netuid": 116,
+        "change24hPct": -3.569290611986689,
+        "change7dPct": 17.245349864251683
+      },
+      {
+        "netuid": 127,
+        "change24hPct": -0.7486622000750207,
+        "change7dPct": -10.440347991879964
+      },
+      {
+        "netuid": 123,
+        "change24hPct": -0.3158530000317632,
+        "change7dPct": -4.251799575192253
+      },
+      {
+        "netuid": 118,
+        "change24hPct": 0.2334665369828371,
+        "change7dPct": 2.0695453252385714
+      },
+      {
+        "netuid": 125,
+        "change24hPct": -0.04482757620832935,
+        "change7dPct": -0.4403215045906535
+      },
+      {
+        "netuid": 98,
+        "change24hPct": 0.7355432253984506,
+        "change7dPct": 0.11917621482192951
+      },
+      {
+        "netuid": 102,
+        "change24hPct": 20.865359192497316,
+        "change7dPct": 0.5905286453853912
+      },
+      {
+        "netuid": 126,
+        "change24hPct": -0.7153027669346325,
+        "change7dPct": -10.217047223953552
+      },
+      {
+        "netuid": 35,
+        "change24hPct": -0.46070737705924497,
+        "change7dPct": 4.624953214858647
+      },
+      {
+        "netuid": 100,
+        "change24hPct": -6.857687395436406,
+        "change7dPct": -8.965126108869889
+      },
+      {
+        "netuid": 91,
+        "change24hPct": 0.8411611197645655,
+        "change7dPct": -14.184776893771664
+      },
+      {
+        "netuid": 115,
+        "change24hPct": -0.10860623105521065,
+        "change7dPct": -1.2573491524168185
+      },
+      {
+        "netuid": 119,
+        "change24hPct": -0.11788429442901455,
+        "change7dPct": -3.290060228336664
+      },
+      {
+        "netuid": 87,
+        "change24hPct": -8.189982968154494,
+        "change7dPct": 6.034639454863579
+      },
+      {
+        "netuid": 67,
+        "change24hPct": -0.2394917416478724,
+        "change7dPct": -8.915388910419084
+      },
+      {
+        "netuid": 36,
+        "change24hPct": 6.134488007987252,
+        "change7dPct": 7.224351051091228
+      },
+      {
+        "netuid": 96,
+        "change24hPct": -0.321775614073026,
+        "change7dPct": -16.436924633113332
+      },
+      {
+        "netuid": 49,
+        "change24hPct": -3.2365091406828013,
+        "change7dPct": -74.74278298882926
+      },
+      {
+        "netuid": 26,
+        "change24hPct": 9.629837422754619,
+        "change7dPct": 5.871316388684581
+      },
+      {
+        "netuid": 122,
+        "change24hPct": 0.02882330882135004,
+        "change7dPct": -2.397593143913849
+      },
+      {
+        "netuid": 99,
+        "change24hPct": 10.428512117854677,
+        "change7dPct": -8.39408027491795
+      },
+      {
+        "netuid": 113,
+        "change24hPct": -3.1462167780051664,
+        "change7dPct": 34.544438575865335
+      },
+      {
+        "netuid": 59,
+        "change24hPct": 0.26745993052593087,
+        "change7dPct": 0.04367908640782332
+      },
+      {
+        "netuid": 40,
+        "change24hPct": -0.33956448930676725,
+        "change7dPct": -6.053172504776137
+      },
+      {
+        "netuid": 84,
+        "change24hPct": 11.783381371163278,
+        "change7dPct": 279.72390367248795
+      },
+      {
+        "netuid": 76,
+        "change24hPct": 0.8256911740645636,
+        "change7dPct": -9.406044803211232
+      },
+      {
+        "netuid": 108,
+        "change24hPct": -0.975303124800495,
+        "change7dPct": -8.742569120703111
+      },
+      {
+        "netuid": 47,
+        "change24hPct": -11.180576249692484,
+        "change7dPct": -1.1032207207017728
+      },
+      {
+        "netuid": 103,
+        "change24hPct": -0.7593823796548592,
+        "change7dPct": -6.549861891022198
+      },
+      {
+        "netuid": 70,
+        "change24hPct": 13.811149743340323,
+        "change7dPct": 1.0062598980566997
+      },
+      {
+        "netuid": 7,
+        "change24hPct": -4.2161253700115315,
+        "change7dPct": -69.23433978807485
+      },
+      {
+        "netuid": 132,
+        "change24hPct": -18.265396620372183,
+        "change7dPct": null
+      },
+      {
+        "netuid": 129,
+        "change24hPct": -5.523686919978426,
+        "change7dPct": -49.23455222435056
+      },
+      {
+        "netuid": 57,
+        "change24hPct": 3.811077799432915,
+        "change7dPct": 33.74953469054242
+      },
+      {
+        "netuid": 78,
+        "change24hPct": -16.223137594814336,
+        "change7dPct": 72.59806432934813
+      },
+      {
+        "netuid": 86,
+        "change24hPct": -13.037324736228278,
+        "change7dPct": -18.006767116995164
+      },
+      {
+        "netuid": 130,
+        "change24hPct": -9.671360650382898,
+        "change7dPct": -42.81369031580469
+      },
+      {
+        "netuid": 131,
+        "change24hPct": -18.18024596805781,
+        "change7dPct": null
+      },
+      {
+        "netuid": 133,
+        "change24hPct": -4.567262860254121,
+        "change7dPct": null
+      },
+      {
+        "netuid": 16,
+        "change24hPct": -2.702770174889134,
+        "change7dPct": -15.80474047946833
+      },
+      {
+        "netuid": 134,
+        "change24hPct": null,
+        "change7dPct": null
+      },
+      {
+        "netuid": 109,
+        "change24hPct": 0.04489326215596719,
+        "change7dPct": 0.3119572945853009
+      }
+    ],
+    "decisions": [
+      {
+        "netuid": 110,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 95,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 74,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 82,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 102,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 84,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 132,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 78,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 131,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 133,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 134,
+        "outcome": "excluded",
+        "reason": "Price change or missing history does not establish a verified causal news story. Official-source and registration continuity checks remain pending; no unsupported causal price narrative is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      }
+    ]
+  },
+  "marketMoveInvestigations": [
+    {
+      "netuid": 110,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 17.49034048785369
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 95,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -35.75433417167977
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 74,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 40.56197471254208
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 82,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 23.504101764748597
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 102,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 20.865359192497316
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 99,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 10.428512117854677
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 84,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 11.783381371163278
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 47,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -11.180576249692484
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 70,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": 13.811149743340323
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 132,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -18.265396620372183
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 78,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -16.223137594814336
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 86,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -13.037324736228278
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    },
+    {
+      "netuid": 131,
+      "status": "IN_PROGRESS",
+      "triggers": {
+        "change_24h": -18.18024596805781
+      },
+      "currency": "TAO",
+      "gap": "Desktop control failed, web Discord logged out. Official-source causality and complete USD trigger reconciliation pending."
+    }
+  ],
+  "pendingLeads": [
+    {
+      "subject": "Carbon grading issue and reopening schedule",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN102 evaluation delays",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN56 evaluation metrics",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN71 spending and reimbursements",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN111 schema 1.1",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN50 trading-book changes",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN76 Node.js update",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN8 collateral handling",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN81 settlements",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN94 containers",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN127 dataset",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN3 training corpus",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN24 sandbox",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN37 miner entry",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN134 new registration identity",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "fund and principal research",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "Green Compute revenue transparency",
+      "status": "unverified",
+      "reason": "Discovery only; original verification or complete source review pending"
+    },
+    {
+      "subject": "SN82 Noah emissions restoration block 9663718",
+      "status": "unverified",
+      "sources": [
+        "https://x.com/subnetradarcom/status/2129593054356992260"
+      ],
+      "reason": "Grok omission lead; requires finalized execution verification before assertion."
+    }
+  ],
+  "grokReview": {
+    "status": "IN_PROGRESS",
+    "identity": "ShizzyUnchained",
+    "conversationUrl": "https://x.com/i/grok?conversation=67d84f42-23ff-4df2-9f05-e883d39b7f5b",
+    "discovery": "Completed response inspected; leads under reconciliation",
+    "attention": "Completed approximate ranking inspected; no reliable counts, promotional examples excluded",
+    "omissions": "Completed and inspected: marketplace already added; SN82 Noah emission restoration at block 9663718 remains aggregator-only pending finalized verification; no reliable new fund claim established."
+  },
+  "discordReview": {
+    "status": "BLOCKED",
+    "surface": "Desktop then IAB",
+    "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+    "reason": "Desktop channel selection failed with unavailable coordinate geometry; IAB explicitly requested login. No channel messages counted reviewed."
+  },
+  "outletReview": [
+    {
+      "id": "alphagap",
+      "status": "IN_PROGRESS",
+      "url": "https://www.alphagap.io/feed",
+      "scope": "Visible feed from hours-old entries through older overlap and SN50 detail",
+      "finding": "Multiple leads; inaccurate or stale subnet identities prevent use without primary checks"
+    },
+    {
+      "id": "tao-outsider",
+      "status": "IN_PROGRESS",
+      "url": "https://www.taooutsider.com/blog/bittensor-daily-2026-12-06/",
+      "finding": "Ditto and other leads checked against primary evidence; remaining lead reconciliation pending"
+    }
+  ],
+  "requiredAccountReview": [
+    {
+      "account": "const_reborn",
+      "status": "IN_PROGRESS",
+      "scope": "Visible profile posts from December 3 through December 6",
+      "finding": "Green Compute and yuBot originals followed; full replies/media coverage incomplete"
+    }
+  ],
+  "fundPeopleReview": [],
+  "gammaReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Selected verified facts covered; full archive/totals or snapshot review unfinished."
+  },
+  "revenueReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Selected verified facts covered; full archive/totals or snapshot review unfinished."
+  },
+  "burnsReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Selected verified facts covered; full archive/totals or snapshot review unfinished."
+  },
+  "taoStatsReview": {
+    "checkedAt": "2026-12-06T13:58:25.334245+00:00",
+    "endpoint": "https://api.taostats.io/api/dtao/burned_alpha/v1",
+    "documentation": "https://docs.taostats.io/reference/get-burned-alpha",
+    "requestCount": 0,
+    "timestampStart": 1796561905,
+    "timestampEnd": 1796565505,
+    "scope": "One-hour indexed burn discovery; not full chain or backfill verification",
+    "status": "BLOCKED_NO_LOCAL_KEY"
+  },
+  "ratingReview": {
+    "status": "DONE",
+    "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+    "stories": [
+      {
+        "headline": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+        "stars": 4,
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-integration",
+        "consequence": "Four stars: a usable Gamma payment and wallet-access route connects subnet service credits to GPU rentals. Three understates the substantive integration; five is not supported by exceptional deployment or adoption evidence.",
+        "evidence": "Green Compute December 5 announcement; Gamma payment and signed-request documentation; Live Gamma acceptance and weekly credit limit; Wallet-based agent rental documentation",
+        "scope": "SN110 users and participants",
+        "uncertainty": "Service acceptance verified at its public API; no paid rental, revenue audit or independent emissions-restoration check.",
+        "adjacentRatingReason": "Four stars: a usable Gamma payment and wallet-access route connects subnet service credits to GPU rentals. Three understates the substantive integration; five is not supported by exceptional deployment or adoption evidence."
+      },
+      {
+        "headline": "yuBot launches a reviewed marketplace for bots, skills and teams",
+        "stars": 4,
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "Four stars: a live marketplace with a builder submission path materially broadens how services can be packaged and discovered. Three understates the product scope; five would overstate the demonstrated adoption and reach.",
+        "evidence": "yuBot Marketplace announcement, December 6; Live marketplace and access requirements; Score invitation to subnet owners and planned BenchBot; Team-reported private-model call share, December 5",
+        "scope": "Bittensor product users and developers",
+        "uncertainty": "Catalog verified; entries were not installed, access is gated, and usage/security claims are not independently audited.",
+        "adjacentRatingReason": "Four stars: a live marketplace with a builder submission path materially broadens how services can be packaged and discovered. Three understates the product scope; five would overstate the demonstrated adoption and reach."
+      },
+      {
+        "headline": "SN132 Kitani adds a SillyTavern extension and referral access",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "software-integration",
+        "consequence": "Three stars: a shipped client integration and bounded participation update simplify access for an existing user group. Two understates the functional addition; four would overstate this optional connector as a major platform launch.",
+        "evidence": "Kitani extension announcement, December 5; Extension source and requirements; Closed-access referral terms, December 6",
+        "scope": "SN132 users and participants",
+        "uncertainty": "Public source and announcements verified; extension execution and referral payments not tested.",
+        "adjacentRatingReason": "Three stars: a shipped client integration and bounded participation update simplify access for an existing user group. Two understates the functional addition; four would overstate this optional connector as a major platform launch."
+      },
+      {
+        "headline": "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "routine-competition",
+        "consequence": "Three stars: benchmark and scheduling changes materially affect miner participation within one competition. Two understates the scoring consequences; the routine-competition ceiling remains three.",
+        "evidence": "Live v19 leaderboard, December 6 snapshot; Version 19 scoring specification; Merged ready-duel scheduling change",
+        "scope": "SN118 users and participants",
+        "uncertainty": "Board version and merged changes verified; benchmark performance and payments not independently reproduced.",
+        "adjacentRatingReason": "Three stars: benchmark and scheduling changes materially affect miner participation within one competition. Two understates the scoring consequences; the routine-competition ceiling remains three."
+      },
+      {
+        "headline": "SN116 Carbon announces a flat submission fee tied to alpha burns",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "competition-economics",
+        "consequence": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims.",
+        "evidence": "Carbon fee and burn-policy announcement, December 4",
+        "scope": "SN116 users and participants",
+        "uncertainty": "Announcement verified; modeled buying pressure and historical submission count are team claims, not an independently reconciled burn total.",
+        "adjacentRatingReason": "Three stars: a defined submission charge changes participation costs and the stated token flow. Two understates the operational impact; modeled demand does not justify four-star adoption claims."
+      },
+      {
+        "headline": "SN50 Synth removes its owner allocation in a verified split change",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "emission-allocation",
+        "consequence": "Three stars: an 18-percentage-point owner-share removal is a meaningful subnet allocation change. Two understates the redistribution; it is not by itself a broader product or adoption breakthrough warranting four.",
+        "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+        "scope": "SN50 users and participants",
+        "uncertainty": "Finalized before/after storage verified at the event block; later configuration and realized yield are separate questions.",
+        "adjacentRatingReason": "Three stars: an 18-percentage-point owner-share removal is a meaningful subnet allocation change. Two understates the redistribution; it is not by itself a broader product or adoption breakthrough warranting four."
+      },
+      {
+        "headline": "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "gamma-allocation",
+        "consequence": "Three stars: a new cross-subnet Gamma allocation changes where Lium directs part of its rewards. Two understates the concrete routing change; four would overstate configuration as demonstrated service adoption.",
+        "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+        "scope": "SN51 users and participants",
+        "uncertainty": "Configured route independently verified; service spending and commercial relationship not established.",
+        "adjacentRatingReason": "Three stars: a new cross-subnet Gamma allocation changes where Lium directs part of its rewards. Two understates the concrete routing change; four would overstate configuration as demonstrated service adoption."
+      },
+      {
+        "headline": "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+        "stars": 2,
+        "rubricVersion": "2026-11-11",
+        "claimType": "gamma-allocation",
+        "consequence": "Two stars: a bounded redistribution between existing Gamma destinations is useful operational information. One understates the measurable change; three would overstate an unchanged total allocation without additional consequences.",
+        "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+        "scope": "SN76 users and participants",
+        "uncertainty": "Finalized routing change verified; no actual service spend inferred.",
+        "adjacentRatingReason": "Two stars: a bounded redistribution between existing Gamma destinations is useful operational information. One understates the measurable change; three would overstate an unchanged total allocation without additional consequences."
+      },
+      {
+        "headline": "SN93 Bitcast raises then removes its SN127 Gamma allocation",
+        "stars": 2,
+        "rubricVersion": "2026-11-11",
+        "claimType": "gamma-allocation",
+        "consequence": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact.",
+        "evidence": "Finalized allocation execution and before/after evidence; Finalized block explorer",
+        "scope": "SN93 users and participants",
+        "uncertainty": "Both finalized changes verified; later activity and service spending remain distinct.",
+        "adjacentRatingReason": "Two stars: the same-day reversal is useful allocation housekeeping with limited scale. One understates the need to correct the intermediate state; three would overstate its demonstrated impact."
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "DONE",
+    "checkedAt": "2026-12-06T15:12:54.242052+00:00",
+    "lead": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+    "reason": "Concrete Gamma-funded GPU service integration leads; new marketplace follows; routine integrations, competition and dated chain catch-ups are subordinate.",
+    "alternativesConsidered": [
+      "yuBot Marketplace",
+      "Ditto benchmark v19"
+    ],
+    "storyOrder": [
+      "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+      "yuBot launches a reviewed marketplace for bots, skills and teams",
+      "SN132 Kitani adds a SillyTavern extension and referral access",
+      "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+      "SN116 Carbon announces a flat submission fee tied to alpha burns",
+      "SN50 Synth removes its owner allocation in a verified split change",
+      "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+      "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+      "SN93 Bitcast raises then removes its SN127 Gamma allocation"
+    ],
+    "copyReviewed": true,
+    "sourceGapsDisclosed": true,
+    "desktopPhoneReview": "Pending live release verification",
+    "stories": [
+      {
+        "headline": "SN110 Green Compute adds Gamma-funded GPU rentals and wallet access",
+        "classification": "News",
+        "section": "Major developments",
+        "disposition": "selected"
+      },
+      {
+        "headline": "yuBot launches a reviewed marketplace for bots, skills and teams",
+        "classification": "News",
+        "section": "Major developments",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN132 Kitani adds a SillyTavern extension and referral access",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN118 Ditto runs benchmark v19 and prioritizes ready evaluation work",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN116 Carbon announces a flat submission fee tied to alpha burns",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN50 Synth removes its owner allocation in a verified split change",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN51 Lium assigns one percent of its allocation to Hippius Gamma",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN76 Ormas shifts Gamma allocation from Engy toward SayGM",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN93 Bitcast raises then removes its SN127 Gamma allocation",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      }
+    ]
+  }
+}
