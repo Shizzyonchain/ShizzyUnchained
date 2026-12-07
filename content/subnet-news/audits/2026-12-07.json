@@ -216,6 +216,40 @@
       ],
       "finding": "In a December 1 announcement resurfaced by TAO Daily on December 6, SN56 Gradients reported a 9.8% reduction in evaluation loss against a baseline engineer’s run. The team said two machine-learning engineers, one with a PhD, fine-tuned Qwen2.5-3B for English-to-Japanese translation using their own pipelines, while Gradients used the same data in an automated run.\n\nThe team’s benchmark page shows a 6.1% improvement for the second engineer against the same baseline. These are reported results for this specific task, not proof that the system generally outperforms engineers. The original announcement and benchmark page were checked; the experiment was not independently reproduced, and the announcement left the fuller cost and production-speed comparison for later.",
       "uncertainty": "Team-reported experiment not independently reproduced; not a general capability ranking. Full media review and cost/speed comparison remain outside this verification."
+    },
+    {
+      "netuid": 15,
+      "headline": "SN15 ORO reports comparable simulated profits at lower inference cost",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/oroagents/status/2129001592099615194",
+          "label": "ORO original results, December 4"
+        },
+        {
+          "url": "https://oroagents.com/benchmarks/smb-bench",
+          "label": "ORO simulation methodology and older report leaderboard"
+        }
+      ],
+      "finding": "In its December 4 SMB Bench update, SN15 ORO reported Gemini 4 Neon averaging $7,892 in simulated quarterly profit at $72.30 in inference cost per run, compared with GPT-6 Astra at $7,749 and $213. ORO explicitly said the $143 profit difference falls within run-to-run noise, so the result is comparable performance at roughly one-third of the inference cost, rather than a decisive profit lead.\n\nThe test simulates a produce wholesaler over 90 days; these figures are not business revenue earned by the subnet. ORO said all 54 Neon runs completed, with 49 profitable. Its original post was verified; the public technical report still displays an older leaderboard, and the new runs were not independently reproduced.",
+      "uncertainty": "Results not independently reproduced; older report leaderboard does not yet show the new model."
+    },
+    {
+      "netuid": 110,
+      "headline": "SN110 Green Compute publishes revenue and buyback breakdowns",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://www.green-compute.com/revenue",
+          "label": "Green Compute revenue, contracts and buyback dashboard"
+        },
+        {
+          "url": "https://x.com/const_reborn/status/2129251130311926059",
+          "label": "Const disclosure post, December 5"
+        }
+      ],
+      "finding": "SN110 Green Compute’s public dashboard separates customer revenue, treasury buybacks and Gamma activity, following Const’s December 5 post highlighting the disclosure. At its December 7, 15:51 UTC update, the team’s dashboard reported $191,779.39 in total revenue: $183,075 from contracts and $8,704.39 from on-demand usage. It separately reported $53,073.58 in total buybacks, including $0.22 attributed to Gamma.\n\nThe contract view lists $150,000 paid under an SN9 IOTA budget and $33,075 from a private client. Buyback rows link to transactions and distinguish purchase dates from later treasury transfers. These are the project’s published figures, not an independent audit of customer payments; buybacks are not additional revenue, and treasury holdings are not proof that tokens were burned.",
+      "uncertainty": "Customer payments and linked transactions were not independently audited in this review; no burn or new contract claim."
     }
   ],
   "chainReviews": {
@@ -1435,6 +1469,30 @@
       ],
       "priorCoverage": "No matching original URL, translation task or 9.8% result found in December editions before addition.",
       "leadRationale": "Dated catch-up research item; preserve original December 1 event date and existing lead. No second roundup."
+    },
+    {
+      "checkedAt": "2026-12-07T15:55:04.126746+00:00",
+      "headlines": [
+        "SN15 ORO reports comparable simulated profits at lower inference cost"
+      ],
+      "evidence": [
+        "oro-dec4-original.txt",
+        "oro-benchmark-report.txt"
+      ],
+      "priorCoverage": "No matching original or dashboard URL in December editions before addition.",
+      "leadRationale": "Dated follow-up with original announcement date; preserve existing lead and single roundup."
+    },
+    {
+      "checkedAt": "2026-12-07T15:55:04.126746+00:00",
+      "headlines": [
+        "SN110 Green Compute publishes revenue and buyback breakdowns"
+      ],
+      "evidence": [
+        "green-compute-revenue-dec7.txt",
+        "green-compute-const-dec5.txt"
+      ],
+      "priorCoverage": "No matching original or dashboard URL in December editions before addition.",
+      "leadRationale": "Dated follow-up with original announcement date; preserve existing lead and single roundup."
     }
   ]
 }

@@ -239,7 +239,35 @@
     {
       "netuid": 110,
       "name": "Green Compute",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN110 Green Compute publishes revenue and buyback breakdowns",
+          "summary": "SN110 Green Compute’s public dashboard separates customer revenue, treasury buybacks and Gamma activity, following Const’s December 5 post highlighting the disclosure. At its December 7, 15:51 UTC update, the team’s dashboard reported $191,779.39 in total revenue: $183,075 from contracts and $8,704.39 from on-demand usage. It separately reported $53,073.58 in total buybacks, including $0.22 attributed to Gamma.\n\nThe contract view lists $150,000 paid under an SN9 IOTA budget and $33,075 from a private client. Buyback rows link to transactions and distinguish purchase dates from later treasury transfers. These are the project’s published figures, not an independent audit of customer payments; buybacks are not additional revenue, and treasury holdings are not proof that tokens were burned.",
+          "rating": 3,
+          "ratingReason": "Three stars: the accessible breakdown materially improves readers’ ability to examine this subnet’s reported business activity. Two understates the disclosure; four would overstate a reporting update as new customer adoption or independently audited growth.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://www.green-compute.com/revenue",
+              "label": "Green Compute revenue, contracts and buyback dashboard"
+            },
+            {
+              "url": "https://x.com/const_reborn/status/2129251130311926059",
+              "label": "Const disclosure post, December 5"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "revenue-disclosure",
+            "consequence": "Three stars: the accessible breakdown materially improves readers’ ability to examine this subnet’s reported business activity. Two understates the disclosure; four would overstate a reporting update as new customer adoption or independently audited growth.",
+            "evidence": "Original dated announcement and official supporting page inspected; exact observations saved in dated audit.",
+            "scope": "Published cumulative revenue and buyback categories at the displayed cutoff",
+            "uncertainty": "Customer payments and linked transactions were not independently audited in this review; no burn or new contract claim.",
+            "adjacentRatingReason": "Three stars: the accessible breakdown materially improves readers’ ability to examine this subnet’s reported business activity. Two understates the disclosure; four would overstate a reporting update as new customer adoption or independently audited growth."
+          }
+        }
+      ]
     },
     {
       "netuid": 68,
@@ -447,7 +475,35 @@
     {
       "netuid": 15,
       "name": "ORO",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN15 ORO reports comparable simulated profits at lower inference cost",
+          "summary": "In its December 4 SMB Bench update, SN15 ORO reported Gemini 4 Neon averaging $7,892 in simulated quarterly profit at $72.30 in inference cost per run, compared with GPT-6 Astra at $7,749 and $213. ORO explicitly said the $143 profit difference falls within run-to-run noise, so the result is comparable performance at roughly one-third of the inference cost, rather than a decisive profit lead.\n\nThe test simulates a produce wholesaler over 90 days; these figures are not business revenue earned by the subnet. ORO said all 54 Neon runs completed, with 49 profitable. Its original post was verified; the public technical report still displays an older leaderboard, and the new runs were not independently reproduced.",
+          "rating": 3,
+          "ratingReason": "Three stars: a concrete benchmark update adds useful evidence about agent cost and reliability. Two understates the measured comparison; four would overstate the consequences of this bounded simulation result.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/oroagents/status/2129001592099615194",
+              "label": "ORO original results, December 4"
+            },
+            {
+              "url": "https://oroagents.com/benchmarks/smb-bench",
+              "label": "ORO simulation methodology and older report leaderboard"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "research",
+            "consequence": "Three stars: a concrete benchmark update adds useful evidence about agent cost and reliability. Two understates the measured comparison; four would overstate the consequences of this bounded simulation result.",
+            "evidence": "Original dated announcement and official supporting page inspected; exact observations saved in dated audit.",
+            "scope": "Team-reported benchmark results",
+            "uncertainty": "Results not independently reproduced; older report leaderboard does not yet show the new model.",
+            "adjacentRatingReason": "Three stars: a concrete benchmark update adds useful evidence about agent cost and reliability. Two understates the measured comparison; four would overstate the consequences of this bounded simulation result."
+          }
+        }
+      ]
     },
     {
       "netuid": 61,
@@ -1045,7 +1101,8 @@
       "Post-publication review: Hippius CDN announcement and complete operating documentation; Tatsu December 6 Sunday update including ChipForge. Original dates retained.",
       "Robotensor December 6 recap followed to December 3 Motion Studio original; simulation scope verified. DeBot launch already covered November 29; full interview and video remain unreviewed.",
       "SN3 and SN24 native Discord messages inspected. SN3 December 3 Nemotron update already covered December 4. SN24 December 6 competition counts verified as team-reported; full thread and earlier overlap remain unreviewed.",
-      "TAO Daily December 6 Gradients article and December 7 promotion followed to the December 1 original and official benchmark. Settled animated figures checked; experiment not independently reproduced."
+      "TAO Daily December 6 Gradients article and December 7 promotion followed to the December 1 original and official benchmark. Settled animated figures checked; experiment not independently reproduced.",
+      "ORO December 4 original and SMB Bench methodology; Green Compute December 5 disclosure and December 7 revenue dashboard including contract tab. Team-reported results remain attributed; no independent replication or payment audit claimed."
     ],
     "gaps": [
       "The full outlet, required-account, fund/principal and subnet checklist remains in progress. This edition does not claim exhaustive coverage; further verified additions will be made to this same report.",
@@ -1068,6 +1125,8 @@
     "Tatsu reports mainnet payment testing for TatsuOS",
     "SN58 Attune introduces Motion Studio for simulated robot choreography",
     "SN56 Gradients reports lower evaluation loss in a translation fine-tuning comparison",
+    "SN15 ORO reports comparable simulated profits at lower inference cost",
+    "SN110 Green Compute publishes revenue and buyback breakdowns",
     "SN24 ms.computer reports 65 website entries from 34 builders",
     "Taostats publishes four walkthroughs for using Gamma credits"
   ],
