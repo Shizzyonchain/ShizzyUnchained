@@ -1,0 +1,1291 @@
+{
+  "date": "2026-12-07",
+  "publicationComplete": false,
+  "coverageComplete": false,
+  "dailyWorkflowComplete": false,
+  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "preparedAt": "2026-12-07T15:14:13.998080+00:00",
+  "workingChecklist": "site-audit-2026-12-07/news-10-to-11-checklist.json",
+  "sourceLedger": [
+    {
+      "netuid": null,
+      "headline": "Const outlines proposed pool caps and seven-day limits for subnet positions",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1579211789743292548",
+          "label": "Const design-parameter statement, December 6"
+        }
+      ],
+      "finding": "In Bittensor’s Rao Discord channel on December 6, Const described a proposed rollout with maximum short and long exposure at 1% of TAO liquidity and a seven-day maximum duration. He said pool caps would limit exposure and allow the chain to halt new operations of a type while existing positions mature.\n\nThese are announced design parameters, not evidence that shorting or lending is live. The message refers to a GitHub design; this report has verified the original Discord statement, not an activated implementation or the complete specification. Questions about how the cap applies to individual users remain unresolved in the reviewed discussion.",
+      "uncertainty": "Original statement verified; full design, cap granularity, deployment and launch date not established."
+    },
+    {
+      "netuid": 75,
+      "headline": "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/Hippius_cloud/status/2129863508758045039",
+          "label": "Hippius integration update, December 7"
+        },
+        {
+          "url": "https://hub.hippius.com",
+          "label": "Live model and container Hub"
+        }
+      ],
+      "finding": "Hippius explained on December 7 that existing Hugging Face tooling can point at its Hub by changing the endpoint, with Docker images stored alongside models. The live Hub provides model and container catalogs and documents compatibility with the Hugging Face CLI, libraries and Git.\n\nThis is a follow-up to the Hub rebuild covered on December 4, focused on how developers use it. Public model downloads are available without an account; uploads require an account and the stated balance requirement. The catalog and integration instructions were checked, but no upload or paid storage test was performed.",
+      "uncertainty": "Catalog and instructions verified; no upload, durability test or independent adoption measurement."
+    },
+    {
+      "netuid": null,
+      "headline": "yuBot previews Jony design expert and plans public release this week",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/yubotHQ/status/2129905880455946702",
+          "label": "Jony preview and public-release plan, December 7"
+        }
+      ],
+      "finding": "yuBot introduced Jony, a design expert, in a December 7 demonstration and said its public release is planned for this week as beta access ends. The team describes a workflow in which users request a design, iterate and receive the result.\n\nThis follows the Marketplace launch covered yesterday. Today’s new information is the design expert and announced release window, not a second marketplace launch. The demonstration announcement was verified; this report did not independently run the expert, and the planned public opening is not yet a completed release.",
+      "uncertainty": "Team demonstration and plan verified; expert operation and public access not independently tested."
+    },
+    {
+      "netuid": 28,
+      "headline": "SN28 SayGM reports November model preferences across its users",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/say_gm_/status/2129863496766468493",
+          "label": "SayGM November model-usage report, December 7"
+        }
+      ],
+      "finding": "SayGM said on December 7 that more than one in three users ran DeepSeek V4.1 Flash during November. It also reported that Claude models occupied seven of its top eight positions by spending.\n\nThe two measures describe different behavior: how many users tried a model and where spending went. They are team-reported usage figures, not an absolute customer count or an independently audited revenue total. The announcement offers a view of model demand through the service without establishing how much revenue the subnet generated.",
+      "uncertainty": "Team-reported relative measures; absolute users and revenue not independently audited."
+    },
+    {
+      "netuid": 116,
+      "headline": "SN116 Carbon publishes revised exam versions without reopening submissions",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/carbonphysicsai/Carbon/commit/18ebbb83ae8966567bf0e499e21f2a30acdfb5a1",
+          "label": "Carbon exam-version update, December 7 UTC"
+        },
+        {
+          "url": "https://github.com/carbonphysicsai/Carbon/blob/f361079904082127eccf61eaa708da4a9bb1441c/docs/QUICKSTART.md",
+          "label": "Published evaluation and participation guide"
+        }
+      ],
+      "finding": "Carbon published RB2.1, AIChipCooling1.1 and Motor1.10 in a December 7 UTC repository update. The change updates starter kits, quick-start documentation and challenge endpoints, with revised build and scoring constraints. The release explicitly says it does not open an exam.\n\nThe published guide explains hidden evaluation cases and requires predictions to remain consistent when a design is evaluated independently or alongside other designs. This is an update to the competition’s documented evaluation setup, separate from yesterday’s submission-fee story. The source and guide were reviewed; benchmark runs and reopening were not independently verified.",
+      "uncertainty": "Published changes verified; no exam reopening or reproduced score claimed."
+    },
+    {
+      "netuid": 76,
+      "headline": "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://github.com/heroncovelabs/ormas-subnet/releases/tag/v0.0.6",
+          "label": "Ormas v0.0.6 release, December 5"
+        }
+      ],
+      "finding": "Ormas release v0.0.6, published December 5 and included here as catch-up coverage, adds a Node.js task profile alongside its Python profiles. Its release notes specify Node 22.23.2 and npm 10.9.8, retain compatibility with the previous catalog and provide a new measured Nitro manifest.\n\nThe upgrade instructions tell miners to drain leases, back up their setup, install the update, re-register and run qualification checks. Published support for a profile does not by itself prove that production jobs using it are being admitted. This report checked the release notes without installing or running a miner.",
+      "uncertainty": "Release verified; production job admission and miner execution not tested."
+    },
+    {
+      "netuid": 56,
+      "headline": "SN56 Gradients reiterates repository-access checks for miners",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1311360495428702240/1579449777391796316",
+          "label": "Gradients team access guidance, December 7"
+        },
+        {
+          "url": "https://discord.com/channels/799672011265015819/1311360495428702240/1579497768567705681",
+          "label": "Owner guidance on validator signature and nonce"
+        }
+      ],
+      "finding": "Gradients team members reminded miners on December 7 to restrict access to private training repositories and use limited, temporary read-only credentials where appropriate. The subnet owner also instructed miners to verify the official validator hotkey signature and request nonce.\n\nThe practical update is the access-control guidance. The reviewed discussion does not establish that the platform suffered a confirmed breach, so this report does not repeat stronger third-party descriptions of an incident. Miners should distinguish a request claiming to come from a validator from a request whose signature has actually been checked.",
+      "uncertainty": "Team guidance verified; no confirmed platform breach or attribution of misconduct."
+    },
+    {
+      "netuid": null,
+      "headline": "Taostats publishes four walkthroughs for using Gamma credits",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/taostats/status/2129863501598314999",
+          "label": "Taostats four-part Gamma tutorial thread, December 7"
+        }
+      ],
+      "finding": "Taostats published a December 7 tutorial thread covering minting Gamma with TAO, minting from stake, setting a spender and spending credits. The series separates creating service credits from authorizing another key to use them.\n\nThis is educational material for an existing feature, not a new network activation. The thread and its four tutorial entries were checked; the videos were not continuously reviewed and no wallet transaction was performed.",
+      "uncertainty": "Thread entries verified; no transaction or full video playback verification."
+    }
+  ],
+  "chainReviews": {
+    "etao": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-07T15:14:13.998080+00:00",
+      "evidence": "site-audit-2026-12-07/etao-health.json",
+      "reason": "Public contiguous history remains incomplete. Separate recovery scan is in progress.",
+      "newsDisposition": "No zero-event or complete-history claim; public coverage gap disclosed."
+    },
+    "burns": {
+      "status": "BLOCKED",
+      "checkedAt": "2026-12-07T15:14:13.998080+00:00",
+      "evidence": "site-audit-2026-12-07/burn-health.json",
+      "reason": "Public contiguous history remains incomplete. Separate recovery scan is in progress.",
+      "newsDisposition": "No zero-event or complete-history claim; public coverage gap disclosed."
+    }
+  },
+  "ownerHoldings": {
+    "status": "BLOCKED",
+    "checkedAt": "2026-12-07T15:14:13.998080+00:00",
+    "reason": "Actual December 7 refresh failed: Review runtime holdings schema before publishing this version. Last-good snapshot retained.",
+    "evidence": "public/evidence/owner-holdings-refresh-2026-12-07.json"
+  },
+  "marketReview": {
+    "observedAt": "2026-12-07T15:14:13.998080+00:00",
+    "source": "https://shizzyunchained.com/api/backend/v1/screener",
+    "basis": "Captured TAO snapshot; dual-currency investigations incomplete",
+    "rows": [
+      {
+        "netuid": 51,
+        "change24hPct": -0.5510357869529567,
+        "change7dPct": -8.663773323646947
+      },
+      {
+        "netuid": 64,
+        "change24hPct": -0.1268778683310903,
+        "change7dPct": -2.722557272281382
+      },
+      {
+        "netuid": 4,
+        "change24hPct": -0.25020385899290193,
+        "change7dPct": -0.7500567834399242
+      },
+      {
+        "netuid": 8,
+        "change24hPct": -0.08639227946455544,
+        "change7dPct": -1.933961593670142
+      },
+      {
+        "netuid": 53,
+        "change24hPct": 3.7432448619221357,
+        "change7dPct": 7.355260927342779
+      },
+      {
+        "netuid": 120,
+        "change24hPct": -0.23474344243711862,
+        "change7dPct": -0.3465306137112597
+      },
+      {
+        "netuid": 44,
+        "change24hPct": 0.799650864394228,
+        "change7dPct": -0.7917925015723029
+      },
+      {
+        "netuid": 9,
+        "change24hPct": 0.6751215700681704,
+        "change7dPct": -0.6105449911777949
+      },
+      {
+        "netuid": 28,
+        "change24hPct": 2.8235627099028497,
+        "change7dPct": -1.720674705163914
+      },
+      {
+        "netuid": 3,
+        "change24hPct": -0.056234320682351055,
+        "change7dPct": 0.6007039698112249
+      },
+      {
+        "netuid": 75,
+        "change24hPct": 0.3104181777252329,
+        "change7dPct": -2.932253797918861
+      },
+      {
+        "netuid": 110,
+        "change24hPct": 5.31225117605701,
+        "change7dPct": 24.942137927335754
+      },
+      {
+        "netuid": 68,
+        "change24hPct": -0.9693684649488987,
+        "change7dPct": 0.8838365700523655
+      },
+      {
+        "netuid": 56,
+        "change24hPct": -0.1791296500997857,
+        "change7dPct": -0.8673389989831106
+      },
+      {
+        "netuid": 34,
+        "change24hPct": 0.03677371226520902,
+        "change7dPct": -7.229228328331402
+      },
+      {
+        "netuid": 24,
+        "change24hPct": -2.066060235176472,
+        "change7dPct": -8.411910016735769
+      },
+      {
+        "netuid": 93,
+        "change24hPct": 0.8510566856367257,
+        "change7dPct": -3.330106756358606
+      },
+      {
+        "netuid": 5,
+        "change24hPct": 0.12070480386477064,
+        "change7dPct": -0.5914189268397453
+      },
+      {
+        "netuid": 95,
+        "change24hPct": 54.12582738964256,
+        "change7dPct": -6.943899083934251
+      },
+      {
+        "netuid": 11,
+        "change24hPct": -0.7508505427364567,
+        "change7dPct": 20.27260357808594
+      },
+      {
+        "netuid": 48,
+        "change24hPct": -0.31897591464546177,
+        "change7dPct": -2.275371342897171
+      },
+      {
+        "netuid": 14,
+        "change24hPct": -0.04820387846476543,
+        "change7dPct": -1.1217611842657207
+      },
+      {
+        "netuid": 19,
+        "change24hPct": 0.676705307004754,
+        "change7dPct": -0.9017289864953296
+      },
+      {
+        "netuid": 39,
+        "change24hPct": 0.28592037949339105,
+        "change7dPct": -8.326762155820441
+      },
+      {
+        "netuid": 107,
+        "change24hPct": 3.708436659499774,
+        "change7dPct": -0.11060192908247447
+      },
+      {
+        "netuid": 62,
+        "change24hPct": 0.29066924362091096,
+        "change7dPct": -3.775860373934029
+      },
+      {
+        "netuid": 41,
+        "change24hPct": 3.495055522111866,
+        "change7dPct": -6.944530923215205
+      },
+      {
+        "netuid": 80,
+        "change24hPct": 0.329387304323979,
+        "change7dPct": 4.4434434783712025
+      },
+      {
+        "netuid": 114,
+        "change24hPct": -6.720232578023271,
+        "change7dPct": 0.9491396358539022
+      },
+      {
+        "netuid": 17,
+        "change24hPct": -0.3315033203837712,
+        "change7dPct": -3.170295018714281
+      },
+      {
+        "netuid": 50,
+        "change24hPct": -2.8345995026349105,
+        "change7dPct": 12.646305239830408
+      },
+      {
+        "netuid": 74,
+        "change24hPct": -2.7908337112143795,
+        "change7dPct": 81.55728215798729
+      },
+      {
+        "netuid": 52,
+        "change24hPct": -0.013278296474126063,
+        "change7dPct": -1.6416096136710823
+      },
+      {
+        "netuid": 1,
+        "change24hPct": -0.3856523807222715,
+        "change7dPct": -4.456715422772038
+      },
+      {
+        "netuid": 124,
+        "change24hPct": -0.16206741125845614,
+        "change7dPct": -9.05773730010201
+      },
+      {
+        "netuid": 112,
+        "change24hPct": 1.0174341821075175,
+        "change7dPct": -8.594971124140512
+      },
+      {
+        "netuid": 15,
+        "change24hPct": -0.03437219379239945,
+        "change7dPct": -9.764445410070609
+      },
+      {
+        "netuid": 61,
+        "change24hPct": 0.44313461682203076,
+        "change7dPct": 4.551997090835285
+      },
+      {
+        "netuid": 54,
+        "change24hPct": 0.5412443807197663,
+        "change7dPct": -2.271125171599713
+      },
+      {
+        "netuid": 23,
+        "change24hPct": 0.5839805331397263,
+        "change7dPct": -7.105193077970964
+      },
+      {
+        "netuid": 77,
+        "change24hPct": -0.1760343205108514,
+        "change7dPct": -2.230769803967593
+      },
+      {
+        "netuid": 12,
+        "change24hPct": -0.029309485756451967,
+        "change7dPct": -8.37318702885663
+      },
+      {
+        "netuid": 83,
+        "change24hPct": -0.27789347911076134,
+        "change7dPct": -3.5829554639118837
+      },
+      {
+        "netuid": 81,
+        "change24hPct": 0.25705400869521183,
+        "change7dPct": -3.6546016093646503
+      },
+      {
+        "netuid": 104,
+        "change24hPct": -0.8181883169133372,
+        "change7dPct": 6.111480819443622
+      },
+      {
+        "netuid": 43,
+        "change24hPct": -0.006224502098677189,
+        "change7dPct": -1.5592997080529145
+      },
+      {
+        "netuid": 13,
+        "change24hPct": -0.16141204807756884,
+        "change7dPct": -2.750515447914397
+      },
+      {
+        "netuid": 25,
+        "change24hPct": 4.559456977647566,
+        "change7dPct": -10.000337150399751
+      },
+      {
+        "netuid": 33,
+        "change24hPct": 0.14845912199129185,
+        "change7dPct": 37.26567997765987
+      },
+      {
+        "netuid": 10,
+        "change24hPct": 1.4087675585672936,
+        "change7dPct": 6.604777418913276
+      },
+      {
+        "netuid": 63,
+        "change24hPct": -0.8226480164801014,
+        "change7dPct": -1.5172545140769849
+      },
+      {
+        "netuid": 97,
+        "change24hPct": -0.07933343366953415,
+        "change7dPct": -6.263003189472454
+      },
+      {
+        "netuid": 85,
+        "change24hPct": 0.6102193041370169,
+        "change7dPct": -7.262078477622084
+      },
+      {
+        "netuid": 30,
+        "change24hPct": -0.1541819078486699,
+        "change7dPct": -2.5817829375009196
+      },
+      {
+        "netuid": 2,
+        "change24hPct": -0.057416164458279,
+        "change7dPct": -6.024938647977139
+      },
+      {
+        "netuid": 18,
+        "change24hPct": -0.2977323621325653,
+        "change7dPct": -3.5185576908624254
+      },
+      {
+        "netuid": 117,
+        "change24hPct": -5.481882592151257,
+        "change7dPct": -17.50456489170455
+      },
+      {
+        "netuid": 90,
+        "change24hPct": -1.6056183472345675,
+        "change7dPct": -10.40866133906241
+      },
+      {
+        "netuid": 32,
+        "change24hPct": 0.6269477824967558,
+        "change7dPct": -2.0845525626222523
+      },
+      {
+        "netuid": 111,
+        "change24hPct": -0.5738666330795935,
+        "change7dPct": -6.985971295666082
+      },
+      {
+        "netuid": 79,
+        "change24hPct": -0.08301339716864632,
+        "change7dPct": -2.8803446119055227
+      },
+      {
+        "netuid": 22,
+        "change24hPct": 0.03268726857681776,
+        "change7dPct": -1.613046522658997
+      },
+      {
+        "netuid": 92,
+        "change24hPct": -2.966267155500762,
+        "change7dPct": 4.601464771389225
+      },
+      {
+        "netuid": 128,
+        "change24hPct": -5.2536518083360795,
+        "change7dPct": -5.587455730615561
+      },
+      {
+        "netuid": 88,
+        "change24hPct": 0.1690418139786956,
+        "change7dPct": 3.632215039002718
+      },
+      {
+        "netuid": 42,
+        "change24hPct": -0.20716411164262308,
+        "change7dPct": -4.040151863038684
+      },
+      {
+        "netuid": 89,
+        "change24hPct": -0.45629412148939535,
+        "change7dPct": -1.1634288799082273
+      },
+      {
+        "netuid": 37,
+        "change24hPct": 0.003565467648834155,
+        "change7dPct": -1.352028497905649
+      },
+      {
+        "netuid": 29,
+        "change24hPct": -0.025641877699650786,
+        "change7dPct": -0.6387913293159329
+      },
+      {
+        "netuid": 21,
+        "change24hPct": -13.286157600098578,
+        "change7dPct": -24.685053663406777
+      },
+      {
+        "netuid": 60,
+        "change24hPct": 2.0033754553126033,
+        "change7dPct": -6.0753584259837154
+      },
+      {
+        "netuid": 6,
+        "change24hPct": -0.18736229401410598,
+        "change7dPct": -0.8241377730427057
+      },
+      {
+        "netuid": 71,
+        "change24hPct": -0.4471582850675659,
+        "change7dPct": -4.843243052227285
+      },
+      {
+        "netuid": 121,
+        "change24hPct": -0.19224632410708645,
+        "change7dPct": -3.448787034117741
+      },
+      {
+        "netuid": 46,
+        "change24hPct": -0.03226141296216789,
+        "change7dPct": -4.606262064744926
+      },
+      {
+        "netuid": 105,
+        "change24hPct": 0.6522683234043536,
+        "change7dPct": 3.1696110607627346
+      },
+      {
+        "netuid": 58,
+        "change24hPct": 1.3060748491589984,
+        "change7dPct": 12.569006116927016
+      },
+      {
+        "netuid": 66,
+        "change24hPct": -0.47214171612390055,
+        "change7dPct": -3.0951958170919034
+      },
+      {
+        "netuid": 116,
+        "change24hPct": 25.11796189755813,
+        "change7dPct": 43.42819373993029
+      },
+      {
+        "netuid": 38,
+        "change24hPct": 0.09080277767528665,
+        "change7dPct": -3.9242725318756717
+      },
+      {
+        "netuid": 45,
+        "change24hPct": -0.2701726783848961,
+        "change7dPct": -1.559632284359356
+      },
+      {
+        "netuid": 27,
+        "change24hPct": 0.10068349403243639,
+        "change7dPct": -0.060680836611800584
+      },
+      {
+        "netuid": 73,
+        "change24hPct": -0.5639809407032149,
+        "change7dPct": -3.5045730315089045
+      },
+      {
+        "netuid": 101,
+        "change24hPct": -0.13473944703014262,
+        "change7dPct": -4.486315095316348
+      },
+      {
+        "netuid": 55,
+        "change24hPct": 0.5026304212402194,
+        "change7dPct": -11.486038335549186
+      },
+      {
+        "netuid": 65,
+        "change24hPct": -3.7129029255731703,
+        "change7dPct": -25.359934470354137
+      },
+      {
+        "netuid": 72,
+        "change24hPct": 0.18496142223967357,
+        "change7dPct": 0.2214660561921664
+      },
+      {
+        "netuid": 20,
+        "change24hPct": -0.006152226376560652,
+        "change7dPct": -8.393075245175227
+      },
+      {
+        "netuid": 94,
+        "change24hPct": 6.7087341239787985,
+        "change7dPct": 4.870938122387125
+      },
+      {
+        "netuid": 106,
+        "change24hPct": 1.7227485452399476,
+        "change7dPct": 0.42938351940151903
+      },
+      {
+        "netuid": 31,
+        "change24hPct": -1.4605365838932605,
+        "change7dPct": -11.221808045647656
+      },
+      {
+        "netuid": 69,
+        "change24hPct": -0.11025827127516419,
+        "change7dPct": -3.1149682583954936
+      },
+      {
+        "netuid": 82,
+        "change24hPct": -16.86471743546473,
+        "change7dPct": -9.552971928163604
+      },
+      {
+        "netuid": 127,
+        "change24hPct": 1.419632333721175,
+        "change7dPct": -8.581400027134123
+      },
+      {
+        "netuid": 123,
+        "change24hPct": -0.16282410281051607,
+        "change7dPct": -2.3329769426668205
+      },
+      {
+        "netuid": 118,
+        "change24hPct": -1.647572048216764,
+        "change7dPct": -2.1863641467578754
+      },
+      {
+        "netuid": 125,
+        "change24hPct": -0.01270587580035414,
+        "change7dPct": -0.2516003565351268
+      },
+      {
+        "netuid": 98,
+        "change24hPct": -1.3180744698487068,
+        "change7dPct": -1.1733774968717872
+      },
+      {
+        "netuid": 35,
+        "change24hPct": -0.004797567010075558,
+        "change7dPct": 40.594337644127926
+      },
+      {
+        "netuid": 126,
+        "change24hPct": -0.17715915834470644,
+        "change7dPct": -2.7008280227164345
+      },
+      {
+        "netuid": 100,
+        "change24hPct": 0.048826822562874704,
+        "change7dPct": -9.609023661992541
+      },
+      {
+        "netuid": 91,
+        "change24hPct": -4.138043711243782,
+        "change7dPct": -15.251270315271412
+      },
+      {
+        "netuid": 102,
+        "change24hPct": -24.767734663052984,
+        "change7dPct": -24.825495426121467
+      },
+      {
+        "netuid": 115,
+        "change24hPct": -0.019747987001632245,
+        "change7dPct": -1.155548914365367
+      },
+      {
+        "netuid": 119,
+        "change24hPct": -0.02086504994318464,
+        "change7dPct": -3.199586341432841
+      },
+      {
+        "netuid": 87,
+        "change24hPct": 2.2258130518964734,
+        "change7dPct": 1.309760043353177
+      },
+      {
+        "netuid": 67,
+        "change24hPct": -0.748894610069697,
+        "change7dPct": -8.815933578345433
+      },
+      {
+        "netuid": 36,
+        "change24hPct": 0.6355207809050519,
+        "change7dPct": 10.469783693902553
+      },
+      {
+        "netuid": 96,
+        "change24hPct": -0.2676505571961525,
+        "change7dPct": -14.87690458983164
+      },
+      {
+        "netuid": 49,
+        "change24hPct": 0.6371690469009332,
+        "change7dPct": -74.95103899188395
+      },
+      {
+        "netuid": 26,
+        "change24hPct": -0.547188686065071,
+        "change7dPct": 8.009602534943747
+      },
+      {
+        "netuid": 99,
+        "change24hPct": 6.815263891234319,
+        "change7dPct": 11.358045275132111
+      },
+      {
+        "netuid": 122,
+        "change24hPct": -0.835161286443831,
+        "change7dPct": -2.4667110997353445
+      },
+      {
+        "netuid": 113,
+        "change24hPct": -0.36993321982729765,
+        "change7dPct": 63.392197061885525
+      },
+      {
+        "netuid": 59,
+        "change24hPct": 0.6667252513040358,
+        "change7dPct": 2.4294009071955402
+      },
+      {
+        "netuid": 40,
+        "change24hPct": 2.601367837607522,
+        "change7dPct": -3.256431722206465
+      },
+      {
+        "netuid": 84,
+        "change24hPct": -2.7115637239058286,
+        "change7dPct": 279.18898661125013
+      },
+      {
+        "netuid": 76,
+        "change24hPct": -1.432497002219957,
+        "change7dPct": -3.781448861925078
+      },
+      {
+        "netuid": 108,
+        "change24hPct": -2.0516760148037343,
+        "change7dPct": -8.839797319297633
+      },
+      {
+        "netuid": 47,
+        "change24hPct": -0.7535555029677606,
+        "change7dPct": -3.859460323555368
+      },
+      {
+        "netuid": 103,
+        "change24hPct": -0.6257852517637963,
+        "change7dPct": -8.86788614201429
+      },
+      {
+        "netuid": 70,
+        "change24hPct": 1.419292990736962,
+        "change7dPct": 13.320370724866484
+      },
+      {
+        "netuid": 7,
+        "change24hPct": -0.7175432617746546,
+        "change7dPct": -53.618364549956624
+      },
+      {
+        "netuid": 130,
+        "change24hPct": 62.35176025895979,
+        "change7dPct": 27.048106732339406
+      },
+      {
+        "netuid": 129,
+        "change24hPct": -3.104108845083273,
+        "change7dPct": -48.54344078933149
+      },
+      {
+        "netuid": 132,
+        "change24hPct": -24.75135685235592,
+        "change7dPct": null
+      },
+      {
+        "netuid": 57,
+        "change24hPct": -8.385220685519721,
+        "change7dPct": 22.53434104088468
+      },
+      {
+        "netuid": 78,
+        "change24hPct": -12.429272504794717,
+        "change7dPct": 51.115391599136665
+      },
+      {
+        "netuid": 86,
+        "change24hPct": 0.13489342324141698,
+        "change7dPct": -16.769422874312248
+      },
+      {
+        "netuid": 131,
+        "change24hPct": -17.09494566837457,
+        "change7dPct": 17.901674029914304
+      },
+      {
+        "netuid": 16,
+        "change24hPct": -0.9690632194498418,
+        "change7dPct": -14.695986843493225
+      },
+      {
+        "netuid": 133,
+        "change24hPct": -13.817723211362924,
+        "change7dPct": null
+      },
+      {
+        "netuid": 134,
+        "change24hPct": 1.9341479922565274,
+        "change7dPct": null
+      },
+      {
+        "netuid": 109,
+        "change24hPct": 0.07611984270445343,
+        "change7dPct": 0.35936484331358276
+      }
+    ],
+    "decisions": [
+      {
+        "netuid": 95,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 74,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 116,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 82,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 102,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 84,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 130,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 132,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 131,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 133,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      },
+      {
+        "netuid": 134,
+        "outcome": "excluded",
+        "reason": "Price movement or missing history does not establish a verified causal story. Official-source and registration continuity checks remain pending; no unsupported cause is published.",
+        "sources": [
+          "https://shizzyunchained.com/api/backend/v1/screener"
+        ]
+      }
+    ]
+  },
+  "marketMoveInvestigations": [
+    {
+      "netuid": 95,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": 54.12582738964256
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 21,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -13.286157600098578
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 116,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_1h": -10.051747960940851,
+        "change_24h": 25.11796189755813
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 82,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -16.86471743546473
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 102,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -24.767734663052984
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 130,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_1h": 10.687269089135775,
+        "change_24h": 62.35176025895979
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 132,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -24.75135685235592
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 78,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -12.429272504794717
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 131,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -17.09494566837457
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    },
+    {
+      "netuid": 133,
+      "status": "IN_PROGRESS",
+      "currency": "TAO",
+      "triggers": {
+        "change_24h": -13.817723211362924
+      },
+      "gap": "Mapped team review, dual-currency reconciliation and causal evidence remain incomplete."
+    }
+  ],
+  "grokReview": {
+    "status": "IN_PROGRESS",
+    "identity": "ShizzyUnchained",
+    "conversationUrl": "https://x.com/i/grok?conversation=cb4562bc-9fef-47a4-ab2f-e94cae242832",
+    "discovery": "Response inspected; original-source lead reconciliation underway",
+    "attention": "Response inspected; no reliable total counts; not published as a ranking",
+    "omissions": "Completed response inspected. New CDN, Bitts and Trishool leads retained. Grok failed to locate independently observed Taostats/Gradients originals; original evidence controls."
+  },
+  "discordReview": {
+    "status": "IN_PROGRESS",
+    "surface": "Signed-in native Discord desktop",
+    "channels": [
+      {
+        "channel": "Rao",
+        "url": "https://discord.com/channels/799672011265015819/1230665820859007039",
+        "evidence": "site-audit-2026-12-07/discord-rao.txt",
+        "scope": "Visible December 6 discussion through December 7 early messages"
+      },
+      {
+        "channel": "SN56 Gradients",
+        "url": "https://discord.com/channels/799672011265015819/1311360495428702240",
+        "evidence": "site-audit-2026-12-07/discord56-part1.txt",
+        "scope": "Visible December 7 messages through 09:00 ET"
+      }
+    ],
+    "gap": "Other required channels and complete overlap remain missing."
+  },
+  "outletReview": [
+    {
+      "id": "alphagap",
+      "status": "IN_PROGRESS",
+      "url": "https://www.alphagap.io/feed",
+      "evidence": "site-audit-2026-12-07/alphagap-feed.txt",
+      "finding": "Feed inspected; several originals verified, remaining leads pending; stronger Gradients incident claim not substantiated."
+    },
+    {
+      "id": "tao-outsider",
+      "status": "IN_PROGRESS",
+      "url": "https://www.taooutsider.com/blog/bittensor-daily-2026-12-07/",
+      "finding": "Article inspected, Carbon and Ormas originals verified; other leads pending."
+    }
+  ],
+  "requiredAccountReview": [],
+  "fundPeopleReview": [],
+  "gammaReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Complete snapshot and history reconciliation unfinished; no fabricated totals."
+  },
+  "revenueReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Complete snapshot and history reconciliation unfinished; no fabricated totals."
+  },
+  "burnsReview": {
+    "status": "IN_PROGRESS",
+    "reason": "Complete snapshot and history reconciliation unfinished; no fabricated totals."
+  },
+  "taoStatsReview": {
+    "checkedAt": "2026-12-07T15:15:03.499773+00:00",
+    "endpoint": "https://api.taostats.io/api/dtao/burned_alpha/v1",
+    "documentation": "https://docs.taostats.io/reference/get-burned-alpha",
+    "requestCount": 0,
+    "timestampStart": 1796652903,
+    "timestampEnd": 1796656503,
+    "scope": "One-hour indexed burn discovery; not full chain or backfill verification",
+    "status": "BLOCKED_NO_LOCAL_KEY"
+  },
+  "pendingLeads": [
+    {
+      "subject": "Kitani reward update",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "SN23 Trishool burn allocation",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "SN114 Gamma activation",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "Vanta November revenue original",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "Score world-model preview",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "remaining AlphaGap operational leads",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "fund and principal research",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "SN134 registration identity",
+      "status": "unverified",
+      "reason": "Original verification or complete review pending"
+    },
+    {
+      "subject": "Hippius CDN December 6 ET announcement",
+      "status": "unverified",
+      "source": "https://x.com/Hippius_cloud/status/2129743289813438688",
+      "reason": "Omission pass lead; verify original and prior coverage after initial release."
+    }
+  ],
+  "ratingReview": {
+    "status": "DONE",
+    "checkedAt": "2026-12-07T15:14:13.998080+00:00",
+    "stories": [
+      {
+        "headline": "Const outlines proposed pool caps and seven-day limits for subnet positions",
+        "stars": 4,
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-plan",
+        "consequence": "Four stars: concrete proposed limits affect a potentially network-wide trading capability. Three understates the protocol scope; five is not established by a design statement without activation.",
+        "evidence": "Const design-parameter statement, December 6",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Original statement verified; full design, cap granularity, deployment and launch date not established.",
+        "adjacentRatingReason": "Four stars: concrete proposed limits affect a potentially network-wide trading capability. Three understates the protocol scope; five is not established by a design statement without activation."
+      },
+      {
+        "headline": "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-integration",
+        "consequence": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch.",
+        "evidence": "Hippius integration update, December 7; Live model and container Hub",
+        "scope": "SN75 users and participants",
+        "uncertainty": "Catalog and instructions verified; no upload, durability test or independent adoption measurement.",
+        "adjacentRatingReason": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch."
+      },
+      {
+        "headline": "yuBot previews Jony design expert and plans public release this week",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-preview",
+        "consequence": "Three stars: a new specialist and specific access window are meaningful product updates. Two understates the added workflow; four would overstate a preview as a completed broad launch.",
+        "evidence": "Jony preview and public-release plan, December 7",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Team demonstration and plan verified; expert operation and public access not independently tested.",
+        "adjacentRatingReason": "Three stars: a new specialist and specific access window are meaningful product updates. Two understates the added workflow; four would overstate a preview as a completed broad launch."
+      },
+      {
+        "headline": "SN28 SayGM reports November model preferences across its users",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "usage-report",
+        "consequence": "Three stars: specific dated usage measures provide useful adoption context. Two understates the concrete data; four is not established by relative model shares without a larger demonstrated milestone.",
+        "evidence": "SayGM November model-usage report, December 7",
+        "scope": "SN28 users and participants",
+        "uncertainty": "Team-reported relative measures; absolute users and revenue not independently audited.",
+        "adjacentRatingReason": "Three stars: specific dated usage measures provide useful adoption context. Two understates the concrete data; four is not established by relative model shares without a larger demonstrated milestone."
+      },
+      {
+        "headline": "SN116 Carbon publishes revised exam versions without reopening submissions",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "routine-competition",
+        "consequence": "Three stars: versioned scoring and participation changes affect miners directly. Two understates the operational consequence; routine competition updates retain the three-star ceiling.",
+        "evidence": "Carbon exam-version update, December 7 UTC; Published evaluation and participation guide",
+        "scope": "SN116 users and participants",
+        "uncertainty": "Published changes verified; no exam reopening or reproduced score claimed.",
+        "adjacentRatingReason": "Three stars: versioned scoring and participation changes affect miners directly. Two understates the operational consequence; routine competition updates retain the three-star ceiling."
+      },
+      {
+        "headline": "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "software-release",
+        "consequence": "Three stars: a new runtime profile materially broadens documented miner capability. Two understates the functional addition; four would overstate a bounded SDK release as a major deployment.",
+        "evidence": "Ormas v0.0.6 release, December 5",
+        "scope": "SN76 users and participants",
+        "uncertainty": "Release verified; production job admission and miner execution not tested.",
+        "adjacentRatingReason": "Three stars: a new runtime profile materially broadens documented miner capability. Two understates the functional addition; four would overstate a bounded SDK release as a major deployment."
+      },
+      {
+        "headline": "SN56 Gradients reiterates repository-access checks for miners",
+        "stars": 3,
+        "rubricVersion": "2026-11-11",
+        "claimType": "security-guidance",
+        "consequence": "Three stars: concrete access guidance affects miner operations and repository security. Two understates the actionable scope; four would imply a confirmed material incident or new security release not established here.",
+        "evidence": "Gradients team access guidance, December 7; Owner guidance on validator signature and nonce",
+        "scope": "SN56 users and participants",
+        "uncertainty": "Team guidance verified; no confirmed platform breach or attribution of misconduct.",
+        "adjacentRatingReason": "Three stars: concrete access guidance affects miner operations and repository security. Two understates the actionable scope; four would imply a confirmed material incident or new security release not established here."
+      },
+      {
+        "headline": "Taostats publishes four walkthroughs for using Gamma credits",
+        "stars": 2,
+        "rubricVersion": "2026-11-11",
+        "claimType": "education",
+        "consequence": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change.",
+        "evidence": "Taostats four-part Gamma tutorial thread, December 7",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Thread entries verified; no transaction or full video playback verification.",
+        "adjacentRatingReason": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change."
+      }
+    ]
+  },
+  "editorialReview": {
+    "status": "DONE",
+    "checkedAt": "2026-12-07T15:14:13.998080+00:00",
+    "lead": "Const outlines proposed pool caps and seven-day limits for subnet positions",
+    "reason": "Newly specified network trading limits have wider consequences than bounded product follow-ups. Clearly a proposal, not activation.",
+    "alternativesConsidered": [
+      "Hippius Hub integration",
+      "yuBot Jony preview"
+    ],
+    "storyOrder": [
+      "Const outlines proposed pool caps and seven-day limits for subnet positions",
+      "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+      "yuBot previews Jony design expert and plans public release this week",
+      "SN28 SayGM reports November model preferences across its users",
+      "SN116 Carbon publishes revised exam versions without reopening submissions",
+      "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+      "SN56 Gradients reiterates repository-access checks for miners",
+      "Taostats publishes four walkthroughs for using Gamma credits"
+    ],
+    "copyReviewed": true,
+    "sourceGapsDisclosed": true,
+    "desktopPhoneReview": "Pending live verification",
+    "stories": [
+      {
+        "headline": "Const outlines proposed pool caps and seven-day limits for subnet positions",
+        "classification": "News",
+        "section": "Major developments",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "yuBot previews Jony design expert and plans public release this week",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN28 SayGM reports November model preferences across its users",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN116 Carbon publishes revised exam versions without reopening submissions",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN56 Gradients reiterates repository-access checks for miners",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      },
+      {
+        "headline": "Taostats publishes four walkthroughs for using Gamma credits",
+        "classification": "News",
+        "section": "Operational updates",
+        "disposition": "selected"
+      }
+    ]
+  }
+}

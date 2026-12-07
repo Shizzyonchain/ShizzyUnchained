@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "date": "2026-12-07",
+  "title": "Subnet News - December 7, 2026",
+  "summary": "Const outlines proposed limits for subnet short and long positions. Hippius explains Hub integration, yuBot previews its design expert, and SayGM reports November model usage. Also: Carbon exam versions, Ormas Node support, Gradients miner guidance and Gamma tutorials.",
+  "publishedAt": "2026-12-07T15:14:13.998080+00:00",
+  "coverageStart": "2026-12-06T15:50:30.098479+00:00",
+  "coverageEnd": "2026-12-07T15:14:13.998080+00:00",
+  "highlights": [],
+  "ecosystem": [
+    {
+      "headline": "Const outlines proposed pool caps and seven-day limits for subnet positions",
+      "summary": "In Bittensor’s Rao Discord channel on December 6, Const described a proposed rollout with maximum short and long exposure at 1% of TAO liquidity and a seven-day maximum duration. He said pool caps would limit exposure and allow the chain to halt new operations of a type while existing positions mature.\n\nThese are announced design parameters, not evidence that shorting or lending is live. The message refers to a GitHub design; this report has verified the original Discord statement, not an activated implementation or the complete specification. Questions about how the cap applies to individual users remain unresolved in the reviewed discussion.",
+      "rating": 4,
+      "ratingReason": "Four stars: concrete proposed limits affect a potentially network-wide trading capability. Three understates the protocol scope; five is not established by a design statement without activation.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1579211789743292548",
+          "label": "Const design-parameter statement, December 6"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-plan",
+        "consequence": "Four stars: concrete proposed limits affect a potentially network-wide trading capability. Three understates the protocol scope; five is not established by a design statement without activation.",
+        "evidence": "Const design-parameter statement, December 6",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Original statement verified; full design, cap granularity, deployment and launch date not established.",
+        "adjacentRatingReason": "Four stars: concrete proposed limits affect a potentially network-wide trading capability. Three understates the protocol scope; five is not established by a design statement without activation."
+      }
+    },
+    {
+      "headline": "yuBot previews Jony design expert and plans public release this week",
+      "summary": "yuBot introduced Jony, a design expert, in a December 7 demonstration and said its public release is planned for this week as beta access ends. The team describes a workflow in which users request a design, iterate and receive the result.\n\nThis follows the Marketplace launch covered yesterday. Today’s new information is the design expert and announced release window, not a second marketplace launch. The demonstration announcement was verified; this report did not independently run the expert, and the planned public opening is not yet a completed release.",
+      "rating": 3,
+      "ratingReason": "Three stars: a new specialist and specific access window are meaningful product updates. Two understates the added workflow; four would overstate a preview as a completed broad launch.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "url": "https://x.com/yubotHQ/status/2129905880455946702",
+          "label": "Jony preview and public-release plan, December 7"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-preview",
+        "consequence": "Three stars: a new specialist and specific access window are meaningful product updates. Two understates the added workflow; four would overstate a preview as a completed broad launch.",
+        "evidence": "Jony preview and public-release plan, December 7",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Team demonstration and plan verified; expert operation and public access not independently tested.",
+        "adjacentRatingReason": "Three stars: a new specialist and specific access window are meaningful product updates. Two understates the added workflow; four would overstate a preview as a completed broad launch."
+      }
+    },
+    {
+      "headline": "Taostats publishes four walkthroughs for using Gamma credits",
+      "summary": "Taostats published a December 7 tutorial thread covering minting Gamma with TAO, minting from stake, setting a spender and spending credits. The series separates creating service credits from authorizing another key to use them.\n\nThis is educational material for an existing feature, not a new network activation. The thread and its four tutorial entries were checked; the videos were not continuously reviewed and no wallet transaction was performed.",
+      "rating": 2,
+      "ratingReason": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "url": "https://x.com/taostats/status/2129863501598314999",
+          "label": "Taostats four-part Gamma tutorial thread, December 7"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "education",
+        "consequence": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change.",
+        "evidence": "Taostats four-part Gamma tutorial thread, December 7",
+        "scope": "Bittensor users and developers",
+        "uncertainty": "Thread entries verified; no transaction or full video playback verification.",
+        "adjacentRatingReason": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": [
+        {
+          "headline": "SN28 SayGM reports November model preferences across its users",
+          "summary": "SayGM said on December 7 that more than one in three users ran DeepSeek V4.1 Flash during November. It also reported that Claude models occupied seven of its top eight positions by spending.\n\nThe two measures describe different behavior: how many users tried a model and where spending went. They are team-reported usage figures, not an absolute customer count or an independently audited revenue total. The announcement offers a view of model demand through the service without establishing how much revenue the subnet generated.",
+          "rating": 3,
+          "ratingReason": "Three stars: specific dated usage measures provide useful adoption context. Two understates the concrete data; four is not established by relative model shares without a larger demonstrated milestone.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/say_gm_/status/2129863496766468493",
+              "label": "SayGM November model-usage report, December 7"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "usage-report",
+            "consequence": "Three stars: specific dated usage measures provide useful adoption context. Two understates the concrete data; four is not established by relative model shares without a larger demonstrated milestone.",
+            "evidence": "SayGM November model-usage report, December 7",
+            "scope": "SN28 users and participants",
+            "uncertainty": "Team-reported relative measures; absolute users and revenue not independently audited.",
+            "adjacentRatingReason": "Three stars: specific dated usage measures provide useful adoption context. Two understates the concrete data; four is not established by relative model shares without a larger demonstrated milestone."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": [
+        {
+          "headline": "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+          "summary": "Hippius explained on December 7 that existing Hugging Face tooling can point at its Hub by changing the endpoint, with Docker images stored alongside models. The live Hub provides model and container catalogs and documents compatibility with the Hugging Face CLI, libraries and Git.\n\nThis is a follow-up to the Hub rebuild covered on December 4, focused on how developers use it. Public model downloads are available without an account; uploads require an account and the stated balance requirement. The catalog and integration instructions were checked, but no upload or paid storage test was performed.",
+          "rating": 3,
+          "ratingReason": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/Hippius_cloud/status/2129863508758045039",
+              "label": "Hippius integration update, December 7"
+            },
+            {
+              "url": "https://hub.hippius.com",
+              "label": "Live model and container Hub"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-integration",
+            "consequence": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch.",
+            "evidence": "Hippius integration update, December 7; Live model and container Hub",
+            "scope": "SN75 users and participants",
+            "uncertainty": "Catalog and instructions verified; no upload, durability test or independent adoption measurement.",
+            "adjacentRatingReason": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": [
+        {
+          "headline": "SN56 Gradients reiterates repository-access checks for miners",
+          "summary": "Gradients team members reminded miners on December 7 to restrict access to private training repositories and use limited, temporary read-only credentials where appropriate. The subnet owner also instructed miners to verify the official validator hotkey signature and request nonce.\n\nThe practical update is the access-control guidance. The reviewed discussion does not establish that the platform suffered a confirmed breach, so this report does not repeat stronger third-party descriptions of an incident. Miners should distinguish a request claiming to come from a validator from a request whose signature has actually been checked.",
+          "rating": 3,
+          "ratingReason": "Three stars: concrete access guidance affects miner operations and repository security. Two understates the actionable scope; four would imply a confirmed material incident or new security release not established here.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://discord.com/channels/799672011265015819/1311360495428702240/1579449777391796316",
+              "label": "Gradients team access guidance, December 7"
+            },
+            {
+              "url": "https://discord.com/channels/799672011265015819/1311360495428702240/1579497768567705681",
+              "label": "Owner guidance on validator signature and nonce"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "security-guidance",
+            "consequence": "Three stars: concrete access guidance affects miner operations and repository security. Two understates the actionable scope; four would imply a confirmed material incident or new security release not established here.",
+            "evidence": "Gradients team access guidance, December 7; Owner guidance on validator signature and nonce",
+            "scope": "SN56 users and participants",
+            "uncertainty": "Team guidance verified; no confirmed platform breach or attribution of misconduct.",
+            "adjacentRatingReason": "Three stars: concrete access guidance affects miner operations and repository security. Two understates the actionable scope; four would imply a confirmed material incident or new security release not established here."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "ReadyAI",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "SN116 Carbon publishes revised exam versions without reopening submissions",
+          "summary": "Carbon published RB2.1, AIChipCooling1.1 and Motor1.10 in a December 7 UTC repository update. The change updates starter kits, quick-start documentation and challenge endpoints, with revised build and scoring constraints. The release explicitly says it does not open an exam.\n\nThe published guide explains hidden evaluation cases and requires predictions to remain consistent when a design is evaluated independently or alongside other designs. This is an update to the competition’s documented evaluation setup, separate from yesterday’s submission-fee story. The source and guide were reviewed; benchmark runs and reopening were not independently verified.",
+          "rating": 3,
+          "ratingReason": "Three stars: versioned scoring and participation changes affect miners directly. Two understates the operational consequence; routine competition updates retain the three-star ceiling.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/18ebbb83ae8966567bf0e499e21f2a30acdfb5a1",
+              "label": "Carbon exam-version update, December 7 UTC"
+            },
+            {
+              "url": "https://github.com/carbonphysicsai/Carbon/blob/f361079904082127eccf61eaa708da4a9bb1441c/docs/QUICKSTART.md",
+              "label": "Published evaluation and participation guide"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "Three stars: versioned scoring and participation changes affect miners directly. Two understates the operational consequence; routine competition updates retain the three-star ceiling.",
+            "evidence": "Carbon exam-version update, December 7 UTC; Published evaluation and participation guide",
+            "scope": "SN116 users and participants",
+            "uncertainty": "Published changes verified; no exam reopening or reproduced score claimed.",
+            "adjacentRatingReason": "Three stars: versioned scoring and participation changes affect miners directly. Two understates the operational consequence; routine competition updates retain the three-star ceiling."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "Ditto",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Subnet 59",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": [
+        {
+          "headline": "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+          "summary": "Ormas release v0.0.6, published December 5 and included here as catch-up coverage, adds a Node.js task profile alongside its Python profiles. Its release notes specify Node 22.23.2 and npm 10.9.8, retain compatibility with the previous catalog and provide a new measured Nitro manifest.\n\nThe upgrade instructions tell miners to drain leases, back up their setup, install the update, re-register and run qualification checks. Published support for a profile does not by itself prove that production jobs using it are being admitted. This report checked the release notes without installing or running a miner.",
+          "rating": 3,
+          "ratingReason": "Three stars: a new runtime profile materially broadens documented miner capability. Two understates the functional addition; four would overstate a bounded SDK release as a major deployment.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://github.com/heroncovelabs/ormas-subnet/releases/tag/v0.0.6",
+              "label": "Ormas v0.0.6 release, December 5"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-release",
+            "consequence": "Three stars: a new runtime profile materially broadens documented miner capability. Two understates the functional addition; four would overstate a bounded SDK release as a major deployment.",
+            "evidence": "Ormas v0.0.6 release, December 5",
+            "scope": "SN76 users and participants",
+            "uncertainty": "Release verified; production job admission and miner execution not tested.",
+            "adjacentRatingReason": "Three stars: a new runtime profile materially broadens documented miner capability. Two understates the functional addition; four would overstate a bounded SDK release as a major deployment."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Subnet 130",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "OnSale",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "Subnet 16",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "SN134",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "Subnet 109",
+      "updates": []
+    }
+  ],
+  "coverage": {
+    "searched": [
+      "Original Hippius, yuBot, SayGM and Taostats announcements; Hippius Hub; Carbon and Ormas repositories; Gradients and Rao Discord discussions; AlphaGap and Tao Outsider discovery; Grok discovery and attention passes."
+    ],
+    "gaps": [
+      "The full outlet, required-account, fund/principal and subnet checklist remains in progress. This edition does not claim exhaustive coverage; further verified additions will be made to this same report.",
+      "Discord is accessible and selected discussions were reviewed. Most mapped subnet channels and complete seven-day overlap remain unchecked, including unresolved market-move investigations.",
+      "eTAO and burns contiguous backfill remains incomplete. The burns archive is verified through block 9513318, November 15 at 17:26 UTC. No claim of zero subsequent burns is made. Coverage and history: https://shizzyunchained.com/subnet-news/burns.",
+      "Owner holdings refresh stopped at its runtime-schema compatibility guard. Last-good balances are retained; no new owner-sale claim is made.",
+      "Full dual-currency 10% price-move investigations, lifecycle changes, Gamma spending totals and revenue reconciliation remain unfinished. Prices are not assigned speculative causes."
+    ]
+  },
+  "storyOrder": [
+    "Const outlines proposed pool caps and seven-day limits for subnet positions",
+    "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
+    "yuBot previews Jony design expert and plans public release this week",
+    "SN28 SayGM reports November model preferences across its users",
+    "SN116 Carbon publishes revised exam versions without reopening submissions",
+    "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
+    "SN56 Gradients reiterates repository-access checks for miners",
+    "Taostats publishes four walkthroughs for using Gamma credits"
+  ],
+  "upcomingUnlocks": []
+}
