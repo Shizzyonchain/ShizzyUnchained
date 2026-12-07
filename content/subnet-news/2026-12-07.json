@@ -76,6 +76,29 @@
         "uncertainty": "Thread entries verified; no transaction or full video playback verification.",
         "adjacentRatingReason": "Two stars: new practical guides help users navigate an existing capability. One understates the useful coverage; three would overstate tutorials as a product change."
       }
+    },
+    {
+      "headline": "Tatsu reports mainnet payment testing for TatsuOS",
+      "summary": "Tatsu said in its December 6 Sunday update that it completed end-to-end TatsuOS payment tests on Ethereum mainnet using real funds. The team reported testing plan and AI-credit purchases with TATSU, USDC and USDT, including payment verification and automatic crediting.\n\nIt also reported retesting account signup, browser-based board flashing and live device monitoring. These are the team’s test results, not independently verified customer adoption or a new public-launch announcement.",
+      "rating": 3,
+      "ratingReason": "Three stars: specific payment and onboarding tests are meaningful development progress. Two understates the tested workflow; four would overstate internal testing as a new commercial rollout.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "url": "https://x.com/TatsuEcosystem/status/2129675801972891865",
+          "label": "TatsuOS testing report, December 6"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "development-testing",
+        "consequence": "Three stars: specific payment and onboarding tests are meaningful development progress. Two understates the tested workflow; four would overstate internal testing as a new commercial rollout.",
+        "evidence": "TatsuOS testing report, December 6",
+        "scope": "Bittensor ecosystem users and developers",
+        "uncertainty": "Team report verified; payment transactions and test results not independently reproduced.",
+        "adjacentRatingReason": "Three stars: specific payment and onboarding tests are meaningful development progress. Two understates the tested workflow; four would overstate internal testing as a new commercial rollout."
+      }
     }
   ],
   "subnets": [
@@ -182,6 +205,33 @@
             "scope": "SN75 users and participants",
             "uncertainty": "Catalog and instructions verified; no upload, durability test or independent adoption measurement.",
             "adjacentRatingReason": "Three stars: concrete integration guidance makes the rebuilt Hub more usable to developers. Two understates its operational value; four would repeat the earlier rebuild as a new major launch."
+          }
+        },
+        {
+          "headline": "SN75 Hippius announces CDN access for its S3 storage",
+          "summary": "Hippius said on December 6 that its content delivery network is live, serving files from Hippius S3 buckets over HTTPS through cache nodes in France and Australia. Its published documentation describes access through the console, custom domains and static-site hosting.\n\nThe service is billed hourly. It currently supports Hippius storage origins, not arbitrary external web servers. The documentation also warns that a zone makes the selected contents of a private bucket publicly readable. The announcement and operating instructions were verified; performance and paid usage were not independently tested.",
+          "rating": 4,
+          "ratingReason": "Four stars: an additional usable delivery service extends the subnet beyond storing files into distributing them. Three understates that product expansion; five is not established by the documented launch scope.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/Hippius_cloud/status/2129743289813438688",
+              "label": "Hippius CDN announcement, December 6"
+            },
+            {
+              "url": "https://docs.hippius.com/use/cdn",
+              "label": "Hippius CDN operating documentation"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Four stars: an additional usable delivery service extends the subnet beyond storing files into distributing them. Three understates that product expansion; five is not established by the documented launch scope.",
+            "evidence": "Hippius CDN announcement, December 6; Hippius CDN operating documentation",
+            "scope": "Bittensor ecosystem users and developers",
+            "uncertainty": "Announced availability and published terms verified; no live zone or performance test performed.",
+            "adjacentRatingReason": "Four stars: an additional usable delivery service extends the subnet beyond storing files into distributing them. Three understates that product expansion; five is not established by the documented launch scope."
           }
         }
       ]
@@ -804,7 +854,31 @@
     {
       "netuid": 108,
       "name": "ChipForge",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN108 ChipForge reports improved simulated designs in Quest 3",
+          "summary": "In its December 6 update, the Tatsu team reported 13 miners participating in ChipForge Quest 3 and six changes at the top of the leaderboard. It said the leading design was about 1.8 times faster than the first winner across six vision models, with approximately 21% less projected chip area.\n\nThese are team-reported cycle-accurate simulation results projected to a 28 nm process, not measurements from fabricated silicon. The team also reported a validator reliability update and submission-order settlement. Quest 3 is scheduled to end December 14 at 09:26 UTC.",
+          "rating": 3,
+          "ratingReason": "Three stars: concrete competition results and validator changes matter to participants. Two understates the operational progress; the routine-competition ceiling remains three.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "url": "https://x.com/TatsuEcosystem/status/2129675801972891865",
+              "label": "Tatsu and ChipForge Sunday update, December 6"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "Three stars: concrete competition results and validator changes matter to participants. Two understates the operational progress; the routine-competition ceiling remains three.",
+            "evidence": "Tatsu and ChipForge Sunday update, December 6",
+            "scope": "Bittensor ecosystem users and developers",
+            "uncertainty": "Team-reported simulation results, not independently reproduced silicon performance.",
+            "adjacentRatingReason": "Three stars: concrete competition results and validator changes matter to participants. Two understates the operational progress; the routine-competition ceiling remains three."
+          }
+        }
+      ]
     },
     {
       "netuid": 47,
@@ -884,7 +958,8 @@
   ],
   "coverage": {
     "searched": [
-      "Original Hippius, yuBot, SayGM and Taostats announcements; Hippius Hub; Carbon and Ormas repositories; Gradients and Rao Discord discussions; AlphaGap and Tao Outsider discovery; Grok discovery and attention passes."
+      "Original Hippius, yuBot, SayGM and Taostats announcements; Hippius Hub; Carbon and Ormas repositories; Gradients and Rao Discord discussions; AlphaGap and Tao Outsider discovery; Grok discovery and attention passes.",
+      "Post-publication review: Hippius CDN announcement and complete operating documentation; Tatsu December 6 Sunday update including ChipForge. Original dates retained."
     ],
     "gaps": [
       "The full outlet, required-account, fund/principal and subnet checklist remains in progress. This edition does not claim exhaustive coverage; further verified additions will be made to this same report.",
@@ -896,12 +971,15 @@
   },
   "storyOrder": [
     "Const outlines proposed pool caps and seven-day limits for subnet positions",
+    "SN75 Hippius announces CDN access for its S3 storage",
     "SN75 Hippius details Hugging Face compatibility and Docker storage in its Hub",
     "yuBot previews Jony design expert and plans public release this week",
     "SN28 SayGM reports November model preferences across its users",
     "SN116 Carbon publishes revised exam versions without reopening submissions",
     "SN76 Ormas adds a Node.js task profile in miner release v0.0.6",
     "SN56 Gradients reiterates repository-access checks for miners",
+    "SN108 ChipForge reports improved simulated designs in Quest 3",
+    "Tatsu reports mainnet payment testing for TatsuOS",
     "Taostats publishes four walkthroughs for using Gamma credits"
   ],
   "upcomingUnlocks": []

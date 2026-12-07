@@ -1,9 +1,9 @@
 {
   "date": "2026-12-07",
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
-  "status": "PREPARED_WITH_DISCLOSED_GAPS",
+  "status": "PUBLISHED_COVERAGE_IN_PROGRESS",
   "preparedAt": "2026-12-07T15:14:13.998080+00:00",
   "workingChecklist": "site-audit-2026-12-07/news-10-to-11-checklist.json",
   "sourceLedger": [
@@ -122,6 +122,49 @@
       ],
       "finding": "Taostats published a December 7 tutorial thread covering minting Gamma with TAO, minting from stake, setting a spender and spending credits. The series separates creating service credits from authorizing another key to use them.\n\nThis is educational material for an existing feature, not a new network activation. The thread and its four tutorial entries were checked; the videos were not continuously reviewed and no wallet transaction was performed.",
       "uncertainty": "Thread entries verified; no transaction or full video playback verification."
+    },
+    {
+      "netuid": 75,
+      "headline": "SN75 Hippius announces CDN access for its S3 storage",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/Hippius_cloud/status/2129743289813438688",
+          "label": "Hippius CDN announcement, December 6"
+        },
+        {
+          "url": "https://docs.hippius.com/use/cdn",
+          "label": "Hippius CDN operating documentation"
+        }
+      ],
+      "finding": "Hippius said on December 6 that its content delivery network is live, serving files from Hippius S3 buckets over HTTPS through cache nodes in France and Australia. Its published documentation describes access through the console, custom domains and static-site hosting.\n\nThe service is billed hourly. It currently supports Hippius storage origins, not arbitrary external web servers. The documentation also warns that a zone makes the selected contents of a private bucket publicly readable. The announcement and operating instructions were verified; performance and paid usage were not independently tested.",
+      "uncertainty": "Announced availability and published terms verified; no live zone or performance test performed."
+    },
+    {
+      "netuid": 108,
+      "headline": "SN108 ChipForge reports improved simulated designs in Quest 3",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/TatsuEcosystem/status/2129675801972891865",
+          "label": "Tatsu and ChipForge Sunday update, December 6"
+        }
+      ],
+      "finding": "In its December 6 update, the Tatsu team reported 13 miners participating in ChipForge Quest 3 and six changes at the top of the leaderboard. It said the leading design was about 1.8 times faster than the first winner across six vision models, with approximately 21% less projected chip area.\n\nThese are team-reported cycle-accurate simulation results projected to a 28 nm process, not measurements from fabricated silicon. The team also reported a validator reliability update and submission-order settlement. Quest 3 is scheduled to end December 14 at 09:26 UTC.",
+      "uncertainty": "Team-reported simulation results, not independently reproduced silicon performance."
+    },
+    {
+      "netuid": null,
+      "headline": "Tatsu reports mainnet payment testing for TatsuOS",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/TatsuEcosystem/status/2129675801972891865",
+          "label": "TatsuOS testing report, December 6"
+        }
+      ],
+      "finding": "Tatsu said in its December 6 Sunday update that it completed end-to-end TatsuOS payment tests on Ethereum mainnet using real funds. The team reported testing plan and AI-credit purchases with TATSU, USDC and USDT, including payment verification and automatic crediting.\n\nIt also reported retesting account signup, browser-based board flashing and live device monitoring. These are the team’s test results, not independently verified customer adoption or a new public-launch announcement.",
+      "uncertainty": "Team report verified; payment transactions and test results not independently reproduced."
     }
   ],
   "chainReviews": {
@@ -1116,9 +1159,9 @@
     },
     {
       "subject": "Hippius CDN December 6 ET announcement",
-      "status": "unverified",
+      "status": "added",
       "source": "https://x.com/Hippius_cloud/status/2129743289813438688",
-      "reason": "Omission pass lead; verify original and prior coverage after initial release."
+      "reason": "SN75 Hippius announces CDN access for its S3 storage"
     }
   ],
   "ratingReview": {
@@ -1287,5 +1330,24 @@
         "disposition": "selected"
       }
     ]
-  }
+  },
+  "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-07",
+  "xUrl": "https://x.com/ShizzyUnchained/status/2129959748053463522",
+  "postPublicationUpdates": [
+    {
+      "checkedAt": "2026-12-07T15:24:27.306787+00:00",
+      "headlines": [
+        "SN75 Hippius announces CDN access for its S3 storage",
+        "SN108 ChipForge reports improved simulated designs in Quest 3",
+        "Tatsu reports mainnet payment testing for TatsuOS"
+      ],
+      "evidence": [
+        "hippius-cdn-x.txt",
+        "hippius-cdn-docs.txt",
+        "tatsu-mainnet-x.txt"
+      ],
+      "priorCoverage": "Searched December 1-6 editions for exact originals, CDN and TatsuOS; no duplicate story found.",
+      "leadRationale": "Retain the network-wide proposed trading limits as lead; substantive Hippius service expansion follows. No second roundup."
+    }
+  ]
 }
