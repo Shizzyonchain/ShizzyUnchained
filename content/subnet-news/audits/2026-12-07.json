@@ -195,6 +195,27 @@
       ],
       "finding": "SN24 ms.computer said on December 6 that submissions to its first website competition had closed, with 34 builders sharing 65 sites. The team listed a 2,424 SN24 alpha prize pool and said winners would be announced on December 7.\n\nEntries will be judged on creativity, execution, design and usefulness. The reported submission count shows participation in the competition, not paid customer demand. Winners and prize payments were not confirmed in the messages reviewed.",
       "uncertainty": "Participation is team-reported; individual entries, winners and prize transfers were not independently verified."
+    },
+    {
+      "netuid": 56,
+      "headline": "SN56 Gradients reports lower evaluation loss in a translation fine-tuning comparison",
+      "status": "VERIFIED_SELECTED_CLAIM",
+      "sources": [
+        {
+          "url": "https://x.com/gradients_ai/status/2127765166024466828",
+          "label": "Original Gradients comparison announcement, December 1"
+        },
+        {
+          "url": "https://www.gradients.io/why-gradients#experts",
+          "label": "Gradients team benchmark and comparison scope"
+        },
+        {
+          "url": "https://taodaily.io/gradients-sn56-outperformed-a-phd-engineer-in-a-head-to-head-fine-tuning-test/",
+          "label": "TAO Daily coverage, December 6"
+        }
+      ],
+      "finding": "In a December 1 announcement resurfaced by TAO Daily on December 6, SN56 Gradients reported a 9.8% reduction in evaluation loss against a baseline engineer’s run. The team said two machine-learning engineers, one with a PhD, fine-tuned Qwen2.5-3B for English-to-Japanese translation using their own pipelines, while Gradients used the same data in an automated run.\n\nThe team’s benchmark page shows a 6.1% improvement for the second engineer against the same baseline. These are reported results for this specific task, not proof that the system generally outperforms engineers. The original announcement and benchmark page were checked; the experiment was not independently reproduced, and the announcement left the fuller cost and production-speed comparison for later.",
+      "uncertainty": "Team-reported experiment not independently reproduced; not a general capability ranking. Full media review and cost/speed comparison remain outside this verification."
     }
   ],
   "chainReviews": {
@@ -1401,6 +1422,19 @@
       ],
       "priorCoverage": "No matching builder/submission counts in December 1-7 editions before this addition.",
       "leadRationale": "Routine participation update follows major and operational stories. Preserve the existing lead and single roundup."
+    },
+    {
+      "checkedAt": "2026-12-07T15:45:51.422229+00:00",
+      "headlines": [
+        "SN56 Gradients reports lower evaluation loss in a translation fine-tuning comparison"
+      ],
+      "evidence": [
+        "gradients-dec1-original.txt",
+        "gradients-benchmark-original-full.txt",
+        "taodaily-gradients-article.txt"
+      ],
+      "priorCoverage": "No matching original URL, translation task or 9.8% result found in December editions before addition.",
+      "leadRationale": "Dated catch-up research item; preserve original December 1 event date and existing lead. No second roundup."
     }
   ]
 }
