@@ -15,7 +15,7 @@ def gamma(v):return [{'netuid':int(a),'weight':str(b)} for a,b in v]
 def main():
  p=argparse.ArgumentParser();p.add_argument('scan');p.add_argument('--output',required=True);a=p.parse_args()
  scan=read(a.scan)
- indexed=scan.get('coverageMethod')=='indexed-discovery-chain-verified'
+ indexed=scan.get('coverageMethod') in ['indexed-discovery-chain-verified','targeted-discovery-chain-verified']
  if not scan.get('complete') or scan['errors'] or (not indexed and scan['scannedThrough']!=scan['toBlock']):raise ValueError('Incomplete scan')
  old=read('app/data/etao.json')
  if review_start(old,indexed)!=scan['fromBlock']:raise ValueError('Noncontiguous archive')

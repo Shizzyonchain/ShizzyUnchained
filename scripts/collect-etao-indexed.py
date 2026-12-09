@@ -11,13 +11,15 @@ def save(p,v):
  t=Path(p).with_suffix('.tmp');t.write_text(json.dumps(v,indent=2,default=str),encoding='utf-8');t.replace(p)
 
 def main():
- p=argparse.ArgumentParser();p.add_argument('inventory');p.add_argument('--output',required=True);a=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('inventory');p.add_argument('--output',required=True);p.add_argument('--targeted',action='store_true');a=p.parse_args()
  inventory=json.loads(Path(a.inventory).read_text(encoding='utf-8-sig'))
+ if inventory.get('complete') is False and not a.targeted:raise ValueError('Incomplete discovery requires targeted mode; no coverage advancement')
  keys=[(r['block'],r['eventIndex']) for r in inventory['events']]
  if len(set(keys))!=len(keys) or any(not inventory['fromBlock']<=r['block']<=inventory['toBlock'] or r['eventIndex']<0 or r['event'] not in ['SubnetEmissionWeightsSet','SubnetGammaEmissionSet'] for r in inventory['events']):raise ValueError('Invalid indexed event inventory')
  c=ArchiveClient(url=os.environ.get('ETAO_RPC_URL','wss://archive.chain.opentensor.ai:443'),ws_options={'timeout':60},metadata_directory=Path(a.output).parent)
  out=json.loads(Path(a.output).read_text()) if Path(a.output).exists() else dict(fromBlock=inventory['fromBlock'],toBlock=inventory['toBlock'],finalizedHash=c.get_block_hash(inventory['toBlock']),events=[],errors=[],verifiedBlocks=[],coverageMethod='indexed-discovery-chain-verified',discovery=inventory)
  if out['discovery']!=inventory:raise ValueError('Resume inventory changed')
+ if a.targeted:out['coverageMethod']='targeted-discovery-chain-verified'
  if c.get_block_number(c.get_chain_finalised_head())<out['toBlock']:raise ValueError('Unfinalized cutoff')
  for n in sorted({r['block'] for r in inventory['events']}):
   if n in out['verifiedBlocks']:continue

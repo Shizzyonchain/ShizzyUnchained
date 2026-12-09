@@ -15,7 +15,7 @@ export async function getEtaoSnapshot(): Promise<EtaoSnapshot> {
     // Daily reviewed history takes precedence over an older cached manifest.
     const ownerSnapshot = cached.ownerSnapshot?.block > seed.ownerSnapshot.block ? cached.ownerSnapshot : seed.ownerSnapshot;
     const reviewed: EtaoSnapshot = seed;
-    return { ...latest, eventReview: seed.eventReview, indexedReview: reviewed.indexedReview, ownerSnapshot, changes, names: { ...cached.names, ...seed.names }, observations: cached.observations.filter(row => !observationIsResolved(row, [...seed.changes, ...seed.lifecycleResets])) };
+    return { ...latest, eventReview: seed.eventReview, indexedReview: reviewed.indexedReview, targetedReview: seed.targetedReview, ownerSnapshot, changes, names: { ...cached.names, ...seed.names }, observations: cached.observations.filter(row => !observationIsResolved(row, [...seed.changes, ...seed.lifecycleResets])) };
   }
   catch { return seed; }
 }
