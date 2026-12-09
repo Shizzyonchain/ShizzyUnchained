@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-09",
   "title": "Subnet News - December 9, 2026",
-  "summary": "SN92 REAX publishes Secret Guard for coding-agent prompts. SN116 Carbon adds JAX v3 miner tools, SN38 ChronoLLM releases dated decision models, and SN76 Ormas packages an external Nitro host kit. Plus model, developer and builder-event updates.",
+  "summary": "Bittensor announces Runtime 499 activation. SN92 REAX publishes Secret Guard, SN116 Carbon adds JAX v3 miner tools, and SN38 ChronoLLM releases dated decision models. Plus operator, model and builder-event updates.",
   "publishedAt": "2026-12-09T15:02:28.540503+00:00",
   "coverageStart": "2026-12-08T10:13:02-05:00",
-  "coverageEnd": "2026-12-09T15:11:27.723091+00:00",
+  "coverageEnd": "2026-12-09T15:30:52.637859+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -935,6 +935,37 @@
         "uncertainty": "Scheduled events; no attendance or completed prize distribution claimed.",
         "adjacentRatingReason": "Three stars: practical builder participation opportunities. Two understates the near-term utility; routine competition ceiling prevents four."
       }
+    },
+    {
+      "headline": "Bittensor announces Runtime 499 activation and unused-hotkey release",
+      "summary": "The Rao Foundation announced on December 8 that Runtime 499 is live. This follows the proposed upgrade covered on December 5. Its release notes introduce a way for a coldkey to release an unused hotkey, with checks that reject keys still tied to active relationships or balances.\n\nFor multi-mechanism Yuma subnets, the upgrade corrects stored emission totals and the associated miner rankings. Reported emission values may rise, but actual miner and validator payouts are unchanged. The paired Python SDK 11.3.9 adds an optional Gamma service API-key workflow; this does not establish that every provider supports it.\n\nThe package also hardens post-quantum transaction admission, delegation and limit-order handling. The official activation announcement and published release were checked on December 9. The exact activation block has not been independently reconstructed.",
+      "rating": 4,
+      "ratingReason": "Four stars: an announced network runtime activation changes operator and wallet behavior across Bittensor. Three understates its network scope; five would require an exceptional demonstrated ecosystem outcome.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1359587876563718144/1579966790400868563",
+          "label": "Rao Foundation official releases channel: upgrade live announcement, December 8"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v499-upgrade",
+          "label": "Bittensor official Runtime 499 release notes"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v499",
+          "label": "Rao Foundation Subtensor v499 release"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "attributed-network-activation",
+        "consequence": "Announced network-wide runtime activation changes hotkey release, emission reporting and operator tooling.",
+        "evidence": "Official December 8 live announcement, release notes and published v499 release.",
+        "scope": "Bittensor operators, wallets, miners and validators",
+        "uncertainty": "Activation is attributed to the official announcement; no independent exact activation-block reconstruction or universal Gamma provider support verified.",
+        "adjacentRatingReason": "Four stars: an announced network runtime activation changes operator and wallet behavior across Bittensor. Three understates its network scope; five would require an exceptional demonstrated ecosystem outcome."
+      }
     }
   ],
   "coverage": {
@@ -953,6 +984,7 @@
     ]
   },
   "storyOrder": [
+    "Bittensor announces Runtime 499 activation and unused-hotkey release",
     "SN92 REAX publishes a local guard for secrets in AI prompts",
     "SN116 Carbon publishes JAX v3 starter kits and submission checks",
     "SN38 ChronoLLM launches dated decision models to test hindsight bias",

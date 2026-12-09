@@ -193,7 +193,7 @@
   "editionDate": "2026-12-09",
   "status": "PREPARED_WITH_DISCLOSED_GAPS",
   "preparedAt": "2026-12-09T15:02:28.540503+00:00",
-  "researchCutoff": "2026-12-09T15:11:27.723091+00:00",
+  "researchCutoff": "2026-12-09T15:30:52.637859+00:00",
   "publicationComplete": false,
   "dailyWorkflowComplete": false,
   "workingChecklist": "site-audit-2026-12-09/news-10-to-11-checklist.json",
@@ -1060,18 +1060,29 @@
       "scope": "Developers and operators using this project",
       "uncertainty": "Release manifest read; archive not downloaded, booted or independently reproduced.",
       "adjacentRatingReason": "Three stars: a concrete operator package for an existing mining workflow. Two understates its practical utility; broader new capability or adoption needed for four is not established."
+    },
+    {
+      "headline": "Bittensor announces Runtime 499 activation and unused-hotkey release",
+      "rubricVersion": "2026-11-11",
+      "claimType": "attributed-network-activation",
+      "consequence": "Announced network-wide runtime activation changes hotkey release, emission reporting and operator tooling.",
+      "evidence": "Official December 8 live announcement, release notes and published v499 release.",
+      "scope": "Bittensor operators, wallets, miners and validators",
+      "uncertainty": "Activation is attributed to the official announcement; no independent exact activation-block reconstruction or universal Gamma provider support verified.",
+      "adjacentRatingReason": "Four stars: an announced network runtime activation changes operator and wallet behavior across Bittensor. Three understates its network scope; five would require an exceptional demonstrated ecosystem outcome."
     }
   ],
   "editorialReview": {
     "status": "DONE",
-    "reviewedAt": "2026-12-09T15:11:27.723091+00:00",
-    "lead": "SN92 REAX publishes a local guard for secrets in AI prompts",
-    "rationale": "A newly available practical security tool leads a substantive miner architecture release and dated decision-model research. Scope and untested protection are explicit.",
+    "reviewedAt": "2026-12-09T15:30:52.637859+00:00",
+    "lead": "Bittensor announces Runtime 499 activation and unused-hotkey release",
+    "rationale": "The official network runtime activation announcement has wider operator consequences than the individual software releases. Activation is explicitly attributed, and unchanged payouts are distinguished from corrected reporting.",
     "alternativesConsidered": [
-      "Carbon JAX v3 is substantive but operator-focused.",
-      "ChronoLLM is a December 7 catch-up with narrower evaluation use."
+      "REAX Secret Guard remains second: substantive new security tooling with narrower scope.",
+      "Carbon miner tools remain third."
     ],
     "storyOrder": [
+      "Bittensor announces Runtime 499 activation and unused-hotkey release",
       "SN92 REAX publishes a local guard for secrets in AI prompts",
       "SN116 Carbon publishes JAX v3 starter kits and submission checks",
       "SN38 ChronoLLM launches dated decision models to test hindsight bias",
@@ -1083,7 +1094,7 @@
       "Bittensor Global Hackathon keeps three prize tracks open through January 12",
       "Federation schedules Paris pitch night and Shenzhen design challenge"
     ],
-    "layoutReview": "Desktop/mobile visual verification pending; not claimed complete."
+    "layoutReview": "Updated eleven-story edition awaits live desktop and phone verification."
   },
   "sourceLedger": [
     {
@@ -1207,6 +1218,25 @@
         }
       ],
       "uncertainty": "Release manifest read; archive not downloaded, booted or independently reproduced."
+    },
+    {
+      "headline": "Bittensor announces Runtime 499 activation and unused-hotkey release",
+      "status": "PRIMARY_READ",
+      "sources": [
+        {
+          "url": "https://discord.com/channels/799672011265015819/1359587876563718144/1579966790400868563",
+          "label": "Rao Foundation official releases channel: upgrade live announcement, December 8"
+        },
+        {
+          "url": "https://www.bittensor.com/releases/v499-upgrade",
+          "label": "Bittensor official Runtime 499 release notes"
+        },
+        {
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v499",
+          "label": "Rao Foundation Subtensor v499 release"
+        }
+      ],
+      "uncertainty": "Activation is attributed to the official announcement; no independent exact activation-block reconstruction or universal Gamma provider support verified."
     }
   ],
   "ownerHoldings": {
@@ -1214,5 +1244,13 @@
     "checkedAt": "2026-12-09T15:03:28.767839+00:00",
     "reason": "December 9 refresh failed at unreviewed runtime schema guard; last-good data preserved.",
     "evidence": "public/evidence/owner-holdings-refresh-2026-12-09.json"
-  }
+  },
+  "editorialUpdates": [
+    {
+      "reviewedAt": "2026-12-09T15:30:52.637859+00:00",
+      "type": "update",
+      "note": "Added the December 8 official Runtime 499 activation announcement after Discord desktop access recovered. Earlier December 5 coverage concerned the proposal. First publication time preserved.",
+      "sourceEvidence": "site-audit-2026-12-09/discord-releases-recovered.json"
+    }
+  ]
 }
