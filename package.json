@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "next dev",
-    "build": "npm run validate:subnet-news && node scripts/generate-social-previews.mjs && next build",
+    "build": "npm run validate:subnet-news && node scripts/collect-etao-index.mjs && node scripts/generate-social-previews.mjs && next build",
     "start": "next start",
     "lint": "eslint . --ignore-pattern .next",
     "test:bubbles": "node --test --experimental-strip-types tests/bubble-timeframe.test.mjs",
