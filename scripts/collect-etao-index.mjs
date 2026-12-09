@@ -42,8 +42,22 @@ async function main() {
       while (page) {
         const url = new URL(output.source);
         for (const [k,v] of Object.entries({network:'finney',pallet:'SubtensorModule',name,block_start:fromBlock,block_end:output.toBlock,limit:200,page,order_by:'timestamp',order_dir:'asc'})) url.searchParams.set(k,String(v));
-        const response = await fetch(url,{headers:{Authorization:process.env.TAOSTATS_API_KEY},signal:AbortSignal.timeout(20000)});
-        if (!response.ok) throw new Error(`Allocation index HTTP ${response.status}`);
+        let response;
+        for (let attempt=0;attempt<3;attempt++) {
+          response = await fetch(url,{headers:{Authorization:process.env.TAOSTATS_API_KEY},signal:AbortSignal.timeout(20000)});
+          if ((response.status===429 || response.status>=500) && attempt<2) {
+            const retry=Number(response.headers.get('retry-after'));
+            await new Promise(resolve=>setTimeout(resolve,Math.min(60,Math.max(15,Number.isFinite(retry)?retry:30))*1000));
+            continue;
+          }
+          break;
+        }
+        if (!response.ok) {
+          const body=await response.json().catch(()=>({}));
+          const code=body.code || body.error?.code;
+          const reason=typeof code==='string' && /^[A-Z0-9_]{1,80}$/i.test(code)?` (${code})`:'';
+          throw new Error(`Allocation index HTTP ${response.status}${reason}; retry-after ${response.headers.get('retry-after') || 'not supplied'}`);
+        }
         const result = validatePage(await response.json(),name,page,fromBlock,output.toBlock,total,seen);
         total=result.total; stream.rows.push(...result.rows); page=result.next;
       }
