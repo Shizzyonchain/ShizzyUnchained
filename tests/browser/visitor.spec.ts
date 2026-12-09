@@ -343,6 +343,7 @@ test("archived unavailable evidence is not clickable and partner referrals remai
   await expect(kraken).toContainText('random reward of up to $300');
   await expect(kraken).toContainText('$200 deposit and $200 in trades');
   await expect(kraken).toContainText('Eligibility, deadlines, and regional terms apply');
+  await kraken.scrollIntoViewIfNeeded();
   await expect.poll(() => kraken.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   await expect(page.locator('.partner-note')).toContainText('commission or referral reward');
   await expect(page.locator('a[href="https://whop.com/swarmai/shizzyearlybird/"]')).toBeVisible();
