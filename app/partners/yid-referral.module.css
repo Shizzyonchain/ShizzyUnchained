@@ -1,0 +1,26 @@
+.card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 32px;
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid #70509c;
+  background: radial-gradient(circle at 95% 10%, #52208b55, transparent 55%), #100b1e;
+  color: #fff;
+  scroll-margin-top: 100px;
+}
+.kicker { color: #d3b1ff; font-size: 14px; letter-spacing: .08em; }
+.copy h2 { margin: 12px 0; font-size: clamp(30px, 4vw, 48px); line-height: 1.1; }
+.copy p { max-width: 560px; color: #e0d9eb; font-size: 16px; line-height: 1.65; }
+.cta { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 14px 22px; margin: 12px 0; background: #e5cfff; color: #160927; font-weight: 800; text-decoration: none; }
+.cta:hover { background: #f1e4ff; }
+.cta:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.copy .disclosure { font-size: 14px; color: #c7b8d9; margin-bottom: 0; }
+.qr { margin: 0; width: 100%; max-width: 300px; justify-self: center; }
+.qr img { display: block; width: 100%; height: auto; }
+.qr figcaption { text-align: center; margin-top: 12px; color: #d6c8e7; font-size: 14px; line-height: 1.5; }
+@media (max-width: 650px) {
+  .card { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .cta { display: flex; width: 100%; box-sizing: border-box; }
+}

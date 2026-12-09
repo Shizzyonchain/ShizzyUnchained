@@ -1,4 +1,6 @@
 import Image from "next/image";
+import yidReferral from "./yid-referral.json";
+import styles from "./yid-referral.module.css";
 
 const partners = [
   {
@@ -8,6 +10,14 @@ const partners = [
     description: "Join Shizzy Unchained’s Swarm community for TAO and AI crypto market research, trade updates, watchlists, and weekly live calls. View the early-bird offer and current availability on Whop.",
     href: "https://whop.com/swarmai/shizzyearlybird/",
     cta: "View early-bird offer",
+  },
+  {
+    key: "yid",
+    name: "YID & BioWallet",
+    kicker: "Yanez · SN54",
+    description: "Explore Yanez’s identity and wallet tools. Sign up through Shizzy’s referral link to support the channel.",
+    href: yidReferral.url,
+    cta: "Sign up with Shizzy",
   },
   {
     key: "alphachaser",
@@ -118,6 +128,20 @@ export function PartnerDirectory() { return (
                   <span className="swarm-mobile-cta">View early-bird offer ↗</span>
                 </div>
               </a>
+            ) : partner.key === "yid" ? (
+              <article id="yid" className={styles.card} key={partner.key}>
+                <div className={styles.copy}>
+                  <span className={styles.kicker}>{partner.kicker}</span>
+                  <h2>{partner.name}</h2>
+                  <p>{partner.description}</p>
+                  <a className={styles.cta} href={partner.href} target="_blank" rel="sponsored noopener noreferrer">{partner.cta} <span aria-hidden="true">↗</span></a>
+                  <p className={styles.disclosure}>Referral disclosure: I receive SN54 Alpha for qualifying YID and wallet registrations.</p>
+                </div>
+                <figure className={styles.qr}>
+                  <Image src="/partners/yid-referral-qr.png" alt="Scan to register with Shizzy’s YID referral" width={618} height={607} unoptimized />
+                  <figcaption>Scan with your phone, or use the signup button.</figcaption>
+                </figure>
+              </article>
             ) : (
               <a id={partner.key} className={`partner-banner ${partner.key}`} href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name}>
                 <div className="partner-number">{String(index + 1).padStart(2, "0")}</div>
