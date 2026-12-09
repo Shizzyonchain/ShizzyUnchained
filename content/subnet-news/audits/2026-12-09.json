@@ -193,7 +193,7 @@
   "editionDate": "2026-12-09",
   "status": "PREPARED_WITH_DISCLOSED_GAPS",
   "preparedAt": "2026-12-09T15:02:28.540503+00:00",
-  "researchCutoff": "2026-12-09T15:30:52.637859+00:00",
+  "researchCutoff": "2026-12-09T16:29:16.993814+00:00",
   "publicationComplete": false,
   "dailyWorkflowComplete": false,
   "workingChecklist": "site-audit-2026-12-09/news-10-to-11-checklist.json",
@@ -1049,7 +1049,7 @@
       "evidence": "SN116 Carbon pinned JAX v3 migration guide, checked December 9",
       "scope": "Developers and operators using this project",
       "uncertainty": "Documentation labels endpoints active; no signed submission or independent performance test performed.",
-      "adjacentRatingReason": "Four stars: a substantive miner workflow and physics-model architecture release. Three understates the change beyond routine maintenance; exceptional measured adoption or impact needed for five is not established."
+      "adjacentRatingReason": "Three stars: migration recipes and submission diagnostics are useful miner tooling of limited scope. Two understates their operational usefulness; a major new product or ecosystem change is not established for four."
     },
     {
       "headline": "SN76 Ormas releases an external AWS Nitro host kit",
@@ -1070,23 +1070,46 @@
       "scope": "Bittensor operators, wallets, miners and validators",
       "uncertainty": "Activation is attributed to the official announcement; no independent exact activation-block reconstruction or universal Gamma provider support verified.",
       "adjacentRatingReason": "Four stars: an announced network runtime activation changes operator and wallet behavior across Bittensor. Three understates its network scope; five would require an exceptional demonstrated ecosystem outcome."
+    },
+    {
+      "headline": "SN120 Affine announces miner-funded evaluations and zero owner take",
+      "rubricVersion": "2026-11-11",
+      "claimType": "attributed-operating-model-change",
+      "consequence": "SN120 Affine announces miner-funded evaluations and zero owner take",
+      "evidence": "Const: Affine evaluation funding and owner-take announcement, December 9",
+      "scope": "Affine miners, validators and subnet economics",
+      "uncertainty": "Announcement verified directly; finalized allocation execution and autonomous operation not independently verified.",
+      "adjacentRatingReason": "Four stars: changing who funds evaluations and announcing zero owner take materially changes subnet operation and economics. Three understates that scope; five is not established by the announcement alone."
+    },
+    {
+      "headline": "SN107 Minos reports 63,000 genomics research assignments since app launch",
+      "rubricVersion": "2026-11-11",
+      "claimType": "attributed-usage-milestone",
+      "consequence": "SN107 Minos reports 63,000 genomics research assignments since app launch",
+      "evidence": "Minos: research workload and participation update, December 8",
+      "scope": "Genomics research workloads and participating miners",
+      "uncertainty": "Team-reported usage totals; clinical outcomes, unique users and paid adoption are not established.",
+      "adjacentRatingReason": "Four stars: a quantified research-workload milestone across 72 domains and miners in 37 countries is substantive subnet usage news. Three understates the reported operational reach; five would require evidence of exceptional outcomes beyond workload totals."
     }
   ],
   "editorialReview": {
     "status": "DONE",
-    "reviewedAt": "2026-12-09T15:30:52.637859+00:00",
+    "reviewedAt": "2026-12-09T16:29:16.993814+00:00",
     "lead": "Bittensor announces Runtime 499 activation and unused-hotkey release",
-    "rationale": "The official network runtime activation announcement has wider operator consequences than the individual software releases. Activation is explicitly attributed, and unchanged payouts are distinguished from corrected reporting.",
+    "rationale": "Retain network-wide runtime activation as lead. Prioritize the new Affine operating-model announcement and Minos research workload ahead of individual developer tooling. Keep dated catch-up and event reminders explicitly identified.",
     "alternativesConsidered": [
-      "REAX Secret Guard remains second: substantive new security tooling with narrower scope.",
-      "Carbon miner tools remain third."
+      "Affine is a major attributed subnet operating change, ranked second after the network runtime activation.",
+      "Minos provides substantive team-reported usage, not clinical outcomes.",
+      "Carbon is three-star miner tooling and no longer among the leading highlights."
     ],
     "storyOrder": [
       "Bittensor announces Runtime 499 activation and unused-hotkey release",
+      "SN120 Affine announces miner-funded evaluations and zero owner take",
+      "SN107 Minos reports 63,000 genomics research assignments since app launch",
       "SN92 REAX publishes a local guard for secrets in AI prompts",
-      "SN116 Carbon publishes JAX v3 starter kits and submission checks",
       "SN38 ChronoLLM launches dated decision models to test hindsight bias",
       "SN76 Ormas releases an external AWS Nitro host kit",
+      "SN116 Carbon publishes JAX v3 starter kits and submission checks",
       "SN64 Chutes lists Qwen4 Max with image and video input",
       "SN65 TPN publishes a DeepSeek V3.2 adapter and refusal-test results",
       "SN118 Ditto merges a fix for repeatedly voided generator rounds",
@@ -1094,7 +1117,7 @@
       "Bittensor Global Hackathon keeps three prize tracks open through January 12",
       "Federation schedules Paris pitch night and Shenzhen design challenge"
     ],
-    "layoutReview": "Updated eleven-story edition awaits live desktop and phone verification."
+    "layoutReview": "Prepared correction; production desktop and phone verification pending."
   },
   "sourceLedger": [
     {
@@ -1237,6 +1260,28 @@
         }
       ],
       "uncertainty": "Activation is attributed to the official announcement; no independent exact activation-block reconstruction or universal Gamma provider support verified."
+    },
+    {
+      "headline": "SN120 Affine announces miner-funded evaluations and zero owner take",
+      "status": "PRIMARY_READ",
+      "sources": [
+        {
+          "url": "https://x.com/const_reborn/status/2130692000684929400",
+          "label": "Const: Affine evaluation funding and owner-take announcement, December 9"
+        }
+      ],
+      "uncertainty": "Announcement verified directly; finalized allocation execution and autonomous operation not independently verified."
+    },
+    {
+      "headline": "SN107 Minos reports 63,000 genomics research assignments since app launch",
+      "status": "PRIMARY_READ",
+      "sources": [
+        {
+          "url": "https://x.com/theminos_ai/status/2130423452402360383",
+          "label": "Minos: research workload and participation update, December 8"
+        }
+      ],
+      "uncertainty": "Team-reported usage totals; clinical outcomes, unique users and paid adoption are not established."
     }
   ],
   "ownerHoldings": {
@@ -1251,6 +1296,11 @@
       "type": "update",
       "note": "Added the December 8 official Runtime 499 activation announcement after Discord desktop access recovered. Earlier December 5 coverage concerned the proposal. First publication time preserved.",
       "sourceEvidence": "site-audit-2026-12-09/discord-releases-recovered.json"
+    },
+    {
+      "reviewedAt": "2026-12-09T16:29:16.993814+00:00",
+      "type": "correction-and-update",
+      "note": "Added directly verified Affine and Minos announcements from owner bookmarks. Minos was a missed December 8 story; Affine was posted after the initial research cutoff. Corrected Carbon from four stars to three for limited-scope miner tooling. First publication time preserved. Source sweep remains incomplete."
     }
   ]
 }

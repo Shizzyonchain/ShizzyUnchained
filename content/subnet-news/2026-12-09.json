@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-09",
   "title": "Subnet News - December 9, 2026",
-  "summary": "Bittensor announces Runtime 499 activation. SN92 REAX publishes Secret Guard, SN116 Carbon adds JAX v3 miner tools, and SN38 ChronoLLM releases dated decision models. Plus operator, model and builder-event updates.",
+  "summary": "Bittensor announces Runtime 499 activation. Affine announces miner-funded evaluations and zero owner take; Minos reports 63,000+ genomics research assignments. Plus REAX Secret Guard, dated research releases and operator updates.",
   "publishedAt": "2026-12-09T15:02:28.540503+00:00",
   "coverageStart": "2026-12-08T10:13:02-05:00",
-  "coverageEnd": "2026-12-09T15:30:52.637859+00:00",
+  "coverageEnd": "2026-12-09T16:29:16.993814+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -59,7 +59,31 @@
       "netuid": 53
     },
     {
-      "updates": [],
+      "updates": [
+        {
+          "headline": "SN120 Affine announces miner-funded evaluations and zero owner take",
+          "summary": "SN120 Affine is changing how model evaluations are funded. In a December 9 announcement at 10:52 AM Eastern, Const said miners now submit their models alongside the Gamma 51 GPU credits needed by the validator to evaluate them.\n\nThe announced workflow puts evaluation funding into each miner submission. Const described the system as autonomous and said the owner take goes to zero. These are attributed operating and allocation announcements; the exact on-chain change and autonomous operation have not been independently reconstructed.",
+          "rating": 4,
+          "ratingReason": "Four stars: changing who funds evaluations and announcing zero owner take materially changes subnet operation and economics. Three understates that scope; five is not established by the announcement alone.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/const_reborn/status/2130692000684929400",
+              "label": "Const: Affine evaluation funding and owner-take announcement, December 9"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "attributed-operating-model-change",
+            "consequence": "SN120 Affine announces miner-funded evaluations and zero owner take",
+            "evidence": "Const: Affine evaluation funding and owner-take announcement, December 9",
+            "scope": "Affine miners, validators and subnet economics",
+            "uncertainty": "Announcement verified directly; finalized allocation execution and autonomous operation not independently verified.",
+            "adjacentRatingReason": "Four stars: changing who funds evaluations and announcing zero owner take materially changes subnet operation and economics. Three understates that scope; five is not established by the announcement alone."
+          }
+        }
+      ],
       "name": "Affine",
       "netuid": 120
     },
@@ -159,7 +183,31 @@
       "netuid": 50
     },
     {
-      "updates": [],
+      "updates": [
+        {
+          "headline": "SN107 Minos reports 63,000 genomics research assignments since app launch",
+          "summary": "SN107 Minos reported more than 63,000 completed genomics research assignments since the launch of its macOS app. Its December 8 update, posted at 5:05 PM Eastern, says the work spans 72 research domains, with miners in 37 countries.\n\nThe figures describe research workload and participation across the network. They are team-reported totals, not a count of patients treated, clinical breakthroughs or paying customers. The original announcement and its accompanying graphic were checked directly.",
+          "rating": 4,
+          "ratingReason": "Four stars: a quantified research-workload milestone across 72 domains and miners in 37 countries is substantive subnet usage news. Three understates the reported operational reach; five would require evidence of exceptional outcomes beyond workload totals.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "url": "https://x.com/theminos_ai/status/2130423452402360383",
+              "label": "Minos: research workload and participation update, December 8"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "attributed-usage-milestone",
+            "consequence": "SN107 Minos reports 63,000 genomics research assignments since app launch",
+            "evidence": "Minos: research workload and participation update, December 8",
+            "scope": "Genomics research workloads and participating miners",
+            "uncertainty": "Team-reported usage totals; clinical outcomes, unique users and paid adoption are not established.",
+            "adjacentRatingReason": "Four stars: a quantified research-workload milestone across 72 domains and miners in 37 countries is substantive subnet usage news. Three understates the reported operational reach; five would require evidence of exceptional outcomes beyond workload totals."
+          }
+        }
+      ],
       "name": "Minos",
       "netuid": 107
     },
@@ -370,6 +418,10 @@
             {
               "url": "https://decisionmodels.io/secret-guard",
               "label": "Decision Models official Secret Guard product page"
+            },
+            {
+              "url": "https://x.com/reaxlabs/status/2130362009627787551",
+              "label": "REAX: original Secret Guard announcement, December 8"
             }
           ],
           "ratingAssessment": {
@@ -420,11 +472,11 @@
       "updates": [
         {
           "headline": "SN116 Carbon publishes JAX v3 starter kits and submission checks",
-          "summary": "SN116 Carbon has published a JAX v3 migration guide and starter kits covering chip cooling, robotics actuators, structural brackets and motor magnetics. The documentation reviewed on December 9 describes a local workflow that checks model size, gradients, timing and physics constraints before building and exporting a submission.\n\nThis gives miners concrete recipes and diagnostics beyond the earlier exam-code release. The guide identifies Coldplate 1.0, Actuator 1.0, Ribbed Bracket 2.2 and Motor 1.11, and labels their validator endpoints active. The published code and instructions are verified; live validator admission and team-reported performance claims have not been independently tested.",
-          "rating": 4,
-          "ratingReason": "Four stars: a substantive miner workflow and physics-model architecture release. Three understates the change beyond routine maintenance; exceptional measured adoption or impact needed for five is not established.",
+          "summary": "SN116 Carbon has published a JAX v3 migration guide and starter kits covering chip cooling, robotics actuators, structural brackets and motor magnetics. The documentation reviewed on December 9 describes a local workflow that checks model size, gradients, timing and physics constraints before building and exporting a submission.\n\nThis gives miners concrete recipes and diagnostics beyond the earlier exam-code release. The guide identifies Coldplate 1.0, Actuator 1.0, Ribbed Bracket 2.2 and Motor 1.11, and labels their validator endpoints active. The published code and instructions are verified; live validator admission and team-reported performance claims have not been independently tested.\n\nEditorial correction, December 9: reduced from four stars to three. This is a miner-tooling update, not a major product launch.",
+          "rating": 3,
+          "ratingReason": "Three stars: migration recipes and submission diagnostics are useful miner tooling of limited scope. Two understates their operational usefulness; a major new product or ecosystem change is not established for four.",
           "status": "verified",
-          "importance": "high",
+          "importance": "medium",
           "sources": [
             {
               "url": "https://github.com/carbonphysicsai/Carbon/blob/8c5b01e605cf733fbe1dde0b32f7e1db2460d11c/SN116_CARBON_JAX_V3_UPGRADE.md",
@@ -438,7 +490,7 @@
             "evidence": "SN116 Carbon pinned JAX v3 migration guide, checked December 9",
             "scope": "Developers and operators using this project",
             "uncertainty": "Documentation labels endpoints active; no signed submission or independent performance test performed.",
-            "adjacentRatingReason": "Four stars: a substantive miner workflow and physics-model architecture release. Three understates the change beyond routine maintenance; exceptional measured adoption or impact needed for five is not established."
+            "adjacentRatingReason": "Three stars: migration recipes and submission diagnostics are useful miner tooling of limited scope. Two understates their operational usefulness; a major new product or ecosystem change is not established for four."
           }
         }
       ],
@@ -985,10 +1037,12 @@
   },
   "storyOrder": [
     "Bittensor announces Runtime 499 activation and unused-hotkey release",
+    "SN120 Affine announces miner-funded evaluations and zero owner take",
+    "SN107 Minos reports 63,000 genomics research assignments since app launch",
     "SN92 REAX publishes a local guard for secrets in AI prompts",
-    "SN116 Carbon publishes JAX v3 starter kits and submission checks",
     "SN38 ChronoLLM launches dated decision models to test hindsight bias",
     "SN76 Ormas releases an external AWS Nitro host kit",
+    "SN116 Carbon publishes JAX v3 starter kits and submission checks",
     "SN64 Chutes lists Qwen4 Max with image and video input",
     "SN65 TPN publishes a DeepSeek V3.2 adapter and refusal-test results",
     "SN118 Ditto merges a fix for repeatedly voided generator rounds",
