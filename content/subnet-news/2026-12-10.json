@@ -5,7 +5,7 @@
   "summary": "Bittensor proposes Runtime 500 with post-quantum key migration and immediate coldkey swaps. This edition also catches up on eight finalized allocation changes, including Nepher, KubeTEE and Unidroid, and two verified subnet registrations with their actual dates.",
   "publishedAt": "2026-12-10T15:08:16.291223+00:00",
   "coverageStart": "2026-12-09T16:29:16.993814+00:00",
-  "coverageEnd": "2026-12-10T15:08:16.291223+00:00",
+  "coverageEnd": "2026-12-10T15:27:33.528669+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -669,7 +669,35 @@
     {
       "netuid": 86,
       "name": "OnSale",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN86 OnSale owner announces a coldkey swap",
+          "summary": "The owner coldkey for SN86 OnSale announced a coldkey swap in finalized block 9,691,706 on December 10 at 12:11:24 UTC. The announcement event matches the subnet owner stored at that block, and extrinsic 8 completed successfully.\n\nThis verifies an announcement, not a completed swap or a change in the beneficial owner or operating team. The destination is recorded as a hash in the event. No claim is made that this announcement caused the subnet price move.",
+          "rating": 3,
+          "ratingReason": "Three stars: a verified owner-key announcement is relevant to subnet control. Two understates that relevance; four is not established without a completed transition or broader consequence.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Finalized announcement transaction",
+              "url": "https://taostats.io/extrinsic/9691706-8"
+            },
+            {
+              "label": "Independent event, successful execution and historical owner evidence",
+              "url": "https://shizzyunchained.com/evidence/2026-12-10-sn86-coldkey.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "finalized-coldkey-swap-announcement",
+            "consequence": "Subnet owner announces a key-control change",
+            "evidence": "Successful finalized extrinsic with owner-matched ColdkeySwapAnnounced event",
+            "scope": "SN86 owner-key control",
+            "uncertainty": "Announcement only; no completed swap, beneficial ownership change or price causation established.",
+            "adjacentRatingReason": "Three reflects account-control relevance; a wider consequence supporting four is not established."
+          }
+        }
+      ]
     },
     {
       "netuid": 113,
@@ -1008,6 +1036,7 @@
     "SN130 Atlas changes its split to 30.14% owner and 33% miners",
     "SN96 Verathos changes its emission split to 33%, 34%, 33%",
     "SN23 Trishool assigns eight percent of its emissions to burn",
+    "SN86 OnSale owner announces a coldkey swap",
     "Subnet registrations and deregistrations"
   ]
 }
