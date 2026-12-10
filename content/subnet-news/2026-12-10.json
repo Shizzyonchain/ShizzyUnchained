@@ -5,7 +5,7 @@
   "summary": "Bittensor proposes Runtime 500 with post-quantum key migration and immediate coldkey swaps. This edition also catches up on eight finalized allocation changes, including Nepher, KubeTEE and Unidroid, and two verified subnet registrations with their actual dates.",
   "publishedAt": "2026-12-10T15:08:16.291223+00:00",
   "coverageStart": "2026-12-09T16:29:16.993814+00:00",
-  "coverageEnd": "2026-12-10T15:27:33.528669+00:00",
+  "coverageEnd": "2026-12-10T15:51:23.736362+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -153,7 +153,39 @@
     {
       "netuid": 24,
       "name": "ms.computer",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN24 Ms. Computer reports 7,315 Gamma spent on services",
+          "summary": "Ms. Computer reports 7,315.13 Gamma spent on SN24 services in its December 10 snapshot, compared with 2,726.07 in the snapshot covered on December 5. That is an increase of 4,589.06 Gamma between the two observations, not spending for December 10 alone.\n\nThe dashboard also reports 7,418.10 Gamma converted. It defines spent as on-chain payments to SN24 services and converted as all Gamma minted on SN24, including funds still held in balances and deposits. The page states that one Gamma equals one dollar. Converted funds therefore should not be counted again as service spending.\n\nThese are provider-published figures at 15:29 UTC on December 10, not independently reconciled company revenue or a count of unique external customers. The update follows the dashboard launch already covered on December 5.",
+          "rating": 3,
+          "ratingReason": "Three stars: a measured increase in service spending provides a useful operating update for SN24 users. Two understates the change; four would overstate this limited provider-reported snapshot as a major adoption milestone.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Ms. Computer dashboard and metric definitions",
+              "url": "https://stats.ms.computer/"
+            },
+            {
+              "label": "Provider Gamma dataset",
+              "url": "https://stats.ms.computer/gamma.json"
+            },
+            {
+              "label": "Saved December 10 provider snapshot",
+              "url": "https://shizzyunchained.com/evidence/2026-12-10-sn24-gamma.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service-spending-update",
+            "consequence": "Provider-reported cumulative Gamma service payments increased by 4,589.06 since the December 5 observation.",
+            "evidence": "Direct provider dashboard, metric definitions and dated Gamma dataset compared with the December 5 report.",
+            "scope": "SN24 service spending; no ecosystem-wide revenue conclusion.",
+            "uncertainty": "Provider figures not independently reconciled to chain payments; unique customers and funding origin not established.",
+            "adjacentRatingReason": "Three stars: a measured increase in service spending provides a useful operating update for SN24 users. Two understates the change; four would overstate this limited provider-reported snapshot as a major adoption milestone."
+          }
+        }
+      ]
     },
     {
       "netuid": 95,
@@ -1015,7 +1047,8 @@
       "Official Runtime 500 release, release notes and Bittensor Discord release channel; finalized Runtime 499 observation.",
       "Eight previously verified finalized allocation transactions reconciled against December 1-9 editions.",
       "Two historical registration blocks decoded directly; live roster of 136 non-root subnets.",
-      "TAO Daily latest articles followed to sources and compared with prior editions; Taosis, Tao Outsider and 1t1b discovery pages partially reviewed."
+      "TAO Daily latest articles followed to sources and compared with prior editions; Taosis, Tao Outsider and 1t1b discovery pages partially reviewed.",
+      "Ms. Computer provider dashboard definitions and December 10 Gamma dataset compared with the December 5 report; limited SN24 Discord interval reviewed."
     ],
     "gaps": [
       "Owner X bookmarks, TensiaBot and full required-account timelines remain unreviewed because supported in-app browser control is unavailable. No full-source-coverage claim is made.",
@@ -1037,6 +1070,7 @@
     "SN96 Verathos changes its emission split to 33%, 34%, 33%",
     "SN23 Trishool assigns eight percent of its emissions to burn",
     "SN86 OnSale owner announces a coldkey swap",
+    "SN24 Ms. Computer reports 7,315 Gamma spent on services",
     "Subnet registrations and deregistrations"
   ]
 }
