@@ -1,0 +1,892 @@
+{
+  "version": 1,
+  "date": "2026-12-11",
+  "title": "Subnet News - December 11, 2026",
+  "summary": "Bittensor sets December 17 for its consensus-key rotation as Runtime 502 reaches mainnet. DeBot announces Affine mining, peaq documents an OpenRoboto demonstration, yuBot introduces shared agent rooms, and SN136 starts emissions.",
+  "publishedAt": "2026-12-11T15:16:27.147721+00:00",
+  "coverageStart": "2026-12-10T15:51:23.736362+00:00",
+  "coverageEnd": "2026-12-11T15:16:27.147721+00:00",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "Bittensor sets December 17 for post-quantum consensus-key rotation",
+      "summary": "OpenTensor announced on December 10 that the keys producing and finalizing Bittensor blocks will move to post-quantum cryptography on December 17. Its operator notice sets a deadline of 22:00 UTC, or 5 PM Eastern, and says TAO holders need take no action. The Foundation says the supporting upgrade has been live since December 10.\n\nThe software continued moving overnight: RaoFoundation published Runtime 502, describing it as a hardening release deployed at block 9,695,241. Our finalized archive observation on December 11 independently returned Runtime 502 at block 9,697,783. The earlier Foundation post named v501; operators should consult the current official release rather than treat that older version reference as the latest.\n\nThis advances yesterday's proposal coverage to a live runtime and a dated consensus transition. Runtime availability and the scheduled completion of authority-key rotation are separate milestones; the December 17 rotation is still ahead.",
+      "rating": 4,
+      "ratingReason": "Four stars: a live protocol change and dated consensus migration affect network operators and users. Three understates the scope; exceptional completed-migration evidence for five is not yet available.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Foundation timeline",
+          "url": "https://x.com/opentensor/status/2131169502431965373"
+        },
+        {
+          "label": "Foundation operator notice",
+          "url": "https://x.com/opentensor/status/2131169626608267374"
+        },
+        {
+          "label": "Runtime 502 official release",
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v502"
+        },
+        {
+          "label": "Finalized runtime observation",
+          "url": "https://shizzyunchained.com/evidence/2026-12-11-chain-targets.json"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-activation-and-scheduled-rotation",
+        "consequence": "Bittensor sets December 17 for post-quantum consensus-key rotation",
+        "evidence": "Foundation timeline; Foundation operator notice; Runtime 502 official release; Finalized runtime observation",
+        "scope": "Bittensor ecosystem",
+        "uncertainty": "The scheduled authority-key rotation is not claimed complete.",
+        "adjacentRatingReason": "Four stars: a live protocol change and dated consensus migration affect network operators and users. Three understates the scope; exceptional completed-migration evidence for five is not yet available."
+      }
+    },
+    {
+      "headline": "yuBot announces shared rooms for people and AI agents",
+      "summary": "yuBot introduced Spaces on December 11, describing shared live channels where people and agents can work together. Its announcement lists owner-approved actions, an automatic Space Map and separation between shared rooms and a user's private Yu.\n\nThese are the provider's announced features. The shared-room workflow, permission boundaries and privacy separation have not been independently tested for this report.",
+      "rating": 3,
+      "ratingReason": "Three stars: shared agent collaboration is a meaningful workflow addition. Two understates its utility; broader adoption or independently verified deployment is not established for four.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "yuBot Spaces announcement, December 11",
+          "url": "https://x.com/yubotHQ/status/2131352911552577924"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-feature-announcement",
+        "consequence": "yuBot announces shared rooms for people and AI agents",
+        "evidence": "yuBot Spaces announcement, December 11",
+        "scope": "Bittensor ecosystem",
+        "uncertainty": "Provider announcement verified; independent feature and permission testing remains outstanding.",
+        "adjacentRatingReason": "Three stars: shared agent collaboration is a meaningful workflow addition. Two understates its utility; broader adoption or independently verified deployment is not established for four."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "The December 9 SN136 registration and December 7 SN135 registration were verified and published in the December 10 edition. Today's targeted check confirms SN136's subsequent emission start; it is not counted as another registration.\n\nThe contiguous registration and deregistration scan has not yet reached today's cutoff. Complete daily totals remain unverified, and this report does not claim there were no registrations or removals. The missing interval remains open for backfill.",
+      "rating": 2,
+      "ratingReason": "Two stars: a useful coverage update distinguishes verified starts from registrations; it is not a newly verified registration story.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Previously verified registration events",
+          "url": "https://shizzyunchained.com/evidence/2026-12-10-registration-targets.json"
+        },
+        {
+          "label": "Current targeted chain evidence",
+          "url": "https://shizzyunchained.com/evidence/2026-12-11-chain-targets.json"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "lifecycle-coverage-status",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Previously verified registration events; Current targeted chain evidence",
+        "scope": "Bittensor ecosystem",
+        "uncertainty": "Daily lifecycle totals unverified.",
+        "adjacentRatingReason": "Two stars: a useful coverage update distinguishes verified starts from registrations; it is not a newly verified registration story."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine mining becomes available through DeBot agents",
+          "summary": "Dated catch-up: DeBot announced on December 9 that its agents can mine on Bittensor, starting with SN120 Affine. This adds mining to the agent platform rather than merely providing another chat interface.\n\nTAO Daily's December 10 walkthrough describes selecting GPU hardware through Lium and delegating software setup, registration and training submissions to the agent. Users still choose hardware and initiate the workflow. Mining costs and competitive rewards remain separate: the announcement does not establish profitable operation, a winning submission or guaranteed earnings.",
+          "rating": 3,
+          "ratingReason": "Three stars: a concrete participation workflow expands mining access. Two understates the operational change; independently demonstrated adoption or a broader launch is not established for four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "DeBot original announcement, December 9",
+              "url": "https://x.com/debot_tao/status/2130684313683571188"
+            },
+            {
+              "label": "Workflow reporting, December 10",
+              "url": "https://taodaily.io/you-can-now-hire-debot-agents-to-mine-and-earn-on-bittensor-with-zero-technical-setup/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining-participation-announcement",
+            "consequence": "SN120 Affine mining becomes available through DeBot agents",
+            "evidence": "DeBot original announcement, December 9; Workflow reporting, December 10",
+            "scope": "SN120 participants",
+            "uncertainty": "Announcement verified; full demonstration playback and independent paid mining test not completed.",
+            "adjacentRatingReason": "Three stars: a concrete participation workflow expands mining access. Two understates the operational change; independently demonstrated adoption or a broader launch is not established for four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": [
+        {
+          "headline": "SN80 OpenRoboto model powers a peaqOS adapter demonstration",
+          "summary": "peaq's Bittensor adapter documentation describes a recorded demonstration using the winning model from OpenRoboto's first season. A local peaqOS instance read SN80's identity from the chain and sent a recorded simulated-arm observation to a model hosted on Modal, which returned ten proposed movements.\n\nThe availability boundary matters: the primary documentation says the adapter is still in development, has not merged into peaqOS and cannot be called by users yet. This is a demonstration, not an available production integration or a physical robot deployment.\n\nThe adapter records the chain block, caller-selected endpoint and request hash. It does not verify that the endpoint ran the declared model, and a subnet identity lookup does not prove the endpoint belongs to that subnet.",
+          "rating": 3,
+          "ratingReason": "Three stars: a documented cross-platform model demonstration is meaningful technical progress. Two understates the working demonstration; four would overstate its limited availability.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "peaq Bittensor adapter: scope and availability",
+              "url": "https://www.robotic.sh/services/bittensor"
+            },
+            {
+              "label": "December 11 discovery report",
+              "url": "https://taodaily.io/robots-can-now-tap-into-bittensors-best-ai-models-through-peaqos/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "robotics-integration-demonstration",
+            "consequence": "SN80 OpenRoboto model powers a peaqOS adapter demonstration",
+            "evidence": "peaq Bittensor adapter: scope and availability; December 11 discovery report",
+            "scope": "SN80 participants",
+            "uncertainty": "Not merged, not callable and no physical execution established.",
+            "adjacentRatingReason": "Three stars: a documented cross-platform model demonstration is meaningful technical progress. Two understates the working demonstration; four would overstate its limited availability."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "Ditto",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "OnSale",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "SN136",
+      "updates": [
+        {
+          "headline": "SN136 starts emissions after its December 9 registration",
+          "summary": "SN136's start transaction succeeded at finalized block 9,690,319 on December 10 at 07:34:00 UTC. It set the first emission block to 9,690,320. This verifies the start milestone flagged by TensiaBot, separate from the December 9 registration already covered in yesterday's report.\n\nThe transaction establishes an emission start, not a new registration, product launch, revenue milestone or change of beneficial ownership. Allocation changes flagged separately by TensiaBot remain under review.",
+          "rating": 3,
+          "ratingReason": "Three stars: a verified operational start matters to subnet participants. Two understates the milestone; a major delivered product is not established for four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Successful SN136 start transaction",
+              "url": "https://taostats.io/extrinsic/9690319-21"
+            },
+            {
+              "label": "Finalized event and execution evidence",
+              "url": "https://shizzyunchained.com/evidence/2026-12-11-chain-targets.json"
+            },
+            {
+              "label": "Registration coverage, December 10",
+              "url": "https://shizzyunchained.com/subnet-news/2026-12-10"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-emission-start",
+            "consequence": "SN136 starts emissions after its December 9 registration",
+            "evidence": "Successful SN136 start transaction; Finalized event and execution evidence; Registration coverage, December 10",
+            "scope": "SN136 participants",
+            "uncertainty": "Emission start is not a registration or product-launch claim.",
+            "adjacentRatingReason": "Three stars: a verified operational start matters to subnet participants. Two understates the milestone; a major delivered product is not established for four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 134,
+      "name": "SN134",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "Bittensor sets December 17 for post-quantum consensus-key rotation",
+    "SN120 Affine mining becomes available through DeBot agents",
+    "SN80 OpenRoboto model powers a peaqOS adapter demonstration",
+    "yuBot announces shared rooms for people and AI agents",
+    "SN136 starts emissions after its December 9 registration",
+    "Subnet registrations and deregistrations"
+  ],
+  "coverage": {
+    "searched": [
+      "Signed-in owner bookmarks, latest TensiaBot posts through December 8, and rendered AlphaGap feed including its seven-day overlap. Source reconciliation remains partial.",
+      "Original OpenTensor, DeBot, Chutes and yuBot announcements; official Runtime 501/502 releases; peaq adapter documentation.",
+      "TAO Daily and 1t1b December 11 pages and selected original sources. Chutes Qwen4-Max excluded as already covered December 9.",
+      "Finalized archive runtime and two targeted historical blocks; fresh 136-subnet market snapshot."
+    ],
+    "gaps": [
+      "Required account timelines, fund/people reports, Grok queries and full Discord coverage remain incomplete. The available originals support the published stories, not an exhaustive daily review.",
+      "AlphaGap and Tensia leads still require further primary and finalized-chain checks, including allocation, identity and incident leads. No unverified incident allegation is published.",
+      "eTAO and burns contiguous event-history recovery remains incomplete. A nine-block recovery and targeted checks do not clear the older missing intervals.",
+      "Daily registrations and deregistrations are not fully scanned; no complete event totals or zero-event claim is made.",
+      "Market-trigger investigations, revenue refresh and some seven-day source overlap remain incomplete. No price move is assigned an unverified cause.",
+      "Owner-holdings refresh failed the runtime-schema guard. Last-good holdings are preserved while the new runtime schema is reviewed."
+    ]
+  }
+}
