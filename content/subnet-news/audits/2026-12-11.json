@@ -1910,7 +1910,7 @@
     "nextAction": "Review Runtime 502 StakeInfo types before refreshing; preserve last-good holdings."
   },
   "editorialReview": {
-    "checkedAt": "2026-12-11T15:16:27.147721+00:00",
+    "checkedAt": "2026-12-11T15:32:55.837248+00:00",
     "status": "IN_PROGRESS",
     "lead": "Bittensor sets December 17 for post-quantum consensus-key rotation",
     "rationale": "Live network runtime and dated consensus transition lead bounded product announcements and demonstrations.",
@@ -1920,9 +1920,12 @@
       "SN80 OpenRoboto model powers a peaqOS adapter demonstration",
       "yuBot announces shared rooms for people and AI agents",
       "SN136 starts emissions after its December 9 registration",
+      "SN78 Sentinel shifts two emission points from validators to its owner",
+      "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+      "SN41 Almanac raises its owner share while reducing validator emissions",
       "Subnet registrations and deregistrations"
     ],
-    "remaining": "Release and live desktop/mobile checks; remaining required sources."
+    "remaining": "Verify new allocation entries after release; full required source coverage remains incomplete."
   },
   "sourceDispositions": [
     {
@@ -1940,6 +1943,27 @@
       "lead": "SN136 start",
       "outcome": "included",
       "reason": "Finalized successful emission-start event verified; allegation about trading actors excluded pending separate evidence and approval."
+    },
+    {
+      "lead": "SN78 allocation alert",
+      "outcome": "included",
+      "headline": "SN78 Sentinel shifts two emission points from validators to its owner",
+      "evidence": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json",
+      "checkedAt": "2026-12-11T15:32:55.837248+00:00"
+    },
+    {
+      "lead": "SN136 allocation alert",
+      "outcome": "included",
+      "headline": "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+      "evidence": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json",
+      "checkedAt": "2026-12-11T15:32:55.837248+00:00"
+    },
+    {
+      "lead": "SN41 allocation alert",
+      "outcome": "included",
+      "headline": "SN41 Almanac raises its owner share while reducing validator emissions",
+      "evidence": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json",
+      "checkedAt": "2026-12-11T15:32:55.837248+00:00"
     }
   ],
   "lifecycleReview": {
@@ -1949,5 +1973,18 @@
     "evidence": "site-audit-2026-12-11/finalized-chain.json",
     "nextAction": "Resume contiguous lifecycle scan, preserving registration versus emission-start distinction."
   },
-  "checklist": "site-audit-2026-12-11/news-10-to-11-checklist.json"
+  "checklist": "site-audit-2026-12-11/news-10-to-11-checklist.json",
+  "updateHistory": [
+    {
+      "at": "2026-12-11T15:32:55.837248+00:00",
+      "type": "verified-additions",
+      "headlines": [
+        "SN78 Sentinel shifts two emission points from validators to its owner",
+        "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+        "SN41 Almanac raises its owner share while reducing validator emissions"
+      ],
+      "evidence": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json",
+      "note": "Same edition, no second X roundup. Original publication time preserved."
+    }
+  ]
 }

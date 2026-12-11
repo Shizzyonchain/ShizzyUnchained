@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-11",
   "title": "Subnet News - December 11, 2026",
-  "summary": "Bittensor sets December 17 for its consensus-key rotation as Runtime 502 reaches mainnet. DeBot announces Affine mining, peaq documents an OpenRoboto demonstration, yuBot introduces shared agent rooms, and SN136 starts emissions.",
+  "summary": "Bittensor sets December 17 for its consensus-key rotation as Runtime 502 reaches mainnet. DeBot announces Affine mining, peaq documents an OpenRoboto demonstration, yuBot introduces shared agent rooms, and SN136 starts emissions. Finalized checks also confirm allocation changes for SN78, SN136 and SN41, including Gamma to SN51 Lium.",
   "publishedAt": "2026-12-11T15:16:27.147721+00:00",
   "coverageStart": "2026-12-10T15:51:23.736362+00:00",
-  "coverageEnd": "2026-12-11T15:16:27.147721+00:00",
+  "coverageEnd": "2026-12-11T15:32:55.837248+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "ecosystem": [
@@ -290,7 +290,35 @@
     {
       "netuid": 41,
       "name": "Almanac",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN41 Almanac raises its owner share while reducing validator emissions",
+          "summary": "Dated catch-up: SN41 Almanac changed its allocation on December 9 at 9:42:48 PM Eastern, or December 10 at 02:42:48 UTC. The owner share rose from 10% to 15%, and validators fell from 40% to 35%. Miners remained at 50%, with no Gamma allocation.\n\nA successful finalized transaction and matching before/after storage confirm the change within the same subnet registration. It reallocates five percentage points between owner and validator shares; it does not establish a new operating team.",
+          "rating": 3,
+          "ratingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Finalized execution and before/after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json"
+            },
+            {
+              "label": "Allocation transaction at block 9,688,863",
+              "url": "https://taostats.io/extrinsic/9688863-6"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-emission-allocation",
+            "consequence": "SN41 Almanac raises its owner share while reducing validator emissions",
+            "evidence": "Successful finalized transaction, historical registration continuity and reconciled before/after storage.",
+            "scope": "SN41 emission recipients",
+            "uncertainty": "Configured allocation is verified; commercial arrangements and future earnings are not established. Full historical scan remains incomplete.",
+            "adjacentRatingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four."
+          }
+        }
+      ]
     },
     {
       "netuid": 95,
@@ -815,7 +843,35 @@
     {
       "netuid": 78,
       "name": "Sentinel",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN78 Sentinel shifts two emission points from validators to its owner",
+          "summary": "SN78 Sentinel changed its emission allocation on December 10 at 17:29:24 UTC. The owner share rose from 27% to 29%, while validators fell from 40% to 38%; miners remained at 33%.\n\nThe successful finalized transaction and storage on both sides of the change confirm the new split. The subnet registration remained unchanged. This changes how emissions are allocated, not the subnet's total emission rate or beneficial ownership.",
+          "rating": 3,
+          "ratingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Finalized execution and before/after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json"
+            },
+            {
+              "label": "Allocation transaction at block 9,693,296",
+              "url": "https://taostats.io/extrinsic/9693296-8"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-emission-allocation",
+            "consequence": "SN78 Sentinel shifts two emission points from validators to its owner",
+            "evidence": "Successful finalized transaction, historical registration continuity and reconciled before/after storage.",
+            "scope": "SN78 emission recipients",
+            "uncertainty": "Configured allocation is verified; commercial arrangements and future earnings are not established. Full historical scan remains incomplete.",
+            "adjacentRatingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four."
+          }
+        }
+      ]
     },
     {
       "netuid": 136,
@@ -823,7 +879,7 @@
       "updates": [
         {
           "headline": "SN136 starts emissions after its December 9 registration",
-          "summary": "SN136's start transaction succeeded at finalized block 9,690,319 on December 10 at 07:34:00 UTC. It set the first emission block to 9,690,320. This verifies the start milestone flagged by TensiaBot, separate from the December 9 registration already covered in yesterday's report.\n\nThe transaction establishes an emission start, not a new registration, product launch, revenue milestone or change of beneficial ownership. Allocation changes flagged separately by TensiaBot remain under review.",
+          "summary": "SN136's start transaction succeeded at finalized block 9,690,319 on December 10 at 07:34:00 UTC. It set the first emission block to 9,690,320. This verifies the start milestone flagged by TensiaBot, separate from the December 9 registration already covered in yesterday's report.\n\nThe transaction establishes an emission start, not a new registration, product launch, revenue milestone or change of beneficial ownership. Its separately verified allocation changes are covered below.",
           "rating": 3,
           "ratingReason": "Three stars: a verified operational start matters to subnet participants. Two understates the milestone; a major delivered product is not established for four.",
           "status": "verified",
@@ -851,6 +907,37 @@
             "uncertainty": "Emission start is not a registration or product-launch claim.",
             "adjacentRatingReason": "Three stars: a verified operational start matters to subnet participants. Two understates the milestone; a major delivered product is not established for four."
           }
+        },
+        {
+          "headline": "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+          "summary": "Dated catch-up: SN136 configured an 8% Gamma allocation to SN51 Lium on December 10 at 07:32:00 UTC, reducing its miner share from approximately 41% to 33%. Owner and validator shares were approximately 18% and 41%. This happened before SN136's first emission block, rather than representing a second registration.\n\nAt 08:55:36 UTC, another successful transaction moved the owner share to 19.25% and validators to 39.75%. Miners remained at 33% and Gamma to SN51 at 8%. Figures are rounded from integer chain weights.\n\nFinalized events and before/after storage establish the configured distribution. They do not establish a commercial agreement, actual paid services or the amount subsequently distributed to Lium.",
+          "rating": 3,
+          "ratingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Finalized execution and before/after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-11-allocation-transitions.json"
+            },
+            {
+              "label": "Allocation transaction at block 9,690,309",
+              "url": "https://taostats.io/extrinsic/9690309-29"
+            },
+            {
+              "label": "Allocation transaction at block 9,690,727",
+              "url": "https://taostats.io/extrinsic/9690727-11"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-emission-allocation",
+            "consequence": "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+            "evidence": "Successful finalized transaction, historical registration continuity and reconciled before/after storage.",
+            "scope": "SN136 emission recipients",
+            "uncertainty": "Configured allocation is verified; commercial arrangements and future earnings are not established. Full historical scan remains incomplete.",
+            "adjacentRatingReason": "Three stars: a verified allocation change directly affects subnet participants. Two understates its economic effect; the bounded scope does not establish an ecosystem-wide development for four."
+          }
         }
       ]
     },
@@ -871,6 +958,9 @@
     "SN80 OpenRoboto model powers a peaqOS adapter demonstration",
     "yuBot announces shared rooms for people and AI agents",
     "SN136 starts emissions after its December 9 registration",
+    "SN78 Sentinel shifts two emission points from validators to its owner",
+    "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
+    "SN41 Almanac raises its owner share while reducing validator emissions",
     "Subnet registrations and deregistrations"
   ],
   "coverage": {
@@ -878,7 +968,8 @@
       "Signed-in owner bookmarks, latest TensiaBot posts through December 8, and rendered AlphaGap feed including its seven-day overlap. Source reconciliation remains partial.",
       "Original OpenTensor, DeBot, Chutes and yuBot announcements; official Runtime 501/502 releases; peaq adapter documentation.",
       "TAO Daily and 1t1b December 11 pages and selected original sources. Chutes Qwen4-Max excluded as already covered December 9.",
-      "Finalized archive runtime and two targeted historical blocks; fresh 136-subnet market snapshot."
+      "Finalized archive runtime and two targeted historical blocks; fresh 136-subnet market snapshot.",
+      "Four targeted allocation transactions reconciled against successful execution, historical registration continuity and before/after storage: SN78, SN136 (two), SN41."
     ],
     "gaps": [
       "Required account timelines, fund/people reports, Grok queries and full Discord coverage remain incomplete. The available originals support the published stories, not an exhaustive daily review.",
