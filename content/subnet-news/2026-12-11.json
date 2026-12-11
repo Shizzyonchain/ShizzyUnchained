@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-11",
   "title": "Subnet News - December 11, 2026",
-  "summary": "Bittensor sets December 17 for its consensus-key rotation as Runtime 502 reaches mainnet. DeBot announces Affine mining, peaq documents an OpenRoboto demonstration, yuBot introduces shared agent rooms, and SN136 starts emissions. Finalized checks also confirm allocation changes for SN78, SN136 and SN41, including Gamma to SN51 Lium.",
+  "summary": "Bittensor sets December 17 for its consensus-key rotation as Runtime 502 reaches mainnet. DeBot announces Affine mining, peaq documents an OpenRoboto demonstration, yuBot introduces shared agent rooms, and SN136 starts emissions. Finalized checks also confirm allocation changes for SN78, SN136 and SN41, including Gamma to SN51 Lium. Dated catch-up also covers Teutonic’s expanded training competitions.",
   "publishedAt": "2026-12-11T15:16:27.147721+00:00",
   "coverageStart": "2026-12-10T15:51:23.736362+00:00",
-  "coverageEnd": "2026-12-11T15:32:55.837248+00:00",
+  "coverageEnd": "2026-12-11T15:56:45.299068+00:00",
   "highlights": [],
   "upcomingUnlocks": [],
   "ecosystem": [
@@ -172,7 +172,35 @@
     {
       "netuid": 3,
       "name": "Teutonic",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN3 Teutonic expands training competitions with Nemotron datasets",
+          "summary": "Dated catch-up: Teutonic announced MAIN4 and MIX10 on December 8, replacing MAIN3 and retiring MIX07 and MIX09 while retaining MIX08. MAIN4 expands the existing dataset pool; MIX10 uses only Nemotron datasets, with a stated mix of 53% web, 17% code, 21% mathematical reasoning and 9% instruction data.\n\nThe same-day repository change corroborates the new competition configuration. Its documented reward slots are 50% MAIN4, 30% MIX10 and 20% MIX08, transferring as each competition crowns a new winner. These are internal competition rewards, not the subnet owner/validator/miner emission split.\n\nThe team said the competitions were live. Code and the original announcement were reviewed, but live dashboard execution and benchmark improvements were not independently tested.",
+          "rating": 3,
+          "sources": [
+            {
+              "url": "https://discord.com/channels/799672011265015819/1493243812263362660/1579896681992823055",
+              "label": "Original December 8 Teutonic announcement"
+            },
+            {
+              "url": "https://github.com/unarbos/teutonic/commit/3d28bc363c39d943939d0f48d7ea9fb5393f760c",
+              "label": "December 8 competition implementation and documentation"
+            }
+          ],
+          "status": "verified",
+          "importance": "medium",
+          "ratingReason": "Three stars: changed training competitions and reward slots materially affect participating miners. Two understates that operational change; routine competitions are capped at three.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "Expanded training data and changed competition reward slots for SN3 miners.",
+            "evidence": "December 8 original team announcement and matching same-day repository implementation.",
+            "scope": "Teutonic training competitions; internal rewards, not network emission allocation.",
+            "uncertainty": "Team-reported activation; live evaluations and performance gains not independently tested.",
+            "adjacentRatingReason": "Three stars: changed training competitions and reward slots materially affect participating miners. Two understates that operational change; routine competitions are capped at three."
+          }
+        }
+      ]
     },
     {
       "netuid": 75,
@@ -961,6 +989,7 @@
     "SN78 Sentinel shifts two emission points from validators to its owner",
     "SN136 assigns 8% Gamma to SN51 Lium and revises its owner share",
     "SN41 Almanac raises its owner share while reducing validator emissions",
+    "SN3 Teutonic expands training competitions with Nemotron datasets",
     "Subnet registrations and deregistrations"
   ],
   "coverage": {
