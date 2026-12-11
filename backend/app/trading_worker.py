@@ -20,7 +20,10 @@ log = logging.getLogger("shizzy.trading")
 # Review: public/evidence/2026-11-25-trade-runtime-review.json.
 # v498: stake/basket and paid Gamma mint amounts unchanged; new Gamma transfers
 # move existing credits only. Evidence: public/evidence/2026-12-05-trade-runtime-review.json.
-REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495, 498})
+# v499-v502: trade event layouts/native units unchanged. Keep-alive and
+# basket fee settlement changes retain event-reported amounts.
+# Review and finalized nonzero samples: public/evidence/2026-12-11-trade-runtime-review.json.
+REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502})
 
 
 def require_trade_runtime(version):

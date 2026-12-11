@@ -1,0 +1,139 @@
+{
+  "checkedAt": "2026-12-11T19:13:20.988041+00:00",
+  "runtime": 502,
+  "samples": [
+    {
+      "block": 9701000,
+      "hash": "0x3beb28f226326a0b06fe3084bd33758cb3a0f83775f61dda48b95f6ada84d932",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9701001,
+      "hash": "0xe4e83b3f3d515ba3b51f1b9fac4b738f8505449b31945526df0f8b62357df020",
+      "totals": {
+        "buy": 55000000000,
+        "sell": 35669137434,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9701002,
+      "hash": "0x3749fe1f69adc7f58901c35537a72c4e1447dc5e4eb2c626b0fb88dbc69778a8",
+      "totals": {
+        "buy": 10001746081,
+        "sell": 10066704604,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9701003,
+      "hash": "0xaded94b241d18713919029539de4e4d7501aa73a573a2f294d997cbfafa47d40",
+      "totals": {
+        "buy": 15297597562,
+        "sell": 273181433,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9701004,
+      "hash": "0x464cd00405703503d106e15ec19227b202d7e9fee09453770f904c593ea1a19f",
+      "totals": {
+        "buy": 0,
+        "sell": 16307770449,
+        "trades": 2
+      }
+    },
+    {
+      "block": 9701005,
+      "hash": "0x7fda873b6b7e1e70e4fd00de7024584b9e3f5f4804ab2352058d42ae118b6cde",
+      "totals": {
+        "buy": 100167825,
+        "sell": 22537156127,
+        "trades": 5
+      }
+    },
+    {
+      "block": 9701006,
+      "hash": "0xae71c36695b223f591d086063ac6d736b08b9f03255aa290fcfc1212d9efbe9d",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9701007,
+      "hash": "0x753f6d175bb7e2db3d58a0cf4caceb0a463c36bb6c9144a42bd1070bdc50b3d5",
+      "totals": {
+        "buy": 0,
+        "sell": 369226135,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9701008,
+      "hash": "0x410ff0bb0e56ff666d833e3ec445decceeb9018db5104d0d3fbd1b14d085077b",
+      "totals": {
+        "buy": 3017803239,
+        "sell": 27515518,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9701009,
+      "hash": "0x44f5cf6b010047a0ff6eae81ffdbb89550eefa8894a8cd5ff06d6e5c94a31e46",
+      "totals": {
+        "buy": 23000000,
+        "sell": 25287641768,
+        "trades": 3
+      }
+    },
+    {
+      "block": 9701010,
+      "hash": "0x1ba88b90ad04dc777ef0d66ae162d64a2cd0414ddb8816e57d4d41ae75c80dc7",
+      "totals": {
+        "buy": 0,
+        "sell": 95702314,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9701011,
+      "hash": "0xa255159c24b56000a4a2cc935c41bb448af8fd15b78c343edea9695297aec326",
+      "totals": {
+        "buy": 14999066,
+        "sell": 916088530,
+        "trades": 3
+      }
+    },
+    {
+      "block": 9701012,
+      "hash": "0x23916b2d6d3cf9626cf4fa955dd952f4308ce1a687a1bf014f8d975a6639bcc4",
+      "totals": {
+        "buy": 0,
+        "sell": 52764093,
+        "trades": 1
+      }
+    }
+  ],
+  "reviewedRuntimes": [
+    499,
+    500,
+    501,
+    502
+  ],
+  "sourceCompare": "https://github.com/RaoFoundation/subtensor/compare/v498...v502",
+  "headCommit": "5bc718c48d93444b17787504affebda7999fd53a",
+  "review": [
+    "StakeAdded/StakeRemoved, routed stake, BasketSwapped and GammaMinted event definitions unchanged; only HotkeyDisassociated appended.",
+    "Add/remove/move staking, basket_trade and gamma mint implementations unchanged.",
+    "Order swap keep-alive checks affect transaction eligibility, not event amount units.",
+    "Basket chunk fee settlement changes protocol accounting; trading collector continues using emitted TAO amounts.",
+    "Only explicit reviewed runtimes accepted; unknown versions still stop."
+  ],
+  "scope": "Existing SN1-128 metric preserved; full contiguous 24h history required before serving."
+}
