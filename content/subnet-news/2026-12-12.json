@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "date": "2026-12-12",
+  "title": "Subnet News - December 12, 2026",
+  "summary": "Bittensor shorting enters testnet as mainnet remains a target. SN137 Prexon AI introduces speculative decoding, OpenTensor clarifies address-preserving wallet migration, SN120 Affine records a new winning model, and SN81 Reliquary adds trained-model checkpoint delivery.",
+  "publishedAt": "2026-12-12T15:02:15.928512+00:00",
+  "coverageStart": "2026-12-11T15:56:45.299068+00:00",
+  "coverageEnd": "2026-12-12T15:02:15.928512+00:00",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "Bittensor shorting reaches testnet; mainnet timing remains a target",
+      "summary": "In the core development channel on December 11, Inti said lending was live on testnet with shorts enabled, while longs and borrowing TAO against alpha remained off. A subsequent message said the team was aiming for mainnet the following week. That is a development target, not a confirmed launch date.\n\nThe official repository also records lending safeguards merged into the release-505 branch on December 11. PR 3442 counts both lifted TAO and sale proceeds toward each subnet's short cap, delays reuse of freed capacity until the next block, and adds a slower reference price for short covering.\n\nThis moves the story from a proposed lending mechanism to an announced public test. A merged release branch does not establish mainnet activation, and no mainnet shorting launch is claimed here.",
+      "rating": 4,
+      "ratingReason": "Four stars: testing native subnet shorting is a major protocol development affecting market structure; three understates its reach. Five is not established while mainnet activation remains unconfirmed.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Core testnet announcement, December 11",
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1581126976457154622"
+        },
+        {
+          "label": "Core mainnet target, December 11",
+          "url": "https://discord.com/channels/799672011265015819/1230665820859007039/1581129075081085019"
+        },
+        {
+          "label": "Official lending safeguards, PR 3442",
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3442"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-testnet",
+        "consequence": "Bittensor shorting reaches testnet; mainnet timing remains a target",
+        "evidence": "Core testnet announcement, December 11; Core mainnet target, December 11; Official lending safeguards, PR 3442",
+        "scope": "Bittensor subnet markets",
+        "uncertainty": "Testnet availability is attributed to the core announcement; mainnet timing is a target.",
+        "adjacentRatingReason": "Four stars: testing native subnet shorting is a major protocol development affecting market structure; three understates its reach. Five is not established while mainnet activation remains unconfirmed."
+      }
+    },
+    {
+      "headline": "Existing TAO wallets can keep their address when switching to quantum-resistant keys",
+      "summary": "OpenTensor's December 11 follow-up says existing wallets can switch to post-quantum keys without moving their TAO or changing their address, including Ledger and EVM accounts. The Foundation says the supporting upgrade has been live on mainnet since December 10 and that holders face no migration deadline.\n\nThat holder-facing clarification is separate from December 17's scheduled rotation of the keys that produce and finalize blocks, covered in yesterday's report. These are the Foundation's stated capabilities; this report has not independently exercised every wallet migration flow.",
+      "rating": 4,
+      "ratingReason": "Four stars: retaining existing addresses materially changes the migration path for holders across wallet types; three understates the user impact. Five is not established by an announcement without broad migration evidence.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "OpenTensor holder clarification, December 11",
+          "url": "https://x.com/opentensor/status/2131419170227229102"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol-wallet-capability",
+        "consequence": "Existing TAO wallets can keep their address when switching to quantum-resistant keys",
+        "evidence": "OpenTensor holder clarification, December 11",
+        "scope": "TAO holders",
+        "uncertainty": "Foundation statement verified; individual wallet migration flows not tested.",
+        "adjacentRatingReason": "Four stars: retaining existing addresses materially changes the migration path for holders across wallet types; three understates the user impact. Five is not established by an announcement without broad migration evidence."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "Verified addition: SN137 Prexon AI, NetworkAdded event 269 in block 9,703,433, extrinsic 19, at December 12 03:17:36 UTC (December 11 10:17 PM Eastern). This event is counted once; the later name update is not another registration.\n\nThe targeted block check found one registration and no removal in that block. It does not establish complete daily totals. The contiguous lifecycle scan has not reached this edition's cutoff, so registrations, removals or re-registrations outside the checked block remain an open coverage gap. No claim of zero daily deregistrations is made.",
+      "rating": 2,
+      "ratingReason": "Two stars: the mandatory lifecycle ledger records an exact verified event and a bounded coverage limitation; the substantive project is covered separately.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Finalized SN137 registration event",
+          "url": "https://shizzyunchained.com/evidence/2026-12-12-sn137-registration.json"
+        },
+        {
+          "label": "Registration block",
+          "url": "https://taostats.io/blocks/9703433"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "lifecycle-ledger",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Finalized SN137 registration event; Registration block",
+        "scope": "Subnet lifecycle",
+        "uncertainty": "Only the specified block is fully checked; daily totals are not established.",
+        "adjacentRatingReason": "Two stars: the mandatory lifecycle ledger records an exact verified event and a bounded coverage limitation; the substantive project is covered separately."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine records another winning model and exposes public evaluation results",
+          "summary": "SN120 Affine's live dashboard records UID 225 becoming the winning model in round r000293 at 08:41 UTC on December 12, following UID 271's December 11 result. The dashboard links public evaluation results and rollout files, giving readers a way to inspect the work behind its competition.\n\nAt inspection, the newest model's benchmark columns were still blank, so it would be premature to attach the prior winner's benchmark scores to it. The page also labels dollar payouts as estimates. These are team-published evaluation records, not an independent reproduction of the training or benchmark results.",
+          "rating": 3,
+          "ratingReason": "Three stars: a new competition result and inspectable evaluation records are meaningful to participants. Two understates the operational detail; routine competition results do not warrant four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "SN120 live evaluation dashboard",
+              "url": "https://affine.io/live"
+            },
+            {
+              "label": "SN120 public evaluation results",
+              "url": "https://affine.io/public/evals.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN120 Affine records another winning model and exposes public evaluation results",
+            "evidence": "SN120 live evaluation dashboard; SN120 public evaluation results",
+            "scope": "SN120 Affine",
+            "uncertainty": "Team-run scores and estimated payouts are not independent benchmark or payment verification.",
+            "adjacentRatingReason": "Three stars: a new competition result and inspectable evaluation records are meaningful to participants. Two understates the operational detail; routine competition results do not warrant four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": [
+        {
+          "headline": "SN81 Reliquary adds delivery and retention for trained model checkpoints",
+          "summary": "SN81 Reliquary merged Tinker-order checkpoint delivery into its main branch on December 12 at 2:59 AM Eastern. The change addresses a concrete failure described by the maintainer: model checkpoints previously lived only on a gateway pod and could disappear when that pod was deleted.\n\nThe merged implementation adds order-scoped upload and read permissions, a final-save window when training stops, a delivery manifest and timed retention. The default described retention is 30 days after retirement, with customer-specific retention periods respected.\n\nThis is verified merged functionality for delivering training output. It is not evidence that every production order has migrated, that a new commercial partnership exists, or that customer adoption has increased.",
+          "rating": 3,
+          "ratingReason": "Three stars: preserving and delivering paid training output changes a concrete customer workflow. Two understates its utility; production rollout and adoption evidence do not yet establish four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "SN81 checkpoint delivery, merged PR 756",
+              "url": "https://github.com/reliquadotai/reliquary/pull/756"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "training-output-delivery",
+            "consequence": "SN81 Reliquary adds delivery and retention for trained model checkpoints",
+            "evidence": "SN81 checkpoint delivery, merged PR 756",
+            "scope": "SN81 Reliquary",
+            "uncertainty": "Merged code verified; full production rollout not tested.",
+            "adjacentRatingReason": "Three stars: preserving and delivering paid training output changes a concrete customer workflow. Two understates its utility; production rollout and adoption evidence do not yet establish four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "Ditto",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "OnSale",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": [
+        {
+          "headline": "SN137 Prexon AI introduces a subnet for faster language-model decoding",
+          "summary": "SN137 Prexon AI registered at block 9,703,433 on December 12 at 03:17:36 UTC, or December 11 at 10:17 PM Eastern. Its official site describes a speculative-decoding project: small draft heads propose tokens ahead of a target language model, which verifies the sequence before accepting it.\n\nThe team lists Qwen4 as its initial development target. Its scoring design requires matching target-only output under greedy decoding, measured throughput improvements, and statistical and reliability checks. Other listed target models are marked coming soon.\n\nThe official FAQ now says the subnet has launched and local training and evaluation are available. Registration is independently verified; production throughput, participation and rewards have not been independently benchmarked. The site's animation explicitly illustrates the mechanism rather than reporting a benchmark. Tensia's same-day Prexon-to-Prexon AI name alert is treated as identity context, not evidence of an ownership transfer.",
+          "rating": 3,
+          "ratingReason": "Three stars: a newly registered project with a defined participation and evaluation design is a meaningful ecosystem addition. Two understates that substance; four needs stronger evidence of delivered operating scale or a substantive team transition.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "SN137 official project and launch FAQ",
+              "url": "https://prexonai.com/"
+            },
+            {
+              "label": "Finalized registration evidence",
+              "url": "https://shizzyunchained.com/evidence/2026-12-12-sn137-registration.json"
+            },
+            {
+              "label": "SN137 identity alert",
+              "url": "https://x.com/TensiaBot/status/2131713438023840190"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-registration-and-project",
+            "consequence": "SN137 Prexon AI introduces a subnet for faster language-model decoding",
+            "evidence": "SN137 official project and launch FAQ; Finalized registration evidence; SN137 identity alert",
+            "scope": "SN137 Prexon AI",
+            "uncertainty": "Registration verified; operating performance and reward distribution not independently tested.",
+            "adjacentRatingReason": "Three stars: a newly registered project with a defined participation and evaluation design is a meaningful ecosystem addition. Two understates that substance; four needs stronger evidence of delivered operating scale or a substantive team transition."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 109,
+      "name": "Unknown",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "Bittensor shorting reaches testnet; mainnet timing remains a target",
+    "SN137 Prexon AI introduces a subnet for faster language-model decoding",
+    "Existing TAO wallets can keep their address when switching to quantum-resistant keys",
+    "SN120 Affine records another winning model and exposes public evaluation results",
+    "SN81 Reliquary adds delivery and retention for trained model checkpoints",
+    "Subnet registrations and deregistrations"
+  ],
+  "coverage": {
+    "searched": [
+      "Owner bookmarks, TensiaBot and AlphaGap visible daily feeds; original leads followed for selected stories.",
+      "Core Discord discussion, official RaoFoundation and Reliquary pull requests, OpenTensor statement, Prexon project site and Affine live dashboard.",
+      "Three signed-in Grok discovery/attention/omission queries; their claims remain discovery leads, not independent confirmation."
+    ],
+    "gaps": [
+      "Full seven-day pagination, every subnet team channel, all fund-person accounts and material media checks remain incomplete.",
+      "eTAO indexed discovery and independent verification reached block 9,706,682 today; the separate full-block scan remains incomplete.",
+      "Burns historical recovery and complete registration/deregistration coverage remain incomplete; targeted SN137 evidence is not an exhaustive daily scan.",
+      "All-currency 10% market-trigger investigations and current revenue source reconciliation remain open. Unverified Synth, CADmind, REAX, Kokoah, Atlas and SN35 leads are retained for follow-up.",
+      "Owner-holdings refresh remains blocked by an unreviewed runtime schema. The last-good snapshot is preserved; decoder review and refresh remain an open repair."
+    ]
+  }
+}
