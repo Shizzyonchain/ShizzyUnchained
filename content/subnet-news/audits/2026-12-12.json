@@ -121,7 +121,7 @@
   ],
   "checkedAt": "2026-12-12T15:02:15.928512+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "workingChecklist": "site-audit-2026-12-12/news-10-to-11-checklist.json",
   "editorialReview": {
@@ -131,6 +131,7 @@
       "Bittensor shorting reaches testnet; mainnet timing remains a target",
       "SN137 Prexon AI introduces a subnet for faster language-model decoding",
       "Existing TAO wallets can keep their address when switching to quantum-resistant keys",
+      "SN42 CADmind opens paid plans and developer credits for prompt-to-print designs",
       "SN120 Affine records another winning model and exposes public evaluation results",
       "SN81 Reliquary adds delivery and retention for trained model checkpoints",
       "Subnet registrations and deregistrations"
@@ -838,7 +839,7 @@
       },
       {
         "netuid": 109,
-        "change24hPct": 0.0,
+        "change24hPct": 0,
         "change7dPct": 0.19938869489839472
       }
     ],
@@ -951,5 +952,35 @@
     "nextAction": "Compare active runtime StakeInfo and availability schemas against reviewed versions, update decoder with regression evidence, rerun and live-verify; preserve last-good holdings.",
     "reason": "Review runtime holdings schema before publishing this version",
     "evidence": "public/evidence/owner-holdings-refresh-2026-12-12.json"
-  }
+  },
+  "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-12",
+  "xUrl": "https://x.com/ShizzyUnchained/status/2131769911420850245",
+  "editorialUpdates": [
+    {
+      "checkedAt": "2026-12-12T15:39:33.542Z",
+      "type": "addition",
+      "headline": "SN42 CADmind opens paid plans and developer credits for prompt-to-print designs",
+      "originalAnnouncementAt": "2026-12-11T18:52:00Z",
+      "evidence": [
+        "https://discord.com/channels/799672011265015819/1486496645058138152/1581020894472700027",
+        "https://discord.com/channels/799672011265015819/1486496645058138152/1581088580799963339",
+        "https://cadmind.ai/pricing"
+      ],
+      "classification": "News",
+      "ratingReview": "Three stars: paid tiers and developer credits expand an existing design service into a concrete commercial offering. Two understates the new customer workflow; this scoped service expansion does not establish a major ecosystem integration warranting four.",
+      "leadPreserved": true,
+      "releaseStatus": "PENDING"
+    }
+  ],
+  "discordReview": [
+    {
+      "netuid": 42,
+      "checkedAt": "2026-12-12T15:37:01.380Z",
+      "source": "https://discord.com/channels/799672011265015819/1486496645058138152",
+      "scope": "December 10 05:50 through December 11 18:21 Eastern, loaded message interval only",
+      "status": "IN_PROGRESS",
+      "finding": "Owner-role Stalker announced paid plans and API credits December11 13:52 Eastern, then paid plans live18:21. Public pricing confirms Hobbyist $20, Pro $49, Max $99 monthly. Six-hour job window and staged Watt releases announced; device-size weighting explicitly not active.",
+      "gap": "Older channel history and calibration-halt context still require review; do not present old provider issue as current outage. Purchases and API execution not tested."
+    }
+  ]
 }
