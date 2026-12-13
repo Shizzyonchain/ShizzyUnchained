@@ -2,10 +2,10 @@
   "version": 1,
   "date": "2026-12-13",
   "title": "Subnet News - December 13, 2026",
-  "summary": "SN118 changes its on-chain name from Ditto to HeyDitto. yuBot names SayGM, Engy and Chutes as providers and reports lower inference costs. Prexon AI executes a 5% Gamma allocation to Lium. Microtensor adds document extraction, Gradients reports translation-quality metrics, and FactoryHorde clarifies its private-test rollout. Score introduces Botbench for task-based bot evaluation.",
+  "summary": "SN118 changes its on-chain name from Ditto to HeyDitto. yuBot names SayGM, Engy and Chutes as providers and reports lower inference costs. Prexon AI executes a 5% Gamma allocation to Lium. Microtensor adds document extraction, Gradients reports translation-quality metrics, and FactoryHorde clarifies its private-test rollout. Score introduces Botbench for task-based bot evaluation. Kitani merges a verifier reliability fix.",
   "publishedAt": "2026-12-13T15:16:16.120970+00:00",
   "coverageStart": "2026-12-12T15:02:15.928512+00:00",
-  "coverageEnd": "2026-12-13T15:16:16.120970+00:00",
+  "coverageEnd": "2026-12-13T15:40:08.021Z",
   "highlights": [],
   "upcomingUnlocks": [],
   "ecosystem": [
@@ -824,7 +824,31 @@
     {
       "netuid": 132,
       "name": "kitani",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN132 Kitani merges a verifier fix for disagreements that could stall an epoch",
+          "summary": "Kitani merged a verifier-handling fix on December 12 at 8:08 PM Eastern. The pull request explains that a disagreement could gate an entire epoch even when another verifier agreed with the served response. The change selects idle verifiers, retries an isolated mismatch and requires repeated mismatch plus independent corroboration before a verifier penalty. It also preserves an audit trail for review of a legacy disagreement. This establishes a merged software change, not independently verified production deployment or recovered payments. The pull request requires a database migration before deployment.",
+          "rating": 2,
+          "ratingReason": "Two stars: the merged fix addresses a concrete verifier reliability issue. One understates the epoch-stalling risk; three is not established without verified rollout or measured operating impact.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Merged verifier fix and deployment prerequisite",
+              "url": "https://github.com/kitani-inc/kitani-subnet/pull/36"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software-maintenance",
+            "consequence": "SN132 Kitani merges a verifier fix for disagreements that could stall an epoch",
+            "evidence": "Original merged pull request and dated commit history",
+            "scope": "SN132 Kitani verifier workflow",
+            "uncertainty": "Production rollout, recovered payments and market causation not verified.",
+            "adjacentRatingReason": "Two stars: the merged fix addresses a concrete verifier reliability issue. One understates the epoch-stalling risk; three is not established without verified rollout or measured operating impact."
+          }
+        }
+      ]
     },
     {
       "netuid": 47,
@@ -927,6 +951,7 @@
     "SN129 Microtensor opens a document-parsing arena for structured extraction",
     "SN56 Gradients reports translation-quality gains from automated training",
     "SN12 FactoryHorde publishes its software-factory design while private tests continue",
+    "SN132 Kitani merges a verifier fix for disagreements that could stall an epoch",
     "Subnet registrations and deregistrations"
   ],
   "coverage": {
