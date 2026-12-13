@@ -1,0 +1,946 @@
+{
+  "version": 1,
+  "date": "2026-12-13",
+  "title": "Subnet News - December 13, 2026",
+  "summary": "SN118 changes its on-chain name from Ditto to HeyDitto. yuBot names SayGM, Engy and Chutes as providers and reports lower inference costs. Prexon AI executes a 5% Gamma allocation to Lium. Microtensor adds document extraction, Gradients reports translation-quality metrics, and FactoryHorde clarifies its private-test rollout. Score introduces Botbench for task-based bot evaluation.",
+  "publishedAt": "2026-12-13T15:16:16.120970+00:00",
+  "coverageStart": "2026-12-12T15:02:15.928512+00:00",
+  "coverageEnd": "2026-12-13T15:16:16.120970+00:00",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "yuBot identifies SayGM, Engy and Chutes as providers and reports lower inference costs",
+      "summary": "On December 12, Const identified SN28 SayGM, SN53 Engy and SN64 Chutes as providers behind yuBot. Max's accompanying update reported a blended cost of $0.50 per million tokens, or $0.25 in Private mode, compared with quoted flagship Grok API rates of $2.24 to $4.49 per million tokens.\n\nThe new detail is how multiple Bittensor services contribute to one customer-facing product, plus a disclosed cost comparison. The reported savings of up to nine times are the team's comparison, not an independently reproduced benchmark. Workload mix and pricing basis matter; the figures do not establish equivalent quality for every task or explain token-price moves.",
+      "rating": 4,
+      "ratingReason": "Four stars: named integration of three subnet services into a working product is a substantive ecosystem development. Three understates the cross-subnet scope; five is not supported by independently established adoption or exceptional commercial scale.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Const names the providers, December 12",
+          "url": "https://x.com/const_reborn/status/2131907009029296326"
+        },
+        {
+          "label": "Max reports token costs, December 12",
+          "url": "https://x.com/MaxSebti/status/2131890584214454459"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-integration",
+        "consequence": "yuBot identifies SayGM, Engy and Chutes as providers and reports lower inference costs",
+        "evidence": "Const names the providers, December 12; Max reports token costs, December 12",
+        "scope": "SN28, SN53, SN64 and yuBot",
+        "uncertainty": "Provider identification and pricing are attributed statements; savings not independently reproduced.",
+        "adjacentRatingReason": "Four stars: named integration of three subnet services into a working product is a substantive ecosystem development. Three understates the cross-subnet scope; five is not supported by independently established adoption or exceptional commercial scale."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "The contiguous historical scan resumed from block 9,513,319 and advanced through 9,514,238 before an incomplete RPC batch stopped it. It has not reached this edition's daily window, so today's registration and deregistration totals are not yet established. No zero-event claim is made.\n\nSN137 Prexon AI's registration at block 9,703,433 was independently verified and reported in the December 12 edition. It is retained as prior coverage, not counted again as a new December 13 registration. The outstanding interval remains an open backfill, with event identity used to distinguish reused subnet slots.",
+      "rating": 2,
+      "ratingReason": "Two stars: the mandatory lifecycle ledger states the verified checkpoint and unresolved daily coverage without inventing totals.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Previously verified SN137 registration",
+          "url": "https://shizzyunchained.com/evidence/2026-12-12-sn137-registration.json"
+        },
+        {
+          "label": "Previous dated lifecycle report",
+          "url": "https://shizzyunchained.com/subnet-news/2026-12-12"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "lifecycle-ledger",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Previously verified SN137 registration; Previous dated lifecycle report",
+        "scope": "Subnet lifecycle",
+        "uncertainty": "Daily totals remain unverified; historical scan recovery is incomplete.",
+        "adjacentRatingReason": "Two stars: the mandatory lifecycle ledger states the verified checkpoint and unresolved daily coverage without inventing totals."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": [
+        {
+          "headline": "SN44 Score introduces Botbench for testing bots on real tasks",
+          "summary": "Score introduced Botbench on December 13 at 3:39 AM Eastern, describing a new sub-subnet where miners compete to improve bots on inbox triage, research, code review and planning. The team says evaluation uses pass rate, reliability and speed.\n\nA related post previews a new console and connects the work to Gamma allocations to Score. This establishes the team's announced evaluation direction and preview, not independently measured customer reliability, a new chain registration or a verified increase in Gamma usage. The demonstration videos have not been independently evaluated here.",
+          "rating": 3,
+          "ratingReason": "Three stars: a new task-based competition and console are meaningful participation tools. Two understates the defined evaluation workflow; a competition announcement alone does not establish exceptional product adoption warranting four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Score Botbench announcement, December 13",
+              "url": "https://x.com/webuildscore/status/2132032691906162928"
+            },
+            {
+              "label": "Score console preview, December 13",
+              "url": "https://x.com/webuildscore/status/2132029757659160975"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN44 Score introduces Botbench for testing bots on real tasks",
+            "evidence": "Original Score announcement and console preview",
+            "scope": "SN44 Score",
+            "uncertainty": "Team announcement verified; customer reliability and full console workflow not independently tested.",
+            "adjacentRatingReason": "Three stars: a new task-based competition and console are meaningful participation tools. Two understates the defined evaluation workflow; a competition announcement alone does not establish exceptional product adoption warranting four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": [
+        {
+          "headline": "SN56 Gradients reports translation-quality gains from automated training",
+          "summary": "In a December 11 update, Gradients reported that one automated English-to-Japanese training run beat a PhD-tuned comparison model by 18.3% on chrF and 19.1% on chrF++, with COMET higher by 0.84 points. The team says it used its general-purpose pipeline without manual tuning.\n\nThese quality metrics add detail beyond the training-loss result covered earlier this month. They are team-reported results for the stated comparison, not a claim that every translation task or manually tuned model performs worse. The experiment has not been independently reproduced for this report.",
+          "rating": 3,
+          "ratingReason": "Three stars: concrete task-quality metrics add useful evidence to an existing training result. Two understates the new measurements; this bounded team-run comparison does not yet establish a major general research breakthrough.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Gradients original quality comparison, December 11",
+              "url": "https://x.com/gradients_ai/status/2131429848308400441"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "benchmark-follow-up",
+            "consequence": "SN56 Gradients reports translation-quality gains from automated training",
+            "evidence": "Gradients original quality comparison, December 11",
+            "scope": "SN56 Gradients",
+            "uncertainty": "Team-reported task-specific comparison; no independent reproduction.",
+            "adjacentRatingReason": "Three stars: concrete task-quality metrics add useful evidence to an existing training result. Two understates the new measurements; this bounded team-run comparison does not yet establish a major general research breakthrough."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": [
+        {
+          "headline": "SN12 FactoryHorde publishes its software-factory design while private tests continue",
+          "summary": "FactoryHorde's newly reviewed litepaper explains how miners submit containerized software-building systems and validators test them against hidden application specifications. It places FactoryHorde on SN12 mechanism 1 alongside ComputeHorde on mechanism 0.\n\nThe paper explicitly describes private testing with the team's own miners, one validator and no FactoryHorde emissions yet. Initial briefs cover small Python tools, libraries and static websites. Public participation and the dashboard are still described as launch work in progress; customer runs paid by burning alpha and confidential execution are future stages.\n\nThis adds implementation and rollout detail to Horde's previously covered expansion. It is not a new public-production launch or evidence of customer-paid burns.",
+          "rating": 2,
+          "ratingReason": "Two stars: the litepaper clarifies an existing development plan and private-test status. One understates the concrete participation design; three would overstate a public rollout that is not established.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Official FactoryHorde litepaper and status",
+              "url": "https://factory.horde-ecosystem.com/litepaper/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "development-plan",
+            "consequence": "SN12 FactoryHorde publishes its software-factory design while private tests continue",
+            "evidence": "Official FactoryHorde litepaper and status",
+            "scope": "SN12 Horde",
+            "uncertainty": "Private testing and planned stages are distinguished from public production.",
+            "adjacentRatingReason": "Two stars: the litepaper clarifies an existing development plan and private-test status. One understates the concrete participation design; three would overstate a public rollout that is not established."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": [
+        {
+          "headline": "SN118 changes its on-chain name from Ditto to HeyDitto",
+          "summary": "SN118's finalized on-chain identity changed from Ditto to HeyDitto on December 13. A state comparison shows Ditto at block 9,713,874 and HeyDitto at block 9,714,217. The description also changed to 'One agent that runs everything.'\n\nThe registered subnet block and owner coldkey are unchanged between those observations. This establishes a name and description update, not a new registration, sale or change of beneficial owner. TaoStats now displays HeyDitto, matching the finalized state. The precise rename event block has not yet been isolated within the comparison interval.",
+          "rating": 4,
+          "ratingReason": "Four stars: the finalized project-name change is a substantive identity update under the owner-approved rubric. Three would understate that classification; no exceptional ownership or operating change establishes five.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized before-and-after identity observations",
+              "url": "https://shizzyunchained.com/evidence/2026-12-13-sn118-identity.json"
+            },
+            {
+              "label": "Current SN118 explorer identity",
+              "url": "https://taostats.io/subnets/118"
+            },
+            {
+              "label": "SubnetRadar rename alert, December 13",
+              "url": "https://x.com/subnetradarcom/status/2132125739155599512"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "substantive-identity-change",
+            "consequence": "SN118 changes its on-chain name from Ditto to HeyDitto",
+            "evidence": "Two finalized chain states and explorer identity",
+            "scope": "SN118 HeyDitto",
+            "uncertainty": "Exact event block within the observation interval not isolated; no sale or new registration inferred.",
+            "adjacentRatingReason": "Four stars: the finalized project-name change is a substantive identity update under the owner-approved rubric. Three would understate that classification; no exceptional ownership or operating change establishes five."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "OnSale",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": [
+        {
+          "headline": "SN129 Microtensor opens a document-parsing arena for structured extraction",
+          "summary": "Microtensor's public network dashboard now lists doc_parse-4b-general on mainnet, with genesis at block 9,706,250. The arena targets document intelligence on Qwen3.5 4B: its specialist converts a page into Markdown, while the full system splits files, classifies their parts and fills schemas with cited values.\n\nAt the December 13 inspection, the dashboard displayed nine submissions and no completed epoch. This is a concrete new task and participation route, not evidence of paying document-processing customers or independently verified extraction accuracy.",
+          "rating": 3,
+          "ratingReason": "Three stars: a working new document task provides a meaningful participation opportunity. Two understates its defined workflow; a new competition alone does not establish four-star adoption or research significance.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Official document-intelligence arena",
+              "url": "https://www.microtensor.cloud/network/arenas/doc_parse-4b-general"
+            },
+            {
+              "label": "Official arena implementation",
+              "url": "https://github.com/microtensor-io/microtensor-arenas/tree/main/doc_parse-4b-general"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition-track",
+            "consequence": "SN129 Microtensor opens a document-parsing arena for structured extraction",
+            "evidence": "Official document-intelligence arena; Official arena implementation",
+            "scope": "SN129 Microtensor",
+            "uncertainty": "Dashboard inspected; submission count is dashboard-reported and outcomes not independently benchmarked.",
+            "adjacentRatingReason": "Three stars: a working new document task provides a meaningful participation opportunity. Two understates its defined workflow; a new competition alone does not establish four-star adoption or research significance."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": [
+        {
+          "headline": "SN137 Prexon AI allocates 5% to SN51 Lium through Gamma",
+          "summary": "A successful finalized transaction at block 9,707,320 on December 12 changed Prexon AI's allocation and added SN51 Lium as a Gamma recipient. Rounded shares moved from 18% owner, 41% validators and 41% miners to approximately 18% owner, 44% validators, 33% miners and 5% Gamma to Lium.\n\nBoth allocation events were reconciled against the successful extrinsic and exact before-and-after storage. This is an executed distribution change, not merely a bot alert. The configuration does not by itself prove a paid service relationship or usage volume. Today's indexed allocation review covers blocks 9,706,683 through 9,713,874; the separate full-block historical scan remains incomplete.",
+          "rating": 4,
+          "ratingReason": "Four stars: an executed cross-subnet allocation redirects a material five percent of emissions and changes miner and validator shares. Three understates the economic effect; five is not supported by broader systemic consequences.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized allocation and before/after proof",
+              "url": "https://shizzyunchained.com/evidence/2026-12-13-etao-verified.json"
+            },
+            {
+              "label": "Executed transaction",
+              "url": "https://taostats.io/extrinsic/9707320-0005"
+            },
+            {
+              "label": "Discovery alert",
+              "url": "https://x.com/TensiaBot/status/2131785038656066019"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-allocation",
+            "consequence": "SN137 Prexon AI allocates 5% to SN51 Lium through Gamma",
+            "evidence": "Finalized allocation and before/after proof; Executed transaction; Discovery alert",
+            "scope": "SN137 Prexon AI and SN51 Lium",
+            "uncertainty": "Percentages rounded; Gamma allocation is not proof of adoption.",
+            "adjacentRatingReason": "Four stars: an executed cross-subnet allocation redirects a material five percent of emissions and changes miner and validator shares. Three understates the economic effect; five is not supported by broader systemic consequences."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 109,
+      "name": "Unknown",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "yuBot identifies SayGM, Engy and Chutes as providers and reports lower inference costs",
+    "SN118 changes its on-chain name from Ditto to HeyDitto",
+    "SN137 Prexon AI allocates 5% to SN51 Lium through Gamma",
+    "SN44 Score introduces Botbench for testing bots on real tasks",
+    "SN129 Microtensor opens a document-parsing arena for structured extraction",
+    "SN56 Gradients reports translation-quality gains from automated training",
+    "SN12 FactoryHorde publishes its software-factory design while private tests continue",
+    "Subnet registrations and deregistrations"
+  ],
+  "coverage": {
+    "searched": [
+      "Owner bookmarks, TensiaBot and AlphaGap feed refreshed; selected original statements, product pages and documentation inspected.",
+      "Both TaoStats allocation event streams inspected through prior indexed checkpoint; new transaction independently verified against chain execution and storage.",
+      "Core Discord announcements and Rao discussion captured; full channel and media reconciliation remains incomplete."
+    ],
+    "gaps": [
+      "Full seven-day pagination, every subnet team channel, funds and people, Grok queries and material media checks remain incomplete.",
+      "eTAO indexed review reached block 9,713,874; full-block historical recovery remains incomplete.",
+      "Burns and daily registration/deregistration totals remain incomplete because the contiguous scan is behind the daily window.",
+      "All-currency 10% market-trigger investigations and current revenue source reconciliation remain open.",
+      "Owner-holdings refresh failed on the current unreviewed runtime schema; last-good data is preserved pending decoder review."
+    ]
+  }
+}
