@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-14",
   "title": "Subnet News - December 14, 2026",
-  "summary": "Harnyx opens its Research API and Chutes launches its new site. Kokoah executes a 220.7 TAO buyback and burn. Ormas introduces its agent bridge, everyframe.studio allocates 5% Gamma to Lium, Optia changes its split, and SN136 identifies as Livedreams. Also: SN138 registration and URnetwork competition results.",
+  "summary": "Harnyx opens its Research API and Chutes launches its new site. Kokoah executes a 220.7 TAO buyback and burn. Ormas introduces its agent bridge, everyframe.studio allocates 5% Gamma to Lium, Optia changes its split, and SN136 identifies as Livedreams. Also: SN138 registration and URnetwork competition results. REAX 1.5 weights are also available, with performance claims attributed to the team.",
   "publishedAt": "2026-12-14T15:15:40.018606+00:00",
   "coverageStart": "2026-12-13T15:40:08.021Z",
   "coverageEnd": "2026-12-14T15:15:40.018606+00:00",
@@ -244,7 +244,7 @@
     },
     {
       "netuid": 17,
-      "name": "404—GEN",
+      "name": "404\u2014GEN",
       "updates": []
     },
     {
@@ -471,7 +471,35 @@
     {
       "netuid": 92,
       "name": "REAX",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN92 REAX releases 1.5 weights with a faster decision-model design",
+          "summary": "REAX 1.5 is available as an open-weights release on Hugging Face, verified on December 14. Built partly from winning SN92 miner entries, it runs on one 96 GB Blackwell GPU. Its confidence-based design sends easy decisions through one model and calls additional models for uncertain cases. The model card says a hosted API will follow; this release establishes self-hosted availability, not completed hosted rollout.\n\nREAX reports 2.47 times faster median inference and 55% lower GPU cost than 1.4 in its own 1,000-request test. These are team measurements, not independent leaderboard results. Its frozen internal evaluation improves by 0.67 points, while its separate public-suite run scores 75.48 against the cited 75.63 for 1.4. Those different evaluations should not be combined into an unconditional accuracy or ranking claim.",
+          "rating": 4,
+          "ratingReason": "Four stars: a released model with a new confidence-based execution design is a substantive capability update, beyond a routine catalog listing. Three understates the release; five is not established by internal benchmark results or current reach.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Official REAX 1.5 model card and measurements",
+              "url": "https://huggingface.co/decisionmodels/REAX-1.5"
+            },
+            {
+              "label": "Official model catalog and recent release activity",
+              "url": "https://huggingface.co/decisionmodels"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "model-release",
+            "consequence": "SN92 REAX releases 1.5 weights with a faster decision-model design",
+            "evidence": "Official REAX 1.5 model card, downloadable files and published evaluation methodology",
+            "scope": "SN92 and developers running decision models",
+            "uncertainty": "Performance is team-measured; hosted API rollout and independent leaderboard rank are not established.",
+            "adjacentRatingReason": "Four stars: a released model with a new confidence-based execution design is a substantive capability update, beyond a routine catalog listing. Three understates the release; five is not established by internal benchmark results or current reach."
+          }
+        }
+      ]
     },
     {
       "netuid": 128,
@@ -505,7 +533,7 @@
     },
     {
       "netuid": 29,
-      "name": "hoτfloaτ",
+      "name": "ho\u03c4floa\u03c4",
       "updates": []
     },
     {
@@ -982,6 +1010,7 @@
     "SN67 Harnyx opens its Research API at $0.10 per completed task",
     "SN64 Chutes launches its new site with TEE and standard model access",
     "SN39 Kokoah executes a 220.7 TAO buyback and burns 22,763 alpha",
+    "SN92 REAX releases 1.5 weights with a faster decision-model design",
     "SN76 Ormas launches a bot bridge for graded coding work",
     "SN117 everyframe.studio redirects 5% of emissions to SN51 Lium",
     "SN47 Optia increases owner allocation to 26% and reduces miners to 33%",

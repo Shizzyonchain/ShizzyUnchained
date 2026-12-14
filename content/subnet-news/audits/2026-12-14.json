@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
-  "checkedAt": "2026-12-14T15:15:40.018606+00:00",
-  "publicationComplete": false,
+  "checkedAt": "2026-12-14T15:46:52.363461+00:00",
+  "publicationComplete": true,
   "coverageComplete": false,
   "dailyWorkflowComplete": false,
   "pendingLeads": [
@@ -113,6 +113,15 @@
       "scope": "Subnet registrations and deregistrations",
       "uncertainty": "Targeted block only; full daily counts remain incomplete.",
       "adjacentRatingReason": "Two stars: this mandatory lifecycle ledger records a verified addition and accurately limits the scope of the counts."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "model-release",
+      "consequence": "SN92 REAX releases 1.5 weights with a faster decision-model design",
+      "evidence": "Official REAX 1.5 model card, downloadable files and published evaluation methodology",
+      "scope": "SN92 and developers running decision models",
+      "uncertainty": "Performance is team-measured; hosted API rollout and independent leaderboard rank are not established.",
+      "adjacentRatingReason": "Four stars: a released model with a new confidence-based execution design is a substantive capability update, beyond a routine catalog listing. Three understates the release; five is not established by internal benchmark results or current reach."
     }
   ],
   "researchFreeze": "2026-12-14T15:15:00Z",
@@ -1015,9 +1024,10 @@
       "source": "AlphaGap",
       "netuid": 92,
       "topic": "Released faster, cheaper AI model to public",
-      "status": "unverified",
-      "nextStep": "Follow original repository/team/Discord evidence and compare against prior edition before adding.",
-      "evidence": "alphagap-morning.txt"
+      "status": "verified-prepared",
+      "nextStep": "Release validation, deployment and live verification; exclude misattributed validator claim.",
+      "evidence": "reax15-modelcard.txt",
+      "headline": "SN92 REAX releases 1.5 weights with a faster decision-model design"
     },
     {
       "source": "AlphaGap",
@@ -1329,5 +1339,38 @@
         "nextStep": "Check bill text and full original speech; do not repeat social framing as established law."
       }
     ]
+  },
+  "postReleaseUpdates": [
+    {
+      "at": "2026-12-14T15:46:52.363461+00:00",
+      "headline": "SN92 REAX releases 1.5 weights with a faster decision-model design",
+      "evidence": [
+        "reax15-modelcard.txt",
+        "reax-hf-catalog.txt"
+      ],
+      "status": "PREPARED_NOT_LIVE",
+      "note": "Original model card confirms release. AlphaGap validator v0.13 link points to Microtensor and is excluded. No second roundup."
+    }
+  ],
+  "editorialReview": {
+    "checkedAt": "2026-12-14T15:46:52.363461+00:00",
+    "status": "IN_PROGRESS",
+    "lead": "SN67 Harnyx opens its Research API at $0.10 per completed task",
+    "rationale": "Preserve verified Harnyx priced-service launch lead and matching published X roundup. Add substantive REAX release among major developments.",
+    "orderedHeadlines": [
+      "SN67 Harnyx opens its Research API at $0.10 per completed task",
+      "SN64 Chutes launches its new site with TEE and standard model access",
+      "SN39 Kokoah executes a 220.7 TAO buyback and burns 22,763 alpha",
+      "SN92 REAX releases 1.5 weights with a faster decision-model design",
+      "SN76 Ormas launches a bot bridge for graded coding work",
+      "SN117 everyframe.studio redirects 5% of emissions to SN51 Lium",
+      "SN47 Optia increases owner allocation to 26% and reduces miners to 33%",
+      "SN136 sets its on-chain identity to Livedreams",
+      "SN25 URnetwork reports Apex competition latency gains in simulation",
+      "Subnet registrations and deregistrations"
+    ],
+    "copyReview": "Performance attributed to team; public-suite comparison included; API remains planned. Original publication timestamp preserved.",
+    "layout": "Post-update desktop and phone checks pending.",
+    "sourceCoverage": "Incomplete; working checklist remains authoritative."
   }
 }
