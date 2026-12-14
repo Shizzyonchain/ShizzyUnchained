@@ -444,7 +444,7 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/rGpnTLCsilI/);
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/ILVhd9Kfc_M/);
   await expect(replays.getByRole("button",{name:/Are We Buying the Bottom/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/TAO’s Last Stand/})).toHaveCount(1);
   await replays.getByRole("button",{name:/Crypto Crash: More Pain/}).click();
@@ -453,7 +453,11 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(page.locator(".video-library").getByRole("button",{name:/REAX Is Moving/})).toHaveCount(1);
   await replays.getByRole("button",{name:/Leadpoet’s Latest/}).click();
   await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/q2pGNLUvCm4/);
-  await expect(replays.getByRole("button",{name:/Yanez/})).toHaveCount(1);
+  await expect(replays.getByRole("button",{name:/Yanez/})).toHaveCount(2);
+  await replays.getByRole("button",{name:/Next Chapter with Mog Machine/}).click();
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/XDiDAzoJRjU/);
+  await replays.getByRole("button",{name:/AI That Remembers/}).click();
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/wzHca8OFDlk/);
   await expect(replays.getByRole("button",{name:/Gets Expressive/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/Gets Expressive/})).toHaveCount(0);
   await expect(upcoming.getByRole("button",{name:/Yanez/})).toHaveCount(0);

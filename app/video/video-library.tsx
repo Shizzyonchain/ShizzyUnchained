@@ -15,6 +15,13 @@ type ChannelVideo = {
 };
 
 const channelVideos: ChannelVideo[] = [
+  { id: "ILVhd9Kfc_M", title: "Bittensor Is Building What They Fear | Why I’m TAO Only", meta: "29:01 · Public video · December 14, 2026" },
+  { id: "WtTm_4kNxj4", title: "All That FUD… For What? | Why I’m Still Buying Bittensor Subnets", meta: "26 min · Public video · December 2026" },
+  { id: "faeGIGXdQEE", title: "Bittensor: Scenario of the Best Case | Why I’m Buying More TAO", meta: "17 min · Public video · December 2026" },
+  { id: "nhVgVUoo-e8", title: "Is Bittensor Quantum Resistant? Why I’m Still Buying TAO", meta: "23 min · Public video · December 2026" },
+  { id: "WkhyrJmtG1w", title: "My Top 3 Bittensor Subnets I’m Buying Right Now | Small, Mid & Large Cap", meta: "19 min · Public video · December 2026" },
+  { id: "Slfdag0UzcI", title: "TAO Insider: What Matters Today | 12/1/26", meta: "14:42 · Members-only video · December 1 edition", membersOnly: true },
+  { id: "7gDng4iIpBk", title: "Bittensor Back From the Dead? Why I’m Still Buying TAO Subnets", meta: "21 min · Public video · November 2026" },
   { id: "rGpnTLCsilI", title: "Bitcoin at $62K, TAO Under $200: Are We Buying the Bottom?", meta: "1:04:48 · Livestream replay · November 19, 2026" },
   { id: "yND0J2d3g08", title: "TAO’s Last Stand: Why I’m Doubling Down on Bittensor Subnets", meta: "24:49 · Public video · November 17, 2026" },
   { id: "47ETbLAe_Js", title: "TAO Below $200: Is the Market Missing What Bittensor Is Building?", meta: "23:59 · Public video · November 16, 2026" },
@@ -388,6 +395,9 @@ const channelVideos: ChannelVideo[] = [
   },
 ];
 const liveStreams: ChannelVideo[] = [
+  { id: "XDiDAzoJRjU", title: "Bittensor’s Next Chapter with Mog Machine | Taostats, Say GM & Hippius", meta: "1 hr 17 min · Livestream replay · December 2026" },
+  { id: "KuYMZ4Rd_X0", title: "Your Face Is the Key | BioWallet by Yanez, Bittensor SN54", meta: "48 min · Livestream replay · December 2026" },
+  { id: "wzHca8OFDlk", title: "AI That Remembers: Inside Ditto SN118 with Payton Spencer | Bittensor", meta: "50 min · Livestream replay · December 2026" },
   { id: "rGpnTLCsilI", title: "Bitcoin at $62K, TAO Under $200: Are We Buying the Bottom?", meta: "1:04:48 · Livestream replay · November 19, 2026" },
   { id: "Dr1coVZkXpo", title: "Crypto Crash: More Pain or a Turning Point? | Bitcoin, TAO & Altcoins", meta: "1:09:14 · Livestream replay · November 12, 2026" },
   { id: "q2pGNLUvCm4", title: "Leadpoet’s Latest Updates: From Leads to Action | Bittensor SN71", meta: "37:26 · Livestream replay · November 5, 2026" },
