@@ -964,7 +964,39 @@
     {
       "netuid": 78,
       "name": "Sentinel",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN78 Sentinel closes its miner qualifier; scorecards and reward rules remain pending",
+          "summary": "Sentinel confirmed on December 15 that its second miner qualification round closed at 23:59 UTC on December 14. The official qualifier used three tasks on testnet 554. The team said grading for parts one and two was nearly complete and part three would use checker rounds recorded before the deadline, allowing participants to shut down those test miners. Results, a public scorecard and full SN78 reward rules were still pending in the announcement. The official guide says qualified miners proceed to a usage track. This establishes completion of the qualifier window, not finalized mainnet reward eligibility or a confirmed change in burn execution.",
+          "rating": 3,
+          "ratingReason": "Three stars: the completed qualification round changes the next steps for prospective miners. Two understates the operating milestone; four is not established while results and mainnet reward rules remain pending.",
+          "sources": [
+            {
+              "label": "Sentinel owner qualifier closure, December 15",
+              "url": "https://discord.com/channels/799672011265015819/1547355822839963748/1582278421575372916"
+            },
+            {
+              "label": "Sentinel official round two guide",
+              "url": "https://sentinelsubnet.com/mine/round2"
+            },
+            {
+              "label": "Owner reward-rule clarification, December 15",
+              "url": "https://discord.com/channels/799672011265015819/1547355822839963748/1582277666709704776"
+            }
+          ],
+          "status": "verified",
+          "importance": "medium",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "operating-update",
+            "consequence": "SN78 Sentinel closes its miner qualifier; scorecards and reward rules remain pending",
+            "evidence": "Original owner closure announcement and official qualifier guide",
+            "scope": "SN78 prospective miners; testnet 554 qualifier",
+            "uncertainty": "Results and mainnet reward rules pending; burn execution not independently verified.",
+            "adjacentRatingReason": "Three stars: the completed qualification round changes the next steps for prospective miners. Two understates the operating milestone; four is not established while results and mainnet reward rules remain pending."
+          }
+        }
+      ]
     },
     {
       "netuid": 16,
@@ -1035,6 +1067,7 @@
     "SN136 Livedreams sets a 4% burn allocation and halves Gamma to Lium",
     "SN137 Prexon introduces a Qwen4 speculative-decoding competition",
     "SN15 ORO makes validator spending cutoffs the default in merged code",
+    "SN78 Sentinel closes its miner qualifier; scorecards and reward rules remain pending",
     "Subnet registrations and deregistrations"
   ],
   "coverage": {
@@ -1049,7 +1082,7 @@
       "Burns and lifecycle full daily totals remain incomplete; targeted executions and indexed pages do not prove absence of other events.",
       "Owner-holdings refresh is blocked by the collector's unreviewed runtime-502 guard; the prior verified snapshot is preserved.",
       "Market-move causes and complete TAO/USD trigger investigations remain open. The 24-hour volume aggregation still has a 128-subnet limit and is under repair.",
-      "Release 505 finalized activation, Arbos, SN78 deadline and remaining AlphaGap leads await verification. AskLinus product access returned an SSL error."
+      "Release 505 finalized activation, Arbos and remaining AlphaGap leads await verification. AskLinus product access returned an SSL error."
     ]
   }
 }
