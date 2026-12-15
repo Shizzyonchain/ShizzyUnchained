@@ -1,0 +1,1019 @@
+{
+  "version": 1,
+  "date": "2026-12-15",
+  "title": "Subnet News - December 15, 2026",
+  "summary": "AskLinus announces unified Bittensor infrastructure access. Kraken confirms SN53 trading live, Lium reports $3.43 million in renter spend, SN86 becomes RacksDock, and SN139 registers as Tisney. Also: verified KubeTEE and Livedreams allocation changes, Prexon's competition and ORO spending controls.",
+  "publishedAt": "2026-12-15T15:04:46.374626+00:00",
+  "coverageStart": "2026-12-14T15:15:40.018606+00:00",
+  "coverageEnd": "2026-12-15T15:04:46.374626+00:00",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "AskLinus announces one-key access to Bittensor models, GPUs and storage",
+      "summary": "TAO Synergies announced the AskLinus Virtual Data Center on December 15 at 9:15 AM Eastern. Its stated offering combines model inference, GPU rental and storage behind one API key and a prepaid wallet, bringing several Bittensor services into a single purchasing interface.\n\nThe company names Engy and SayGM for models, Lium for hourly GPU rentals and Hippius for S3-compatible storage. It says model prices pass through without markup. This verifies the company's launch announcement and named integrations; the product page returned an SSL connection error during this review, so an end-to-end paid request was not independently tested. The announcement does not establish customer adoption or measured savings.",
+      "rating": 4,
+      "ratingReason": "Four stars: a commercial access layer combining several subnet services materially changes developer onboarding. Three understates the integration scope; five is not established by adoption or operating scale.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "TAO Synergies launch release, December 15",
+          "url": "https://www.prnewswire.com/news-releases/tao-synergies-launches-the-asklinus-virtual-data-center-a-complete-ai-infrastructure-solution-without-the-need-for-new-data-center-construction-302967449.html"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-integration",
+        "consequence": "AskLinus announces one-key access to Bittensor models, GPUs and storage",
+        "evidence": "TAO Synergies launch release, December 15",
+        "scope": "Engy, SayGM, Lium, Hippius and external developers",
+        "uncertainty": "Company announcement verified; paid use and product access not independently completed.",
+        "adjacentRatingReason": "Four stars: a commercial access layer combining several subnet services materially changes developer onboarding. Three understates the integration scope; five is not established by adoption or operating scale."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "One newly verified registration is included: SN139 at block 9,728,335, event 295, successful extrinsic 29, on December 15 at 14:19:12 UTC. The targeted block contains one NetworkAdded and no NetworkRemoved event. SN139 subsequently identifies as Tisney.\n\nThe refreshed TaoStats NetworkAdded index also shows this event. The earlier reviewed NetworkRemoved index's most recent entry was block 9,568,298. These bounded indexed observations are not a complete block-by-block daily scan: total daily deregistrations and older missing intervals remain unresolved. SN138's December 13 addition and SN137's December 12 addition were already reported and are not counted again. SN86's rename is not a re-registration because its registration block is unchanged.",
+      "rating": 2,
+      "ratingReason": "Two stars: mandatory lifecycle accounting separates a verified event from incomplete range coverage.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Finalized SN139 event proof",
+          "url": "https://shizzyunchained.com/evidence/2026-12-15-sn139-registration.json"
+        },
+        {
+          "label": "Registration transaction",
+          "url": "https://taostats.io/extrinsic/9728335-0029"
+        },
+        {
+          "label": "Prior registration coverage",
+          "url": "https://shizzyunchained.com/subnet-news/2026-12-14"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "lifecycle-ledger",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Finalized SN139 event proof; Registration transaction; Prior registration coverage",
+        "scope": "Daily lifecycle ledger",
+        "uncertainty": "Targeted and indexed coverage only; contiguous daily totals remain incomplete.",
+        "adjacentRatingReason": "Two stars: mandatory lifecycle accounting separates a verified event from incomplete range coverage."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "SN51 Lium reports 50,021 rentals and $3.43 million in monthly renter spend",
+          "summary": "Lium's December 15 monthly update reports 50,021 rentals, up 75%, 1.29 million GPU hours, up 21%, and $3.43 million in renter spend, up 30%. The accompanying graphic identifies the reporting period as November 10 through December 9, 2026, and says days above $100,000 in renter spend increased from five to 29.\n\nThese are the team's reported usage and spending figures, not independently audited accounts. Renter spend is a marketplace activity measure and must not be relabeled as Lium's retained revenue or profit. The update supplies concrete evidence of the scale the team reports for its GPU marketplace; it does not independently verify the separate proposed buyback changes circulating in community posts.",
+          "rating": 4,
+          "ratingReason": "Four stars: a dated usage and customer-spending report of this scale is a material operating update. Three understates the reported adoption; five is not established by unaudited marketplace figures.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Lium monthly update and dated graphic",
+              "url": "https://x.com/lium_io/status/2132788075403088174"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "reported-adoption",
+            "consequence": "SN51 Lium reports 50,021 rentals and $3.43 million in monthly renter spend",
+            "evidence": "Lium monthly update and dated graphic",
+            "scope": "SN51 GPU marketplace; November 10-December 9",
+            "uncertainty": "Team-reported renter spend is not retained revenue; no financial audit.",
+            "adjacentRatingReason": "Four stars: a dated usage and customer-spending report of this scale is a material operating update. Three understates the reported adoption; five is not established by unaudited marketplace figures."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": [
+        {
+          "headline": "SN53 engy trading goes live on Kraken",
+          "summary": "Kraken Listings announced SN53 trading live at 10:00 AM Eastern on December 15, following its December 14 listing notice. The exchange identifies the asset as engy's Bittensor Subnet 53 token.\n\nThis adds an exchange trading venue alongside the subnet's on-chain market. The exchange's live announcement is verified; this review did not place an order or establish trading availability in every jurisdiction. A listing does not by itself establish new demand for engy's inference service.",
+          "rating": 4,
+          "ratingReason": "Four stars: confirmed trading availability on a major exchange materially expands token access. Three understates the venue change; five is not established by the listing alone.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Kraken live announcement, December 15",
+              "url": "https://x.com/krakenlistings/status/2132853323397230667"
+            },
+            {
+              "label": "Original listing notice, December 14",
+              "url": "https://x.com/krakenlistings/status/2132555011112722752"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "exchange-listing",
+            "consequence": "SN53 engy trading goes live on Kraken",
+            "evidence": "Kraken live announcement, December 15; Original listing notice, December 14",
+            "scope": "SN53 engy",
+            "uncertainty": "No order executed or regional access tested.",
+            "adjacentRatingReason": "Four stars: confirmed trading availability on a major exchange materially expands token access. Three understates the venue change; five is not established by the listing alone."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": [
+        {
+          "headline": "SN15 ORO makes validator spending cutoffs the default in merged code",
+          "summary": "In a December 11 code change, ORO switched validator cost cutoffs from observation-only mode to enforcement by default. Runs stop when counted model spending reaches the key's starting budget, or a model call is refused because the key is exhausted. Only episodes completed before that point score.\n\nThis is a dated operational catch-up. The merged change establishes the default in code; deployment to every validator was not independently verified.",
+          "rating": 3,
+          "ratingReason": "Three stars: budget enforcement changes validator run behavior and scoring eligibility. Two understates the operational effect; four is not supported by this bounded default change.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Merged ORO change, December 11",
+              "url": "https://github.com/ORO-AI/oro/pull/431"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "operational-code-change",
+            "consequence": "SN15 ORO makes validator spending cutoffs the default in merged code",
+            "evidence": "Merged ORO change, December 11",
+            "scope": "SN15 validators and miners",
+            "uncertainty": "Merge verified; fleet deployment not verified.",
+            "adjacentRatingReason": "Three stars: budget enforcement changes validator run behavior and scoring eligibility. Two understates the operational effect; four is not supported by this bounded default change."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": [
+        {
+          "headline": "SN90 KubeTEE raises miner share to 40% and reduces Gamma allocations",
+          "summary": "A successful finalized transaction on December 14 at block 9,722,881 increased KubeTEE's miner allocation from approximately 33% to 40%. Owner and validator shares stayed near 18% and 41%.\n\nGamma to SN22 Desearch fell from 0.5% to zero. SN28 SayGM and SN64 Chutes each fell from 3.75% to 0.5%. Exact before-and-after storage and execution were checked. These are configured allocation changes; they do not independently demonstrate changes in paid service usage or explain token-price moves.",
+          "rating": 4,
+          "ratingReason": "Four stars: the seven-point redistribution materially changes miners and three recipient subnets. Three understates the executed economics; five is not established by network-wide effects.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized before/after proof",
+              "url": "https://shizzyunchained.com/evidence/2026-12-15-etao-verified.json"
+            },
+            {
+              "label": "Executed transaction",
+              "url": "https://taostats.io/extrinsic/9722881-0007"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-allocation",
+            "consequence": "SN90 KubeTEE raises miner share to 40% and reduces Gamma allocations",
+            "evidence": "Finalized before/after proof; Executed transaction",
+            "scope": "SN90, SN22, SN28 and SN64",
+            "uncertainty": "Percentages rounded; motives and realized service usage not inferred.",
+            "adjacentRatingReason": "Four stars: the seven-point redistribution materially changes miners and three recipient subnets. Three understates the executed economics; five is not established by network-wide effects."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": [
+        {
+          "headline": "SN86 changes from OnSale to RacksDock with a GPU-cloud offering",
+          "summary": "Finalized chain observations confirm SN86 changed its identity from OnSale to RacksDock while retaining registration block 9,289,319. The new identity links racksdock.com and describes dedicated NVIDIA B300 servers from independent providers. This is a project-identity change, not a new subnet registration.\n\nRacksDock's public site presents a GPU marketplace with benchmark checks and per-minute billing. At review time its availability panel showed no online servers. Workload optimization, distributed training and recovery features are explicitly presented as roadmap items. The identity and site are verified; available rentable capacity, a sale price and a new beneficial owner are not established.",
+          "rating": 4,
+          "ratingReason": "Four stars: the verified substantive project identity and operating-direction change meets the standing rename threshold. Three understates it; five is not supported by demonstrated deployment scale.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized before/after identity",
+              "url": "https://shizzyunchained.com/evidence/2026-12-15-sn86-identity.json"
+            },
+            {
+              "label": "RacksDock product and availability page",
+              "url": "https://racksdock.com"
+            },
+            {
+              "label": "Tensia discovery alert",
+              "url": "https://x.com/TensiaBot/status/2132821435965943848"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "substantive-identity-change",
+            "consequence": "SN86 changes from OnSale to RacksDock with a GPU-cloud offering",
+            "evidence": "Finalized before/after identity; RacksDock product and availability page; Tensia discovery alert",
+            "scope": "SN86, formerly OnSale",
+            "uncertainty": "Endpoint observations do not establish exact rename time or beneficial ownership; no online servers observed.",
+            "adjacentRatingReason": "Four stars: the verified substantive project identity and operating-direction change meets the standing rename threshold. Three understates it; five is not supported by demonstrated deployment scale."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": [
+        {
+          "headline": "SN136 Livedreams sets a 4% burn allocation and halves Gamma to Lium",
+          "summary": "At block 9,726,101 on December 15 UTC, Livedreams changed its allocation to approximately 18% owner, 41% validators, 33% miners, 4% burn and 4% Gamma to SN51 Lium. Previously Gamma to Lium was 8%, the burn allocation was zero, owner share was approximately 19.25% and validators 39.75%.\n\nThe finalized transaction and storage changes are verified. A configured burn share is not the same as a verified cumulative number of tokens already burned, and this allocation does not establish the project's separately circulating customer or revenue claims.",
+          "rating": 4,
+          "ratingReason": "Four stars: the executed introduction of a burn allocation and reduction in Gamma materially changes distribution. Three understates these economics; five is not established by the single-subnet scope.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized allocation evidence",
+              "url": "https://shizzyunchained.com/evidence/2026-12-15-etao-verified.json"
+            },
+            {
+              "label": "Executed transaction",
+              "url": "https://taostats.io/extrinsic/9726101-0012"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "executed-allocation",
+            "consequence": "SN136 Livedreams sets a 4% burn allocation and halves Gamma to Lium",
+            "evidence": "Finalized allocation evidence; Executed transaction",
+            "scope": "SN136 and SN51",
+            "uncertainty": "Configured burn share is not a cumulative executed-burn total.",
+            "adjacentRatingReason": "Four stars: the executed introduction of a burn allocation and reduction in Gamma materially changes distribution. Three understates these economics; five is not established by the single-subnet scope."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": [
+        {
+          "headline": "SN137 Prexon introduces a Qwen4 speculative-decoding competition",
+          "summary": "Prexon introduced Subnet 137 on December 14 as an open competition to speed up language-model inference. Its first challenge pairs Qwen4 with DFlash2 draft heads: miners propose token predictions, while validators measure speed and correctness against a fixed benchmark on the same hardware.\n\nThe official site and miner/evaluation links are available. Its animation explicitly describes itself as illustrative rather than a benchmark, and additional target models are marked coming soon. This reports the competition announcement and published participation path, not independently measured speedups or a verified mining-activation date. SN137's earlier registration was already covered separately.",
+          "rating": 3,
+          "ratingReason": "Three stars: this is a useful new mining competition with a concrete task and participation path. Two understates the new task; the standing routine-competition cap prevents four.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Prexon introduction",
+              "url": "https://x.com/prexon_ai/status/2132516377793880405"
+            },
+            {
+              "label": "First challenge and scoring",
+              "url": "https://x.com/prexon_ai/status/2132516381362905226"
+            },
+            {
+              "label": "Official model and evaluation overview",
+              "url": "https://prexonai.com"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN137 Prexon introduces a Qwen4 speculative-decoding competition",
+            "evidence": "Prexon introduction; First challenge and scoring; Official model and evaluation overview",
+            "scope": "SN137 miners and inference developers",
+            "uncertainty": "No independent performance test; activation date not established.",
+            "adjacentRatingReason": "Three stars: this is a useful new mining competition with a concrete task and participation path. Two understates the new task; the standing routine-competition cap prevents four."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": [
+        {
+          "headline": "New SN139 registers and sets its identity to Tisney",
+          "summary": "SN139 registered on December 15 at 14:19:12 UTC, or 9:19 AM Eastern, in block 9,728,335. The NetworkAdded event belongs to successful extrinsic 29. A later finalized observation at block 9,728,538 shows the name Tisney and confirms the same registration block.\n\nNo project description, website or repository was populated in that identity observation. The registration and name are established; the product, team and launch plans remain unverified. This new slot is included in today's lifecycle ledger rather than being inferred from a current roster alone.",
+          "rating": 4,
+          "ratingReason": "Four stars: a new registered project identity is a substantive subnet development. Three understates the new slot and identity; five is unsupported without established operating scope.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Successful finalized registration",
+              "url": "https://shizzyunchained.com/evidence/2026-12-15-sn139-registration.json"
+            },
+            {
+              "label": "Finalized identity observation",
+              "url": "https://shizzyunchained.com/evidence/2026-12-15-sn139-identity.json"
+            },
+            {
+              "label": "Registration transaction",
+              "url": "https://taostats.io/extrinsic/9728335-0029"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "subnet-registration",
+            "consequence": "New SN139 registers and sets its identity to Tisney",
+            "evidence": "Successful finalized registration; Finalized identity observation; Registration transaction",
+            "scope": "New SN139 Tisney",
+            "uncertainty": "Product and team sources remain unknown; no capacity or adoption claim.",
+            "adjacentRatingReason": "Four stars: a new registered project identity is a substantive subnet development. Three understates the new slot and identity; five is unsupported without established operating scope."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 138,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "Unknown",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "AskLinus announces one-key access to Bittensor models, GPUs and storage",
+    "SN53 engy trading goes live on Kraken",
+    "SN51 Lium reports 50,021 rentals and $3.43 million in monthly renter spend",
+    "SN86 changes from OnSale to RacksDock with a GPU-cloud offering",
+    "New SN139 registers and sets its identity to Tisney",
+    "SN90 KubeTEE raises miner share to 40% and reduces Gamma allocations",
+    "SN136 Livedreams sets a 4% burn allocation and halves Gamma to Lium",
+    "SN137 Prexon introduces a Qwen4 speculative-decoding competition",
+    "SN15 ORO makes validator spending cutoffs the default in merged code",
+    "Subnet registrations and deregistrations"
+  ],
+  "coverage": {
+    "searched": [
+      "Owner bookmarks, TensiaBot and AlphaGap were inspected in bounded early and morning reads, with selected original sources followed.",
+      "Original Kraken, Lium, Prexon and TAO Synergies announcements, RacksDock public site, and carried ORO merge evidence were reviewed.",
+      "Finalized chain checks confirm SN139 registration, SN86 and SN139 identity observations, and allocation transactions. Grok discovery, attention and omission queries supplied leads, not proof."
+    ],
+    "gaps": [
+      "Full seven-day pagination, all subnet Discord/team channels, fund-person reports and attached media remain incomplete.",
+      "eTAO indexed allocation discovery reaches block 9,728,238; it does not close the older contiguous historical scan gap.",
+      "Burns and lifecycle full daily totals remain incomplete; targeted executions and indexed pages do not prove absence of other events.",
+      "Owner-holdings refresh is blocked by the collector's unreviewed runtime-502 guard; the prior verified snapshot is preserved.",
+      "Market-move causes and complete TAO/USD trigger investigations remain open. The 24-hour volume aggregation still has a 128-subnet limit and is under repair.",
+      "Lium buyback-plan original source, Release 505 deployment timing, Arbos, SN78 deadline and remaining AlphaGap leads await primary verification. AskLinus product access returned an SSL error."
+    ]
+  }
+}

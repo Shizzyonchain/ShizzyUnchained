@@ -836,8 +836,17 @@ test("revenue distinguishes missing sales, estimates and buybacks with working f
  await page.getByLabel('With company figures only').check();
  await expect(page.locator('tbody tr')).toHaveCount(0);
  await page.getByRole('searchbox',{name:'Find a subnet'}).fill('saygm');
- await expect(page.locator('tbody')).toContainText('Source estimate');
  const revenue=JSON.parse(readFileSync(new URL('../../app/data/revenue.json',import.meta.url),'utf8'));
+ const saygm=revenue.rows.find((row:{netuid:number})=>row.netuid===28);
+ if (saygm.companyAnnualized === null) {
+  await expect(page.locator('tbody tr')).toHaveCount(0);
+  await page.getByLabel('With company figures only').uncheck();
+  await expect(page.locator('tbody')).toContainText('Company not reporting');
+  await expect(page.locator('tbody')).toContainText('Not reported');
+  await expect(page.locator('tbody')).not.toContainText('Source estimate');
+ } else {
+  await expect(page.locator('tbody')).toContainText('Source estimate');
+ }
  if (!revenue.previous) await expect(page.locator('tbody')).toContainText('No comparison yet');
  await page.getByRole('searchbox',{name:'Find a subnet'}).fill('');
  await page.getByLabel('With company figures only').uncheck();
