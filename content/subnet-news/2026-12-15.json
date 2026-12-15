@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-15",
   "title": "Subnet News - December 15, 2026",
-  "summary": "AskLinus announces unified Bittensor infrastructure access. Kraken confirms SN53 trading live, Lium reports $3.43 million in renter spend, SN86 becomes RacksDock, and SN139 registers as Tisney. Also: verified KubeTEE and Livedreams allocation changes, Prexon's competition and ORO spending controls.",
+  "summary": "AskLinus announces unified Bittensor infrastructure access. Kraken confirms SN53 trading live, Lium reports $3.43 million in renter spend, SN86 becomes RacksDock, and SN139 registers as Tisney. Also: verified KubeTEE and Livedreams allocation changes, Prexon's competition and ORO spending controls. Supplemental coverage: Const’s Release 505 lending and emission-rule announcement.",
   "publishedAt": "2026-12-15T15:04:46.374626+00:00",
   "coverageStart": "2026-12-14T15:15:40.018606+00:00",
   "coverageEnd": "2026-12-15T15:04:46.374626+00:00",
@@ -30,6 +30,29 @@
         "scope": "Engy, SayGM, Lium, Hippius and external developers",
         "uncertainty": "Company announcement verified; paid use and product access not independently completed.",
         "adjacentRatingReason": "Four stars: a commercial access layer combining several subnet services materially changes developer onboarding. Three understates the integration scope; five is not established by adoption or operating scale."
+      }
+    },
+    {
+      "headline": "Const announces Release 505 lending rollout and changes to subnet emission rules",
+      "summary": "In Bittensor's official announcement channel on December 14 at 7:40 PM Eastern, Const said Release 505 was scheduled to go live the following day, December 15. He described the beginning of a gradual lending rollout, initially with low borrowing caps and short durations. The announcement says lending would allow participants to draw TAO liquidity from subnet pools and take larger positions. Actual availability, terms and borrowing activity were not independently verified in this review.\n\nConst also outlined Matured Root Stake, capping alpha sales by root validators according to chain subsidy already received by a subnet. He said UID 0 burning would no longer reduce emissions and the 33% minimum miner-emission restriction would be lifted, giving teams more flexibility to purchase services from other subnets. He named Bitts, Yubot and Ditto as examples of non-mining projects affected.\n\nThe announcement further describes removal of several sudo-parameter delays and the delay on root validators setting childkeys. These are attributed release plans, not a claim that every change is already active on the finalized chain. The original message was edited December 14 at 8:25 PM Eastern; its reference to tomorrow means December 15, not December 16.",
+      "rating": 4,
+      "ratingReason": "Four stars: lending and changes to root-stake sales and emission constraints affect network-wide economic incentives. Three understates this protocol scope; five is not established by an announcement without confirmed activation and use.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Const original Release 505 announcement, December 14",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1582195676295729284"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Const announces Release 505 lending rollout and changes to subnet emission rules",
+        "evidence": "Original Const announcement in official Bittensor announce channel",
+        "scope": "Network-wide lending, root validator sales and subnet emission flexibility",
+        "uncertainty": "Announcement verified; finalized activation, implemented limits and actual usage not independently verified.",
+        "adjacentRatingReason": "Four stars: lending and changes to root-stake sales and emission constraints affect network-wide economic incentives. Three understates this protocol scope; five is not established by an announcement without confirmed activation and use."
       }
     },
     {
@@ -1003,6 +1026,7 @@
   ],
   "storyOrder": [
     "AskLinus announces one-key access to Bittensor models, GPUs and storage",
+    "Const announces Release 505 lending rollout and changes to subnet emission rules",
     "SN53 engy trading goes live on Kraken",
     "SN51 Lium reports 50,021 rentals and $3.43 million in monthly renter spend",
     "SN86 changes from OnSale to RacksDock with a GPU-cloud offering",
@@ -1025,7 +1049,7 @@
       "Burns and lifecycle full daily totals remain incomplete; targeted executions and indexed pages do not prove absence of other events.",
       "Owner-holdings refresh is blocked by the collector's unreviewed runtime-502 guard; the prior verified snapshot is preserved.",
       "Market-move causes and complete TAO/USD trigger investigations remain open. The 24-hour volume aggregation still has a 128-subnet limit and is under repair.",
-      "Lium buyback-plan original source, Release 505 deployment timing, Arbos, SN78 deadline and remaining AlphaGap leads await primary verification. AskLinus product access returned an SSL error."
+      "Release 505 finalized activation, Arbos, SN78 deadline and remaining AlphaGap leads await verification. AskLinus product access returned an SSL error."
     ]
   }
 }
