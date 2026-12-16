@@ -5,7 +5,7 @@ import { Dashboard } from "../dashboard";
 import { getInitialMarkets, getInitialTaoQuote, getInitialRenderTime } from "../lib/market-data";
 
 export const metadata: Metadata = withSocialMetadata({
-  title: "Balls & Heat Map | Bittensor Subnet Market Map | ShizzyUnchained",
+  title: "Market Visuals | Bittensor Subnet Market Map | ShizzyUnchained",
   description: "Explore Bittensor with interactive balls and a market-cap-weighted subnet heat map. Drag, toss, search and compare live subnet market moves.",
   alternates: { canonical: "/balls" },
 }, "/balls");

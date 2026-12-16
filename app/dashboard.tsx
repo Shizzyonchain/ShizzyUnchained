@@ -1711,7 +1711,7 @@ export function Dashboard({
         <section className="bubbles-page">
           <div className="bubbles-hero">
             <div>
-              <p className="eyebrow">Balls &amp; Heat Map</p>
+              <p className="eyebrow">Market Visuals</p>
               <h1>
                 <span>Balls.</span>
               </h1>
