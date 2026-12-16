@@ -718,7 +718,35 @@
     {
       "netuid": 55,
       "name": "NIOME",
-      "updates": []
+      "updates": [
+        {
+          "headline": "NIOME updates seeded rare-disease benchmark tasks",
+          "summary": "SN55 NIOME merged a benchmark update on December 9. Its pinned protocol 6 documentation describes fresh control regions and stress-test windows generated from a seed, rather than a fixed public list. Miners can generate training tasks with their own seeds; validator evaluation uses a chain-derived seed. This is a catch-up development from December 9, not a new December 16 launch.\n\nThe rare-disease benchmark plants genetic variants into research sequencing reads and scores model outputs against the constructed answers. Changing the test locations is intended to test generalization beyond memorized examples. The documentation establishes the benchmark design, not clinical validation, patient deployment or confirmation that the change is active across validators.",
+          "rating": 2,
+          "ratingReason": "Two stars: a verified benchmark-method change relevant to miners, without independently measured improvement or verified network-wide activation.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "repository-benchmark-update",
+            "consequence": "Changes how miners generate training tasks and how hidden evaluation tasks are specified.",
+            "evidence": "Dated December 9 merge commit and pinned benchmark documentation, including protocol 6 task generation.",
+            "scope": "SN55 research benchmark design, not clinical deployment.",
+            "uncertainty": "Network-wide activation and improved performance are not established.",
+            "adjacentRatingReason": "Two stars rather than three because operational activation, measured gains and adoption remain unverified."
+          },
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "NIOME benchmark merge, December 9",
+              "url": "https://github.com/genomesio/subnet-niome/commit/955255149c2d0a155dee260622b6f9ee8f0148e1"
+            },
+            {
+              "label": "NIOME pinned protocol 6 benchmark documentation",
+              "url": "https://github.com/genomesio/subnet-niome/blob/955255149c2d0a155dee260622b6f9ee8f0148e1/docs/benchmark.md"
+            }
+          ]
+        }
+      ]
     },
     {
       "netuid": 65,
@@ -1138,6 +1166,7 @@
     "Unidroid increases its owner allocation to 30.8%",
     "SN134 makes two allocation changes, ending at 30/50/20",
     "Subnet registrations and deregistrations",
-    "Zils reports open-weight benchmark gains against stock models"
+    "Zils reports open-weight benchmark gains against stock models",
+    "NIOME updates seeded rare-disease benchmark tasks"
   ]
 }
