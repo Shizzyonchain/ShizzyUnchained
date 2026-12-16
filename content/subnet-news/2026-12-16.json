@@ -131,6 +131,33 @@
         "uncertainty": "Contiguous lifecycle coverage incomplete.",
         "adjacentRatingReason": "Two stars: this is a mandatory coverage-status update, not a newly established registration event."
       }
+    },
+    {
+      "headline": "RADiant crowdfunding is live on Bitstarter",
+      "summary": "Bitstarter directed users to RADiant on December 16 at 4:41 AM Eastern. Its project page shows pledging live for a proposed decentralized radiology pre-screening system, with a 500 TAO fundraising target. The platform displayed 270.09 TAO raised from 15 contributors when checked that morning; this is a dated platform-reported snapshot, not an independently reconciled on-chain total.\n\nRADiant describes a competition in which miners submit models to flag potential findings and prioritize chest X-rays for clinicians. The verified development is the live fundraising listing. Clinical accuracy, regulatory clearance, partner deployment and a live subnet registration were not established by this review.",
+      "rating": 3,
+      "ratingReason": "Three stars: a live project crowdfunding listing is a substantive ecosystem development. Four is not established without delivered deployment or independently verified adoption.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Bitstarter original RADiant post, December 16",
+          "url": "https://x.com/bitstarterAI/status/2133135458788086234"
+        },
+        {
+          "label": "RADiant live Bitstarter project listing",
+          "url": "https://app.bitstarter.ai/subnets/radiant/"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "live-fundraising-listing",
+        "consequence": "New project has a public funding channel.",
+        "evidence": "Dated original post and live project page.",
+        "scope": "RADiant crowdfunding listing, not a clinical deployment.",
+        "uncertainty": "On-chain totals, clinical efficacy and registration not independently verified.",
+        "adjacentRatingReason": "Three stars: a live project crowdfunding listing is a substantive ecosystem development. Four is not established without delivered deployment or independently verified adoption."
+      }
     }
   ],
   "subnets": [
@@ -731,7 +758,35 @@
     {
       "netuid": 127,
       "name": "Zils",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Zils reports open-weight benchmark gains against stock models",
+          "summary": "SN127 Zils published a December 14 comparison on roughly 25,000 held-out tasks. Its chart reports calibrated Brier skill scores of 47.8 for z3-lite versus a stock baseline of 26.9, 63.7 versus 46.6 for z3-mini, and 65.1 versus 50.6 for z3-flash. These are team-reported benchmark scores, not accuracy percentages or independently replicated results.\n\nThe Lite weekly model card explicitly says its weights are unchanged from week 49 and that the package is a mining base, not a customer model release. The comparison is against stock models, not evidence of a new week-over-week improvement. This is a dated benchmark update, not a new product launch.",
+          "rating": 2,
+          "ratingReason": "Two stars: a bounded team-reported benchmark update with explicit baseline and release limitations. Higher priority would require independent validation or a new delivered capability.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Zils original comparison and chart, December 14",
+              "url": "https://x.com/zils_ai/status/2132601067984568433"
+            },
+            {
+              "label": "Zils week 51 Lite model card at pinned revision",
+              "url": "https://huggingface.co/zils-ai/z3-lite-weekly/blob/7808ad3783b5329204b4b1d6c8bc323d8fd503df/README.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "team-reported-benchmark",
+            "consequence": "Miners can compare team-reported stock and averaged-model results.",
+            "evidence": "Dated original post, full benchmark chart and pinned model card.",
+            "scope": "SN127 three-model stock comparison; Lite mining-base limitations.",
+            "uncertainty": "No independent benchmark replication; Lite weights unchanged from week 49.",
+            "adjacentRatingReason": "Two stars: a bounded team-reported benchmark update with explicit baseline and release limitations. Higher priority would require independent validation or a new delivered capability."
+          }
+        }
+      ]
     },
     {
       "netuid": 82,
@@ -1054,7 +1109,8 @@
     "searched": [
       "Owner bookmarks, TensiaBot and AlphaGap morning captures; direct yuBot, Minos and TAO.com posts; official subtensor releases; indexed allocation discovery followed by chain verification; registration and deregistration index views; current full-roster market snapshot.",
       "Grok discovery and estimated-attention checks were used only for leads, not as independent verification.",
-      "Post-publication follow-up: full Carbon December 14 product article and official customer page reviewed after Tao Outsider discovery; added as a dated catch-up product plan."
+      "Post-publication follow-up: full Carbon December 14 product article and official customer page reviewed after Tao Outsider discovery; added as a dated catch-up product plan.",
+      "Post-publication follow-up: RADiant live crowdfunding listing and dated Bitstarter post verified; Zils original benchmark chart and pinned model card reconciled, including unchanged Lite weights and non-customer-release limitation."
     ],
     "gaps": [
       "Coverage is partial. Required accounts, outlets, fund people, media attachments and official Discord channels have not all been reconciled across the full daily window and seven-day overlap.",
@@ -1073,6 +1129,7 @@
     "TAO Intents reports $15 million in cross-chain volume",
     "Bitts announces its Product Hunt launch",
     "SN116 Carbon outlines Studio suite for cooling systems and robot actuators",
+    "RADiant crowdfunding is live on Bitstarter",
     "SN66 redirects 94.38% of its allocation to burn",
     "Affine changes its allocation to 93% burn and 7% validators",
     "Score adds a 0.8% SayGM Gamma allocation",
@@ -1080,6 +1137,7 @@
     "Nepher Robotics shifts allocation from validators to miners",
     "Unidroid increases its owner allocation to 30.8%",
     "SN134 makes two allocation changes, ending at 30/50/20",
-    "Subnet registrations and deregistrations"
+    "Subnet registrations and deregistrations",
+    "Zils reports open-weight benchmark gains against stock models"
   ]
 }
