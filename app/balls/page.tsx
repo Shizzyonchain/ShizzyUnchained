@@ -10,8 +10,9 @@ export const metadata: Metadata = withSocialMetadata({
   alternates: { canonical: "/balls" },
 }, "/balls");
 
-export default async function BallsPage() {
+export default async function BallsPage({searchParams}:{searchParams:Promise<{currency?:string}>}) {
+  const currency = (await searchParams).currency === "tao" ? "tao" : "usd";
   const [initialRows, quote, initialDollarHistory] = await Promise.all([getInitialMarkets(), getInitialTaoQuote(), getTaoHistory()]);
   const initialNow = await getInitialRenderTime();
-  return <Dashboard initialNow={initialNow} initialDollarHistory={initialDollarHistory} initialView="bubbles" initialRows={initialRows} initialTaoUsd={quote?.usd || 0} initialTaoQuote={quote} />;
+  return <Dashboard initialCurrency={currency} initialNow={initialNow} initialDollarHistory={initialDollarHistory} initialView="bubbles" initialRows={initialRows} initialTaoUsd={quote?.usd || 0} initialTaoQuote={quote} />;
 }

@@ -473,8 +473,8 @@ test("Balls supports search, paused dragging, legacy links and chart details", a
   await page.goto("/bubbles?currency=tao");
   await expect(page).toHaveURL(/\/balls\?currency=tao$/);
   const shorts = page.getByRole("region",{name:"Subnet shorts",exact:true});
-  await expect(shorts.locator("summary")).toContainText("20 τ");
-  await expect(shorts.locator("summary")).toContainText("+2 τ");
+  await expect(shorts.locator("summary")).toContainText("Value owed1 τ");
+  await expect(shorts.locator("summary")).toContainText("+21 τ");
   await expect(page.getByRole("heading",{level:1,name:"Balls.",exact:true})).toBeVisible();
   const map=page.getByRole("region",{name:"Interactive subnet ball map",exact:true});
   await expect(map.locator(".pool-pocket")).toHaveCount(4);
