@@ -14,6 +14,7 @@ import { LivestreamBanner } from "./livestream-banner";
 import { MembershipPromo } from "./membership-promo";
 import registrations from "./data/market-registrations.json";
 import { registrationHistory, registrationCandles } from "./lib/registration-history";
+import { SubnetShorts } from "./subnet-shorts";
 import { SubnetHeatMap } from "./subnet-heat-map";
 import { currencyReturns, type FxPoint, type ReturnHistory } from "./lib/currency-returns";
 import { mergeFxHistory } from "./lib/merge-fx-history";
@@ -1715,7 +1716,7 @@ export function Dashboard({
               <h1>
                 <span>Balls.</span>
               </h1>
-              <p>Grab a ball, toss it and watch the others move around it. Our largest balls highlight exceptional gains.</p>
+              <p>Grab a ball to explore a subnet. <a href="#shorts">View subnet shorts ↓</a></p>
             </div>
             <div className="bubble-controls" role="group" aria-label="Ball performance period">
               {[
@@ -1762,6 +1763,7 @@ export function Dashboard({
             selected={selected} onSelect={setSelected} onChart={openSubnetChart} period={bubbleTimeframeLabel(bubbleTimeframe)}
           />
           <SubnetHeatMap rows={rows} currency={currency} onChart={openSubnetChart} />
+          <SubnetShorts rows={rows} currency={currency} taoUsd={taoUsd} onChart={openSubnetChart} />
         </section>
       ) : view === "wallets" ? (
         <section className="wallet-page">
