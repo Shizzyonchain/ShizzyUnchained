@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-12-16T09:23:15.173369+00:00",
+  "runtime": 507,
+  "samples": [
+    {
+      "block": 9734040,
+      "hash": "0x99cb189dfbe54b8a06743a40dada0781c9011e71ed484ceb6e27f124fb92a1e3",
+      "totals": {
+        "buy": 10569351759,
+        "sell": 7963270768,
+        "trades": 8
+      }
+    },
+    {
+      "block": 9734041,
+      "hash": "0xf18c71195c4e2577df02843ef9f47b103f5c7ba39c90e24e1182833a06a48d6f",
+      "totals": {
+        "buy": 1677654868,
+        "sell": 16675944066,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9734042,
+      "hash": "0x5856977f9c4ec99a0e3a5d7d2b31c4470767e3091a12c2a33d20ec7e5416b379",
+      "totals": {
+        "buy": 5000000000,
+        "sell": 5148185356,
+        "trades": 2
+      }
+    },
+    {
+      "block": 9734043,
+      "hash": "0xac9c08c36c4421590dafd098c55fb717a0d772b76d641a8aeac4995e18b5e6d5",
+      "totals": {
+        "buy": 10000000000,
+        "sell": 3042743866,
+        "trades": 7
+      }
+    },
+    {
+      "block": 9734044,
+      "hash": "0xaa45d638e02e5418b8ebb88a636a4ce03de6b1861f1336c77bc2adbf622a8dc6",
+      "totals": {
+        "buy": 20000000000,
+        "sell": 14123976,
+        "trades": 5
+      }
+    },
+    {
+      "block": 9734045,
+      "hash": "0x0115bdbfa136764c23290dcf65ca779f3e8d837f9db74c87b13b82c47a5a3d8c",
+      "totals": {
+        "buy": 14012500000,
+        "sell": 64688859,
+        "trades": 8
+      }
+    },
+    {
+      "block": 9734046,
+      "hash": "0xd2eb89acbd0db5763b05285241c7252d1edd9f1724a6f4558b050d8d005a5cfa",
+      "totals": {
+        "buy": 42000500000,
+        "sell": 32239491,
+        "trades": 12
+      }
+    },
+    {
+      "block": 9734047,
+      "hash": "0xcb5853fd0f7a367fe35f347cbe89dd99b04062907d5ae01e9813f4e590f1b59e",
+      "totals": {
+        "buy": 10012500000,
+        "sell": 1841413632,
+        "trades": 7
+      }
+    },
+    {
+      "block": 9734048,
+      "hash": "0xd262f292434311ae671ac3d09c57f6d41386c4c7090b76a6d538cf5f977bdb3c",
+      "totals": {
+        "buy": 25500000000,
+        "sell": 15594786,
+        "trades": 6
+      }
+    },
+    {
+      "block": 9734049,
+      "hash": "0x937e2d13d2c3fd67be135ba85d2f2a47fe101bb35cfeaba97a0647b133d98533",
+      "totals": {
+        "buy": 4828542207,
+        "sell": 17191066865,
+        "trades": 7
+      }
+    },
+    {
+      "block": 9734050,
+      "hash": "0x6c78478795b99a86810c64d950683cd1ce7a6a88f42c23ff3ab6f053aa4209ae",
+      "totals": {
+        "buy": 4902519648,
+        "sell": 25947024254,
+        "trades": 10
+      }
+    },
+    {
+      "block": 9734051,
+      "hash": "0x8a6c4f85eed226e12141f72f3cf68569e2d800f52e32e7df02ec3097fd103008",
+      "totals": {
+        "buy": 0,
+        "sell": 21028267,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9734052,
+      "hash": "0xd2636f79b3ff7a4dade35f0701e1afa9cf266cadda2faa7b211df8e7f84891c3",
+      "totals": {
+        "buy": 0,
+        "sell": 98317419,
+        "trades": 5
+      }
+    }
+  ],
+  "reviewedRuntimes": [
+    503,
+    504,
+    505,
+    506,
+    507
+  ],
+  "sourceCompare": "https://github.com/RaoFoundation/subtensor/compare/5bc718c48d93444b17787504affebda7999fd53a...c105acbefb108ef76170fcffeedd01a676ae2b40",
+  "headCommit": "c105acbefb108ef76170fcffeedd01a676ae2b40",
+  "review": [
+    "StakeAdded/Removed, routed stake, BasketSwapped and GammaMinted event definitions unchanged.",
+    "Add stake, move stake and Gamma implementation unchanged. Remove stake changes concern dissolution reserve accounting.",
+    "Basket sell allowance changes eligibility and protocol accounting, retaining emitted tao_mid.",
+    "Lending uses separate pool adapters and events; collateral lifts and returns are not StakeAdded/Removed and are excluded from this existing external staking-flow measure.",
+    "Balancer overflow handling does not change event amount units.",
+    "Unknown versions remain blocked; full contiguous time coverage remains required."
+  ],
+  "scope": "Existing SN1-128 external staking-flow metric preserved. Broader subnet coverage and lending-specific metrics require separate versioned backfill."
+}
