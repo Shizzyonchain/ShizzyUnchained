@@ -8,3 +8,24 @@
 .card{min-height:148px;padding:10px 12px}.card .comparisonBars{display:none}.card .tradeCaption>span:first-child{display:none}.card .tradeCaption{margin:2px 0 0;font-size:10px}.card .tradeCaption>span:last-child{margin-left:auto}.card .alerts a.tradeComparison{padding:5px 0}.card .lead{font-size:20px;margin:8px 0}.card .note{margin:5px 0;font-size:10px}.card .heat a{padding:2px 0}.card .tradeHeading strong{font-size:13px}.card .tradeHeading small{font-size:9px}.card h2{font-size:14px}@media(max-width:600px){.card{min-height:140px}.card .periods button{min-height:30px;min-width:34px}}
 
 .sectorBreadth{font:10px/1.4 monospace;color:#999;border-top:1px solid #242424;padding-top:6px;margin:7px 0 0}
+
+.flowColumns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 32px;
+  font-size: 14px;
+}
+.flowColumns a {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  border-bottom: 1px solid #292929;
+  font-variant-numeric: tabular-nums;
+}
+.flowColumns span { overflow-wrap: anywhere; }
+.flowColumns b { white-space: nowrap; }
+.flowColumns a:hover span { text-decoration: underline; }
+@media (max-width: 720px) {
+  .flowColumns { grid-template-columns: 1fr; }
+}

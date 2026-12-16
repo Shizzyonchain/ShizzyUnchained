@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { freshSignalRows, sectorHeat, volumeAlerts, type SignalRow } from "./lib/market-signals";
+import { numberOrNull, freshSignalRows, sectorHeat, volumeAlerts, type SignalRow } from "./lib/market-signals";
 import { sectorPriceRows } from "./lib/currency-returns";
 import { type TradingVolumeSnapshot } from "./lib/market-volume";
 import registrations from "./data/market-registrations.json";
@@ -18,6 +18,52 @@ function TradeComparison({alert,period}:{alert:{netuid:number;name:string;volume
  <div className={styles.comparisonBars} aria-hidden="true"><span>Before</span><div><i style={{width:`${100/alert.ratio}%`}}/></div><span>Now</span><div><i style={{width:"100%"}}/></div></div>
  </Link>;
 }
+
+function PoolFlows({ rows }: { rows: SignalRow[] }) {
+  const [period, setPeriod] = useState<"1h" | "24h">("24h");
+  const history: Record<string, {time:string}> = registrations;
+  const ranked = rows.flatMap(row => {
+    const reserve = numberOrNull(row.tao_reserve);
+    const change = numberOrNull(row[period === "1h" ? "liquidity_change_1h" : "liquidity_change_24h"]);
+    if (reserve === null || reserve <= 0 || change === null || change <= -100) return [];
+    const start = Date.parse((period === "1h" ? row.time_1h : row.time_24h) || "");
+    const duration = period === "1h" ? 3600000 : 86400000;
+    if (!Number.isFinite(start) || Math.abs(Date.parse(row.time!) - start - duration) > 600000) return [];
+    const registration = history[row.netuid];
+    if (registration && Date.parse(registration.time) > start) return [];
+    return [{ ...row, net: reserve * change / (100 + change) }];
+  }).sort((a,b) => b.net - a.net);
+
+  return <article className={styles.card}>
+    <header>
+      <h2>Subnet TAO flows</h2>
+      <div className={styles.periods} role="group" aria-label="TAO flow period">
+        {(["1h","24h"] as const).map(p =>
+          <button type="button" key={p} aria-pressed={period === p} onClick={() => setPeriod(p)}>{p.toUpperCase()}</button>
+        )}
+      </div>
+    </header>
+    <p className={styles.note}>Net change in pool reserves, including emissions · {ranked.length} subnets with recent data</p>
+    <div className={styles.flowColumns}>
+      {["Inflows", "Outflows"].map((label,index) => {
+        const leaders = index === 0 ? ranked.filter(r => r.net > 0) : ranked.filter(r => r.net < 0).reverse();
+        return <div key={label}>
+          <strong>{label}</strong>
+          {leaders.slice(0,5).map(row =>
+            <Link key={row.netuid} href={"/charts/" + row.netuid} prefetch={false}>
+              <span>SN{row.netuid} {row.name}</span>
+              <b className={index === 0 ? "positive" : "negative"}>
+                {index === 0 ? "+" : "−"}{Math.abs(row.net) < 0.01 ? "<0.01" : Math.abs(row.net).toLocaleString("en-US",{maximumFractionDigits:2})} TAO
+              </b>
+            </Link>
+          )}
+          {!leaders.length && <p>{ranked.length ? "None in this period" : "Waiting for reserve history"}</p>}
+        </div>;
+      })}
+    </div>
+  </article>;
+}
+
 export function MarketSignals({rows,initialNow=0,onDailyTrading}:{rows:SignalRow[];initialNow?:number;onDailyTrading?:(snapshot:TradingVolumeSnapshot|null)=>void}){
  const [surgePeriod,setSurgePeriod]=useState<"1h"|"24h">("1h");
  const [buyPeriod,setBuyPeriod]=useState<"1h"|"24h">("24h");
@@ -68,6 +114,7 @@ export function MarketSignals({rows,initialNow=0,onDailyTrading}:{rows:SignalRow
  </article>
  <article className={styles.card}><button type="button" className={styles.cardTrigger} aria-label="Trading Surge details" aria-haspopup="dialog" onClick={()=>open("volume")}/><header><h2>Trading Surge <span aria-hidden="true">ⓘ</span></h2><div className={styles.periods} role="group" aria-label="Trading Surge period">{(["1h","24h"] as const).map(p=><button type="button" key={p} aria-pressed={surgePeriod===p} onClick={()=>setSurgePeriod(p)}>{p.toUpperCase()}</button>)}</div></header><p className={styles.note}>Unusually busy trading · includes buys and sells</p><div className={styles.alerts}>{alerts.length?alerts.map(a=><TradeComparison alert={a} period={surgePeriod} key={a.netuid}/>):<p>{fresh.length?"No unusual volume right now":"Waiting for fresh data"}</p>}</div></article>
  </section>
+ <PoolFlows rows={fresh} />
  <dialog ref={dialog} className={`sentiment-dialog ${styles.modal}`} aria-labelledby="signal-detail-title" onClick={event=>{if(event.target===event.currentTarget)dialog.current?.close();}}>
  <div className={styles.modalHead}><div><span className={styles.eyebrow}>Subnet market signals</span><h2 id="signal-detail-title">{detail==="buyers"?"Buyers vs Sellers":detail==="sectors"?"Sector Heat":"Trading Surge"}</h2></div><button type="button" onClick={()=>dialog.current?.close()} aria-label="Close market signal details">✕</button></div>
  {detail==="buyers"?<>
