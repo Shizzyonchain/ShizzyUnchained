@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-16",
   "title": "Subnet News - December 16, 2026",
-  "summary": "yuBot launches AI teams and shared Spaces; Minos reports first revenue; TAO Intents reports $15 million in aggregate cross-chain volume. Also: a Release 505/runtime 507 follow-up and eight verified allocation changes across seven subnet slots, including SayGM Gamma, burn and recycling settings. Macrocosmos reports that iota trained a 30B model through 958 GPU interruptions.",
+  "summary": "yuBot launches AI teams and shared Spaces; Minos reports first revenue; TAO Intents reports $15 million in aggregate cross-chain volume. Also: a Release 505/runtime 507 follow-up and eight verified allocation changes across seven subnet slots, including SayGM Gamma, burn and recycling settings. Macrocosmos reports that iota trained a 30B model through 958 GPU interruptions. SayGM burned 59,937 alpha, and Grayscale highlighted Bittensor’s opt-in quantum-resistant wallets.",
   "publishedAt": "2026-12-16T15:13:43.117699+00:00",
   "coverageStart": "2026-12-15T15:04:46.374626+00:00",
   "coverageEnd": "2026-12-16T15:13:43.117699+00:00",
@@ -158,6 +158,33 @@
         "uncertainty": "On-chain totals, clinical efficacy and registration not independently verified.",
         "adjacentRatingReason": "Three stars: a live project crowdfunding listing is a substantive ecosystem development. Four is not established without delivered deployment or independently verified adoption."
       }
+    },
+    {
+      "headline": "Grayscale lists Bittensor among five chains with live quantum-resistant wallets",
+      "summary": "CoinGecko and Crypto Briefing reported on December 16 that Grayscale identified Bittensor as one of five networks where users can already opt into quantum-resistant wallets. Crypto Briefing names NEAR, Algorand, Sui and Stellar as the other four.\n\nFor TAO holders, the distinction is account choice. Existing wallets keep working with their original signatures. The comparison covers optional wallet protection and says nothing about whether every block producer has migrated.",
+      "rating": 3,
+      "ratingReason": "The comparison highlights a live wallet capability. The feature was already available before this coverage.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Crypto Briefing, December 16",
+          "url": "https://cryptobriefing.com/grayscale-bittensor-quantum-resistant-wallets/"
+        },
+        {
+          "label": "CoinGecko coverage",
+          "url": "https://x.com/coingecko/status/2133129202723353032"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "research",
+        "consequence": "Grayscale lists Bittensor among five chains with live quantum-resistant wallets",
+        "evidence": "Crypto Briefing, December 16 and CoinGecko coverage",
+        "scope": "Opt-in wallet support",
+        "uncertainty": "The Grayscale comparison is attributed through CoinGecko and Crypto Briefing.",
+        "adjacentRatingReason": "The comparison highlights a live wallet capability. The feature was already available before this coverage."
+      }
     }
   ],
   "subnets": [
@@ -289,7 +316,35 @@
     {
       "netuid": 28,
       "name": "SayGM",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SayGM burns 59,937 alpha, offsetting 68.3% of SN28 miner emissions",
+          "summary": "SayGM reported its largest monthly burn on December 16. The team valued the 59,937 alpha at $176,470 and said the total exceeded the previous three months combined.\n\nMiners earned 87,727 alpha during the November 17 to December 16 cycle. The burn offset 68.3% of that amount, up from 25.2% in November. SayGM combines open-market purchases with alpha customers pay for services. The dollar figure represents the value burned.",
+          "rating": 4,
+          "ratingReason": "The burn covered more than two thirds of miner emissions for one cycle. Future coverage depends on repeat purchases and customer payments.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "SayGM December announcement",
+              "url": "https://x.com/say_gm_/status/2133224965650674091"
+            },
+            {
+              "label": "SayGM burn history and transaction proof",
+              "url": "https://saygm.com/buybacks"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "buyback",
+            "consequence": "SayGM burns 59,937 alpha, offsetting 68.3% of SN28 miner emissions",
+            "evidence": "SayGM December announcement and SayGM burn history and transaction proof",
+            "scope": "SN28 December cycle",
+            "uncertainty": "Dollar valuation supplied by SayGM.",
+            "adjacentRatingReason": "The burn covered more than two thirds of miner emissions for one cycle. Future coverage depends on repeat purchases and customer payments."
+          }
+        }
+      ]
     },
     {
       "netuid": 75,
@@ -1171,7 +1226,8 @@
       "Grok discovery and estimated-attention checks were used only for leads, not as independent verification.",
       "Post-publication follow-up: full Carbon December 14 product article and official customer page reviewed after Tao Outsider discovery; added as a dated catch-up product plan.",
       "Post-publication follow-up: RADiant live crowdfunding listing and dated Bitstarter post verified; Zils original benchmark chart and pinned model card reconciled, including unchanged Lite weights and non-customer-release limitation.",
-      "Supplemental check on December 16 at 12:19 PM ET covering the pinned Macrocosmos post at 10:19 AM ET and its technical replies."
+      "Supplemental check on December 16 at 12:19 PM ET covering the pinned Macrocosmos post at 10:19 AM ET and its technical replies.",
+      "December 16 supplement covering SayGM’s 10:37 AM ET post and burn history, Crypto Briefing at 4:23 AM ET and CoinGecko at 4:16 AM ET."
     ],
     "gaps": [
       "Coverage is partial. Required accounts, outlets, fund people, media attachments and official Discord channels have not all been reconciled across the full daily window and seven-day overlap.",
@@ -1186,6 +1242,8 @@
   "storyOrder": [
     "yuBot launches mission-based AI teams and shared Spaces",
     "Macrocosmos reports training Nemotron 3 Nano 30B entirely on spot GPUs",
+    "SayGM burns 59,937 alpha, offsetting 68.3% of SN28 miner emissions",
+    "Grayscale lists Bittensor among five chains with live quantum-resistant wallets",
     "Runtime 507 follows Release 505 as lending rollout remains under review",
     "Minos announces its first revenue",
     "TAO Intents reports $15 million in cross-chain volume",
