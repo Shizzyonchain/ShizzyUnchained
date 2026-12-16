@@ -14,6 +14,7 @@ import { LivestreamBanner } from "./livestream-banner";
 import { MembershipPromo } from "./membership-promo";
 import registrations from "./data/market-registrations.json";
 import { registrationHistory, registrationCandles } from "./lib/registration-history";
+import { SubnetHeatMap } from "./subnet-heat-map";
 import { currencyReturns, type FxPoint, type ReturnHistory } from "./lib/currency-returns";
 import { mergeFxHistory } from "./lib/merge-fx-history";
 import { compareLiquidation, liquidationExplanation, liquidationPercent } from "./lib/liquidation";
@@ -1710,11 +1711,11 @@ export function Dashboard({
         <section className="bubbles-page">
           <div className="bubbles-hero">
             <div>
-              <p className="eyebrow">All 128 subnets · live market map</p>
+              <p className="eyebrow">Balls &amp; Heat Map</p>
               <h1>
                 <span>Balls.</span>
               </h1>
-              <p>Explore all 128 subnets. Grab a ball, toss it and watch the others move around it. Our largest balls highlight exceptional gains.</p>
+              <p>Grab a ball, toss it and watch the others move around it. Our largest balls highlight exceptional gains.</p>
             </div>
             <div className="bubble-controls" role="group" aria-label="Ball performance period">
               {[
@@ -1760,6 +1761,7 @@ export function Dashboard({
             items={bubbleRows.map(row => ({ id: row.netuid, name: row.name || "Unknown", size: bubbleSize(row), change: Number(bubbleChange(row) || 0), changeLabel: `${Number(bubbleChange(row) || 0) > 0 ? "+" : ""}${fmt(bubbleChange(row))}%`, price: money(row.price_tao, true), marketCap: money(row.market_cap_tao), liquidity: money(row.tao_reserve) }))}
             selected={selected} onSelect={setSelected} onChart={openSubnetChart} period={bubbleTimeframeLabel(bubbleTimeframe)}
           />
+          <SubnetHeatMap rows={rows} currency={currency} onChart={openSubnetChart} />
         </section>
       ) : view === "wallets" ? (
         <section className="wallet-page">
