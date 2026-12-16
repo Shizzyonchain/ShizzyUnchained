@@ -2,7 +2,7 @@
   "version": 1,
   "date": "2026-12-16",
   "title": "Subnet News - December 16, 2026",
-  "summary": "yuBot launches AI teams and shared Spaces; Minos reports first revenue; TAO Intents reports $15 million in aggregate cross-chain volume. Also: a Release 505/runtime 507 follow-up and eight verified allocation changes across seven subnet slots, including SayGM Gamma, burn and recycling settings.",
+  "summary": "yuBot launches AI teams and shared Spaces; Minos reports first revenue; TAO Intents reports $15 million in aggregate cross-chain volume. Also: a Release 505/runtime 507 follow-up and eight verified allocation changes across seven subnet slots, including SayGM Gamma, burn and recycling settings. Macrocosmos reports that iota trained a 30B model through 958 GPU interruptions.",
   "publishedAt": "2026-12-16T15:13:43.117699+00:00",
   "coverageStart": "2026-12-15T15:04:46.374626+00:00",
   "coverageEnd": "2026-12-16T15:13:43.117699+00:00",
@@ -247,7 +247,39 @@
     {
       "netuid": 9,
       "name": "iota",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Macrocosmos reports training Nemotron 3 Nano 30B entirely on spot GPUs",
+          "summary": "Macrocosmos says it used iota (SN9) to pretrain NVIDIA’s Nemotron 3 Nano 30B on spare GPU capacity from Verda. Across two sites in Finland, the run continued for 9.5 days through 958 interruptions as Verda reclaimed GPUs. The median GPU stayed available for just 49 minutes.\n\nThe team says the model matched its baseline on held-out validation data from 110 billion tokens onward. That result suggests training can continue as GPUs come and go. The size of any cost savings remains unclear.",
+          "rating": 4,
+          "ratingReason": "A 9.5-day run across two sites shows iota can keep training through repeated interruptions. Independent replication and a full cost comparison remain open.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Pinned Macrocosmos announcement",
+              "url": "https://x.com/MacrocosmosAI/status/2133220531071799774"
+            },
+            {
+              "label": "Verda sites and GPU interruptions",
+              "url": "https://x.com/MacrocosmosAI/status/2133220541519593818"
+            },
+            {
+              "label": "Validation results",
+              "url": "https://x.com/MacrocosmosAI/status/2133220558120902865"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "training-result",
+            "consequence": "Macrocosmos reports training Nemotron 3 Nano 30B entirely on spot GPUs",
+            "evidence": "Macrocosmos published run duration, interruption counts and a validation comparison.",
+            "scope": "SN9 iota and Verda in Finland",
+            "uncertainty": "Team-reported results. No independent cost comparison.",
+            "adjacentRatingReason": "A 9.5-day run across two sites shows iota can keep training through repeated interruptions. Independent replication and a full cost comparison remain open."
+          }
+        }
+      ]
     },
     {
       "netuid": 3,
@@ -1138,7 +1170,8 @@
       "Owner bookmarks, TensiaBot and AlphaGap morning captures; direct yuBot, Minos and TAO.com posts; official subtensor releases; indexed allocation discovery followed by chain verification; registration and deregistration index views; current full-roster market snapshot.",
       "Grok discovery and estimated-attention checks were used only for leads, not as independent verification.",
       "Post-publication follow-up: full Carbon December 14 product article and official customer page reviewed after Tao Outsider discovery; added as a dated catch-up product plan.",
-      "Post-publication follow-up: RADiant live crowdfunding listing and dated Bitstarter post verified; Zils original benchmark chart and pinned model card reconciled, including unchanged Lite weights and non-customer-release limitation."
+      "Post-publication follow-up: RADiant live crowdfunding listing and dated Bitstarter post verified; Zils original benchmark chart and pinned model card reconciled, including unchanged Lite weights and non-customer-release limitation.",
+      "Supplemental check on December 16 at 12:19 PM ET covering the pinned Macrocosmos post at 10:19 AM ET and its technical replies."
     ],
     "gaps": [
       "Coverage is partial. Required accounts, outlets, fund people, media attachments and official Discord channels have not all been reconciled across the full daily window and seven-day overlap.",
@@ -1152,6 +1185,7 @@
   },
   "storyOrder": [
     "yuBot launches mission-based AI teams and shared Spaces",
+    "Macrocosmos reports training Nemotron 3 Nano 30B entirely on spot GPUs",
     "Runtime 507 follows Release 505 as lending rollout remains under review",
     "Minos announces its first revenue",
     "TAO Intents reports $15 million in cross-chain volume",
