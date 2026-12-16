@@ -14,7 +14,9 @@ const test = base.extend<{ contracts: { failed: Set<string>; calls: string[] } }
       if (failed.has(path)) return route.fulfill({ status: 503, json: { error: "Smoke provider unavailable" } });
       if (path === "/api/backend/v1/screener" || path === "/api/market-status" || /^\/api\/subnets\/\d+\/news$/.test(path)) return route.continue();
       let value: unknown;
-      if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:128},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
+      if (path === "/api/subnet-shorts") {
+        value = {asOf:Date.now(),block:9736263,wallets:1,groups:[{netuid:78,count:1,alpha:10,proceeds:22,collateral:60}]};
+      } else if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:128},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
       else if (path === "/api/tao-price") value = { usd: 250, updatedAt: Math.floor(Date.now() / 1000), source: "ci-contract-fixture" };
       else if (path === "/api/wallet-activity") {
         const transfer = url.searchParams.get("kind") === "transfers", older = url.searchParams.get("page") === "2";
@@ -470,6 +472,9 @@ test("Balls supports search, paused dragging, legacy links and chart details", a
   await page.emulateMedia({reducedMotion:"reduce"});
   await page.goto("/bubbles?currency=tao");
   await expect(page).toHaveURL(/\/balls\?currency=tao$/);
+  const shorts = page.getByRole("region",{name:"Subnet shorts",exact:true});
+  await expect(shorts.locator("summary")).toContainText("20 τ");
+  await expect(shorts.locator("summary")).toContainText("+2 τ");
   await expect(page.getByRole("heading",{level:1,name:"Balls.",exact:true})).toBeVisible();
   const map=page.getByRole("region",{name:"Interactive subnet ball map",exact:true});
   await expect(map.locator(".pool-pocket")).toHaveCount(4);
