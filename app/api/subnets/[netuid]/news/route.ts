@@ -1,11 +1,12 @@
-import { unstable_cache } from "next/cache";
 import { getSubnetNewsBriefs } from "../../../../lib/subnet-news";
 import { subnetTimeline } from "../../../../lib/subnet-timeline";
 
-const history = unstable_cache(async (netuid: number) => {
+// Reports ship with the deployment. Only cache the HTTP response below;
+// a persistent data cache can keep the previous deployment's archive alive.
+function history(netuid: number) {
   const briefs = getSubnetNewsBriefs();
   return { netuid, archiveThrough: briefs[0]?.date || null, entries: subnetTimeline(briefs, netuid) };
-}, ["subnet-news-timeline-v3-source-availability"], { revalidate: 300 });
+}
 
 export async function GET(request: Request, { params }: { params: Promise<{ netuid: string }> }) {
   const { netuid: raw } = await params;
