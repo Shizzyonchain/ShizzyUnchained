@@ -697,7 +697,31 @@
     {
       "netuid": 121,
       "name": "sundae_bar",
-      "updates": []
+      "updates": [
+        {
+          "headline": "sundae_bar moves skill evaluations to engy",
+          "summary": "In a December 10 update, sundae_bar said that starting with challenge SBC43, engy (SN53) runs both the AI agent that tests each submitted skill and the models that judge the results. That gives engy a role on both sides of the SN121 evaluation process.",
+          "rating": 3,
+          "importance": "medium",
+          "ratingReason": "One subnet is using another for both execution and scoring. Usage and spending figures remain unverified.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "integration",
+            "consequence": "sundae_bar moves skill evaluations to engy",
+            "evidence": "December 10 sundae_bar engineering update",
+            "scope": "SN121 and SN53",
+            "uncertainty": "Team report without independent usage figures.",
+            "adjacentRatingReason": "One subnet is using another for both execution and scoring. Usage and spending figures remain unverified."
+          },
+          "status": "verified",
+          "sources": [
+            {
+              "label": "sundae_bar development log, December 10",
+              "url": "https://www.sundaebar.ai/news/sn121-runs-on-engy-bittensor-subnet-53"
+            }
+          ]
+        }
+      ]
     },
     {
       "netuid": 60,
@@ -1231,6 +1255,7 @@
     "Fugal offers a single API key for multiple AI models",
     "Harnyx opens mining to developers who keep their code private",
     "TTedu reports more than 100 tutors and names its first institutional partner",
+    "sundae_bar moves skill evaluations to engy",
     "SayGM adds 30 voices to its API",
     "Trishool opens a confidential inference beta for GLM 5.3",
     "Herald shifts 17% of emissions to burns",
@@ -1252,6 +1277,6 @@
   },
   "publishedAt": "2026-12-17T15:15:39.315Z",
   "coverageEnd": "2026-12-17T15:15:00.000Z",
-  "correctedAt": "2026-12-17T15:17:47.148Z",
-  "correctionNote": "Added the December 16 Affine-I-9B release after checking the published weights and evaluation."
+  "correctedAt": "2026-12-17T15:51:27.593Z",
+  "correctionNote": "Added the December 16 Affine-I-9B release after checking the published weights and evaluation. Added the December 10 sundae_bar update on engy during the seven-day review."
 }
