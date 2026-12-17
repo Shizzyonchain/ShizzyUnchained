@@ -2,6 +2,14 @@
 const prefix = "0xdd16f7b10cde22d7f3f35de6fcd954eb9a4ea0593d7f97323d947a42bc6c2639";
 const clockKey = "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb";
 
+// Lending.Positions ends with interest_base: Option<u64>. Runtime 508
+// shortened the preceding fields by one byte. The first three u64s are unchanged.
+export function validPosition(value: Buffer, runtime: number) {
+  const offset = runtime === 507 ? 162 : runtime === 508 ? 161 : -1;
+  return offset >= 0 && ((value.length === offset + 1 && value[offset] === 0) ||
+    (value.length === offset + 9 && value[offset] === 1));
+}
+
 export async function readShorts(endpoint: string) {
   const signal = AbortSignal.timeout(8500);
   async function rpc<T>(method: string, params: unknown[]): Promise<T> {
@@ -33,8 +41,7 @@ export async function readShorts(endpoint: string) {
     const values = new Map(page.changes);
     for (const key of keys) {
       const value = Buffer.from(values.get(key)!.slice(2),"hex");
-      // Runtime 507 has three leading u64 balances and a trailing optional u64.
-      if (key.length!==166 || !key.startsWith(prefix) || !((value.length===163 && value[162]===0) || (value.length===171 && value[162]===1))) throw Error("Unexpected position layout: "+value.length);
+      if (key.length!==166 || !key.startsWith(prefix) || !validPosition(value, version.specVersion)) throw Error("Unexpected position layout: "+value.length);
       const netuid = Buffer.from(key.slice(66,70),"hex").readUInt16LE();
       const group = groups.get(netuid) ?? {netuid,count:0,alpha:0,proceeds:0,collateral:0};
       group.count++;
@@ -47,7 +54,7 @@ export async function readShorts(endpoint: string) {
     if (keys.length<256) break;
     cursor = keys[keys.length-1];
   }
-  if (!groups.size && version.specVersion !== 507) throw Error("Check lending storage");
+  if (!groups.size && ![507,508].includes(version.specVersion)) throw Error("Check lending storage");
   return {asOf,block:Number(header.number),wallets:wallets.size,groups:[...groups.values()]};
 }
 
