@@ -144,7 +144,35 @@
     {
       "netuid": 120,
       "name": "Affine",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Affine releases a 9B coding model trained by competing miners",
+          "summary": "Affine released Affine-I-9B on December 16. Miners competed to improve one shared model, and each winning update became the starting point for everyone. Affine reports that the share of SWE-bench Verified tasks solved rose from 58.8% to 71.4% across 500 tasks, with one run per task.",
+          "rating": 3,
+          "importance": "medium",
+          "ratingReason": "The weights and evaluation are public. The benchmark is a team result without independent replication.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "model-release",
+            "consequence": "Affine releases a 9B coding model trained by competing miners",
+            "evidence": "Affine release report and round 289 model card",
+            "scope": "SN120",
+            "uncertainty": "Single evaluation run per task. No independent replication.",
+            "adjacentRatingReason": "The weights and evaluation are public. The benchmark is a team result without independent replication."
+          },
+          "status": "verified",
+          "sources": [
+            {
+              "label": "Affine release report",
+              "url": "https://affine.io/affine-i-9b.html"
+            },
+            {
+              "label": "Model weights and evaluation",
+              "url": "https://huggingface.co/alllwang/affine-sn120-r000289"
+            }
+          ]
+        }
+      ]
     },
     {
       "netuid": 53,
@@ -1198,6 +1226,7 @@
     "TaoStats opens leveraged longs on Bittensor",
     "Opentensor targets December 17 for chain-level quantum resistance",
     "Hippius reports running 108,083 confidential virtual machines in seven days",
+    "Affine releases a 9B coding model trained by competing miners",
     "MS Computer launches Connect and releases ms.cpp",
     "Fugal offers a single API key for multiple AI models",
     "Harnyx opens mining to developers who keep their code private",
@@ -1222,5 +1251,7 @@
     ]
   },
   "publishedAt": "2026-12-17T15:15:39.315Z",
-  "coverageEnd": "2026-12-17T15:15:00.000Z"
+  "coverageEnd": "2026-12-17T15:15:00.000Z",
+  "correctedAt": "2026-12-17T15:17:47.148Z",
+  "correctionNote": "Added the December 16 Affine-I-9B release after checking the published weights and evaluation."
 }
