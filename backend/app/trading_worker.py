@@ -26,7 +26,8 @@ log = logging.getLogger("shizzy.trading")
 # v503-v507: existing external stake, basket and paid Gamma event amounts retain
 # their layouts and raw rao units. Lending reserve movements are not stake trades.
 # Evidence: public/evidence/2026-12-16-trade-runtime-review.json.
-REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507})
+# v508: pool tax is separate from trades. See public/evidence/2026-12-17-trade-runtime-review.json.
+REVIEWED_TRADE_RUNTIMES = frozenset({484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508})
 
 
 def require_trade_runtime(version):

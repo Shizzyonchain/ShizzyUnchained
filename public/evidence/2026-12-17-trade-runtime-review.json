@@ -1,0 +1,129 @@
+{
+  "checkedAt": "2026-12-17T13:57:08.086555+00:00",
+  "runtime": 508,
+  "samples": [
+    {
+      "block": 9742599,
+      "hash": "0x510a145862ce463559324d857a341161f9b2256ec086cd4a59cccabe3f0c92da",
+      "totals": {
+        "buy": 0,
+        "sell": 382047825,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9742600,
+      "hash": "0xf667ed5684b5fc5e6e72ae7f74cc498ea8c7208d78246eb28d1ad64cb1761ee7",
+      "totals": {
+        "buy": 9162314224,
+        "sell": 7205759583,
+        "trades": 4
+      }
+    },
+    {
+      "block": 9742601,
+      "hash": "0xdc4e23f63d2b0a61cd49a19486e68c34e14fd4a116027c17ad553433bbcd3c95",
+      "totals": {
+        "buy": 0,
+        "sell": 30170532,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9742602,
+      "hash": "0x2b3d3e70f3f0c5b93d590e6f21536b80fe78181f248ae4d95ad17a4c97cca36e",
+      "totals": {
+        "buy": 0,
+        "sell": 10207473436,
+        "trades": 2
+      }
+    },
+    {
+      "block": 9742603,
+      "hash": "0x57d1b0e07dd228d8b653835f968fa653c25ab027d7a5c068c3abc687bf634cf0",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9742604,
+      "hash": "0x622e3d4f38cd0bd067a3c7e2c5d87adca2f3f11b8418b22465caa63cc52fadb3",
+      "totals": {
+        "buy": 0,
+        "sell": 5084923199,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9742605,
+      "hash": "0xb468d1ce52a2be8e0c27eb1a4c26b5e8563e8e9e6a98cc67846646073acfb27e",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9742606,
+      "hash": "0xd6e912bb21c405d2e59906c545b082890a35bbf9837e04e6c616dd92e3f750e8",
+      "totals": {
+        "buy": 0,
+        "sell": 20236002393,
+        "trades": 2
+      }
+    },
+    {
+      "block": 9742607,
+      "hash": "0x21ee3f7d336253616f85ed53556535e046c8559d7a1c473b967cc86b0381490b",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    },
+    {
+      "block": 9742608,
+      "hash": "0x1a9e2ecc09c7aab5886d9d2bdd9d2ecd7c965e2ec8e36ef811b132369a8b8429",
+      "totals": {
+        "buy": 0,
+        "sell": 23053998298,
+        "trades": 3
+      }
+    },
+    {
+      "block": 9742609,
+      "hash": "0x972d839cb375342f86efc17e8556c1e63b3a6cba014a7809fe562de3206491ff",
+      "totals": {
+        "buy": 0,
+        "sell": 217607779,
+        "trades": 1
+      }
+    },
+    {
+      "block": 9742610,
+      "hash": "0x891b86d27215ea3b9f4739ad8a87b8475128d600356326fc0d78a5881085e5ab",
+      "totals": {
+        "buy": 12500000,
+        "sell": 195984001798,
+        "trades": 3
+      }
+    },
+    {
+      "block": 9742611,
+      "hash": "0x42550477f90256b3d3d2bf3a7fb39b822659431b3ac4b05bdfb5f4f14bd04c9d",
+      "totals": {
+        "buy": 0,
+        "sell": 0,
+        "trades": 0
+      }
+    }
+  ],
+  "sourceCompare": "https://github.com/RaoFoundation/subtensor/compare/v507...v508",
+  "headCommit": "2ef149c0960e9e5495af2833b35574cb4e69ee8a",
+  "review": [
+    "Compared both tagged trees. StakeAdded, StakeRemoved, basket swaps and GammaMinted retain their existing amount semantics. PoolLiquidityTaxed removes paired reserves and does not represent a user trade. Dissolution uses recycle_or_burn_tao on remaining balance.",
+    "Decoded 13 finalized blocks with the existing parser. Existing SN1-128 stake flow scope only."
+  ]
+}
