@@ -1,0 +1,1226 @@
+{
+  "version": 1,
+  "date": "2026-12-17",
+  "title": "Subnet News - December 17, 2026",
+  "coverageStart": "2026-12-16T15:13:43.117699Z",
+  "summary": "Bittensor starts burning TAO from subnet pools, TaoStats adds leveraged longs and Hippius reports a week of confidential computing activity.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "Bittensor begins burning an estimated 1,000 TAO a day",
+      "summary": "The Opentensor Foundation said on December 16 that the new burn reduces daily TAO supply growth from about 3,600 to 2,600. Supply is still growing. The protocol removes the same proportion of TAO and alpha from a subnet pool, preserving the price ratio at that instant. With less liquidity left in the pool, a trade of the same size can move the price further.",
+      "rating": 5,
+      "ratingReason": "The live change affects network-wide supply growth and subnet liquidity.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Opentensor Foundation, December 16",
+          "url": "https://x.com/opentensor/status/2133332008101392398"
+        },
+        {
+          "label": "Runtime 508",
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v508"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Bittensor begins burning an estimated 1,000 TAO a day",
+        "evidence": "Opentensor Foundation, December 16, Runtime 508",
+        "scope": "Bittensor network",
+        "uncertainty": "The daily rate is a Foundation estimate and can change.",
+        "adjacentRatingReason": "The live change affects network-wide supply growth and subnet liquidity."
+      }
+    },
+    {
+      "headline": "TaoStats opens leveraged longs on Bittensor",
+      "summary": "TaoStats announced on December 17 that users can borrow against subnet tokens to buy more of the same token. That increases exposure to price moves in either direction. If the price falls, borrowers can lose the tokens they pledged.",
+      "rating": 4,
+      "ratingReason": "The launch changes the positions users can open across the market.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "TaoStats announcement",
+          "url": "https://x.com/taostats/status/2133495908096491659"
+        },
+        {
+          "label": "Lending interface",
+          "url": "https://taostats.io/lending"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "TaoStats opens leveraged longs on Bittensor",
+        "evidence": "TaoStats announcement, Lending interface",
+        "scope": "Bittensor network",
+        "uncertainty": "Availability does not establish trading volume or uniform limits.",
+        "adjacentRatingReason": "The launch changes the positions users can open across the market."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "Across 7,563 finalized blocks from 9,735,439 through 9,743,001, the scan found no registrations, deregistrations or re-registrations. The interval runs from December 16 at 14:00:12 UTC through December 17 at 15:14:24 UTC. Tisney’s trading launch was separate from its December 15 registration.\n\nHistorical catch-up for November 15 at 20:47:24 UTC: SN26 completed cleanup at event 180 and registered again at event 250 in block 9,514,325. The identities at the time remain unconfirmed. Cleanup alone does not establish when the previous subnet was removed.",
+      "rating": 1,
+      "ratingReason": "Daily coverage records the checked interval without assigning a new launch to an existing registration.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Finney events",
+          "url": "https://taostats.io/events"
+        },
+        {
+          "label": "Tisney launch",
+          "url": "https://x.com/TensiaBot/status/2133333963242381552"
+        },
+        {
+          "label": "SN26 registration block",
+          "url": "https://taostats.io/block/9514325"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "lifecycle-review",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Finney events, Tisney launch",
+        "scope": "Bittensor network",
+        "uncertainty": "Older historical gaps are separate from this interval.",
+        "adjacentRatingReason": "Daily coverage records the checked interval without assigning a new launch to an existing registration."
+      }
+    },
+    {
+      "headline": "Opentensor targets December 17 for chain-level quantum resistance",
+      "summary": "The Foundation reaffirmed the December 17 target in a December 16 update. The move covers the keys used to produce and finalize blocks. Holders already had a separate option to use post-quantum wallets. The announcement alone does not confirm that the network has finished switching over.",
+      "sources": [
+        {
+          "label": "Foundation timing update",
+          "url": "https://x.com/opentensor/status/2133297226063688143"
+        },
+        {
+          "label": "Foundation roadmap",
+          "url": "https://x.com/opentensor/status/2129320891284627885"
+        }
+      ],
+      "rating": 4,
+      "importance": "high",
+      "status": "verified",
+      "ratingReason": "The network-wide security change has a specific target date. Activation still needs independent confirmation.",
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Opentensor targets December 17 for chain-level quantum resistance",
+        "evidence": "Foundation timing update, Foundation roadmap",
+        "scope": "Finney consensus",
+        "uncertainty": "Scheduled timing only.",
+        "adjacentRatingReason": "The network-wide security change has a specific target date. Activation still needs independent confirmation."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": [
+        {
+          "headline": "SayGM adds 30 voices to its API",
+          "summary": "On December 17, SayGM added text-to-speech through Gemini 3.8 Flash TTS and Flash Lite TTS. Developers can use their existing API key. SayGM advertised a 48.5% discount from list price on both models at launch.",
+          "sources": [
+            {
+              "label": "SayGM announcement",
+              "url": "https://x.com/say_gm_/status/2133487380128518469"
+            }
+          ],
+          "rating": 3,
+          "importance": "medium",
+          "status": "verified",
+          "ratingReason": "The new audio capability extends one gateway to voice applications.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "SayGM adds 30 voices to its API",
+            "evidence": "SayGM team announcement",
+            "scope": "SN28",
+            "uncertainty": "The advertised discount may change and usage is unknown.",
+            "adjacentRatingReason": "The new audio capability extends one gateway to voice applications."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": [
+        {
+          "headline": "Hippius reports running 108,083 confidential virtual machines in seven days",
+          "summary": "On December 17, Hippius reported more than 44,000 VM-hours and 106,664 completed continuous integration jobs across 28,128 workflows. The team also listed managed databases, Kubernetes and isolated environments for AI agents among the workloads.",
+          "rating": 3,
+          "ratingReason": "The figures quantify infrastructure activity but do not establish customer growth.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Hippius weekly figures",
+              "url": "https://x.com/Hippius_cloud/status/2133562878774907318"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "reported-adoption",
+            "consequence": "Hippius reports running 108,083 confidential virtual machines in seven days",
+            "evidence": "Hippius weekly figures",
+            "scope": "SN75",
+            "uncertainty": "Team-reported workloads do not measure distinct customers or sales.",
+            "adjacentRatingReason": "The figures quantify infrastructure activity but do not establish customer growth."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": [
+        {
+          "headline": "MS Computer launches Connect and releases ms.cpp",
+          "summary": "MS Computer announced its Connect inference network on December 16. Developers can also run ms.cpp, its version of llama.cpp, offline. The team reports 2.62 times the speed on an RTX 5090 in its own tests. It listed mining on SN24 as a next step.",
+          "sources": [
+            {
+              "label": "MS Computer launch announcement",
+              "url": "https://x.com/ms_computer/status/2133307264765235611"
+            }
+          ],
+          "rating": 3,
+          "importance": "medium",
+          "status": "verified",
+          "ratingReason": "A new inference network and software release give developers a product to test. Adoption remains unverified.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "MS Computer launches Connect and releases ms.cpp",
+            "evidence": "MS Computer December 16 announcement",
+            "scope": "SN24",
+            "uncertainty": "Team benchmarks have not been independently reproduced.",
+            "adjacentRatingReason": "A new inference network and software release give developers a product to test. Adoption remains unverified."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": [
+        {
+          "headline": "Kokoah changes its owner coldkey while retaining SN39",
+          "summary": "At 10:10:12 UTC on December 17, the owner key for SN39 changed from 5Dkwfx…pAVxVY to 5DksSh…BLdGvD. The registration block stayed at 3,280,104. This was a key swap. The transaction does not establish a sale.",
+          "sources": [
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2133505156763251083"
+            },
+            {
+              "label": "Block 9,741,480",
+              "url": "https://taostats.io/block/9741480"
+            }
+          ],
+          "rating": 2,
+          "importance": "informational",
+          "status": "verified",
+          "ratingReason": "The owner address changed while the registration stayed intact. There is no evidence of a change of team.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "coldkey-swap",
+            "consequence": "Kokoah changes its owner coldkey while retaining SN39",
+            "evidence": "ColdkeySwapped event 570, block 9741480. SubnetOwner before and after, unchanged NetworkRegisteredAt 3280104.",
+            "scope": "SN39",
+            "uncertainty": "The transaction does not identify the beneficial owner.",
+            "adjacentRatingReason": "The owner address changed while the registration stayed intact. There is no evidence of a change of team."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": [
+        {
+          "headline": "Trishool opens a confidential inference beta for GLM 5.3",
+          "summary": "Trishool announced a beta for Abliterated GLM 5.3 on December 16. The team lists prices of $1.25 per million input tokens and $3.50 per million output tokens. Its announcement directs prospective users to a waitlist.",
+          "sources": [
+            {
+              "label": "Trishool announcement",
+              "url": "https://x.com/trishoolai/status/2133202861010153849"
+            }
+          ],
+          "rating": 3,
+          "importance": "medium",
+          "status": "verified",
+          "ratingReason": "A working beta expands the product lineup, with access still limited.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Trishool opens a confidential inference beta for GLM 5.3",
+            "evidence": "Trishool team announcement",
+            "scope": "SN23",
+            "uncertainty": "No independent security audit or public availability confirmed.",
+            "adjacentRatingReason": "A working beta expands the product lineup, with access still limited."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": [
+        {
+          "headline": "Yanez outlines a one-person, one-reward approach for miners",
+          "summary": "In a December 17 guide, Jose Caldera explains how validators could check whether several mining keys belong to the same YID and reward just one of them. A miner could still register multiple keys. Each subnet would decide whether to apply the rule. Yanez also published a BioWallet setup guide for miners.",
+          "sources": [
+            {
+              "label": "Jose Caldera on YID and BioWallet",
+              "url": "https://x.com/josercaldera/status/2133567134793887811"
+            },
+            {
+              "label": "BioWallet miner setup document added December 17",
+              "url": "https://github.com/yanez-compliance/MIID-subnet/commit/a1080b5c72e210cb41c18280cee009030bc7b741"
+            }
+          ],
+          "rating": 2,
+          "importance": "informational",
+          "status": "verified",
+          "ratingReason": "The guide describes an optional scoring policy. It does not establish adoption.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "technical-guide",
+            "consequence": "Yanez outlines a one-person, one-reward approach for miners",
+            "evidence": "Jose Caldera on YID and BioWallet",
+            "scope": "SN54",
+            "uncertainty": "No network-wide requirement confirmed.",
+            "adjacentRatingReason": "The guide describes an optional scoring policy. It does not establish adoption."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": [
+        {
+          "headline": "Graphite increases the owner share from 18% to 33%",
+          "summary": "On December 17, the validator and miner shares each fell from 41% to 33.5%.",
+          "rating": 3,
+          "ratingReason": "A finalized change redistributes rewards within one subnet.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Verified transaction 9740572-14",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            },
+            {
+              "label": "Finalized before and after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-17-etao-verified.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation",
+            "consequence": "Graphite increases the owner share from 18% to 33%",
+            "evidence": "Verified transaction 9740572-14, Finalized before and after storage",
+            "scope": "SN43",
+            "uncertainty": "Allocation percentages alone cannot predict realized yields.",
+            "adjacentRatingReason": "A finalized change redistributes rewards within one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "Carbon shifts five percentage points from validators to miners",
+          "summary": "In a December 16 change confirmed in the latest review, miners moved from 41% to 46% and validators from 41% to 36%. The owner share stayed at 18%.",
+          "rating": 3,
+          "ratingReason": "A finalized change redistributes rewards within one subnet.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Verified transaction 9735590-32",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            },
+            {
+              "label": "Finalized before and after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-17-etao-verified.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation",
+            "consequence": "Carbon shifts five percentage points from validators to miners",
+            "evidence": "Verified transaction 9735590-32, Finalized before and after storage",
+            "scope": "SN116",
+            "uncertainty": "Allocation percentages alone cannot predict realized yields.",
+            "adjacentRatingReason": "A finalized change redistributes rewards within one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": [
+        {
+          "headline": "Herald shifts 17% of emissions to burns",
+          "summary": "On December 17, Herald raised the owner share from 18% to 33% and the validator share from 41% to 50%. The miner share fell from 41% to effectively zero. The remaining 17% now goes to burns.",
+          "rating": 3,
+          "ratingReason": "A finalized change redistributes rewards within one subnet.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Finalized Herald transaction and storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-17-herald.json"
+            },
+            {
+              "label": "Tensia Bot",
+              "url": "https://x.com/TensiaBot/status/2133572746034454908"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation",
+            "consequence": "Herald shifts 17% of emissions to burns",
+            "evidence": "Block 9742823 extrinsic 11 and before and after storage",
+            "scope": "SN69",
+            "uncertainty": "Allocation percentages alone cannot predict realized yields.",
+            "adjacentRatingReason": "A finalized change redistributes rewards within one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": [
+        {
+          "headline": "TTedu reports more than 100 tutors and names its first institutional partner",
+          "summary": "TTedu says more than 50 independent tutoring agencies and over 100 tutors joined in two weeks. On December 17, Telureo named R. N. G. Patel Institute of Technology as its first institutional partner. The announcement does not say how many classes students have booked or what the agreement is worth.",
+          "sources": [
+            {
+              "label": "TTedu, December 17",
+              "url": "https://x.com/TTeduSubnet/status/2133527710626386211"
+            },
+            {
+              "label": "Telureo announcement",
+              "url": "https://x.com/TelureoUpdates/status/2133525486881894816"
+            }
+          ],
+          "rating": 3,
+          "importance": "medium",
+          "status": "verified",
+          "ratingReason": "The provider network is expanding, with limited evidence of classroom usage.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "reported-adoption",
+            "consequence": "TTedu reports more than 100 tutors and names its first institutional partner",
+            "evidence": "TTedu, December 17, Telureo announcement",
+            "scope": "SN35",
+            "uncertainty": "Team figures and a partnership announcement. Independent enrollment figures unavailable.",
+            "adjacentRatingReason": "The provider network is expanding, with limited evidence of classroom usage."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": [
+        {
+          "headline": "Harnyx opens mining to developers who keep their code private",
+          "summary": "On December 16, Harnyx launched Blackbox Mining. Developers can compete for rewards without releasing their research code. The team says entrants must beat its best open-source agent.",
+          "rating": 3,
+          "ratingReason": "A new route for miners changes how one subnet attracts research.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Harnyx announcement",
+              "url": "https://x.com/harnyx_ai/status/2133320524545884648"
+            },
+            {
+              "label": "TAO.com coverage",
+              "url": "https://x.com/taodotcom/status/2133458266977902988"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Harnyx opens mining to developers who keep their code private",
+            "evidence": "Harnyx announcement, TAO.com coverage",
+            "scope": "SN67",
+            "uncertainty": "Participation and payout totals remain unverified.",
+            "adjacentRatingReason": "A new route for miners changes how one subnet attracts research."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": [
+        {
+          "headline": "Fugal offers a single API key for multiple AI models",
+          "summary": "Ventura Labs reported a soft launch on December 17. Fugal’s site now offers API keys and $1 in starter credit for Google or GitHub signups. Its router uses training data graded on SN70 to pick a model for each request.",
+          "sources": [
+            {
+              "label": "Fugal inference API",
+              "url": "https://fugalai.com/"
+            },
+            {
+              "label": "Ventura Labs report, December 17",
+              "url": "https://x.com/VenturaLabs/status/2133572541079826616"
+            }
+          ],
+          "rating": 3,
+          "importance": "medium",
+          "status": "verified",
+          "ratingReason": "The public API gives developers access to SN70 routing. Usage figures remain unverified.",
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Fugal offers a single API key for multiple AI models",
+            "evidence": "Fugal inference API",
+            "scope": "SN70",
+            "uncertainty": "The date refers to the report. The first day of access is unconfirmed.",
+            "adjacentRatingReason": "The public API gives developers access to SN70 routing. Usage figures remain unverified."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": [
+        {
+          "headline": "Tensorader removes its 4% burn allocation",
+          "summary": "On December 17, the owner share rose from 25% to 30%. Miners moved from 33% to 35% and validators from 38% to 35%.",
+          "rating": 3,
+          "ratingReason": "A finalized change redistributes rewards within one subnet.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Verified transaction 9742385-24",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            },
+            {
+              "label": "Finalized before and after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-17-etao-verified.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation",
+            "consequence": "Tensorader removes its 4% burn allocation",
+            "evidence": "Verified transaction 9742385-24, Finalized before and after storage",
+            "scope": "SN7",
+            "uncertainty": "Allocation percentages alone cannot predict realized yields.",
+            "adjacentRatingReason": "A finalized change redistributes rewards within one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": [
+        {
+          "headline": "Tisney moves to a 40% burn allocation",
+          "summary": "Two December 16 transactions raised the burn share from zero to 6% and then 39%, while the miner share fell from 41% to 33% and then zero. On December 17 the validator share dropped one point to 40%, taking the burn share to 40%. The owner share is 20%.",
+          "rating": 3,
+          "ratingReason": "A finalized change redistributes rewards within one subnet.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Verified transaction 9742491-13",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            },
+            {
+              "label": "Finalized before and after storage",
+              "url": "https://shizzyunchained.com/evidence/2026-12-17-etao-verified.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation",
+            "consequence": "Tisney moves to a 40% burn allocation",
+            "evidence": "Verified transaction 9742491-13, Finalized before and after storage",
+            "scope": "SN139",
+            "uncertainty": "Allocation percentages alone cannot predict realized yields.",
+            "adjacentRatingReason": "A finalized change redistributes rewards within one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 16,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "Unknown",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "Unknown",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "Bittensor begins burning an estimated 1,000 TAO a day",
+    "TaoStats opens leveraged longs on Bittensor",
+    "Opentensor targets December 17 for chain-level quantum resistance",
+    "Hippius reports running 108,083 confidential virtual machines in seven days",
+    "MS Computer launches Connect and releases ms.cpp",
+    "Fugal offers a single API key for multiple AI models",
+    "Harnyx opens mining to developers who keep their code private",
+    "TTedu reports more than 100 tutors and names its first institutional partner",
+    "SayGM adds 30 voices to its API",
+    "Trishool opens a confidential inference beta for GLM 5.3",
+    "Herald shifts 17% of emissions to burns",
+    "Tisney moves to a 40% burn allocation",
+    "Graphite increases the owner share from 18% to 33%",
+    "Tensorader removes its 4% burn allocation",
+    "Carbon shifts five percentage points from validators to miners",
+    "Kokoah changes its owner coldkey while retaining SN39",
+    "Yanez outlines a one-person, one-reward approach for miners",
+    "Subnet registrations and deregistrations"
+  ],
+  "coverage": {
+    "searched": [
+      "Opentensor release and announcement, TaoStats, Hippius, Harnyx, owner bookmarks, AlphaGap, TensiaBot and finalized allocation events."
+    ],
+    "gaps": [
+      "The eTAO indexed review is separate from historical backfill. The burns archive and Gamma verification remain incomplete. Some social and Discord sources remain unverified."
+    ]
+  },
+  "publishedAt": "2026-12-17T15:15:39.315Z",
+  "coverageEnd": "2026-12-17T15:15:00.000Z"
+}
