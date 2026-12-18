@@ -32,17 +32,42 @@ export async function readShorts(endpoint: string) {
   if (Math.abs(Date.now()-asOf)>180000) throw Error("Old block");
   const groups = new Map<number,{netuid:number;count:number;alpha:number;proceeds:number;collateral:number}>();
   const wallets = new Set<string>();
-  let cursor: string | null = null;
-  for (;;) {
-    const keys: string[] = await rpc<string[]>("state_getKeysPaged",[prefix,256,cursor,hash]);
-    if (!keys.length) break;
-    if (keys[0] === cursor) throw Error("Repeated page");
-    const [page] = await rpc<{changes:[string,string][]}[]>("state_queryStorageAt",[keys,hash]);
-    const values = new Map(page.changes);
-    for (const key of keys) {
-      const value = Buffer.from(values.get(key)!.slice(2),"hex");
-      if (key.length!==166 || !key.startsWith(prefix) || !validPosition(value, version.specVersion)) throw Error("Unexpected position layout: "+value.length);
-      const netuid = Buffer.from(key.slice(66,70),"hex").readUInt16LE();
+  async function scan(prefix:string, visit:(netuid:number,key:string,value:Buffer)=>void) {
+    let cursor: string | null = null;
+    for (;;) {
+      const keys: string[] = await rpc<string[]>("state_getKeysPaged",[prefix,256,cursor,hash]);
+      if (!keys.length) break;
+      if (keys[0] === cursor) throw Error("Repeated page");
+      const [page] = await rpc<{changes:[string,string][]}[]>("state_queryStorageAt",[keys,hash]);
+      const values = new Map(page.changes);
+      for (const key of keys) {
+        const value = Buffer.from(values.get(key)!.slice(2),"hex");
+        if (key.length!==166 || !key.startsWith(prefix)) throw Error("Unexpected position layout: "+value.length);
+        const netuid = Buffer.from(key.slice(66,70),"hex").readUInt16LE();
+        visit(netuid,key,value);
+      }
+      if (keys.length<256) break;
+      cursor = keys[keys.length-1];
+    }
+  }
+  const bySubnet = new Map<number,{netuid:number;count:number;buying:number;borrowed:number;locked:number}>();
+  const readLong = (buying:boolean) => (netuid:number,_key:string,value:Buffer) => {
+    const {borrowed,locked}=decodeLong(value,version.specVersion);
+    const group=bySubnet.get(netuid) ?? {netuid,count:0,buying:0,borrowed:0,locked:0};
+    group.count++;
+    if(buying) group.buying++;
+    group.borrowed+=borrowed;
+    group.locked+=locked;
+    bySubnet.set(netuid,group);
+  };
+  // Lending.LongPositions and Lending.BuyLongPositions share the same SCALE layout.
+  const pallet=prefix.slice(0,34);
+  const longData=Promise.all([
+    scan(pallet+"24bb891857121520c825e2d872f71c52",readLong(false)),
+    scan(pallet+"d4c42a8629f49b7a97279ed1f38dcd3c",readLong(true))
+  ]).then(()=>version.specVersion===508 ? [...bySubnet.values()] : null).catch(()=>null);
+  await scan(prefix,(netuid,key,value)=>{
+      if (!validPosition(value,version.specVersion)) throw Error("Unexpected short layout");
       const group = groups.get(netuid) ?? {netuid,count:0,alpha:0,proceeds:0,collateral:0};
       group.count++;
       group.alpha += Number(value.readBigUInt64LE(0))/1e9;
@@ -50,11 +75,14 @@ export async function readShorts(endpoint: string) {
       group.collateral += Number(value.readBigUInt64LE(16))/1e9;
       groups.set(netuid,group);
       wallets.add(key.slice(-64));
-    }
-    if (keys.length<256) break;
-    cursor = keys[keys.length-1];
-  }
+  });
+  const longs=await longData;
   if (!groups.size && ![507,508].includes(version.specVersion)) throw Error("Check lending storage");
-  return {asOf,block:Number(header.number),wallets:wallets.size,groups:[...groups.values()]};
+  return {asOf,longs,block:Number(header.number),wallets:wallets.size,groups:[...groups.values()]};
 }
 
+
+export function decodeLong(value:Buffer,runtime:number) {
+  if(runtime!==508 || value.length!==112) throw Error("Unexpected long layout");
+  return {borrowed:Number(value.readBigUInt64LE(0))/1e9,locked:Number(value.readBigUInt64LE(16))/1e9};
+}

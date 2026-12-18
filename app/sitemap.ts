@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "",
     "/activity",
-    "/balls",
+    "/market-visuals",
     "/wallet-tracker",
     "/validators",
     "/validators/root",

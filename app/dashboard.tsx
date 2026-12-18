@@ -1712,11 +1712,11 @@ export function Dashboard({
         <section className="bubbles-page">
           <div className="bubbles-hero">
             <div>
-              <p className="eyebrow">Market Visuals</p>
+              <p className="eyebrow">Bittensor subnets</p>
               <h1>
-                <span>Balls.</span>
+                <span>Market Visuals</span>
               </h1>
-              <p>Grab a ball to explore a subnet. <a href="#shorts">View subnet shorts ↓</a></p>
+              <p>Grab a ball to explore a subnet. <a href="#longs">Longs ↓</a> · <a href="#shorts">Shorts ↓</a></p>
             </div>
             <div className="bubble-controls" role="group" aria-label="Ball performance period">
               {[

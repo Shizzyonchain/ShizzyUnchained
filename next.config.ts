@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" }],
   },
   async redirects() {
-    return [{ source: "/bubbles", destination: "/balls", permanent: true }, { source: "/partners", destination: "/tools", permanent: true }];
+    return [{ source: "/balls", destination: "/market-visuals", permanent: true }, { source: "/bubbles", destination: "/market-visuals", permanent: true }, { source: "/partners", destination: "/tools", permanent: true }];
   },
   async headers() {
     return [{

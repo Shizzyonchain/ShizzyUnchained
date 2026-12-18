@@ -15,7 +15,7 @@ const test = base.extend<{ contracts: { failed: Set<string>; calls: string[] } }
       if (path === "/api/backend/v1/screener" || path === "/api/market-status" || /^\/api\/subnets\/\d+\/news$/.test(path)) return route.continue();
       let value: unknown;
       if (path === "/api/subnet-shorts") {
-        value = {asOf:Date.now(),block:9736263,wallets:1,groups:[{netuid:78,count:1,alpha:10,proceeds:22,collateral:60}]};
+        value = {asOf:Date.now(),block:9736263,longs:[{netuid:78,count:1,buying:1,borrowed:12,locked:100}],wallets:1,groups:[{netuid:78,count:1,alpha:10,proceeds:22,collateral:60}]};
       } else if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:128},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
       else if (path === "/api/tao-price") value = { usd: 250, updatedAt: Math.floor(Date.now() / 1000), source: "ci-contract-fixture" };
       else if (path === "/api/wallet-activity") {
@@ -471,11 +471,12 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
 test("Balls supports search, paused dragging, legacy links and chart details", async ({ page }) => {
   await page.emulateMedia({reducedMotion:"reduce"});
   await page.goto("/bubbles?currency=tao");
-  await expect(page).toHaveURL(/\/balls\?currency=tao$/);
+  await expect(page).toHaveURL(/\/market-visuals\?currency=tao$/);
+  await expect(page.locator("#longs summary")).toContainText("12 τ");
   const shorts = page.getByRole("region",{name:"Subnet shorts",exact:true});
   await expect(shorts.locator("summary")).toContainText("Value owed1 τ");
   await expect(shorts.locator("summary")).toContainText("+21 τ");
-  await expect(page.getByRole("heading",{level:1,name:"Balls.",exact:true})).toBeVisible();
+  await expect(page.getByRole("heading",{level:1,name:"Market Visuals",exact:true})).toBeVisible();
   const map=page.getByRole("region",{name:"Interactive subnet ball map",exact:true});
   await expect(map.locator(".pool-pocket")).toHaveCount(4);
   await expect.poll(()=>map.locator(".bubble-field").evaluate(el=>{const r=el.getBoundingClientRect();return r.top>=0&&r.bottom<=window.innerHeight;})).toBe(true);
@@ -516,7 +517,7 @@ test("full ball map frame profile", async ({ page }, testInfo) => {
   const session=await page.context().newCDPSession(page);
   await session.send("Emulation.setCPUThrottlingRate",{rate:4});
   await page.emulateMedia({reducedMotion:"no-preference"});
-  await page.goto("/balls");
+  await page.goto("/market-visuals");
   await expect(page.locator(".bubble-field[data-ready=true] .market-bubble")).toHaveCount(128);
   const measure=()=>page.evaluate(()=>new Promise<{frames:number;meanMs:number;p95Ms:number;styleMutations:number}>(resolve=>{
     const intervals:number[]=[];let start=0,last=0,styleMutations=0,frameId=0,finished=false;

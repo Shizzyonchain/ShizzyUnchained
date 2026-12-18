@@ -56,7 +56,36 @@ export function SubnetShorts({rows, currency, taoUsd, onChart}:{
   }).sort((a,b)=>(b.value??-1)-(a.value??-1));
   const total = groups.every(g=>g.value!==null) ? groups.reduce((sum,g)=>sum+Number(g.value),0) : null;
   const filtered = groups.filter(g=>`SN${g.netuid} ${g.name}`.toLowerCase().includes(search.trim().toLowerCase()));
-  return <section className={styles.panel} id="shorts" aria-label="Subnet shorts">
+  const longs=snapshot?.longs?.map(g=>{
+    const market=markets.get(g.netuid);
+    const price=Number(market?.price_tao);
+    const collateral=price>0 && Number.isFinite(price) && snapshotIsFresh(Date.parse(market?.time||""),now) ? price*g.locked : null;
+    return {...g,name:market?.name,collateral};
+  }).sort((a,b)=>b.borrowed-a.borrowed);
+  return <>
+  <section className={styles.panel} id="longs" aria-label="Subnet longs">
+    <h2>Subnet longs</h2>
+    <p>Longs lock subnet tokens (alpha) to borrow TAO. A standard long gives the borrower TAO. A buying long uses it to buy more alpha, which is locked too. If alpha falls, the collateral loses value against the loan.</p>
+    {!longs ? <p role="status">{failed || snapshot ? "Long data delayed. Retrying automatically." : "Loading open longs…"}</p> : <>
+      <div className={styles.stats}>
+        <div>Open longs<strong>{longs.reduce((n,g)=>n+g.count,0)}</strong>{longs.length} subnets · {longs.reduce((n,g)=>n+g.buying,0)} buying longs</div>
+        <div>Amount borrowed<strong>{money(longs.reduce((n,g)=>n+g.borrowed,0))}</strong>Loan principal before interest</div>
+        <div>Collateral locked<strong>{money(longs.every(g=>g.collateral!==null)?longs.reduce((n,g)=>n+Number(g.collateral),0):null)}</strong>Alpha at current prices</div>
+      </div>
+      <p>Block {snapshot?.block.toLocaleString("en-US")} · {new Date(snapshot!.asOf).toISOString().slice(11,19)} UTC{failed?" · Refresh delayed":""}</p>
+      {longs.length ? <div className={styles.line} aria-hidden="true"><span>Subnet</span><span>Borrowed</span><span>Buying longs</span><span>Collateral</span></div> : <p>No open longs at this block.</p>}
+      {longs.map(g=><details key={g.netuid}>
+        <summary className={styles.line}>
+          <span>SN{g.netuid} {g.name}<small>{g.count} open {g.count===1?"long":"longs"}</small></span>
+          <span><small>Borrowed</small>{money(g.borrowed)}</span>
+          <span><small>Buying longs</small>{g.buying}</span>
+          <span><small>Collateral</small>{money(g.collateral)}</span>
+        </summary>
+        <p>{g.count-g.buying} standard · {g.buying} buying · {g.locked.toLocaleString("en-US",{maximumFractionDigits:3})} alpha locked. <button onClick={()=>onChart(g.netuid)}>Open SN{g.netuid} chart ↗</button></p>
+      </details>)}
+    </>}
+  </section>
+  <section className={styles.panel} id="shorts" aria-label="Subnet shorts">
     <h2>Subnet shorts</h2>
     <p>Short sellers borrow a subnet’s token (alpha) and sell it for TAO. If alpha falls against TAO, buying it back costs less. If it rises, they lose money before fees.</p>
     {!snapshot ? <p role="status">{failed?"Chain data delayed. Retrying automatically.":"Loading open shorts…"}</p> : <>
@@ -85,5 +114,5 @@ export function SubnetShorts({rows, currency, taoUsd, onChart}:{
       {!search && groups.length>8 && <button onClick={()=>setExpanded(!expanded)}>{expanded?"Show fewer":"Show all "+groups.length+" subnets"}</button>}
       <p>Seller gain or loss compares sale proceeds with the current value owed. It excludes interest, fees and the price impact of buying back. USD amounts use today’s TAO price for both sides.</p>
     </>}
-  </section>;
+  </section></>;
 }

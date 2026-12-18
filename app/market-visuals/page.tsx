@@ -6,11 +6,11 @@ import { getInitialMarkets, getInitialTaoQuote, getInitialRenderTime } from "../
 
 export const metadata: Metadata = withSocialMetadata({
   title: "Market Visuals | Bittensor Subnet Market Map | ShizzyUnchained",
-  description: "Explore Bittensor with interactive balls and a market-cap-weighted subnet heat map. Drag, toss, search and compare live subnet market moves.",
-  alternates: { canonical: "/balls" },
-}, "/balls");
+  description: "Explore Bittensor with interactive balls, a market-cap-weighted heat map and live subnet longs and shorts. Drag, toss, search and compare live subnet market moves.",
+  alternates: { canonical: "/market-visuals" },
+}, "/market-visuals");
 
-export default async function BallsPage({searchParams}:{searchParams:Promise<{currency?:string}>}) {
+export default async function MarketVisualsPage({searchParams}:{searchParams:Promise<{currency?:string}>}) {
   const currency = (await searchParams).currency === "tao" ? "tao" : "usd";
   const [initialRows, quote, initialDollarHistory] = await Promise.all([getInitialMarkets(), getInitialTaoQuote(), getTaoHistory()]);
   const initialNow = await getInitialRenderTime();
