@@ -909,7 +909,35 @@
     {
       "netuid": 132,
       "name": "kitani",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Kitani publishes a modified Mistral 5 Nano model",
+          "summary": "Kitani published its 95-billion-parameter NemoChonk variant on Hugging Face. The team modified the model to refuse fewer requests, including harmful ones. Kitani reported a score of 98.7% on the GSM8K math benchmark, up from 97.3%. That test alone cannot establish how the model performs on other tasks.",
+          "rating": 3,
+          "ratingReason": "The team released a downloadable model. Adoption and broader performance remain unverified.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Kitani announcement and test results",
+              "url": "https://x.com/kitaniai/status/2133637579304251782"
+            },
+            {
+              "label": "Public model card",
+              "url": "https://huggingface.co/kitaniai/NemoChonk-Nano-95B-A7B-Abliterated"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Kitani publishes a modified Mistral 5 Nano model",
+            "evidence": "Kitani announcement and model card",
+            "scope": "SN132",
+            "uncertainty": "Team benchmark, no independent replication verified.",
+            "adjacentRatingReason": "The team released a downloadable model. Adoption and broader performance remain unverified."
+          }
+        }
+      ]
     },
     {
       "netuid": 70,
@@ -1050,6 +1078,7 @@
     "Ormas halves its emission target for new accepted work",
     "ChipForge challenges miners to fit an AI processor into one square millimeter",
     "Const outlines uses for human verification beyond mining",
+    "Kitani publishes a modified Mistral 5 Nano model",
     "Subnet registrations and deregistrations",
     "SN29 raises the miner share to 55%",
     "Tisney redirects emissions from burns to rewards",
@@ -1067,5 +1096,7 @@
     ]
   },
   "coverageEnd": "2026-12-18T15:15:00.000Z",
-  "publishedAt": "2026-12-18T15:15:25.299Z"
+  "publishedAt": "2026-12-18T15:15:25.299Z",
+  "correctedAt": "2026-12-18T15:50:44.319Z",
+  "correctionNote": "Added the December 17 Kitani model release after checking the original announcement and public model card."
 }
