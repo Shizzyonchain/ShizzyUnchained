@@ -4,8 +4,19 @@ const clockKey = "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045d
 
 // Lending.Positions ends with interest_base: Option<u64>. Runtime 508
 // shortened the preceding fields by one byte. The first three u64s are unchanged.
+// For newer runtimes confirm the exact leading SCALE fields before decoding.
+// Metadata type IDs can change across upgrades. Each field must still be u64.
+export function compatibleLending(metadata:Buffer) {
+  const raw=metadata.toString("latin1");
+  const id="(?:[\\x00-\\xff]{1,2}|[\\x00-\\xff]{4})";
+  const field=(name:string)=>"\\x01"+String.fromCharCode(name.length*4).replace(/[($]/g,"\\$&")+name+id+"\\x01\\x0cu64\\x00";
+  const matches=(type:string,names:string[])=>new RegExp("pallet_lending\\x14types"+type+"[\\s\\S]{1,48}?"+names.map(field).join("")).test(raw);
+  return matches(" Position",["q","proceeds","collateral"]) &&
+    matches("0LongPosition",["lifted_tao","lifted_alpha","collateral"]);
+}
+
 export function validPosition(value: Buffer, runtime: number) {
-  const offset = runtime === 507 ? 162 : runtime === 508 ? 161 : -1;
+  const offset = runtime === 507 ? 162 : runtime === 508 || runtime === 509 ? 161 : -1;
   return offset >= 0 && ((value.length === offset + 1 && value[offset] === 0) ||
     (value.length === offset + 9 && value[offset] === 1));
 }
@@ -30,6 +41,12 @@ export async function readShorts(endpoint: string) {
   ]);
   const asOf = Number(Buffer.from(stamp.slice(2),"hex").readBigUInt64LE());
   if (Math.abs(Date.now()-asOf)>180000) throw Error("Old block");
+  let layout=version.specVersion;
+  if(layout>509){
+    const metadata=await rpc<string>("state_getMetadata",[hash]);
+    if(!compatibleLending(Buffer.from(metadata.slice(2),"hex"))) throw Error("Unknown lending fields");
+    layout=509;
+  }
   const groups = new Map<number,{netuid:number;count:number;alpha:number;proceeds:number;collateral:number}>();
   const wallets = new Set<string>();
   async function scan(prefix:string, visit:(netuid:number,key:string,value:Buffer)=>void) {
@@ -52,7 +69,7 @@ export async function readShorts(endpoint: string) {
   }
   const bySubnet = new Map<number,{netuid:number;count:number;buying:number;borrowed:number;locked:number}>();
   const readLong = (buying:boolean) => (netuid:number,_key:string,value:Buffer) => {
-    const {borrowed,locked}=decodeLong(value,version.specVersion);
+    const {borrowed,locked}=decodeLong(value,layout);
     const group=bySubnet.get(netuid) ?? {netuid,count:0,buying:0,borrowed:0,locked:0};
     group.count++;
     if(buying) group.buying++;
@@ -65,9 +82,9 @@ export async function readShorts(endpoint: string) {
   const longData=Promise.all([
     scan(pallet+"24bb891857121520c825e2d872f71c52",readLong(false)),
     scan(pallet+"d4c42a8629f49b7a97279ed1f38dcd3c",readLong(true))
-  ]).then(()=>version.specVersion===508 ? [...bySubnet.values()] : null).catch(()=>null);
+  ]).then(()=>layout===508 || layout===509 ? [...bySubnet.values()] : null).catch(()=>null);
   await scan(prefix,(netuid,key,value)=>{
-      if (!validPosition(value,version.specVersion)) throw Error("Unexpected short layout");
+      if (!validPosition(value,layout)) throw Error("Unexpected short layout");
       const group = groups.get(netuid) ?? {netuid,count:0,alpha:0,proceeds:0,collateral:0};
       group.count++;
       group.alpha += Number(value.readBigUInt64LE(0))/1e9;
@@ -77,12 +94,12 @@ export async function readShorts(endpoint: string) {
       wallets.add(key.slice(-64));
   });
   const longs=await longData;
-  if (!groups.size && ![507,508].includes(version.specVersion)) throw Error("Check lending storage");
+  if (!groups.size && ![507,508,509].includes(layout)) throw Error("Check lending storage");
   return {asOf,longs,block:Number(header.number),wallets:wallets.size,groups:[...groups.values()]};
 }
 
 
 export function decodeLong(value:Buffer,runtime:number) {
-  if(runtime!==508 || value.length!==112) throw Error("Unexpected long layout");
+  if((runtime!==508 && runtime!==509) || value.length!==112) throw Error("Unexpected long layout");
   return {borrowed:Number(value.readBigUInt64LE(0))/1e9,locked:Number(value.readBigUInt64LE(16))/1e9};
 }
