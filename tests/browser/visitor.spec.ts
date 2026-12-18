@@ -499,8 +499,11 @@ test("Balls supports search, paused dragging, legacy links and chart details", a
   await page.mouse.up();
   await expect.poll(()=>bubble.boundingBox()).not.toEqual(before);
   await expect(page.getByRole("complementary",{name:"SN51 details",exact:true})).toHaveCount(0);
+  // Dragging can move the ball below the phone viewport on the scrollable map.
+  await bubble.scrollIntoViewIfNeeded();
   const clicked=await bubble.boundingBox();
-  await page.mouse.click(clicked!.x+clicked!.width/2,clicked!.y+clicked!.height/2);
+  if (await page.evaluate(()=>navigator.maxTouchPoints>0)) await page.touchscreen.tap(clicked!.x+clicked!.width/2,clicked!.y+clicked!.height/2);
+  else await page.mouse.click(clicked!.x+clicked!.width/2,clicked!.y+clicked!.height/2);
   const details=page.getByRole("complementary",{name:"SN51 details",exact:true});
   await expect(details).toContainText("Smoke Lium");
   await expect(details.getByRole("button",{name:"Open subnet chart"})).toBeVisible();
