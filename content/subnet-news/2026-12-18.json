@@ -1,0 +1,1071 @@
+{
+  "version": 1,
+  "date": "2026-12-18",
+  "title": "Subnet News - December 18, 2026",
+  "coverageStart": "2026-12-17T15:15:00.000Z",
+  "summary": "Bittensor switched the keys that secure its blocks to post-quantum cryptography. Coinbase opened TAO staking, Gradients launched a model compression contest and SN140 joined the network.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "Bittensor switches to post-quantum keys for block production and finality",
+      "summary": "The Opentensor Foundation says every Bittensor block since 9,745,229 has used post-quantum signatures. The December 17 switch covers block production, finality and governance. Post-quantum wallets became available in November, so the chain upgrade and an individual wallet migration are separate steps.",
+      "rating": 5,
+      "ratingReason": "The completed change affects how every new block is secured.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Foundation confirmation",
+          "url": "https://x.com/opentensor/status/2133937447683977491"
+        },
+        {
+          "label": "First block confirmed by Opentensor",
+          "url": "https://x.com/opentensor/status/2133937498858389968"
+        },
+        {
+          "label": "Opentensor Foundation confirmation",
+          "url": "https://x.com/opentensor/status/2133883941514043856"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Bittensor switches to post-quantum keys for block production and finality",
+        "evidence": "Foundation migration and block confirmation",
+        "scope": "Bittensor network",
+        "uncertainty": "The announcement covers consensus keys. Individual wallet status varies.",
+        "adjacentRatingReason": "The completed change affects how every new block is secured."
+      }
+    },
+    {
+      "headline": "Coinbase opens TAO staking with automatic staking for future purchases",
+      "summary": "Coinbase announced on December 17 that customers can stake TAO and track their rewards on the platform. They can also opt in to stake future TAO purchases automatically. Coinbase did not specify a reward rate in the announcement.",
+      "rating": 4,
+      "ratingReason": "Coinbase customers can stake directly on the exchange. The announcement does not quantify deposits.",
+      "importance": "high",
+      "status": "verified",
+      "sources": [
+        {
+          "label": "Coinbase announcement",
+          "url": "https://x.com/coinbase/status/2133611149849710663"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product-launch",
+        "consequence": "Customers can stake TAO through Coinbase.",
+        "evidence": "Coinbase product announcement",
+        "scope": "Coinbase customers",
+        "uncertainty": "Regional availability and uptake were not specified.",
+        "adjacentRatingReason": "Coinbase customers can stake directly on the exchange. The announcement does not quantify deposits."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "SN140 joined on December 18 at 03:28:24 UTC in block 9,746,671, event 572. The registration cost 139.874533704 TAO. From block 9,743,002 through 9,750,201, the chain recorded one registration, zero deregistrations and zero re-registrations.",
+      "rating": 2,
+      "ratingReason": "One additional slot joined the network.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "SubnetRadar registration receipt",
+          "url": "https://x.com/subnetradarcom/status/2133767254856634393"
+        },
+        {
+          "label": "TensiaBot",
+          "url": "https://x.com/TensiaBot/status/2133766450049417664"
+        },
+        {
+          "label": "SubnetRadar",
+          "url": "https://x.com/subnetradarcom/status/2133767254856634393"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "NetworkAdded event 572, SubnetRadar and TensiaBot",
+        "scope": "Bittensor network",
+        "uncertainty": "The count ends at the stated finalized block.",
+        "adjacentRatingReason": "One additional slot joined the network."
+      }
+    }
+  ],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Score",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": [
+        {
+          "headline": "Gradients launches a weekly contest to shrink winning AI models",
+          "summary": "Miners submit code to compress the winning text model. One track fixes the bit budget and another lets entrants choose the format. In a test on Qwen2.5-Math-1.5B, Gradients reported a 427 MB package including the decoder, compared with 648 MB for EXL3 at roughly the same loss in quality.",
+          "rating": 3,
+          "ratingReason": "The contest gives miners a repeatable test of model size against quality.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Gradients announcement",
+              "url": "https://x.com/gradients_ai/status/2133610664904049118"
+            },
+            {
+              "label": "Competition rules",
+              "url": "https://x.com/gradients_ai/status/2133610672416284726"
+            },
+            {
+              "label": "Benchmark",
+              "url": "https://x.com/gradients_ai/status/2133610681253392409"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "Gradients launches a weekly contest to shrink winning AI models",
+            "evidence": "Gradients announcement, Competition rules, Benchmark",
+            "scope": "SN56",
+            "uncertainty": "One team benchmark does not establish results on other models.",
+            "adjacentRatingReason": "The contest gives miners a repeatable test of model size against quality."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "conjectures",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": [
+        {
+          "headline": "Const outlines uses for human verification beyond mining",
+          "summary": "Yanez already described how SN54 can limit mining rewards to one hotkey per person. Const now wants subnet builders to use proof of personhood for other tasks, including collecting data, measuring outreach and weighting votes. Each use depends on how the subnet applies the check.",
+          "rating": 3,
+          "ratingReason": "The proposal identifies several network uses but has no confirmed rollout.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Const proposal",
+              "url": "https://x.com/const_reborn/status/2133582273031381291"
+            },
+            {
+              "label": "Yanez miner guide",
+              "url": "https://x.com/josercaldera/status/2133567134793887811"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "protocol",
+            "consequence": "Const outlines uses for human verification beyond mining",
+            "evidence": "Const proposal",
+            "scope": "SN54",
+            "uncertainty": "Implementation and adoption remain open.",
+            "adjacentRatingReason": "The proposal identifies several network uses but has no confirmed rollout."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": [
+        {
+          "headline": "SN33 replaces its miner allocation with a new split",
+          "summary": "The miner share fell from 33% to effectively zero. The burn allocation rose to 17%, the owner share to 33% and validators to 50%.",
+          "rating": 2,
+          "ratingReason": "The revised split changes rewards on one subnet.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "TensiaBot emission split",
+              "url": "https://x.com/TensiaBot/status/2133607422027604125"
+            },
+            {
+              "label": "Finalized allocation history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "SN33 replaces its miner allocation with a new split",
+            "evidence": "TensiaBot and finalized allocation history",
+            "scope": "SN33",
+            "uncertainty": "The percentages describe allocation at the cited block. Token payouts vary.",
+            "adjacentRatingReason": "The revised split changes rewards on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": [
+        {
+          "headline": "SN29 raises the miner share to 55%",
+          "summary": "Miners previously received 41%. Validators dropped from 41% to 15%, while the owner share rose from 18% to 30%.",
+          "rating": 2,
+          "ratingReason": "The revised split changes rewards on one subnet.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "TensiaBot emission split",
+              "url": "https://x.com/TensiaBot/status/2133688396547489883"
+            },
+            {
+              "label": "Finalized allocation history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "SN29 raises the miner share to 55%",
+            "evidence": "TensiaBot and finalized allocation history",
+            "scope": "SN29",
+            "uncertainty": "The percentages describe allocation at the cited block. Token payouts vary.",
+            "adjacentRatingReason": "The revised split changes rewards on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": [
+        {
+          "headline": "Elo raises its owner share from 18% to 33%",
+          "summary": "Miners and validators each moved from 41% to 33.5% on SN113.",
+          "rating": 2,
+          "ratingReason": "The revised split changes rewards on one subnet.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "TensiaBot emission split",
+              "url": "https://x.com/TensiaBot/status/2133605745178411345"
+            },
+            {
+              "label": "Finalized allocation history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "Elo raises its owner share from 18% to 33%",
+            "evidence": "TensiaBot and finalized allocation history",
+            "scope": "SN113",
+            "uncertainty": "The percentages describe allocation at the cited block. Token payouts vary.",
+            "adjacentRatingReason": "The revised split changes rewards on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": [
+        {
+          "headline": "Ormas halves its emission target for new accepted work",
+          "summary": "Under the rate published for December 18 at 12:00 UTC, a $100 accepted delivery sets a $100 emission target instead of $200. Validators use those targets to calculate miner weights. The target does not guarantee a dollar payout.",
+          "rating": 3,
+          "ratingReason": "The terms change how new work counts toward miner weights on one subnet.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "Ormas miner terms and rate change",
+              "url": "https://github.com/heroncovelabs/ormas-subnet/commit/96aa901c577262180dcefd6dc2b2daafef604f42"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "Ormas halves its emission target for new accepted work",
+            "evidence": "Published Ormas terms",
+            "scope": "SN76",
+            "uncertainty": "Actual earnings depend on weights and emissions.",
+            "adjacentRatingReason": "The terms change how new work counts toward miner weights on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": [
+        {
+          "headline": "ChipForge challenges miners to fit an AI processor into one square millimeter",
+          "summary": "ChipForge opened Quest 4 on December 17. Miners must submit a chip design, compiler and runtime together. Their processor has to match the expected outputs of eight AI models bit for bit while using no more than a quarter of a watt.",
+          "rating": 3,
+          "ratingReason": "The new task combines hardware and software in one scored submission.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "ChipForge Quest 4",
+              "url": "https://x.com/ChipForge/status/2133632895092727858"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "ChipForge challenges miners to fit an AI processor into one square millimeter",
+            "evidence": "Team launch announcement",
+            "scope": "SN108",
+            "uncertainty": "Design targets are requirements, not measured results.",
+            "adjacentRatingReason": "The new task combines hardware and software in one scored submission."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": [
+        {
+          "headline": "Tensorader shifts one percentage point to the owner",
+          "summary": "The SN7 owner share rose from 30% to 31% and validators fell from 35% to 34%. Miners stayed at 35%.",
+          "rating": 1,
+          "ratingReason": "The revised split changes rewards on one subnet.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "TensiaBot emission split",
+              "url": "https://x.com/TensiaBot/status/2133641340286063068"
+            },
+            {
+              "label": "Finalized allocation history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "Tensorader shifts one percentage point to the owner",
+            "evidence": "TensiaBot and finalized allocation history",
+            "scope": "SN7",
+            "uncertainty": "The percentages describe allocation at the cited block. Token payouts vary.",
+            "adjacentRatingReason": "The revised split changes rewards on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": [
+        {
+          "headline": "Tisney redirects emissions from burns to rewards",
+          "summary": "SN139 removed its 40% burn allocation. Miners went from zero to 36%, the owner from 20% to 25% and validators from 40% to 39%.",
+          "rating": 2,
+          "ratingReason": "The revised split changes rewards on one subnet.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "TensiaBot emission split",
+              "url": "https://x.com/TensiaBot/status/2133653832190026086"
+            },
+            {
+              "label": "Finalized allocation history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission-change",
+            "consequence": "Tisney redirects emissions from burns to rewards",
+            "evidence": "TensiaBot and finalized allocation history",
+            "scope": "SN139",
+            "uncertainty": "The percentages describe allocation at the cited block. Token payouts vary.",
+            "adjacentRatingReason": "The revised split changes rewards on one subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 140,
+      "name": "SN140",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    }
+  ],
+  "storyOrder": [
+    "Bittensor switches to post-quantum keys for block production and finality",
+    "Coinbase opens TAO staking with automatic staking for future purchases",
+    "Gradients launches a weekly contest to shrink winning AI models",
+    "Ormas halves its emission target for new accepted work",
+    "ChipForge challenges miners to fit an AI processor into one square millimeter",
+    "Const outlines uses for human verification beyond mining",
+    "Subnet registrations and deregistrations",
+    "SN29 raises the miner share to 55%",
+    "Tisney redirects emissions from burns to rewards",
+    "SN33 replaces its miner allocation with a new split",
+    "Elo raises its owner share from 18% to 33%",
+    "Tensorader shifts one percentage point to the owner"
+  ],
+  "coverage": {
+    "searched": [
+      "Opentensor, Gradients, TaoStats, TensiaBot, AlphaGap, owner bookmarks and finalized chain events.",
+      "Coinbase, Tao Daily, the official Bittensor announcements channel and the market roster."
+    ],
+    "gaps": [
+      "The eTAO index is current through block 9,749,822. Historical eTAO and burns scans remain incomplete. Gamma, team accounts, Discord, fund sources and market moves are still under review."
+    ]
+  },
+  "coverageEnd": "2026-12-18T15:15:00.000Z",
+  "publishedAt": "2026-12-18T15:15:25.299Z"
+}
