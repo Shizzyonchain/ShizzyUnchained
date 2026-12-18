@@ -43,6 +43,7 @@ export function InteractiveBubbleField({ items, selected, onSelect, onChart, per
     if (!host || !canvas.current) return;
     const painter=createBallPainter(canvas.current,itemsRef.current);
     let width = host.clientWidth, height = host.clientHeight, raf = 0, last = 0, visible = true, disposed = false, settleUntil = 0;
+    const compact = matchMedia("(max-width: 700px), (pointer: coarse) and (max-height: 500px)");
     const painted = new Map<number, {x:number;y:number}>();
     const paint = () => {
       for (const body of bodies.current) {
@@ -65,7 +66,7 @@ export function InteractiveBubbleField({ items, selected, onSelect, onChart, per
           const samples = dt>1.5 ? 2 : 1;
           for (let sample = 0; sample < samples; sample++) {
             if(!paused || drag.current) stepBubbles(bodies.current, width, height, dt / samples, now, !paused, drag.current?.id ?? null);
-            stepPoolPockets(bodies.current, width, height, dt / samples, now, !paused, drag.current?.id ?? null);
+            if (!compact.matches) stepPoolPockets(bodies.current, width, height, dt / samples, now, !paused, drag.current?.id ?? null);
           }
           paint();
         }
@@ -78,23 +79,30 @@ export function InteractiveBubbleField({ items, selected, onSelect, onChart, per
       if(disposed || !host.isConnected || host.clientWidth<1) return;
       const oldWidth = width, oldHeight = height;
       const available = (window.visualViewport?.height ?? window.innerHeight) - (host.getBoundingClientRect().top + window.scrollY) - 12;
-      const nextHeight = Math.max(80, Math.floor(available));
+      // Keep a readable area per subnet even when mobile browser chrome changes height.
+      const mobileHeight = Math.ceil(itemsRef.current.length * 2400 / Math.max(240, host.clientWidth));
+      const nextHeight = compact.matches ? Math.max(420, mobileHeight) : Math.max(80, Math.floor(available));
+      if (compact.matches) for (const body of bodies.current) {
+        delete body.pocket;
+        delete body.returning;
+      }
       if (host.style.height !== `${nextHeight}px`) host.style.height = `${nextHeight}px`;
       width = host.clientWidth; height = host.clientHeight;
       if (oldWidth && oldHeight) for (const body of bodies.current) { body.x *= width / oldWidth; body.y *= height / oldHeight; }
       bodies.current = layoutBubbles(itemsRef.current, width, height, bodies.current, reset);
       host.style.setProperty("--pool-pocket-radius", `${poolPockets(width, height)[0].r}px`);
       if (paused && !drag.current) {for (const body of bodies.current) {body.r=body.targetR;body.vx=0;body.vy=0;}for(let i=0;i<24;i++)stepBubbles(bodies.current,width,height,1,0,false);for(const body of bodies.current){body.vx=0;body.vy=0;}}
-      painter.resize(width,height); painted.clear(); paint(); sync(); host.dataset.ready = "true"; wake.current();
+      painter.resize(width,height,!compact.matches); painted.clear(); paint(); sync(); host.dataset.ready = "true"; wake.current();
     };
-    refresh.current=()=>{painter.update(itemsRef.current);bodies.current=layoutBubbles(itemsRef.current,width,height,bodies.current,reset);wake.current();};
+    refresh.current=()=>{painter.update(itemsRef.current);if(compact.matches && bodies.current.length!==itemsRef.current.length){resize();return;}bodies.current=layoutBubbles(itemsRef.current,width,height,bodies.current,reset);wake.current();};
     resize();
     const observer = new ResizeObserver(resize); observer.observe(host);
+    compact.addEventListener("change",resize);
     window.addEventListener("resize", resize); window.visualViewport?.addEventListener("resize", resize);
     const intersection = new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) { last = 0; start(); } else { cancelAnimationFrame(raf); raf = 0; } }); intersection.observe(host);
     const visibility = () => { cancelAnimationFrame(raf); raf = 0; last = 0; if (!document.hidden) start(); };
     document.addEventListener("visibilitychange", visibility);
-    return () => { disposed = true; cancelAnimationFrame(raf); observer.disconnect(); window.removeEventListener("resize", resize); window.visualViewport?.removeEventListener("resize", resize); intersection.disconnect(); document.removeEventListener("visibilitychange", visibility); wake.current = () => {}; syncButtons.current=()=>{}; refresh.current=()=>{}; };
+    return () => { disposed = true; cancelAnimationFrame(raf); observer.disconnect(); compact.removeEventListener("change",resize); window.removeEventListener("resize", resize); window.visualViewport?.removeEventListener("resize", resize); intersection.disconnect(); document.removeEventListener("visibilitychange", visibility); wake.current = () => {}; syncButtons.current=()=>{}; refresh.current=()=>{}; };
   }, [paused, reset]);
 
   const down = (event: PointerEvent<HTMLElement>, id: number) => {

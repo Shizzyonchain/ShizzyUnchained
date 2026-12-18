@@ -479,7 +479,12 @@ test("Balls supports search, paused dragging, legacy links and chart details", a
   await expect(page.getByRole("heading",{level:1,name:"Market Visuals",exact:true})).toBeVisible();
   const map=page.getByRole("region",{name:"Interactive subnet ball map",exact:true});
   await expect(map.locator(".pool-pocket")).toHaveCount(4);
-  await expect.poll(()=>map.locator(".bubble-field").evaluate(el=>{const r=el.getBoundingClientRect();return r.top>=0&&r.bottom<=window.innerHeight;})).toBe(true);
+  await expect.poll(()=>map.locator(".bubble-field").evaluate(el=>{const r=el.getBoundingClientRect();if(window.innerWidth<=700){
+    return r.height>=420 && r.right<=window.innerWidth && getComputedStyle(el).touchAction.includes("pan-y") &&
+      getComputedStyle(el.querySelector(".pool-pockets")!).display==="none" &&
+      r.height*el.clientWidth>=el.querySelectorAll(".market-bubble").length*2400;
+  }
+  return r.top>=0&&r.bottom<=window.innerHeight;})).toBe(true);
   await expect(map.locator(".market-bubble")).toHaveCount(markets.length);
   await expect(map.getByRole("button",{name:"Resume motion",exact:true})).toBeVisible();
   await map.getByRole("searchbox",{name:"Find a subnet",exact:true}).fill("SN51");

@@ -853,8 +853,7 @@ export function Dashboard({
     () =>
       [...rows]
         .filter((r) => r.netuid !== 0)
-        .sort((a, b) => a.netuid - b.netuid)
-        .slice(0, 128),
+        .sort((a, b) => a.netuid - b.netuid),
     [rows],
   );
   const availableBubbleTimeframes = useMemo(

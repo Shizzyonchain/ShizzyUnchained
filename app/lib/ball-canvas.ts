@@ -27,24 +27,24 @@ export function createBallPainter(canvas:HTMLCanvasElement, items:Label[]) {
     const key=`${item.id}:${small}`;let image=labels.get(key);if(image)return image;
     image=sheet(192);const g=image.getContext("2d")!;g.drawImage(skins.get(item.change>.005?"gain":item.change<-.005?"loss":"flat")!,0,0);g.setTransform(1.125,0,0,1.125,24,24);g.textAlign="center";g.fillStyle="#fff";g.shadowColor="#000";g.shadowBlur=3;
     if(!small){g.font="500 13px Arial";let name=item.name;while(g.measureText(name).width>104&&name.length>2)name=name.slice(0,-2);if(name!==item.name)name+="…";g.fillText(name,64,42);}
-    g.font=`700 ${small?35:30}px monospace`;g.fillText(`SN${item.id}`,64,small?76:75);
+    g.font=`700 ${small?39:30}px monospace`;g.fillText(`SN${item.id}`,64,small?77:75,116);
     if(!small){g.font="700 14px monospace";g.fillText(item.changeLabel,64,94);}labels.set(key,image);return image;
   };
   let width=0,height=0,dpr=1;
   const cloth=sheet(1);
   return {
     update(items:Label[]){const next=new Map(items.map(item=>[item.id,item]));for(const [id,item] of rows){const n=next.get(id);if(!n||n.name!==item.name||n.changeLabel!==item.changeLabel||(n.change>.005?1:n.change<-.005?-1:0)!==(item.change>.005?1:item.change<-.005?-1:0)){labels.delete(`${id}:true`);labels.delete(`${id}:false`);}}rows=next;},
-    resize(w:number,h:number){width=w;height=h;dpr=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx?.setTransform(dpr,0,0,dpr,0,0);
+    resize(w:number,h:number,pockets=true){width=w;height=h;dpr=Math.min(2,window.devicePixelRatio||1);canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx?.setTransform(dpr,0,0,dpr,0,0);
       cloth.width=canvas.width;cloth.height=canvas.height;const g=cloth.getContext("2d")!;g.setTransform(dpr,0,0,dpr,0,0);
       const shade=g.createRadialGradient(w*.5,h*.3,0,w*.5,h*.3,Math.max(w,h));shade.addColorStop(0,"#171919");shade.addColorStop(1,"#070808");g.fillStyle=shade;g.fillRect(0,0,w,h);
-      for(const pocket of poolPockets(w,h)){g.shadowColor="#ffffff25";g.shadowBlur=4;g.fillStyle="#000";g.beginPath();g.arc(pocket.x,pocket.y,pocket.r,0,Math.PI*2);g.fill();}},
+      if(pockets) for(const pocket of poolPockets(w,h)){g.shadowColor="#ffffff25";g.shadowBlur=4;g.fillStyle="#000";g.beginPath();g.arc(pocket.x,pocket.y,pocket.r,0,Math.PI*2);g.fill();}},
     paint(bodies:BubbleBody[],query:string,focused:number|null){
       if(!ctx||width<1||height<1)return;ctx.drawImage(cloth,0,0,width,height);
       for(const body of bodies){const item=rows.get(body.id);if(!item)continue;
         const scale=body.pocket?Math.max(.02,1-body.pocket.progress):body.returning?1-body.returning*.35:1;
         const r=body.r*scale,diameter=r*2;
         ctx.globalAlpha=(!query.trim()||matchesSubnetQuery({name:item.name,netuid:item.id},query)?1:.18)*(body.pocket?1-body.pocket.progress*.8:body.returning?1-body.returning:1);
-        ctx.drawImage(label(item,body.r<18),body.x-r*4/3,body.y-r*4/3,diameter*4/3,diameter*4/3);
+        ctx.drawImage(label(item,body.r<(width<=700?24:18)),body.x-r*4/3,body.y-r*4/3,diameter*4/3,diameter*4/3);
         ctx.save();ctx.translate(body.x,body.y);ctx.rotate(((body.rollY??0)+(body.rollX??0)) * Math.PI/180);ctx.drawImage(stripe,-r,-r,diameter,diameter);ctx.restore();
 
         if(focused===body.id){ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.beginPath();ctx.arc(body.x,body.y,r+3,0,Math.PI*2);ctx.stroke();}

@@ -18,3 +18,12 @@
 .bubble-field .market-bubble{will-change:auto;transform-style:flat;contain:layout style}
 
 .bubble-field .market-bubble{opacity:0!important;pointer-events:none!important;outline:none!important}.site-theme .bubble-explorer .bubble-field{touch-action:none}.ball-canvas{pointer-events:auto}
+
+@media (max-width:700px), (pointer:coarse) and (max-height:500px) {
+  .site-theme .bubble-explorer .bubble-field { touch-action:pan-y pinch-zoom; border-width:5px; border-radius:14px; max-height:none; }
+  .bubble-field .pool-pockets,.bubble-field .pool-sights { display:none; }
+  .bubble-map-tools { flex-wrap:wrap; }
+  .bubble-map-tools label { flex:1 1 110px; }
+  .bubble-map-tools input { font-size:16px; min-height:44px; }
+  .bubble-map-tools button { min-height:44px; font-size:11px; }
+}
