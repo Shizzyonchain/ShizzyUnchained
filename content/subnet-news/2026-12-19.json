@@ -849,7 +849,39 @@
     {
       "netuid": 130,
       "name": "Atlas",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Atlas lists dedicated CPU servers for Gamma credits",
+          "summary": "Atlas published its service on-chain on December 19. The listing offers Ubuntu servers with dedicated virtual CPUs and NVMe storage. At block 9,757,401, 31 subnets had Gamma enabled and 26 had published a service.",
+          "rating": 2,
+          "ratingReason": "The listing gives Gamma holders a new service option. Usage has yet to be verified.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Atlas listing",
+              "url": "https://atlasbox.cloud/api/v1/gamma/services.json"
+            },
+            {
+              "label": "Finalized transaction",
+              "url": "https://taostats.io/extrinsic/9757319-13"
+            },
+            {
+              "label": "Gamma directory",
+              "url": "https://shizzyunchained.com/subnet-news/gamma"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "Atlas lists dedicated CPU servers for Gamma credits",
+            "evidence": "Atlas listing, Finalized transaction, Gamma directory",
+            "scope": "SN130",
+            "uncertainty": "No claim about adoption or transaction volume.",
+            "adjacentRatingReason": "The listing gives Gamma holders a new service option. Usage has yet to be verified."
+          }
+        }
+      ]
     },
     {
       "netuid": 59,
@@ -1121,9 +1153,9 @@
     },
     {
       "headline": "Burns review",
-      "summary": "The archive now covers every block through November 19 at 23:02 UTC (9,543,798). The November 16 to 19 backfill adds 18 qualifying burns, including 22,914.89 SayGM alpha on November 16 and 82,159.22 lium.io alpha on November 18. Later coverage remains partial, including December 19.",
+      "summary": "From block 9,750,202 through 9,757,401, 13 individual burns met the 100-token minimum. The burns totaled 3,102.45 Kokoah alpha (SN39), 2,337.28 Layer 1 alpha (SN135) and 1,514.43 Vanta alpha (SN8). The archive also added 18 November burns. Continuous history ends at block 9,543,798 on November 19. The interval before this daily scan remains incomplete.",
       "rating": 1,
-      "ratingReason": "Historical transactions added to the archive. These burns occurred in November.",
+      "ratingReason": "Finalized token burns in the daily window. Each token has its own unit value.",
       "status": "verified",
       "importance": "medium",
       "sources": [
@@ -1137,9 +1169,36 @@
         "claimType": "archive-update",
         "consequence": "Burns review",
         "evidence": "Finalized burn archive with transaction links",
-        "scope": "November 16 to 19",
-        "uncertainty": "Later coverage is incomplete.",
-        "adjacentRatingReason": "Historical transactions added to the archive. These burns occurred in November."
+        "scope": "December 18 and 19 finalized blocks",
+        "uncertainty": "Earlier history incomplete.",
+        "adjacentRatingReason": "Finalized token burns in the daily window. Each token has its own unit value."
+      }
+    },
+    {
+      "headline": "TrustedStake brings lending and trading into its subnet dashboard",
+      "summary": "The December 18 update puts spot, long, short and borrow controls beside pool depth and TAO flows. TrustedStake says users can compare up to 24 subnets at once.",
+      "rating": 2,
+      "ratingReason": "Live tools give users another way to inspect a pool before trading.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Dashboard",
+          "url": "https://app.trustedstake.ai/subnets"
+        },
+        {
+          "label": "Announcement",
+          "url": "https://x.com/TrustedStake/status/2134038046177636542"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product",
+        "consequence": "TrustedStake brings lending and trading into its subnet dashboard",
+        "evidence": "Dashboard, Announcement",
+        "scope": "Subnet market tools",
+        "uncertainty": "No claim about adoption or transaction volume.",
+        "adjacentRatingReason": "Live tools give users another way to inspect a pool before trading."
       }
     }
   ],
@@ -1149,6 +1208,8 @@
     "bitts.io reports 2,000 users",
     "Bitsec sets its burn share at 76.2% after two changes",
     "Livedreams shares a daily dashboard for revenue and buybacks",
+    "Atlas lists dedicated CPU servers for Gamma credits",
+    "TrustedStake brings lending and trading into its subnet dashboard",
     "Trishool shows how to check the hardware behind its GLM 5.3 beta",
     "Signet raises the owner share to 33%",
     "SN33 directs 10% of emissions to lium.io",
@@ -1171,6 +1232,6 @@
   },
   "version": 1,
   "publishedAt": "2026-12-19T15:15:38.230Z",
-  "correctedAt": "2026-12-19T15:22:52.105091+00:00",
-  "correctionNote": "Added the verified November burn backfill and the exact limit of continuous coverage."
+  "correctedAt": "2026-12-19T15:41:09.177166+00:00",
+  "correctionNote": "Added the latest verified burns, Atlas and TrustedStake. The historical burn archive still has a gap."
 }

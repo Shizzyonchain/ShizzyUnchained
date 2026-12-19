@@ -38,7 +38,8 @@ export default function GammaPage() {
   <section className={styles.explainer}>
     <h2>{config.rows.length} subnets enabled for Gamma</h2>
     <p>At block {config.block.toLocaleString("en-US")} on {new Date(config.chainTime).toISOString().slice(0,10)} UTC, {config.rows.filter(row=>row.providers.length).length} had a service listing. A listing alone does not show whether anyone paid for the service.</p>
-    <p>SN130 Atlas now lists <a href="https://atlasbox.cloud/api/v1/gamma/services.json">dedicated CPU servers</a> payable with Gamma. The <a href="https://taostats.io/extrinsic/9757319-13">listing transaction</a> succeeded on December 19.</p><details><summary>See the enabled subnets and their listings</summary>
+    <p>SN130 Atlas now lists <a href="https://atlasbox.cloud/api/v1/gamma/services.json">dedicated CPU servers</a> payable with Gamma. The <a href="https://taostats.io/extrinsic/9757319-13">listing transaction</a> succeeded on December 19.</p><p><strong>December 18 to 19</strong> · We verified 311 Gamma spending events across 9 subnets in blocks 9,750,202 through 9,757,401. SN24 accounted for 201 events, SN64 for 67 and SN51 for 27. These counts measure activity. One wallet can spend many times. <a href="/evidence/gamma-spending-2026-12-19.json">Check the 311 events</a></p>
+      <details><summary>See the enabled subnets and their listings</summary>
       <ul>{config.rows.map(row=><li key={row.netuid}>SN{row.netuid} · {row.name} · {row.providers.length ? "Service listed" : "No service listed"}</li>)}</ul>
       <a href="/evidence/gamma-enabled-9757401.json">View finalized configuration</a>
     </details>

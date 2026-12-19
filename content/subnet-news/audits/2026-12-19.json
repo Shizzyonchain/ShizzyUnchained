@@ -985,17 +985,17 @@
       "checkedAt": "2026-12-19T15:15:38.175Z",
       "evidence": "app/data/burns.json",
       "reason": "Continuous burn history ends at block 9543798. Later RPC coverage incomplete.",
-      "newsDisposition": "18 qualifying historical burns added."
+      "newsDisposition": "Daily interval verified separately. Older gap disclosed."
     }
   },
   "taoStatsReview": "Weights and gamma inventory in etao-index-browser.json. Eight verified. Full burn scan incomplete.",
   "gammaReview": {
     "status": "IN_PROGRESS",
-    "reason": "SN33, 137 and 93 recipients verified. Wider service review pending."
+    "reason": "Atlas ServiceSet verified at 9757319. Earlier activity reconciliation pending."
   },
   "revenueReview": {
     "status": "IN_PROGRESS",
-    "reason": "Revenue reconciliation open. No inferred customer or sales figures."
+    "scope": "December 18 observation across 40 subnets. Source combines buybacks and Gamma purchases. Company figures available for five. SubConnect comparison uses different dates."
   },
   "ratingReview": [
     {
@@ -1129,9 +1129,27 @@
       "claimType": "archive-update",
       "consequence": "Burns review",
       "evidence": "Finalized burn archive with transaction links",
-      "scope": "November 16 to 19",
-      "uncertainty": "Later coverage is incomplete.",
-      "adjacentRatingReason": "Historical transactions added to the archive. These burns occurred in November."
+      "scope": "December 18 and 19 finalized blocks",
+      "uncertainty": "Earlier history incomplete.",
+      "adjacentRatingReason": "Finalized token burns in the daily window. Each token has its own unit value."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "product",
+      "consequence": "TrustedStake brings lending and trading into its subnet dashboard",
+      "evidence": "Dashboard, Announcement",
+      "scope": "Subnet market tools",
+      "uncertainty": "No claim about adoption or transaction volume.",
+      "adjacentRatingReason": "Live tools give users another way to inspect a pool before trading."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "product",
+      "consequence": "Atlas lists dedicated CPU servers for Gamma credits",
+      "evidence": "Atlas listing, Finalized transaction, Gamma directory",
+      "scope": "SN130",
+      "uncertainty": "No claim about adoption or transaction volume.",
+      "adjacentRatingReason": "The listing gives Gamma holders a new service option. Usage has yet to be verified."
     }
   ],
   "grokReview": {
@@ -2737,8 +2755,11 @@
     "fromBlock": 9515559,
     "toBlock": 9543798,
     "newEventCount": 18,
-    "checkedAt": "2026-12-19T15:22:52.105091+00:00",
+    "checkedAt": "2026-12-19T15:41:09.177166+00:00",
     "evidence": "app/data/burns.json",
-    "nextAction": "Continue finalized event scan. Check live archive after deployment."
+    "nextAction": "Continue finalized event scan. Check live archive after deployment.",
+    "dailyFromBlock": 9750202,
+    "dailyToBlock": 9757401,
+    "dailyEvents": 13
   }
 }
