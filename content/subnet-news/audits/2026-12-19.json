@@ -984,8 +984,8 @@
       "status": "BLOCKED",
       "checkedAt": "2026-12-19T15:15:38.175Z",
       "evidence": "app/data/burns.json",
-      "reason": "Historical RPC batch failures. Live archive ends at 9515558.",
-      "newsDisposition": "Current burn coverage incomplete. Emission allocations are separate from direct burns."
+      "reason": "Continuous burn history ends at block 9543798. Later RPC coverage incomplete.",
+      "newsDisposition": "18 qualifying historical burns added."
     }
   },
   "taoStatsReview": "Weights and gamma inventory in etao-index-browser.json. Eight verified. Full burn scan incomplete.",
@@ -1123,6 +1123,15 @@
       "scope": "SN137",
       "uncertainty": "Percentages describe the split at execution. Actual token amounts vary.",
       "adjacentRatingReason": "The change affects a limited share of one subnet’s rewards."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "archive-update",
+      "consequence": "Burns review",
+      "evidence": "Finalized burn archive with transaction links",
+      "scope": "November 16 to 19",
+      "uncertainty": "Later coverage is incomplete.",
+      "adjacentRatingReason": "Historical transactions added to the archive. These burns occurred in November."
     }
   ],
   "grokReview": {
@@ -2722,5 +2731,14 @@
       "id": "subnet:109",
       "status": "MISSING"
     }
-  ]
+  ],
+  "burnsReview": {
+    "status": "BLOCKED",
+    "fromBlock": 9515559,
+    "toBlock": 9543798,
+    "newEventCount": 18,
+    "checkedAt": "2026-12-19T15:22:52.105091+00:00",
+    "evidence": "app/data/burns.json",
+    "nextAction": "Continue finalized event scan. Check live archive after deployment."
+  }
 }

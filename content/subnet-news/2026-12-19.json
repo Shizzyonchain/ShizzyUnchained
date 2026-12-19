@@ -1118,6 +1118,29 @@
         "uncertainty": "Limited to the stated finalized range.",
         "adjacentRatingReason": "Daily roster check with no changes in the reviewed interval."
       }
+    },
+    {
+      "headline": "Burns review",
+      "summary": "The archive now covers every block through November 19 at 23:02 UTC (9,543,798). The November 16 to 19 backfill adds 18 qualifying burns, including 22,914.89 SayGM alpha on November 16 and 82,159.22 lium.io alpha on November 18. Later coverage remains partial, including December 19.",
+      "rating": 1,
+      "ratingReason": "Historical transactions added to the archive. These burns occurred in November.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Verified burn archive",
+          "url": "https://shizzyunchained.com/subnet-news/burns"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "archive-update",
+        "consequence": "Burns review",
+        "evidence": "Finalized burn archive with transaction links",
+        "scope": "November 16 to 19",
+        "uncertainty": "Later coverage is incomplete.",
+        "adjacentRatingReason": "Historical transactions added to the archive. These burns occurred in November."
+      }
     }
   ],
   "storyOrder": [
@@ -1134,7 +1157,8 @@
     "CADmind adds a backup route for miner requests",
     "Gradients changes how it ranks compressed models",
     "SN21 closes a gap in checks for resubmitted models",
-    "Subnet registrations and deregistrations"
+    "Subnet registrations and deregistrations",
+    "Burns review"
   ],
   "coverage": {
     "searched": [
@@ -1146,5 +1170,7 @@
     ]
   },
   "version": 1,
-  "publishedAt": "2026-12-19T15:15:38.230Z"
+  "publishedAt": "2026-12-19T15:15:38.230Z",
+  "correctedAt": "2026-12-19T15:22:52.105091+00:00",
+  "correctionNote": "Added the verified November burn backfill and the exact limit of continuous coverage."
 }
