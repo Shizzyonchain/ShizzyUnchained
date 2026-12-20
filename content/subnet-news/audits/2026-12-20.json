@@ -761,12 +761,20 @@
       },
       {
         "netuid": 47,
-        "outcome": "excluded",
-        "reason": "Optia price move alone does not establish a material product change. No price causation inferred.",
+        "outcome": "covered",
+        "reason": "December 15 integration verified by both teams. No market causation inferred.",
         "sources": [
           {
             "label": "Market snapshot",
             "url": "https://shizzyunchained.com/api/backend/v1/screener"
+          },
+          {
+            "label": "Optia announcement",
+            "url": "https://x.com/Optia_ai/status/2132890788921323926"
+          },
+          {
+            "label": "Ditto confirmation",
+            "url": "https://x.com/heydittoai/status/2132903953532850518"
           }
         ]
       },
@@ -882,12 +890,20 @@
     },
     {
       "netuid": 47,
-      "outcome": "excluded",
-      "reason": "Optia price move alone does not establish a material product change. No price causation inferred.",
+      "outcome": "covered",
+      "reason": "December 15 integration verified by both teams. No market causation inferred.",
       "sources": [
         {
           "label": "Market snapshot",
           "url": "https://shizzyunchained.com/api/backend/v1/screener"
+        },
+        {
+          "label": "Optia announcement",
+          "url": "https://x.com/Optia_ai/status/2132890788921323926"
+        },
+        {
+          "label": "Ditto confirmation",
+          "url": "https://x.com/heydittoai/status/2132903953532850518"
         }
       ],
       "status": "IN_PROGRESS",
@@ -3693,6 +3709,15 @@
       "scope": "SN134",
       "uncertainty": "These percentages describe allocations at execution. Actual token amounts vary.",
       "adjacentRatingReason": "One subnet shifted rewards between two groups."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "product",
+      "consequence": "Ditto adds Optia scans to show which brands AI assistants recommend",
+      "evidence": "Optia announcement, Ditto confirmation",
+      "scope": "SN47",
+      "uncertainty": "Adoption and any effect on token prices are unknown.",
+      "adjacentRatingReason": "Both teams confirmed the integration. Neither disclosed usage or revenue."
     }
   ]
 }
