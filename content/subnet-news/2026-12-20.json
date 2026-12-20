@@ -474,7 +474,35 @@
     {
       "netuid": 21,
       "name": "AdTAO",
-      "updates": []
+      "updates": [
+        {
+          "headline": "AdTAO adds 7,051 examples of search ad changes to its training data",
+          "summary": "On December 20, AdTAO released version 9 covering October 19 through November 1. For the first time, miners can study what happened after advertisers changed shared lists of search terms that block ads. Those changes appear in 822 examples. The data tracks outcomes after 7, 14 and 28 days.",
+          "rating": 2,
+          "ratingReason": "Miners can now train on a new type of campaign change.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "AdTAO release",
+              "url": "https://github.com/ippcteam/SN21-adtao/releases/tag/training-v9-2026-12"
+            },
+            {
+              "label": "Training notes",
+              "url": "https://github.com/ippcteam/SN21-adtao/commit/ae1a194f2530ce81eb7066f6ab3dbfc436c229c4"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "AdTAO adds 7,051 examples of search ad changes to its training data",
+            "evidence": "AdTAO release, Training notes",
+            "scope": "SN21",
+            "uncertainty": "The dataset does not establish better prediction accuracy.",
+            "adjacentRatingReason": "Miners can now train on a new type of campaign change."
+          }
+        }
+      ]
     },
     {
       "netuid": 89,
@@ -577,7 +605,35 @@
     {
       "netuid": 116,
       "name": "Carbon",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Carbon adds a power inverter challenge for miners",
+          "summary": "On December 20, Carbon listed a silicon carbide power inverter challenge in place of its actuator task in validator slot 2. The public training and practice data covers 216 cases involving heat, electrical behavior and mechanical stress in an 800 to 1,000 volt propulsion inverter.",
+          "rating": 2,
+          "ratingReason": "Carbon changed the published task and supplied data for miners to test their models.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Challenge registry",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/02cfe8ea6b9fc88d96f9512944a64b9634c31dc1"
+            },
+            {
+              "label": "Public dataset",
+              "url": "https://github.com/carbonphysicsai/Carbon/tree/02cfe8ea6b9fc88d96f9512944a64b9634c31dc1/kits/sic-power-inverter-electrothermal-busbar-1.0"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "Carbon adds a power inverter challenge for miners",
+            "evidence": "Challenge registry, Public dataset",
+            "scope": "SN116",
+            "uncertainty": "Live scoring and payouts have not been confirmed.",
+            "adjacentRatingReason": "Carbon changed the published task and supplied data for miners to test their models."
+          }
+        }
+      ]
     },
     {
       "netuid": 27,
@@ -1170,6 +1226,8 @@
     "Livedreams cuts its allocation to lium.io from 4% to 1%",
     "Almanac enables Gamma service credits",
     "Ditto adds Optia scans to show which brands AI assistants recommend",
+    "AdTAO adds 7,051 examples of search ad changes to its training data",
+    "Carbon adds a power inverter challenge for miners",
     "Six alpha burns cleared 100 tokens each across three subnets",
     "Subnet registrations and deregistrations"
   ],
