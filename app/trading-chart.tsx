@@ -18,10 +18,10 @@ type ChartSeries = {
 };
 
 export default function TradingChart({ appearance = "monochrome", bars, currency, timeframe, loading = false,
-  error = false, note, onTimeframeChange, onRetry, volumeUnit = "TAO", volumeAvailable = true, onCurrencyChange, drawingId, assetLabel, assetOptions, onAssetChange,
+  error = false, note, firstBucket, onTimeframeChange, onRetry, volumeUnit = "TAO", volumeAvailable = true, onCurrencyChange, drawingId, assetLabel, assetOptions, onAssetChange,
   onLoadEarlier, earlierLoading = false, earlierDone = false, earlierError = "", historySession = "", historicalDate = null, onHistoryDate }: {
   appearance?: "blue" | "monochrome"; bars: PriceBar[]; currency: "usd" | "tao"; timeframe: string;
-  loading?: boolean; error?: boolean; note: string; onTimeframeChange: (timeframe: string) => void; onRetry: () => void;
+  loading?: boolean; error?: boolean; note: string; firstBucket?: string; onTimeframeChange: (timeframe: string) => void; onRetry: () => void;
   volumeUnit?: "TAO" | "alpha"; volumeAvailable?: boolean;
   drawingId: string;
   assetLabel: string;
@@ -267,15 +267,15 @@ export default function TradingChart({ appearance = "monochrome", bars, currency
         <span>O <b>{formatPrice(current.open)}</b></span><span>H <b>{formatPrice(current.high)}</b></span>
         <span>L <b>{formatPrice(current.low)}</b></span><span>C <b>{formatPrice(current.close)}</b></span>
         <strong className={change >= 0 ? "positive" : "negative"}>{change >= 0 ? "+" : ""}{change.toFixed(2)}%</strong>
-      </> : <span>{futureHover ? `${new Date(hoverTime! * 1000).toLocaleString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" })} UTC · Future drawing space · No price data` : loading ? "Loading price history…" : "No price history available"}</span>}
+      </> : <span>{futureHover ? `${new Date(hoverTime! * 1000).toLocaleString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" })} UTC · Future drawing space · No price data` : loading ? "Loading price history…" : firstBucket ? "New registration" : "No price history available"}</span>}
     </div>
     <div className="chart-plot">
       <div className="chart-plot-context"><strong>{assetLabel}</strong><span>{({ "10m": "10 minutes", "1h": "1 hour", "1d": "1 day", "1w": "1 week", "1mo": "1 month" } as Record<string,string>)[timeframe] || timeframe} · {currency.toUpperCase()}</span></div>
       <div ref={hostRef} className="trading-chart-host" role="group" aria-label={`${currency.toUpperCase()} ${timeframe} ${mode} chart. ${bars.length} sampled intervals. ${note}`} />
       {!data.length && <div className="chart-empty" role="status">
-        <strong>{loading ? "Loading chart…" : error ? "Chart temporarily unavailable" : "No matching price history"}</strong>
-        <span>{loading ? "Getting the latest available history." : "Try another interval or retry."}</span>
-        {!loading && <button onClick={onRetry}>Retry chart</button>}
+        <strong>{loading ? "Loading chart…" : firstBucket ? "Waiting for the first full interval" : error ? "Chart temporarily unavailable" : "No matching price history"}</strong>
+        <span>{loading ? "Getting the latest available history." : firstBucket ? `First eligible candle starts at ${firstBucket}.` : "Try another interval or retry."}</span>
+        {!loading && (firstBucket && timeframe !== "10m" ? <button onClick={() => onTimeframeChange("10m")}>View 10-minute candles</button> : <button onClick={onRetry}>Retry chart</button>)}
       </div>}
     </div>
     <div className="chart-legend">

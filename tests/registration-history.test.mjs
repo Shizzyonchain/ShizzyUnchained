@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {registrationHistory,registrationCandles} from "../app/lib/registration-history.ts";
+import {registrationHistory,registrationCandles,firstAvailableBucket} from "../app/lib/registration-history.ts";
 import {readFileSync} from 'node:fs';
 
 test('published SN7 registration prevents old returns, mixed candles and inherited sectors',()=>{
@@ -33,4 +33,14 @@ test('SN129 excludes its partial first daily candle and retains post-registratio
  assert.deepEqual(registrationCandles(daily,129,registry),[daily[1]]);
  const hourly=[{time:'2026-11-26T03:00:00Z'},{time:'2026-11-26T04:00:00Z'}];
  assert.deepEqual(registrationCandles(hourly,129,registry),[hourly[1]]);
+});
+
+test("new registrations show the exact first eligible bucket without masking later outages",()=>{
+ const reg={time:"2026-12-21T13:12:24.000Z"};
+ const now=Date.parse("2026-12-21T14:05:00Z");
+ for(const frame of ["1d","1w","1mo"])assert.equal(firstAvailableBucket(reg,frame,now),"2026-12-22 00:00 UTC");
+ assert.equal(firstAvailableBucket(reg,"1h",now),undefined);
+ assert.equal(firstAvailableBucket(reg,"10m",Date.parse(reg.time)),"2026-12-21 13:20 UTC");
+ assert.equal(firstAvailableBucket(reg,"1d",Date.parse("2026-12-22T00:00:00Z")),undefined);
+ assert.equal(firstAvailableBucket(undefined,"1d",now),undefined);
 });

@@ -10,6 +10,16 @@ export function registrationCandles<T extends {time:string}>(candles:T[], netuid
  return candles.filter(candle=>Date.parse(candle.time)>=start);
 }
 
+// Weekly and monthly charts aggregate eligible daily bars.
+export function firstAvailableBucket(registration: {time:string} | undefined, timeframe:string, now:number) {
+ if(!registration)return undefined;
+ const start=Date.parse(registration.time);
+ const step=timeframe==="10m"?600000:timeframe==="1h"?3600000:86400000;
+ const first=Math.ceil(start/step)*step;
+ if(!Number.isFinite(start)||start>now||first<=now)return undefined;
+ return new Date(first).toISOString().slice(0,16).replace("T"," ")+" UTC";
+}
+
 // Verified lifecycle boundaries, independent of whether a replacement has a
 // name. Never compare the new registration against the old occupant's price.
 export function registrationHistory<T extends HistoryRow>(row:T, registrations:Record<string,Registration>):T {
