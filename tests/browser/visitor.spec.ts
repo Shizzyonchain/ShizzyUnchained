@@ -646,7 +646,7 @@ test('all-wallet subnet burns switch periods without additional requests and ret
  await expect(burns.getByText('507.56 α',{exact:true})).toBeVisible();const before=contracts.calls.filter(p=>p==='/api/subnets/owner-sales').length;
  await activity.getByRole('button',{name:'7D',exact:true}).click();await expect(burns.getByText('11,404.3 α',{exact:true})).toBeVisible();
  await activity.getByRole('button',{name:'30D',exact:true}).click();await expect(burns.getByText('16,704.04 α',{exact:true})).toBeVisible();await expect(burns).toContainText('43 qualifying burns');
- expect(contracts.calls.filter(p=>p==='/api/subnets/owner-sales').length).toBe(before);await expect(burns.getByRole('link',{name:'Burn history ↗',exact:true})).toHaveAttribute('href','/subnet-news/burns?subnet=8');await noOverflow(page);
+ expect(contracts.calls.filter(p=>p==='/api/subnets/owner-sales').length).toBe(before);await expect(burns.getByRole('link',{name:'Burn history ↗',exact:true})).toHaveCount(0);await noOverflow(page);
 });
 
 
@@ -667,7 +667,7 @@ test('snapshot metrics keep units and exact owner evidence while sharing the own
  expect(requests).toBe(1);
  await snapshot.getByText('Sources, calculations & exact amounts',{exact:true}).click();
  await expect(snapshot).toContainText('1,234.567890123');
- await expect(snapshot.getByRole('link',{name:'Transactions & coverage ↗'})).toHaveAttribute('href','/subnet-news/burns?subnet=51');
+ await expect(snapshot.getByRole('link',{name:'Transactions & coverage ↗'})).toHaveCount(0);
  await snapshot.getByText('Sources, calculations & exact amounts',{exact:true}).click();
  if(test.info().project.name.startsWith('phone'))await page.setViewportSize({width:375,height:844});
  await page.getByRole('link',{name:'Market snapshot ↓',exact:true}).click();
@@ -762,7 +762,7 @@ test("toolkit answers research questions and opens a working tool on mobile",asy
  await expect(page).toHaveURL(/\/subnet-news\/toolkit$/);
  await expect(page.getByRole('link',{name:'Bittensor Toolkit →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(page.getByRole('link',{name:'Daily news',exact:true})).not.toHaveAttribute('aria-current','page');
- await expect(page.getByRole('main').getByRole('article')).toHaveCount(7);
+ await expect(page.getByRole('main').getByRole('article')).toHaveCount(6);
  await expect(page.getByRole('main')).toContainText('Enabled status, service listings and actual usage are reported separately.');
  await page.getByRole('navigation',{name:'Toolkit categories'}).getByRole('link',{name:'Check what changed on chain ↓',exact:true}).click();
  await expect(page).toHaveURL(/#chain$/);
@@ -806,10 +806,11 @@ test("eTAO shows burn and recycle allocations alongside reward recipients", asyn
 });
 
 
-test("TAO burn tracker separates the transaction archive, switches units and filters pools",async({page})=>{
-  await page.goto("/subnet-news/tao-burn");
+test("TAO burn tracker replaces the old page, switches units and filters pools",async({page})=>{
+  await page.goto("/subnet-news/burns");
+  await expect(page).toHaveURL(/\/subnet-news\/tao-burn$/);
   await expect(page.getByRole("link",{name:"TAO Burn →",exact:true})).toHaveAttribute("aria-current","page");
-  await expect(page.getByRole("link",{name:"Burns →",exact:true})).toHaveAttribute("href","/subnet-news/burns");
+  await expect(page.getByRole("link",{name:"Burns →",exact:true})).toHaveCount(0);
   await expect(page.getByRole("main")).toContainText("4,678.0453");
   await expect(page.getByRole("main")).toContainText("1,039.00 τ");
   await page.getByRole("button",{name:"USD",exact:true}).click();
@@ -846,7 +847,7 @@ test("all heat map tiles show an unclipped SN and percentage at each period",asy
 test("Gamma separates service status from activity and simplifies news navigation",async({page})=>{
  await page.goto('/subnet-news/gamma');
  const nav=page.getByRole('navigation',{name:'Subnet news tools'});
- await expect(nav.getByRole('link')).toHaveCount(8);
+ await expect(nav.getByRole('link')).toHaveCount(7);
  await expect(nav.getByRole('link',{name:'Gamma →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(nav.getByRole('link',{name:/Watchlist|Recovery|Split|Seasonality|Holding/})).toHaveCount(0);
  const gamma=JSON.parse(readFileSync(new URL('../../app/data/gamma.json',import.meta.url),'utf8'));

@@ -7,7 +7,6 @@ import styles from "./tools-nav.module.css";
 export function SubnetNewsHeader({currency,onCurrencyChange}:{currency?:"usd"|"tao";onCurrencyChange?:(v:"usd"|"tao")=>void} = {}) {
   const pathname = usePathname();
   const etaoActive = pathname === "/subnet-news/etao" || pathname.startsWith("/subnet-news/etao/");
-  const burnsActive = pathname === "/subnet-news/burns";
   const returnsActive = pathname === "/subnet-news/tao-returns";
   const searchActive = pathname === "/subnet-news/search";
   const toolkitActive = pathname === "/subnet-news/toolkit";
@@ -16,7 +15,6 @@ export function SubnetNewsHeader({currency,onCurrencyChange}:{currency?:"usd"|"t
     { href: "/subnet-news/gamma", label: "Gamma →", active: pathname === "/subnet-news/gamma" },
     { href: "/subnet-news/revenue", label: "Revenue →", active: pathname === "/subnet-news/revenue" },
     { href: "/subnet-news/etao", label: "eTAO Changes →", active: etaoActive },
-    { href: "/subnet-news/burns", label: "Burns →", active: burnsActive },
     { href: "/subnet-news/tao-burn", label: "TAO Burn →", active: pathname === "/subnet-news/tao-burn" },
     { href: "/subnet-news/tao-returns", label: "TAO Returns →", active: returnsActive },
     { href: "/subnet-news/search", label: "News Search →", active: searchActive },

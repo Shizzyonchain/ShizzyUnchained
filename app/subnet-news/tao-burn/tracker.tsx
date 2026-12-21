@@ -151,7 +151,7 @@ export function BurnTracker() {
           <p>{data.indexMatched?"The Shizzy indexer and Finney agree on this finalized block and time.":"Using finalized Finney RPC while the indexer catches up."} We cross-check TotalTaoBurned against the gap between Subtensor and Balances issuance. The latest block must also match the change from its parent.</p>
           <p>Each pool’s tax comes from its pending tax counter, accounting for resets. Other burns are the remainder. Pool balances come directly from the same block. {detail && detail.matched===detail.items.length && "Every reserve also matched our indexer."}</p>
           <p>The 24-hour comparison uses actual issuance and burns between finalized blocks. UTC days use the last block before midnight. Dollar equivalents use the current quote. Supply figures stay in TAO.</p>
-          <p>Recycled tokens and subnet alpha are excluded. <Link href="/subnet-news/burns">Open the separate transaction archive →</Link></p>
+          <p>Recycled tokens and subnet alpha are excluded.</p>
           <p>Block hash · {data.hash}</p>
         </details>
       </>}
