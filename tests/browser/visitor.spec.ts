@@ -821,7 +821,8 @@ test("TAO burn tracker separates the transaction archive, switches units and fil
 });
 
 test("all heat map tiles show an unclipped SN and percentage at each period",async({page})=>{
-  await page.goto("/market-visuals");
+  // Fixture has all three TAO returns but no seven-day USD price history.
+  await page.goto("/market-visuals?currency=tao");
   const map=page.getByRole("region",{name:"Subnet heat map"});
   const tiles=map.locator("button[title]");
   await expect(tiles).toHaveCount(128);
@@ -837,6 +838,8 @@ test("all heat map tiles show an unclipped SN and percentage at each period",asy
         });
     }).length)).toBe(0);
   }
+  await page.getByRole("button",{name:"USD",exact:true}).click();
+  await expect(tiles.getByText("N/A",{exact:true})).toHaveCount(128);
   await noOverflow(page);
 });
 
