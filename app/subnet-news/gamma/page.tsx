@@ -2,7 +2,7 @@ import Activity from "./activity";
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "../../data/gamma.json";
-import config from "../../../public/evidence/gamma-enabled-9771447.json";
+import config from "../../../public/evidence/gamma-enabled-9771801.json";
 import activity from "../../data/gamma-activity.json";
 import { withSocialMetadata } from "../../lib/social-metadata";
 import { SubnetNewsHeader } from "../subnet-news-header";
@@ -42,11 +42,11 @@ export default function GammaPage() {
   <section className={styles.explainer}>
     <h2>{config.rows.length} subnets enabled for Gamma on December 21</h2>
     <p>At block {config.block.toLocaleString("en-US")} on {new Date(config.chainTime).toISOString().slice(0,10)} UTC, {config.rows.filter(row=>row.providers.length).length} had a service listing. A listing alone does not show whether anyone paid for the service.</p>
-    <p>Since the December 20 check, six more subnets enabled Gamma. Pocket (SN26), Weir (SN36) and Harnyx (SN67) have service listings. Axonry (SN99), Chain Insights (SN134) and Livedreams (SN136) have none at this cutoff.</p>
-    <p><strong>December 20 to 21</strong> · We verified <a href="/evidence/gamma-spending-2026-12-21.json">381 spending events</a> across 11 subnets in blocks 9,764,241 through 9,771,447. SN24 accounted for 257, SN64 for 67 and SN51 for 25. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-20.json">Previous interval</a></p>
+    <p>Since the December 20 check, seven more subnets enabled Gamma. Pocket (SN26), Weir (SN36), Harnyx (SN67) and <a href="https://taostats.io/block/9771557">Carbon (SN116)</a> have service listings. Axonry (SN99), Chain Insights (SN134) and Livedreams (SN136) have none at this cutoff.</p>
+    <p><strong>December 20 to 21</strong> · We verified <a href="/evidence/gamma-spending-2026-12-21-freeze.json">391 spending events</a> across 11 subnets in blocks 9,764,241 through 9,771,801. SN24 accounted for 260, SN64 for 71 and SN51 for 26. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-20.json">Previous interval</a></p>
       <details><summary>See the enabled subnets and their listings</summary>
       <ul>{config.rows.map(row=><li key={row.netuid}>SN{row.netuid} · {row.name} · {row.providers.length ? "Service listed" : "No service listed"}</li>)}</ul>
-      <a href="/evidence/gamma-enabled-9771447.json">View finalized configuration</a>
+      <a href="/evidence/gamma-enabled-9771801.json">View finalized configuration</a>
     </details>
     <p>Activity, balances and provider profiles below reflect the earlier review on {displayDate}. Newer activity appears in the tracker above.</p>
   </section>
