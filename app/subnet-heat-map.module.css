@@ -8,17 +8,14 @@
 .stats div {flex:1 1 100px;background:#151518;border-radius:8px;padding:14px;color:#bbb;font-size:14px}
 .stats strong {display:block;color:white;margin-top:6px;font-size:clamp(17px,2vw,26px)}
 .map p {font-size:14px;color:#bbb;margin:18px 0 10px}
-.plot {height:clamp(450px,35vw,680px)}
-.branch {display:flex;width:100%;height:100%}
-.branch>div {min-width:0;min-height:0;container-type:size}
-.tile {display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;overflow:hidden;border:1px solid #090909;border-radius:4px;color:white;cursor:pointer;padding:0;font-size:clamp(11px,14cqmin,20px);line-height:1.15}
+.plot {position:relative;width:100%}
+.box {position:absolute;container-type:size}
+.tile {box-sizing:border-box;white-space:nowrap;font-family:Arial,sans-serif;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;height:100%;overflow:hidden;border:1px solid #090909;border-radius:4px;color:white;cursor:pointer;padding:0;font-size:clamp(12px,14cqmin,20px);line-height:1.15}
 .tile:hover,.tile:focus-visible {outline:2px solid white;outline-offset:-2px}
 .tile span {max-width:95%;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
 .tile strong {font-size:1.25em}
 .tile img {border-radius:50%;margin-bottom:4px;width:min(28cqmin,44px);height:auto}
-@container (height < 105px) or (width < 92px) {.tile span,.tile img {display:none}}
-@container (height < 34px) or (width < 60px) {.tile b {display:none}.tile strong {font-size:11px}}
-@container (height < 16px) or (width < 39px) {.tile strong {display:none}}
+@container (height < 86px) or (width < 100px) {.tile span {display:none}}
 .map footer {gap:2px;max-width:520px;margin-top:12px}
 .map footer span {flex:1;text-align:center;padding:5px 0;font-size:12px}
-@media(max-width:720px){.plot {overflow-x:auto;height:525px}.plot>.branch {min-width:1000px}.stats div {padding:9px;flex-basis:80px}.stats {gap:5px}}
+@media(max-width:720px){.stats div {padding:9px;flex-basis:80px}.stats {gap:5px}}

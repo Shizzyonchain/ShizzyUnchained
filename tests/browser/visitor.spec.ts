@@ -14,7 +14,12 @@ const test = base.extend<{ contracts: { failed: Set<string>; calls: string[] } }
       if (failed.has(path)) return route.fulfill({ status: 503, json: { error: "Smoke provider unavailable" } });
       if (path === "/api/backend/v1/screener" || path === "/api/market-status" || /^\/api\/subnets\/\d+\/news$/.test(path)) return route.continue();
       let value: unknown;
-      if (path === "/api/subnet-shorts") {
+      if (path === "/api/tao-burn") {
+        value = {time:Date.now(),block:9769336,hash:"fixture",mode:"Burn",rate:18,usd:150,total:4678.045301905,
+          supply:11848920.013362602,ceiling:20995321.954698095,remaining:9146401.941335493,latest:0.159080302,
+          days:[{date:Date.now(),value:302.92}],daily:{burn:1039,minted:3600},
+          detail:{total:0.138345,other:0.020735302,items:[{id:64,name:"Chutes",tax:0.1,reserve:2000},{id:4,name:"Targon",tax:0.038345,reserve:850}]}};
+      } else if (path === "/api/subnet-shorts") {
         value = {asOf:Date.now(),block:9736263,longs:[{netuid:78,count:1,buying:1,borrowed:12,locked:100}],wallets:1,groups:[{netuid:78,count:1,alpha:10,proceeds:22,collateral:60}]};
       } else if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:128},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
       else if (path === "/api/tao-price") value = { usd: 250, updatedAt: Math.floor(Date.now() / 1000), source: "ci-contract-fixture" };
@@ -757,7 +762,7 @@ test("toolkit answers research questions and opens a working tool on mobile",asy
  await expect(page).toHaveURL(/\/subnet-news\/toolkit$/);
  await expect(page.getByRole('link',{name:'Bittensor Toolkit →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(page.getByRole('link',{name:'Daily news',exact:true})).not.toHaveAttribute('aria-current','page');
- await expect(page.getByRole('main').getByRole('article')).toHaveCount(6);
+ await expect(page.getByRole('main').getByRole('article')).toHaveCount(7);
  await expect(page.getByRole('main')).toContainText('Enabled status, service listings and actual usage are reported separately.');
  await page.getByRole('navigation',{name:'Toolkit categories'}).getByRole('link',{name:'Check what changed on chain ↓',exact:true}).click();
  await expect(page).toHaveURL(/#chain$/);
@@ -801,10 +806,44 @@ test("eTAO shows burn and recycle allocations alongside reward recipients", asyn
 });
 
 
+test("TAO burn tracker separates the transaction archive, switches units and filters pools",async({page})=>{
+  await page.goto("/subnet-news/tao-burn");
+  await expect(page.getByRole("link",{name:"TAO Burn →",exact:true})).toHaveAttribute("aria-current","page");
+  await expect(page.getByRole("link",{name:"Burns →",exact:true})).toHaveAttribute("href","/subnet-news/burns");
+  await expect(page.getByRole("main")).toContainText("4,678.0453");
+  await expect(page.getByRole("main")).toContainText("1,039.00 τ");
+  await page.getByRole("button",{name:"USD",exact:true}).click();
+  await expect(page.getByRole("main")).toContainText("$155,850.00");
+  await page.getByRole("searchbox",{name:"Search by subnet name or number"}).fill("sn64");
+  await expect(page.locator("tbody tr")).toHaveCount(1);
+  await expect(page.locator("tbody tr")).toContainText("Chutes");
+  await noOverflow(page);
+});
+
+test("all heat map tiles show an unclipped SN and percentage at each period",async({page})=>{
+  await page.goto("/market-visuals");
+  const map=page.getByRole("region",{name:"Subnet heat map"});
+  const tiles=map.locator("button[title]");
+  await expect(tiles).toHaveCount(128);
+  for(const p of ["1D","1H","1W"]){
+    await map.getByRole("button",{name:p,exact:true}).click();
+    await expect.poll(()=>tiles.evaluateAll(buttons=>buttons.filter(button=>{
+      const box=button.getBoundingClientRect();
+      const labels=[button.querySelector("strong"),button.querySelector("b")];
+      return !/^SN\d+$/.test(labels[0]?.textContent||"") || !/%$/.test(labels[1]?.textContent||"") ||
+        labels.some(label=>{
+          const r=label!.getBoundingClientRect();
+          return !r.width || !r.height || r.left<box.left || r.right>box.right || r.top<box.top || r.bottom>box.bottom;
+        });
+    }).length)).toBe(0);
+  }
+  await noOverflow(page);
+});
+
 test("Gamma separates service status from activity and simplifies news navigation",async({page})=>{
  await page.goto('/subnet-news/gamma');
  const nav=page.getByRole('navigation',{name:'Subnet news tools'});
- await expect(nav.getByRole('link')).toHaveCount(7);
+ await expect(nav.getByRole('link')).toHaveCount(8);
  await expect(nav.getByRole('link',{name:'Gamma →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(nav.getByRole('link',{name:/Watchlist|Recovery|Split|Seasonality|Holding/})).toHaveCount(0);
  const gamma=JSON.parse(readFileSync(new URL('../../app/data/gamma.json',import.meta.url),'utf8'));

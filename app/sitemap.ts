@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/subnet-news/revenue",
     "/subnet-news/etao",
     "/subnet-news/burns",
+    "/subnet-news/tao-burn",
     "/subnet-news/tao-returns",
     "/subnet-news/seasonality",
     "/subnet-news/holding-periods",

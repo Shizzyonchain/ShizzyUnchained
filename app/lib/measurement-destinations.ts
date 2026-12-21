@@ -5,7 +5,7 @@ const sections: Record<string, string> = {
   "/subnet-news/toolkit": "toolkit", "/subnet-news/tao-returns": "tao_returns",
   "/subnet-news/holding-periods": "holding_returns", "/subnet-news/seasonality": "seasonality",
   "/subnet-news/recovery-math": "recovery_math", "/subnet-news/etao": "etao",
-  "/subnet-news/burns": "burns", "/subnet-news/split-finder": "split_finder",
+  "/subnet-news/tao-burn": "tao_burn", "/subnet-news/burns": "burns", "/subnet-news/split-finder": "split_finder",
   "/subnet-news/split-compare": "split_compare", "/subnet-news/watchlist": "news_watchlist",
   "/subnet-news/search": "news_search",
 };
