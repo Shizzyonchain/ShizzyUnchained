@@ -31,7 +31,7 @@ function decode(raw:string | null | undefined, bytes = 8) {
 }
 const u64 = (state:State,key:string) => decode(state.get(key)).readBigUInt64LE();
 
-function client(endpoint:string, signal:AbortSignal) {
+export function client(endpoint:string, signal:AbortSignal) {
   // Batch independent reads, especially the UTC boundary lookups on cold starts.
   const queue: {method:string;params:unknown[];resolve:(v:unknown)=>void;reject:(e:unknown)=>void}[] = [];
   async function flush() {

@@ -14,7 +14,11 @@ const test = base.extend<{ contracts: { failed: Set<string>; calls: string[] } }
       if (failed.has(path)) return route.fulfill({ status: 503, json: { error: "Smoke provider unavailable" } });
       if (path === "/api/backend/v1/screener" || path === "/api/market-status" || /^\/api\/subnets\/\d+\/news$/.test(path)) return route.continue();
       let value: unknown;
-      if (path === "/api/tao-burn") {
+      if (path === "/api/gamma/activity") {
+        const rows=Array.from({length:12},(_,i)=>({id:i+1,minted:12000-i*1000,spent:100*i,wallets:1,emission:0}));
+        const period={rows,start:"2026-12-13",end:"2026-12-19",minted:78000,spent:6600,wallets:12,events:32,emission:0};
+        value={time:Date.now(),block:9769500,week:period,previous:period,today:{...period,minted:4500},open:1234,names:{1:"A very long subnet name",12:"Other"},delayed:false};
+      } else if (path === "/api/tao-burn") {
         value = {time:Date.now(),block:9769336,hash:"fixture",mode:"Burn",rate:18,usd:150,total:4678.045301905,
           supply:11848920.013362602,ceiling:20995321.954698095,remaining:9146401.941335493,latest:0.159080302,
           days:[{date:Date.now(),value:302.92}],daily:{burn:1039,minted:3600},
@@ -846,6 +850,18 @@ test("all heat map tiles show an unclipped SN and percentage at each period",asy
 
 test("Gamma separates service status from activity and simplifies news navigation",async({page})=>{
  await page.goto('/subnet-news/gamma');
+ const tracker=page.getByRole("region",{name:"Gamma tracker"});
+ await expect(tracker.locator("li")).toHaveCount(10);
+ await tracker.getByRole("button",{name:"Today",exact:true}).click();
+ await expect(tracker).toContainText("$4,500.00");
+ await tracker.getByRole("button",{name:"Last week",exact:true}).click();
+ await expect(tracker).toContainText("$78,000.00");
+ await tracker.getByRole("button",{name:"Used",exact:true}).click();
+ await expect(tracker.locator("li").first()).toContainText("SN12");
+ await tracker.getByRole("button",{name:"Show all 12 subnets"}).click();
+ await expect(tracker.locator("li")).toHaveCount(12);
+ await expect(tracker).toContainText("$1,234.00");
+ await noOverflow(page);
  const nav=page.getByRole('navigation',{name:'Subnet news tools'});
  await expect(nav.getByRole('link')).toHaveCount(7);
  await expect(nav.getByRole('link',{name:'Gamma →',exact:true})).toHaveAttribute('aria-current','page');
