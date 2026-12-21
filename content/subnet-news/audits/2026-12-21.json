@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "checkedAt": "2026-12-21T15:54:53.254725+00:00",
+  "checkedAt": "2026-12-21T16:05:40.872599+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3189,8 +3189,8 @@
     },
     {
       "id": "subnet:44",
-      "status": "BLOCKED",
-      "reason": "Access or verification incomplete. No negative finding inferred."
+      "status": "IN_PROGRESS",
+      "reason": "Repository checked separately. Project site remains inaccessible and coverage incomplete."
     },
     {
       "id": "subnet:9",
@@ -3279,8 +3279,8 @@
     },
     {
       "id": "subnet:62",
-      "status": "BLOCKED",
-      "reason": "Access or verification incomplete. No negative finding inferred."
+      "status": "IN_PROGRESS",
+      "reason": "Repository checked separately. Project site remains inaccessible and coverage incomplete."
     },
     {
       "id": "subnet:74",
@@ -3479,8 +3479,8 @@
     },
     {
       "id": "subnet:89",
-      "status": "BLOCKED",
-      "reason": "Access or verification incomplete. No negative finding inferred."
+      "status": "IN_PROGRESS",
+      "reason": "Repository checked separately. Project site remains inaccessible and coverage incomplete."
     },
     {
       "id": "subnet:117",
@@ -3724,8 +3724,8 @@
     },
     {
       "id": "subnet:49",
-      "status": "BLOCKED",
-      "reason": "Access or verification incomplete. No negative finding inferred."
+      "status": "IN_PROGRESS",
+      "reason": "Repository checked separately. Project site remains inaccessible and coverage incomplete."
     },
     {
       "id": "subnet:122",
@@ -4014,6 +4014,24 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "routine-competition",
+      "consequence": "SN25 URnetwork ends its simulated latency competition",
+      "evidence": "Competition status, December 21 closure notice",
+      "scope": "SN25",
+      "uncertainty": "The research page labels the competition ended. Its older benchmark table does not establish final rankings or live network speeds.",
+      "adjacentRatingReason": "The closure ends a way for participants to earn SN1 rewards and leaves past results available. It affects one competition."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "routine-competition",
+      "consequence": "SN97 Ingot publishes tighter memory limits for three models",
+      "evidence": "Competition changes, Miner dashboard",
+      "scope": "SN97",
+      "uncertainty": "The public dashboard and the updated configuration differed at the time of review.",
+      "adjacentRatingReason": "The published limits affect three contests, but miners still need confirmation of when they take effect."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "routine-competition",
       "consequence": "SN117 EveryFrame film entries close December 24",
       "evidence": "Competition rules",
       "scope": "SN117",
@@ -4131,7 +4149,7 @@
   ],
   "editorialReview": {
     "status": "BLOCKED",
-    "checkedAt": "2026-12-21T15:15:50.711738+00:00",
+    "checkedAt": "2026-12-21T16:05:40.872599+00:00",
     "lead": "SN3 Teutonic miners train a shared AI model together",
     "rationale": "Live shared training has measurable results and a new reward split. It affects the way miners contribute to a model.",
     "alternatives": [
@@ -4154,6 +4172,7 @@
       "SN81 Reliquary groups training orders by AI model",
       "SN118 Ditto brings memory to TaoDX’s PeakMind app",
       "SN70 Fugal fixes a scoring problem for new miners",
+      "SN25 URnetwork ends its simulated latency competition",
       "SN116 Carbon raises the miner share to 49.5%",
       "SN8 Vanta adds a second way to open a miner account",
       "SN132 Kitani lowers the request threshold for a DeepSeek trial",
@@ -4163,6 +4182,7 @@
       "SN74 Gittensor changes its owner address and hotkey",
       "SN66 changes its owner coldkey",
       "SN141 TensorArx outlines plans to preserve open AI models",
+      "SN97 Ingot publishes tighter memory limits for three models",
       "SN117 EveryFrame film entries close December 24",
       "SN4 Targon tests a chess bot across 21 isolated environments",
       "Subnet registrations and deregistrations"
@@ -4247,6 +4267,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN25 URnetwork ends its simulated latency competition",
+        "classification": "news",
+        "section": "subnet updates",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN116 Carbon raises the miner share to 49.5%",
         "classification": "news",
         "section": "operations",
@@ -4301,6 +4327,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN97 Ingot publishes tighter memory limits for three models",
+        "classification": "news",
+        "section": "subnet updates",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN117 EveryFrame film entries close December 24",
         "classification": "news",
         "section": "briefs",
@@ -4322,7 +4354,7 @@
     "readerFacing": true,
     "attribution": "Operator figures identified. Announcements, merges and on-chain execution distinguished.",
     "coverageGapsDisclosed": true,
-    "corrections": "Initial edition. Updated prepublication training totals at 15:06 UTC.",
+    "corrections": "Same-day additions for SN116 payment terms, SN25 contest closure and SN97 configuration. Initial cutoff retained.",
     "layout": {
       "time": "2026-12-21T15:08:51Z",
       "web": [
@@ -4367,19 +4399,19 @@
       "related": "Preview market status 503 locally. Verify live page separately.",
       "publication": false
     },
-    "leadAgreement": "Private roundup matches draft, live outcomes pending.",
-    "gap": "Local layouts checked. Production lead, sources, timestamps and roundup await release.",
+    "leadAgreement": "Verified original roundup with SN3, SN90 and SN64 linked to the December 21 report.",
+    "gap": "Additional source checks remain incomplete. Initial layout snapshot predates same-day additions.",
     "orderChecked": true,
     "finalizedCutoff": "2026-12-21T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": true,
-    "publicationStatus": "Initial release with disclosed gaps. Live verification tracked separately.",
+    "publicationStatus": "Existing live edition with a same-day update. No repeat roundup.",
     "initialPublicationTimestamp": "2026-12-21T15:15:50.711738+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 294,
-    "BLOCKED": 21,
+    "IN_PROGRESS": 298,
+    "BLOCKED": 17,
     "MISSING": 131,
     "DONE": 4
   },
@@ -4392,5 +4424,9 @@
       "https://github.com/carbonphysicsai/Carbon/commit/dad5e9ff3414c0103d401e9abbc367c3c986af76",
       "https://github.com/carbonphysicsai/Carbon/commit/8d619f8c63ffc3c600649fc42b32369d8080c52d"
     ]
+  },
+  "sameDaySources": {
+    "25": "Official research page marks the simulation ended. API revision dated Dec21 limits access to published results. No new claim on deployment or performance.",
+    "97": "Dec21 15:58:14 UTC configuration change and public miner dashboard disagree on caps at 16:04 UTC. Activation unverified."
   }
 }

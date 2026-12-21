@@ -544,7 +544,35 @@
     {
       "netuid": 25,
       "name": "UR",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN25 URnetwork ends its simulated latency competition",
+          "summary": "URnetwork closed its Apex (SN1) contest on December 21. Participants had competed to cut the time it takes a request to finish in a simulation. URnetwork says the published round results remain available to read, but the competition API no longer accepts entries. The benchmark times describe the simulation only.",
+          "rating": 3,
+          "ratingReason": "The closure ends a way for participants to earn SN1 rewards and leaves past results available. It affects one competition.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "Competition status",
+              "url": "https://ur.xyz/research"
+            },
+            {
+              "label": "December 21 closure notice",
+              "url": "https://github.com/urfoundation/sn/commit/bf451b268da7115880f547f9aaa8284c2b280a35"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN25 URnetwork ends its simulated latency competition",
+            "evidence": "Competition status, December 21 closure notice",
+            "scope": "SN25",
+            "uncertainty": "The research page labels the competition ended. Its older benchmark table does not establish final rankings or live network speeds.",
+            "adjacentRatingReason": "The closure ends a way for participants to earn SN1 rewards and leaves past results available. It affects one competition."
+          }
+        }
+      ]
     },
     {
       "netuid": 18,
@@ -559,7 +587,35 @@
     {
       "netuid": 97,
       "name": "Ingot",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN97 Ingot publishes tighter memory limits for three models",
+          "summary": "Ingot’s December 21 competition configuration lowers the memory limit for Affine 9B from 6 to 4.05 GB, Qwen3.8-27B from 10 to 7.2 GB and Qwen4-35B-A3B from 12 to 9.8 GB. Miners would have to fit each model into less memory. At 16:04 UTC the miner dashboard still showed the previous limits. When scoring will switch remains unconfirmed.",
+          "rating": 2,
+          "ratingReason": "The published limits affect three contests, but miners still need confirmation of when they take effect.",
+          "importance": "informational",
+          "status": "developing",
+          "sources": [
+            {
+              "label": "Competition changes",
+              "url": "https://github.com/DendriteLabs/ingot/commit/16d2c466126abf8226e811e2889673c8e623a39f"
+            },
+            {
+              "label": "Miner dashboard",
+              "url": "https://theingot.ai/dashboard"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN97 Ingot publishes tighter memory limits for three models",
+            "evidence": "Competition changes, Miner dashboard",
+            "scope": "SN97",
+            "uncertainty": "The public dashboard and the updated configuration differed at the time of review.",
+            "adjacentRatingReason": "The published limits affect three contests, but miners still need confirmation of when they take effect."
+          }
+        }
+      ]
     },
     {
       "netuid": 43,
@@ -1516,6 +1572,7 @@
     "SN81 Reliquary groups training orders by AI model",
     "SN118 Ditto brings memory to TaoDX’s PeakMind app",
     "SN70 Fugal fixes a scoring problem for new miners",
+    "SN25 URnetwork ends its simulated latency competition",
     "SN116 Carbon raises the miner share to 49.5%",
     "SN8 Vanta adds a second way to open a miner account",
     "SN132 Kitani lowers the request threshold for a DeepSeek trial",
@@ -1525,6 +1582,7 @@
     "SN74 Gittensor changes its owner address and hotkey",
     "SN66 changes its owner coldkey",
     "SN141 TensorArx outlines plans to preserve open AI models",
+    "SN97 Ingot publishes tighter memory limits for three models",
     "SN117 EveryFrame film entries close December 24",
     "SN4 Targon tests a chess bot across 21 isolated environments",
     "Subnet registrations and deregistrations"
@@ -1532,7 +1590,7 @@
   "coverage": {
     "searched": [
       "Finalized Bittensor transactions, TaoStats, project dashboards, repositories, team posts, TensiaBot, SubnetRadar, AlphaGap and The TAO Daily.",
-      "Carbon’s miner fee terms were added after the initial cutoff using its December 21 guide and dashboard updates through 15:51 UTC."
+      "Follow-up checks include Carbon’s fee options and Ingot’s published memory limits. The Ingot dashboard was checked at 16:04 UTC on December 21. The chain cutoff is unchanged."
     ],
     "gaps": [
       "Indexed eTAO changes were verified through block 9,771,801. The separate block-by-block scan remains incomplete after block 9,513,318.",
