@@ -1,8 +1,8 @@
 {
   "date": "2026-12-21",
-  "checkedAt": "2026-12-21T15:15:39.336340+00:00",
+  "checkedAt": "2026-12-21T15:54:53.254725+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "marketReview": {
     "source": "https://shizzyunchained.com/api/backend/v1/screener",
@@ -1801,10 +1801,14 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-21T15:15:39.336340+00:00",
+      "checkedAt": "2026-12-21T15:54:53.254725+00:00",
       "evidence": "public/evidence/2026-12-21-etao-verified.json",
-      "reason": "Full block review paused after an incomplete historical RPC batch. Indexed changes verified and live through 9771447.",
-      "newsDisposition": "Seven transactions in current indexed review including four SN3 changes. SN116 is verified independently at 9771561. Live public ledger includes changes through 9771447. Later changes are documented in this report."
+      "reason": "Historical block-by-block coverage remains incomplete after 9513318. The indexed review is separate.",
+      "newsDisposition": "Seven confirmed changes including SN116 at 9771561. Indexed history verified live through 9771801.",
+      "additionalEvidence": [
+        "public/evidence/2026-12-21-etao-plus.json",
+        "public/evidence/2026-12-21-etao-freeze.json"
+      ]
     },
     "burns": {
       "status": "BLOCKED",
@@ -1817,7 +1821,7 @@
   "taoStatsReview": {
     "source": "https://taostats.io/",
     "ledgerEvidence": "public/evidence/2026-12-21-etao-verified.json",
-    "details": "Seven transactions in current indexed review including four SN3 changes. SN116 is verified independently at 9771561. Live public ledger includes changes through 9771447. Later changes are documented in this report."
+    "details": "Seven confirmed changes including SN116 at 9771561. Indexed history verified live through 9771801."
   },
   "grokReview": [
     {
@@ -2966,13 +2970,13 @@
     },
     {
       "id": "fund-person:zach-pandl",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "fund-person:michael-zhao",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "fund-person:jordan-kotsopoulos",
@@ -3265,8 +3269,8 @@
     },
     {
       "id": "subnet:19",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:41",
@@ -3315,8 +3319,8 @@
     },
     {
       "id": "subnet:124",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:50",
@@ -3370,8 +3374,8 @@
     },
     {
       "id": "subnet:54",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:13",
@@ -3410,8 +3414,8 @@
     },
     {
       "id": "subnet:33",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:25",
@@ -3465,8 +3469,8 @@
     },
     {
       "id": "subnet:128",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:21",
@@ -3530,8 +3534,8 @@
     },
     {
       "id": "subnet:29",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:105",
@@ -3555,8 +3559,8 @@
     },
     {
       "id": "subnet:101",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:71",
@@ -3745,8 +3749,8 @@
     },
     {
       "id": "subnet:59",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:40",
@@ -3765,8 +3769,8 @@
     },
     {
       "id": "subnet:141",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:129",
@@ -3820,8 +3824,8 @@
     },
     {
       "id": "subnet:139",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:137",
@@ -3845,23 +3849,23 @@
     },
     {
       "id": "subnet:138",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:140",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:109",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     },
     {
       "id": "subnet:142",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Partial review. Additional sources or time ranges outstanding."
     }
   ],
   "partnerReview": [
@@ -3873,11 +3877,11 @@
   ],
   "gammaReview": {
     "proof": "public/evidence/gamma-spending-2026-12-21.json",
-    "enabled": 38,
-    "listed": 30,
-    "spends": 381,
+    "enabled": 39,
+    "listed": 31,
+    "spends": 391,
     "subnets": 11,
-    "cutoff": 9771447,
+    "cutoff": 9771801,
     "note": "Indexed discovery verified against chain. Current enablement is snapshot only.",
     "activationBlocks": {
       "99": 9764528,
@@ -3889,7 +3893,7 @@
       "116": 9771554
     },
     "status": "IN_PROGRESS",
-    "remaining": "Refresh the service manifest and 9771447 snapshot after new SN116 enablement."
+    "remaining": "Continue reviewing individual service adoption. The Carbon fee schedule does not establish actual usage."
   },
   "revenueReview": {
     "through": "2026-12-20",
@@ -4038,9 +4042,9 @@
       "rubricVersion": "2026-11-11",
       "claimType": "emission-change",
       "consequence": "SN116 Carbon raises the miner share to 49.5%",
-      "evidence": "Finalized transaction, TensiaBot, Gamma activation",
+      "evidence": "Finalized transactions, TensiaBot, Carbon mining guide and dashboard code",
       "scope": "SN116",
-      "uncertainty": "The effect on individual rewards varies.",
+      "uncertainty": "The payment options do not establish how many miners used Gamma.",
       "adjacentRatingReason": "SN116 made a modest adjustment to two shares within one subnet."
     },
     {
@@ -4374,9 +4378,19 @@
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 270,
-    "MISSING": 154,
-    "BLOCKED": 22,
+    "IN_PROGRESS": 294,
+    "BLOCKED": 21,
+    "MISSING": 131,
     "DONE": 4
+  },
+  "carbonFollowUp": {
+    "checkedAt": "2026-12-21T15:54:53.254725+00:00",
+    "guide": "2026-12-21T15:32:58Z",
+    "dashboard": "2026-12-21T15:51:28Z",
+    "scope": "Fee terms in Carbon documentation and interface code only. No additional chain interval or verified spend claimed.",
+    "sources": [
+      "https://github.com/carbonphysicsai/Carbon/commit/dad5e9ff3414c0103d401e9abbc367c3c986af76",
+      "https://github.com/carbonphysicsai/Carbon/commit/8d619f8c63ffc3c600649fc42b32369d8080c52d"
+    ]
   }
 }

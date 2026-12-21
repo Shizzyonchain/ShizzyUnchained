@@ -757,7 +757,7 @@
       "updates": [
         {
           "headline": "SN116 Carbon raises the miner share to 49.5%",
-          "summary": "On December 21 at 14:26 UTC, Carbon moved 3.5 percentage points from validators to miners. Miners went from 46% to 49.5%, validators went from 36% to 32.5%, and the owner kept 18%. Carbon also enabled Gamma credits at 14:25 UTC in a separate transaction.",
+          "summary": "On December 21 at 14:26 UTC, Carbon moved 3.5 percentage points from validators to miners. Miners went from 46% to 49.5%, validators went from 36% to 32.5%, and the owner kept 18%. Carbon also enabled Gamma credits at 14:25 UTC in a separate transaction. In a 15:32 UTC update to its mining guide, Carbon said a paid submission costs either 2.25 Gamma or a burn of 0.0125 TAO. By default, the software uses Gamma first when the service offers it and the miner has enough credit.",
           "rating": 2,
           "ratingReason": "SN116 made a modest adjustment to two shares within one subnet.",
           "importance": "informational",
@@ -774,15 +774,23 @@
             {
               "label": "SN116 activation",
               "url": "https://taostats.io/extrinsic/9771554-12"
+            },
+            {
+              "label": "Carbon mining guide",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/dad5e9ff3414c0103d401e9abbc367c3c986af76"
+            },
+            {
+              "label": "Dashboard fee update",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/8d619f8c63ffc3c600649fc42b32369d8080c52d"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "emission-change",
             "consequence": "SN116 Carbon raises the miner share to 49.5%",
-            "evidence": "Finalized transaction, TensiaBot, Gamma activation",
+            "evidence": "Finalized transactions, TensiaBot, Carbon mining guide and dashboard code",
             "scope": "SN116",
-            "uncertainty": "The effect on individual rewards varies.",
+            "uncertainty": "The payment options do not establish how many miners used Gamma.",
             "adjacentRatingReason": "SN116 made a modest adjustment to two shares within one subnet."
           }
         }
@@ -1523,10 +1531,11 @@
   ],
   "coverage": {
     "searched": [
-      "Finalized Bittensor transactions, TaoStats, project dashboards, repositories, team posts, TensiaBot, SubnetRadar, AlphaGap and The TAO Daily."
+      "Finalized Bittensor transactions, TaoStats, project dashboards, repositories, team posts, TensiaBot, SubnetRadar, AlphaGap and The TAO Daily.",
+      "Carbon’s miner fee terms were added after the initial cutoff using its December 21 guide and dashboard updates through 15:51 UTC."
     ],
     "gaps": [
-      "Indexed eTAO changes were verified through block 9,771,590. The separate block-by-block scan remains incomplete after block 9,513,318.",
+      "Indexed eTAO changes were verified through block 9,771,801. The separate block-by-block scan remains incomplete after block 9,513,318.",
       "Older burns and historical registration checks remain incomplete. The current burn review reaches block 9,771,801.",
       "The review of team accounts, Discord channels, media and funds remains incomplete."
     ]
