@@ -15,6 +15,7 @@ type ChannelVideo = {
 };
 
 const channelVideos: ChannelVideo[] = [
+  { id: "1bgJzRayav0", title: "Bittensor vs. Anthropic | The Fight for Open-Source AI Just Hit SNL", meta: "22:04 · Public video · December 21, 2026" },
   { id: "ILVhd9Kfc_M", title: "Bittensor Is Building What They Fear | Why I’m TAO Only", meta: "29:01 · Public video · December 14, 2026" },
   { id: "WtTm_4kNxj4", title: "All That FUD… For What? | Why I’m Still Buying Bittensor Subnets", meta: "26 min · Public video · December 2026" },
   { id: "faeGIGXdQEE", title: "Bittensor: Scenario of the Best Case | Why I’m Buying More TAO", meta: "17 min · Public video · December 2026" },

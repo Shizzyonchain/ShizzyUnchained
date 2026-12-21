@@ -455,7 +455,10 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/ILVhd9Kfc_M/);
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/1bgJzRayav0/);
+  await expect(page.locator(".video-caption")).toContainText("22:04 · Public video · December 21, 2026");
+  await expect(page.locator(".video-library").getByRole("button",{name:/Bittensor vs\. Anthropic/})).toHaveCount(1);
+  await expect(page.locator(".video-library").getByRole("button",{name:/Why I’m TAO Only/})).toHaveCount(1);
   await expect(replays.getByRole("button",{name:/Are We Buying the Bottom/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/TAO’s Last Stand/})).toHaveCount(1);
   await replays.getByRole("button",{name:/Crypto Crash: More Pain/}).click();
