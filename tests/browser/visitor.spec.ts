@@ -774,7 +774,7 @@ test("toolkit answers research questions and opens a working tool on mobile",asy
  await noOverflow(page);
  await page.screenshot({path:`../brand-workday-2026-11-02/toolkit-${test.info().project.name}.png`,fullPage:true});
  await page.getByRole('main').getByRole('link',{name:'Gamma →',exact:true}).click();
- await expect(page.getByRole('heading',{name:'Gamma, made simple.',exact:true})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Gamma tracker',level:1,exact:true})).toBeVisible();
 });
 
 

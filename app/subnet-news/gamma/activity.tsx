@@ -75,7 +75,7 @@ export default function Activity(){
       <div className={css.labels}><span>Subnet</span><span>Minted</span><span>Used</span><span>Wallets</span></div>
       <ol>
         {(all?rows:rows.slice(0,10)).map((r,i)=><li key={r.id}>
-          <div className={css.name}><small>{i+1}</small><strong>{name(r.id)}</strong> <span>SN{r.id}</span></div>
+          <div className={css.name}><small>{i+1}</small><strong>{name(r.id)}</strong>{snapshot.names[r.id]&&<span>SN{r.id}</span>}</div>
           <span className={sort==="minted"?css.mint:""}>{usd(r.minted)}</span>
           <span className={sort==="spent"?css.spent:""}>{usd(r.spent)}</span>
           <span>{r.wallets}</span>
