@@ -58,7 +58,9 @@ def main():
  # v495..v497 compare: runtime code changes only spec_version; holdings APIs
  # and storage schemas unchanged. Reject unreviewed future versions.
  # v497 to v508: rpc_info/stake_info.rs unchanged, both StakeInfo calls retain signatures.
- if runtime not in (484, 490, 494, 495, 497, 508):raise ValueError('Review runtime holdings schema before publishing this version')
+ # v508 to v601: stake_info.rs is unchanged. Added flow APIs leave both
+ # StakeInfo calls and the owner, emission and registration maps intact.
+ if runtime not in (484, 490, 494, 495, 497, 508, 601):raise ValueError('Review runtime holdings schema before publishing this version')
  timestamp=int(c.query('Timestamp','Now',block_hash=h).value)
  registrations={int(k.value):int(v.value) for k,v in c.query_map('SubtensorModule','NetworkRegisteredAt',block_hash=h)}
  active=sorted(sn for sn in registrations if sn>0)
