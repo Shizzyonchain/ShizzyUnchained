@@ -162,13 +162,25 @@
       "name": "Affine",
       "updates": [
         {
-          "headline": "SN120 Affine picks Qwen4 for its second training run",
-          "summary": "Affine’s December 22 project update identifies Qwen4-35B-A3B as the model miners are training in Run 2. The benchmark scores on display belong to Run 1. Readers will need a new evaluation to compare the two.",
+          "headline": "SN120 Affine tells miners to pause submissions and payments",
+          "summary": "At 12:40 UTC on December 22, Affine’s mining status page told miners to stop submitting training batches and making on-chain payments. Affine said it would skip previously queued batches and arrange refunds. Its separate miner guide still listed Epoch 7 as open. We could not confirm a restart or completed refunds.\n\nRun 2 uses Qwen4-35B-A3B. Affine named the model in its December 19 developer update and highlighted it on December 22. The published benchmark scores are from Run 1.",
           "rating": 3,
-          "ratingReason": "Miners have a different training target. The change is concrete but there is no new performance result yet.",
+          "ratingReason": "The conflicting instructions matter to miners who would pay to enter a batch. Affine has announced refunds without confirming completion.",
           "status": "verified",
           "importance": "medium",
           "sources": [
+            {
+              "label": "Affine mining status",
+              "url": "https://affine.io/public/mining.json"
+            },
+            {
+              "label": "Epoch 7 miner guide",
+              "url": "https://affine.io/llms.txt?raw=1"
+            },
+            {
+              "label": "December 19 model update",
+              "url": "https://github.com/AffineFoundation/affine/commit/46c3c608ad15b2a3279d5df3d4c1c3661adb42be"
+            },
             {
               "label": "Live project",
               "url": "https://www.affine.io"
@@ -180,12 +192,12 @@
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
-            "claimType": "research",
-            "consequence": "SN120 Affine picks Qwen4 for its second training run",
-            "evidence": "Live project, Run 2 update",
+            "claimType": "operational-update",
+            "consequence": "The SN120 status notice asks miners to stop sending payments and batches.",
+            "evidence": "Affine mining status, Epoch 7 guide, Run 2 model update and project site.",
             "scope": "SN120",
-            "uncertainty": "The update identifies the model without specifying the first training block.",
-            "adjacentRatingReason": "Miners have a different training target. The change is concrete but there is no new performance result yet."
+            "uncertainty": "The status notice and guide conflict. No confirmation of a restart, completed refunds or new benchmark results.",
+            "adjacentRatingReason": "The conflicting instructions matter to miners who would pay to enter a batch. Affine has announced refunds without confirming completion."
           }
         }
       ]
@@ -1672,7 +1684,7 @@
     "SN142 RADiant will focus on medical imaging",
     "SN140 Honmono takes on forged documents",
     "SN64 Chutes prepares a training run for a model with 63 billion parameters",
-    "SN120 Affine picks Qwen4 for its second training run",
+    "SN120 Affine tells miners to pause submissions and payments",
     "ForeverMoney lets AI agents prepare a route into TAO and Gamma",
     "SN116 Carbon miners can pay for a try with Gamma",
     "SN81 Reliquary lists custom Qwen4 training as live",
@@ -1708,6 +1720,6 @@
     ]
   },
   "publishedAt": "2026-12-22T15:15:52.202064+00:00",
-  "correctedAt": "2026-12-22T15:40:42.989950+00:00",
-  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001."
+  "correctedAt": "2026-12-22T15:50:16.488808+00:00",
+  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001. Updated SN120 with Affine’s payment pause notice and the conflicting instructions in its miner guide."
 }
