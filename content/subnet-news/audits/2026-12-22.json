@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "checkedAt": "2026-12-22T16:10:38.934934+00:00",
+  "checkedAt": "2026-12-22T16:22:35.988327+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -1440,11 +1440,11 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-22T15:40:42.989950+00:00",
+      "checkedAt": "2026-12-22T16:22:35.988327+00:00",
       "evidence": "public/evidence/2026-12-22-etao-verified.json",
       "reason": "Historical block-by-block coverage is incomplete after the published checkpoint at 9,513,318. The archive scan is separate from the indexed review.",
-      "newsDisposition": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage.",
-      "additionalEvidence": "public/evidence/2026-12-22-etao-freeze-verified.json"
+      "newsDisposition": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage. The follow-up checked both filters through block 9,779,290 and verified the second SN114 change at block 9,779,022, extrinsic 26, event 458.",
+      "additionalEvidence": "public/evidence/2026-12-22-etao-1114-verified.json"
     },
     "burns": {
       "status": "BLOCKED",
@@ -1456,8 +1456,8 @@
   },
   "taoStatsReview": {
     "source": "https://taostats.io/",
-    "ledgerEvidence": "public/evidence/2026-12-22-etao-verified.json",
-    "details": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage."
+    "ledgerEvidence": "public/evidence/2026-12-22-etao-1114-verified.json",
+    "details": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage. The follow-up checked both filters through block 9,779,290 and verified the second SN114 change at block 9,779,022, extrinsic 26, event 458."
   },
   "grokReview": [
     {
@@ -3636,11 +3636,11 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "emission-change",
-      "consequence": "SN114 bitts.io redirects its 19% burn share to miners",
-      "evidence": "Reward change, Allocation history",
+      "consequence": "SN114 bitts.io raises the miner share again, this time to 71.5%",
+      "evidence": "Both finalized reward changes and the verified allocation history.",
       "scope": "SN114",
-      "uncertainty": "The new setting does not prevent separate token burns.",
-      "adjacentRatingReason": "The standing burn allocation ended and miners gained 19 percentage points."
+      "uncertainty": "Allocation percentages do not establish individual payouts.",
+      "adjacentRatingReason": "Two changes in less than a day raised the miner share from 33% to 71.5%. The second shifted 19.5 percentage points from validators to miners."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -3825,7 +3825,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-22T16:10:38.934934+00:00",
+    "checkedAt": "2026-12-22T16:22:35.988327+00:00",
     "lead": "Bittensor lets holders use locked alpha to go long",
     "rationale": "Network-wide change to eligible lending collateral verified at activation and in current storage.",
     "alternatives": [
@@ -3854,7 +3854,7 @@
       "SN31 rec4ll cuts the miner share from 41% to 20%",
       "SN68 NOVA raises the validator share to 50%",
       "SN111 Claims directs 2.6% of emissions to SayGM",
-      "SN114 bitts.io redirects its 19% burn share to miners",
+      "SN114 bitts.io raises the miner share again, this time to 71.5%",
       "Finney changes its administrative signing address",
       "A single SN4 Targon unstake returns 1,411 TAO",
       "SN28 SayGM adds an AWS Bedrock Runtime option for Claude miners",
@@ -3995,7 +3995,7 @@
         "disposition": "selected"
       },
       {
-        "headline": "SN114 bitts.io redirects its 19% burn share to miners",
+        "headline": "SN114 bitts.io raises the miner share again, this time to 71.5%",
         "classification": "news",
         "section": "news",
         "disposition": "selected"
@@ -4073,15 +4073,15 @@
     "finalizedCutoff": "2026-12-22T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "The initial edition and single roundup were verified live. Website updates cover SN82, SN120, SN28, SN91 and SN140.",
+    "publicationStatus": "The initial edition and single roundup were verified live. Website updates cover SN82, SN120, SN28, SN91 and SN140. Added the subsequent SN114 reallocation at 15:18:36 UTC on December 22. The initial daily cutoff and burn and registration intervals are unchanged.",
     "gap": "Historical chain coverage and some source reviews remain incomplete.",
     "initialPublicationTimestamp": "2026-12-22T15:15:52.202064+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 312,
+    "IN_PROGRESS": 313,
     "MISSING": 0,
-    "BLOCKED": 158,
+    "BLOCKED": 157,
     "DONE": 15
   }
 }

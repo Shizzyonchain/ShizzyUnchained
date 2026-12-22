@@ -361,15 +361,19 @@
       "name": "bitts.io",
       "updates": [
         {
-          "headline": "SN114 bitts.io redirects its 19% burn share to miners",
-          "summary": "On December 21, SN114 raised the miner share from 33% to 52% and set the burn allocation to zero. Validators kept 30% and the owner kept 18%. Holders can still burn tokens separately.",
+          "headline": "SN114 bitts.io raises the miner share again, this time to 71.5%",
+          "summary": "On December 22 at 10:18 a.m. ET, SN114 raised the share of emissions for miners from 52% to 71.5%. The share for validators and their stakers fell from 30% to 10.5%. The owner kept 18%.\n\nOn December 21, bitts.io had already moved its 19% burn allocation to miners, raising their share from 33% to 52%. The automatic burn share remains at zero. Holders can still burn tokens separately.",
           "rating": 3,
-          "ratingReason": "The standing burn allocation ended and miners gained 19 percentage points.",
+          "ratingReason": "Two changes in less than a day raised the miner share from 33% to 71.5%. The second shifted 19.5 percentage points from validators to miners.",
           "status": "verified",
           "importance": "medium",
           "sources": [
             {
-              "label": "Reward change",
+              "label": "December 22 change",
+              "url": "https://taostats.io/extrinsic/9779022-0026"
+            },
+            {
+              "label": "December 21 change",
               "url": "https://taostats.io/extrinsic/9772311-0015"
             },
             {
@@ -380,11 +384,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "emission-change",
-            "consequence": "SN114 bitts.io redirects its 19% burn share to miners",
-            "evidence": "Reward change, Allocation history",
+            "consequence": "SN114 bitts.io raises the miner share again, this time to 71.5%",
+            "evidence": "Both finalized reward changes and the verified allocation history.",
             "scope": "SN114",
-            "uncertainty": "The new setting does not prevent separate token burns.",
-            "adjacentRatingReason": "The standing burn allocation ended and miners gained 19 percentage points."
+            "uncertainty": "Allocation percentages do not establish individual payouts.",
+            "adjacentRatingReason": "Two changes in less than a day raised the miner share from 33% to 71.5%. The second shifted 19.5 percentage points from validators to miners."
           }
         }
       ]
@@ -1774,7 +1778,7 @@
     "SN31 rec4ll cuts the miner share from 41% to 20%",
     "SN68 NOVA raises the validator share to 50%",
     "SN111 Claims directs 2.6% of emissions to SayGM",
-    "SN114 bitts.io redirects its 19% burn share to miners",
+    "SN114 bitts.io raises the miner share again, this time to 71.5%",
     "Finney changes its administrative signing address",
     "A single SN4 Targon unstake returns 1,411 TAO",
     "SN28 SayGM adds an AWS Bedrock Runtime option for Claude miners",
@@ -1792,7 +1796,7 @@
       "Finalized Finney events, TaoStats, TensiaBot, project announcements and repositories, AlphaGap, SubnetRadar, The TAO Daily, 1t1b and Tao Outsider."
     ],
     "gaps": [
-      "The indexed eTAO review reached block 9,779,001. The separate historical block scan is still in progress.",
+      "The indexed eTAO review reached block 9,779,290. The separate historical block scan is still in progress.",
       "Historical burns after block 9,543,798 have gaps. Subnet removal history before block 9,714,700 is incomplete.",
       "Discord, team and fund account coverage is partial. The Taosis feed was unavailable."
     ]
