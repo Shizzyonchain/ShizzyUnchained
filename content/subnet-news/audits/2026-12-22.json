@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "checkedAt": "2026-12-22T15:59:51.174481+00:00",
+  "checkedAt": "2026-12-22T16:10:38.934934+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3752,6 +3752,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "competition",
+      "consequence": "Cascade separates the design title from the training title and changes the score in both contests.",
+      "evidence": "Cascade main validator release, model design guide, scoring rules and training update for block 9,777,600.",
+      "scope": "SN91 model design and training competitions",
+      "uncertainty": "The rules do not establish realized payouts or forecast accuracy.",
+      "adjacentRatingReason": "The change affects how Cascade judges entries in two competitions. It does not establish an improvement in forecasting accuracy."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "service-update",
       "consequence": "SN113 Elo enables Gamma service credits",
       "evidence": "Activation, SubnetRadar alert",
@@ -3781,7 +3790,7 @@
       "rubricVersion": "2026-11-11",
       "claimType": "substantive-identity-change",
       "consequence": "SN140 Honmono takes on forged documents",
-      "evidence": "Identity, Subnet profile, First reward height, Miner standings",
+      "evidence": "Identity, Subnet profile, First reward height, Miner standings, public Honmono repository and training guide",
       "scope": "SN140",
       "uncertainty": "Miner payments and model performance have not been verified.",
       "adjacentRatingReason": "An unnamed slot now has a project, task and scheduled reward start."
@@ -3816,7 +3825,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-22T15:59:51.174481+00:00",
+    "checkedAt": "2026-12-22T16:10:38.934934+00:00",
     "lead": "Bittensor lets holders use locked alpha to go long",
     "rationale": "Network-wide change to eligible lending collateral verified at activation and in current storage.",
     "alternatives": [
@@ -3841,6 +3850,7 @@
       "SN97 Ingot closes its 27B competition and splits rewards two ways",
       "SN65 opens a rolling contest to compress Gemma",
       "SN82 Noah changes the forecast benchmark miners must beat",
+      "SN91 Cascade changes how miners win its model design contest",
       "SN31 rec4ll cuts the miner share from 41% to 20%",
       "SN68 NOVA raises the validator share to 50%",
       "SN111 Claims directs 2.6% of emissions to SayGM",
@@ -3961,6 +3971,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN91 Cascade changes how miners win its model design contest",
+        "classification": "news",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN31 rec4ll cuts the miner share from 41% to 20%",
         "classification": "news",
         "section": "news",
@@ -4057,15 +4073,15 @@
     "finalizedCutoff": "2026-12-22T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "The initial edition and single roundup were verified live. Website updates cover SN82, SN120 and SN28.",
+    "publicationStatus": "The initial edition and single roundup were verified live. Website updates cover SN82, SN120, SN28, SN91 and SN140.",
     "gap": "Historical chain coverage and some source reviews remain incomplete.",
     "initialPublicationTimestamp": "2026-12-22T15:15:52.202064+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 313,
+    "IN_PROGRESS": 312,
     "MISSING": 0,
     "BLOCKED": 158,
-    "DONE": 14
+    "DONE": 15
   }
 }

@@ -1136,7 +1136,43 @@
     {
       "netuid": 91,
       "name": "cascade",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN91 Cascade changes how miners win its model design contest",
+          "summary": "Cascade says it changed the rules on December 22. A challenger now has to beat the reigning design champion. If nobody holds the title, the target is a fixed model with about 69 million parameters. Miners no longer face a second test against the winner of the training contest.\n\nPublic benchmarks now count for 80% of the combined score in both contests, up from 75% for design and 60% for training. Live forecasts account for the other 20%.",
+          "rating": 3,
+          "ratingReason": "The change affects how Cascade judges entries in two competitions. It does not establish an improvement in forecasting accuracy.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Cascade design rules",
+              "url": "https://dashboard.cascadesub.net/llms-model-design.txt"
+            },
+            {
+              "label": "Validator update",
+              "url": "https://github.com/TensorLink-AI/cascade/pull/1107"
+            },
+            {
+              "label": "Design scoring history",
+              "url": "https://github.com/TensorLink-AI/cascade/blob/89ebbd6990b4bd06b16ca70a3a02c97e9f5eaf63/docs/LANE_B_V2.md"
+            },
+            {
+              "label": "Training score change",
+              "url": "https://github.com/TensorLink-AI/cascade/pull/1108"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition",
+            "consequence": "Cascade separates the design title from the training title and changes the score in both contests.",
+            "evidence": "Cascade main validator release, model design guide, scoring rules and training update for block 9,777,600.",
+            "scope": "SN91 model design and training competitions",
+            "uncertainty": "The rules do not establish realized payouts or forecast accuracy.",
+            "adjacentRatingReason": "The change affects how Cascade judges entries in two competitions. It does not establish an improvement in forecasting accuracy."
+          }
+        }
+      ]
     },
     {
       "netuid": 115,
@@ -1322,7 +1358,7 @@
       "updates": [
         {
           "headline": "SN140 Honmono takes on forged documents",
-          "summary": "Honmono filled in the identity of SN140 on December 21. Its first task is to train models to spot forged documents. The subnet reached its scheduled first reward block at 19:02 UTC that day. At 15:04 UTC on December 22, its leaderboard showed eight miners and 10,552 jobs. The board does not say how many jobs came from paying customers.",
+          "summary": "Honmono filled in the identity of SN140 on December 21. Its first task is to train models to spot forged documents. The subnet reached its scheduled first reward block at 19:02 UTC that day. At 15:04 UTC on December 22, its leaderboard showed eight miners and 10,552 jobs. The board does not say how many jobs came from paying customers.\n\nHonmono’s December 22 guide describes separate tests for scans, photos and digital files. Miners train updates to a shared model. Validators score each update against a private set of test documents.",
           "rating": 4,
           "ratingReason": "An unnamed slot now has a project, task and scheduled reward start.",
           "status": "verified",
@@ -1343,13 +1379,17 @@
             {
               "label": "Miner standings",
               "url": "https://honmono.io/leaderboard"
+            },
+            {
+              "label": "Honmono training and scoring guide",
+              "url": "https://github.com/Honmono-ai/Honmono_io/blob/dadc315414ef314114ba977356b290ab6c36a3f9/README.md"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "substantive-identity-change",
             "consequence": "SN140 Honmono takes on forged documents",
-            "evidence": "Identity, Subnet profile, First reward height, Miner standings",
+            "evidence": "Identity, Subnet profile, First reward height, Miner standings, public Honmono repository and training guide",
             "scope": "SN140",
             "uncertainty": "Miner payments and model performance have not been verified.",
             "adjacentRatingReason": "An unnamed slot now has a project, task and scheduled reward start."
@@ -1730,6 +1770,7 @@
     "SN97 Ingot closes its 27B competition and splits rewards two ways",
     "SN65 opens a rolling contest to compress Gemma",
     "SN82 Noah changes the forecast benchmark miners must beat",
+    "SN91 Cascade changes how miners win its model design contest",
     "SN31 rec4ll cuts the miner share from 41% to 20%",
     "SN68 NOVA raises the validator share to 50%",
     "SN111 Claims directs 2.6% of emissions to SayGM",
@@ -1757,6 +1798,6 @@
     ]
   },
   "publishedAt": "2026-12-22T15:15:52.202064+00:00",
-  "correctedAt": "2026-12-22T15:59:51.174481+00:00",
-  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001. Updated SN120 with Affine’s payment pause notice and the conflicting instructions in its miner guide. Added SN28’s December 21 miner release and checked its mainnet model list on December 22."
+  "correctedAt": "2026-12-22T16:10:38.934934+00:00",
+  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001. Updated SN120 with Affine’s payment pause notice and the conflicting instructions in its miner guide. Added SN28’s December 21 miner release and checked its mainnet model list on December 22. Added Cascade’s scoring changes and details from Honmono’s published training guide."
 }
