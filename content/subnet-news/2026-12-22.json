@@ -987,7 +987,35 @@
     {
       "netuid": 82,
       "name": "Noah",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN82 Noah changes the forecast benchmark miners must beat",
+          "summary": "On December 21, Noah merged a change to one of the two forecasts miners compete against. The old formula reduced each subnet’s projected share of emissions by its miner burn rate. The new formula leaves that rate out. The rule applies to rounds still open when it takes effect, including those dated December 14 to 21. Settled scores stand.\n\nOn December 22, Noah also merged a fix for a reporting error that could reject valid calculations when a holder used locked stake as collateral for a long position.",
+          "rating": 3,
+          "ratingReason": "The benchmark changes how Noah evaluates open rounds. The team documented both code changes, but network-wide activation remains unconfirmed.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Forecast benchmark and open rounds",
+              "url": "https://github.com/Vora-Inc/NOAH/pull/34"
+            },
+            {
+              "label": "Collateral reporting fix",
+              "url": "https://github.com/Vora-Inc/NOAH/pull/36"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "code-update",
+            "consequence": "Open forecasts face a revised benchmark. Previously settled rounds retain their scores.",
+            "evidence": "NOAH pull requests 34 and 36, including the forecast calculation, tests and lock comparison documentation.",
+            "scope": "SN82 forecast miners and report operators",
+            "uncertainty": "Merges verified. No claim that every validator runs the update or that a payout changed.",
+            "adjacentRatingReason": "The benchmark changes how Noah evaluates open rounds. The team documented both code changes, but network-wide activation remains unconfirmed."
+          }
+        }
+      ]
     },
     {
       "netuid": 125,
@@ -1653,6 +1681,7 @@
     "SN8 Vanta caps open standard accounts at 210",
     "SN97 Ingot closes its 27B competition and splits rewards two ways",
     "SN65 opens a rolling contest to compress Gemma",
+    "SN82 Noah changes the forecast benchmark miners must beat",
     "SN31 rec4ll cuts the miner share from 41% to 20%",
     "SN68 NOVA raises the validator share to 50%",
     "SN111 Claims directs 2.6% of emissions to SayGM",
@@ -1673,10 +1702,12 @@
       "Finalized Finney events, TaoStats, TensiaBot, project announcements and repositories, AlphaGap, SubnetRadar, The TAO Daily, 1t1b and Tao Outsider."
     ],
     "gaps": [
-      "The indexed eTAO review reached block 9,778,632. The separate historical block scan is still in progress.",
+      "The indexed eTAO review reached block 9,779,001. The separate historical block scan is still in progress.",
       "Historical burns after block 9,543,798 have gaps. Subnet removal history before block 9,714,700 is incomplete.",
       "Discord, team and fund account coverage is partial. The Taosis feed was unavailable."
     ]
   },
-  "publishedAt": "2026-12-22T15:15:52.202064+00:00"
+  "publishedAt": "2026-12-22T15:15:52.202064+00:00",
+  "correctedAt": "2026-12-22T15:40:42.989950+00:00",
+  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001."
 }

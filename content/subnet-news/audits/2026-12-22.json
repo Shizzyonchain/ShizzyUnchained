@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
-  "checkedAt": "2026-12-22T15:15:37.254913+00:00",
+  "checkedAt": "2026-12-22T15:40:42.989950+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "marketReview": {
     "source": "https://shizzyunchained.com/api/backend/v1/screener",
@@ -1440,10 +1440,11 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-22T15:15:37.254913+00:00",
+      "checkedAt": "2026-12-22T15:40:42.989950+00:00",
       "evidence": "public/evidence/2026-12-22-etao-verified.json",
       "reason": "Historical block-by-block coverage is incomplete after the published checkpoint at 9,513,318. The archive scan is separate from the indexed review.",
-      "newsDisposition": "Four allocation changes in SN114, SN68, SN31 and SN22 verified and published through block 9,778,632. SN111 verified separately at 9778898-0016 for the news. Merge ledger increment after the edition."
+      "newsDisposition": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage.",
+      "additionalEvidence": "public/evidence/2026-12-22-etao-freeze-verified.json"
     },
     "burns": {
       "status": "BLOCKED",
@@ -1456,7 +1457,7 @@
   "taoStatsReview": {
     "source": "https://taostats.io/",
     "ledgerEvidence": "public/evidence/2026-12-22-etao-verified.json",
-    "details": "Four allocation changes in SN114, SN68, SN31 and SN22 verified and published through block 9,778,632. SN111 verified separately at 9778898-0016 for the news. Merge ledger increment after the edition."
+    "details": "The eTAO ledger includes SN114, SN68, SN31, SN22 and SN111 through block 9,779,001. The indexed review and historical scan have separate coverage."
   },
   "grokReview": [
     {
@@ -3503,16 +3504,17 @@
     }
   ],
   "gammaReview": {
-    "proof": "public/evidence/gamma-spending-2026-12-22.json",
-    "enabled": 41,
+    "proof": "public/evidence/gamma-spending-2026-12-22-freeze.json",
+    "enabled": 42,
     "listed": 33,
-    "spends": 340,
-    "subnets": 11,
-    "cutoff": 9778632,
-    "note": "Indexed service activity checked on chain, with separate AdminUtils verification for Soren and Unidroid. Elo enabled Gamma at block 9,778,982 after this snapshot. SayGM has a valid redirected service listing. Three other responses did not provide a usable manifest.",
+    "spends": 363,
+    "subnets": 12,
+    "cutoff": 9779001,
+    "note": "Verified service activity and activation changes for Soren, Unidroid and Elo. Three listing URLs returned HTML in place of service manifests.",
     "activationBlocks": {
       "84": 9778588,
-      "131": 9774254
+      "131": 9774254,
+      "113": 9778982
     }
   },
   "revenueReview": {
@@ -3723,6 +3725,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "code-update",
+      "consequence": "Open forecasts face a revised benchmark. Previously settled rounds retain their scores.",
+      "evidence": "NOAH pull requests 34 and 36, including the forecast calculation, tests and lock comparison documentation.",
+      "scope": "SN82 forecast miners and report operators",
+      "uncertainty": "Merges verified. No claim that every validator runs the update or that a payout changed.",
+      "adjacentRatingReason": "The benchmark changes how Noah evaluates open rounds. The team documented both code changes, but network-wide activation remains unconfirmed."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "owner-key",
       "consequence": "SN135 Layer 1 updates its owner address",
       "evidence": "Key update, TensiaBot",
@@ -3796,7 +3807,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-22T15:15:52.202064+00:00",
+    "checkedAt": "2026-12-22T15:40:42.989950+00:00",
     "lead": "Bittensor lets holders use locked alpha to go long",
     "rationale": "Network-wide change to eligible lending collateral verified at activation and in current storage.",
     "alternatives": [
@@ -3820,6 +3831,7 @@
       "SN8 Vanta caps open standard accounts at 210",
       "SN97 Ingot closes its 27B competition and splits rewards two ways",
       "SN65 opens a rolling contest to compress Gemma",
+      "SN82 Noah changes the forecast benchmark miners must beat",
       "SN31 rec4ll cuts the miner share from 41% to 20%",
       "SN68 NOVA raises the validator share to 50%",
       "SN111 Claims directs 2.6% of emissions to SayGM",
@@ -3933,6 +3945,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN82 Noah changes the forecast benchmark miners must beat",
+        "classification": "news",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN31 rec4ll cuts the miner share from 41% to 20%",
         "classification": "news",
         "section": "news",
@@ -4023,15 +4041,15 @@
     "finalizedCutoff": "2026-12-22T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "Initial edition. Dated page and news index previewed. Verify the public release separately.",
-    "gap": "Verify production layout and single roundup after publishing.",
+    "publicationStatus": "The initial edition and its single linked roundup were verified live. SN82 is a website addition.",
+    "gap": "Historical chain coverage and some source reviews remain incomplete.",
     "initialPublicationTimestamp": "2026-12-22T15:15:52.202064+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 322,
+    "IN_PROGRESS": 315,
     "MISSING": 0,
-    "BLOCKED": 159,
-    "DONE": 4
+    "BLOCKED": 158,
+    "DONE": 12
   }
 }
