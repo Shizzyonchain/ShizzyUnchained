@@ -220,7 +220,43 @@
     {
       "netuid": 28,
       "name": "SayGM",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN28 SayGM adds an AWS Bedrock Runtime option for Claude miners",
+          "summary": "SayGM’s December 21 miner release lets operators serve Claude requests through AWS Bedrock Runtime. When we checked on December 22, SayGM’s mainnet registry listed six Claude models for that route. Miners must meet each model’s data retention requirements in the AWS regions it uses. The registry shows which routes miners can offer, but it does not measure traffic.",
+          "rating": 3,
+          "ratingReason": "The release gives miners another way to serve Claude. Actual use and revenue remain unverified.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "SayGM v0.6.20",
+              "url": "https://github.com/taostat/gm-miner/releases/tag/v0.6.20"
+            },
+            {
+              "label": "Bedrock Runtime adapter",
+              "url": "https://github.com/taostat/gm-miner/pull/478"
+            },
+            {
+              "label": "Miner setup requirements",
+              "url": "https://github.com/taostat/gm-miner/blob/v0.6.20/docs/bedrock-runtime-setup.md"
+            },
+            {
+              "label": "SayGM mainnet registry",
+              "url": "https://registry.saygm.com/model-bindings/bedrock/v2"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-update",
+            "consequence": "Miners can serve supported Claude models through Bedrock Runtime after regional checks.",
+            "evidence": "Tagged miner release, adapter change, setup guide and mainnet registry revision 24.",
+            "scope": "SN28 miners",
+            "uncertainty": "No verified request count or adoption figure.",
+            "adjacentRatingReason": "The release gives miners another way to serve Claude. Actual use and revenue remain unverified."
+          }
+        }
+      ]
     },
     {
       "netuid": 75,
@@ -1700,6 +1736,7 @@
     "SN114 bitts.io redirects its 19% burn share to miners",
     "Finney changes its administrative signing address",
     "A single SN4 Targon unstake returns 1,411 TAO",
+    "SN28 SayGM adds an AWS Bedrock Runtime option for Claude miners",
     "Burns review",
     "SN53 Engy’s annualized buybacks and Gamma purchases fall 49%",
     "SN78 Sentinel adds encrypted chat tools to its code",
@@ -1720,6 +1757,6 @@
     ]
   },
   "publishedAt": "2026-12-22T15:15:52.202064+00:00",
-  "correctedAt": "2026-12-22T15:50:16.488808+00:00",
-  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001. Updated SN120 with Affine’s payment pause notice and the conflicting instructions in its miner guide."
+  "correctedAt": "2026-12-22T15:59:51.174481+00:00",
+  "correctionNote": "Added SN82 Noah’s forecast and reporting changes. Updated the indexed eTAO review through block 9,779,001. Updated SN120 with Affine’s payment pause notice and the conflicting instructions in its miner guide. Added SN28’s December 21 miner release and checked its mainnet model list on December 22."
 }
