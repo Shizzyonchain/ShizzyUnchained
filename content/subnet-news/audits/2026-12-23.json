@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "checkedAt": "2026-12-23T15:41:09.837079+00:00",
+  "checkedAt": "2026-12-23T16:14:17.792764+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3594,9 +3594,9 @@
       "rubricVersion": "2026-11-11",
       "claimType": "software",
       "consequence": "SN137 Prexon AI adds the scores behind model verdicts to its code",
-      "evidence": "History update",
+      "evidence": "History update, Scoring change, How Prexon weights costs",
       "scope": "SN137",
-      "uncertainty": "The source confirms the feature in code only.",
+      "uncertainty": "The team published code. A rollout date remains unconfirmed.",
       "adjacentRatingReason": "Miners can inspect what decided a comparison once the update reaches their service."
     },
     {
@@ -3607,11 +3607,29 @@
       "scope": "SN134",
       "uncertainty": "One report does not establish a service outage.",
       "adjacentRatingReason": "The credit option gives users a way to pay for queries. There is no verified usage total."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "service",
+      "consequence": "SN92 REAX documents how its own API handles text and images",
+      "evidence": "December 23 model card, Hosting rules and status, Decision Index, Dated scores",
+      "scope": "SN92",
+      "uncertainty": "The operator describes its checks. They do not guarantee that an administrator can never see a request.",
+      "adjacentRatingReason": "Developers can check which machines qualify and what happens to requests when none are available."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "routine-competition",
+      "consequence": "SN129 Microtensor cuts its document test from 300 pages to 195",
+      "evidence": "Exam changes, Accepted formats, Competition rules",
+      "scope": "SN129",
+      "uncertainty": "The published rules describe the award. Actual payouts require separate evidence.",
+      "adjacentRatingReason": "The test and file requirements affect miners in this round. The rules alone do not identify a winner."
     }
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-23T15:41:09.837079+00:00",
+    "checkedAt": "2026-12-23T16:14:17.792764+00:00",
     "lead": "Bittensor lets holders redeem beta basket shares directly for TAO",
     "rationale": "Protocol change to redeem beta basket shares directly for TAO. Confirmed runtime activation and implementation.",
     "alternatives": [
@@ -3630,6 +3648,7 @@
       "SN118 HeyDitto switches from recycling to burning 37.5% of emissions",
       "Burns review",
       "SN90 KubeTEE reports pausing access to REAX 1.5",
+      "SN92 REAX documents how its own API handles text and images",
       "SN22 Desearch reports 2.7 million API requests in November",
       "SN41 Almanac ties miner rewards to trading performance over 30 days",
       "SN70 Fugal raises the miner share to 52.85%",
@@ -3643,6 +3662,7 @@
       "SN76 Ormas says it resumed grading public jobs",
       "SN134 Chain Insights opens query credits to users",
       "SN57 Roa enables Gamma payments",
+      "SN129 Microtensor cuts its document test from 300 pages to 195",
       "SN116 Carbon doubles the time limit for one CPU test",
       "SN137 Prexon AI adds the scores behind model verdicts to its code",
       "SN28 SayGM updates how it keeps idle Chutes connections ready",
@@ -3711,6 +3731,12 @@
       },
       {
         "headline": "SN90 KubeTEE reports pausing access to REAX 1.5",
+        "classification": "news",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN92 REAX documents how its own API handles text and images",
         "classification": "news",
         "section": "news",
         "disposition": "selected"
@@ -3794,6 +3820,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN129 Microtensor cuts its document test from 300 pages to 195",
+        "classification": "news",
+        "section": "briefs",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN116 Carbon doubles the time limit for one CPU test",
         "classification": "news",
         "section": "briefs",
@@ -3824,15 +3856,15 @@
     "finalizedCutoff": "2026-12-23T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "Initial edition and one linked roundup verified on December 23. The added SN50 story covers work released before the editorial cutoff.",
+    "publicationStatus": "The December 23 report and single roundup are live. The SN50, SN92, SN129 and SN137 follow-ups cover evidence available by the original cutoff.",
     "gap": "See the listed source and archive gaps.",
     "initialPublicationTimestamp": "2026-12-23T15:15:26.707184+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 448,
+    "IN_PROGRESS": 418,
     "BLOCKED": 3,
     "MISSING": 110,
-    "DONE": 4
+    "DONE": 35
   }
 }

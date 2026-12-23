@@ -527,7 +527,43 @@
     {
       "netuid": 92,
       "name": "REAX",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN92 REAX documents how its own API handles text and images",
+          "summary": "On December 23, Decision Models said its REAX 1.5 API runs text and image requests only on hardware in the EU that passes a security check called attestation. If no verified machine is free, the service returns an error without charging the user. KubeTEE’s pause applies to its separate service.\n\nREAX 1.5 scored 74.03 on the December 21 Hugging Face Decision Index, which tested it on 110,201 requests.",
+          "rating": 3,
+          "ratingReason": "Developers can check which machines qualify and what happens to requests when none are available.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "December 23 model card",
+              "url": "https://huggingface.co/decisionmodels/REAX-1.5/blob/f9384a591deb9b080f3f4cdda053706565b4ff5a/README.md"
+            },
+            {
+              "label": "Hosting rules and status",
+              "url": "https://decisionmodels.io/tee"
+            },
+            {
+              "label": "Decision Index",
+              "url": "https://huggingface.co/spaces/multimodalart/jev-decision-index"
+            },
+            {
+              "label": "Dated scores",
+              "url": "https://decisionmodels.io/benchmarks"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service",
+            "consequence": "SN92 REAX documents how its own API handles text and images",
+            "evidence": "December 23 model card, Hosting rules and status, Decision Index, Dated scores",
+            "scope": "SN92",
+            "uncertainty": "The operator describes its checks. They do not guarantee that an administrator can never see a request.",
+            "adjacentRatingReason": "Developers can check which machines qualify and what happens to requests when none are available."
+          }
+        }
+      ]
     },
     {
       "netuid": 2,
@@ -1191,7 +1227,39 @@
     {
       "netuid": 129,
       "name": "Microtensor",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN129 Microtensor cuts its document test from 300 pages to 195",
+          "summary": "Microtensor removed tables, scans and handwriting from its page parsing exam on December 22. Miners can now submit models in either BF16 or F32 format. The rules award the entire miner share to one eligible winner. If nobody qualifies, the subnet burns that share.",
+          "rating": 2,
+          "ratingReason": "The test and file requirements affect miners in this round. The rules alone do not identify a winner.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Exam changes",
+              "url": "https://github.com/microtensor-io/microtensor-document-intelligence/commit/61d91dd636f12fca01f069cc8f935301f2f59503"
+            },
+            {
+              "label": "Accepted formats",
+              "url": "https://github.com/microtensor-io/microtensor-document-intelligence/commit/386cf3e7d7111b1af479c5e145d3c42c1eaf1934"
+            },
+            {
+              "label": "Competition rules",
+              "url": "https://github.com/microtensor-io/microtensor-document-intelligence/blob/386cf3e7d7111b1af479c5e145d3c42c1eaf1934/doc_parse-4b-general-v1/ARENA.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "SN129 Microtensor cuts its document test from 300 pages to 195",
+            "evidence": "Exam changes, Accepted formats, Competition rules",
+            "scope": "SN129",
+            "uncertainty": "The published rules describe the award. Actual payouts require separate evidence.",
+            "adjacentRatingReason": "The test and file requirements affect miners in this round. The rules alone do not identify a winner."
+          }
+        }
+      ]
     },
     {
       "netuid": 136,
@@ -1338,7 +1406,7 @@
       "updates": [
         {
           "headline": "SN137 Prexon AI adds the scores behind model verdicts to its code",
-          "summary": "A December 23 change lets miners see the reason for a verdict, the prompts used in each task group and how both models scored. The team added those details to the model history in its code. A rollout date for all users remains unconfirmed.",
+          "summary": "On December 22, Prexon changed its Qwen4 competition code to account for how much computing time each step takes when comparing entries. On December 23, it added the reason for each verdict, the prompts and both models’ scores to the history. A rollout date for all users remains unconfirmed.",
           "rating": 2,
           "ratingReason": "Miners can inspect what decided a comparison once the update reaches their service.",
           "status": "verified",
@@ -1347,15 +1415,23 @@
             {
               "label": "History update",
               "url": "https://github.com/prexon-ai/prexon-subnet/commit/fc515d7c3db29e1b2d2397053433e0a7622280d5"
+            },
+            {
+              "label": "Scoring change",
+              "url": "https://github.com/prexon-ai/prexon-subnet/commit/6dd27da5d40576c1be1d06f871f853eb0da28cbc"
+            },
+            {
+              "label": "How Prexon weights costs",
+              "url": "https://github.com/prexon-ai/prexon-subnet/commit/610ff69702452bcf5f0bae05bfdd73e847aa0bc8"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "software",
             "consequence": "SN137 Prexon AI adds the scores behind model verdicts to its code",
-            "evidence": "History update",
+            "evidence": "History update, Scoring change, How Prexon weights costs",
             "scope": "SN137",
-            "uncertainty": "The source confirms the feature in code only.",
+            "uncertainty": "The team published code. A rollout date remains unconfirmed.",
             "adjacentRatingReason": "Miners can inspect what decided a comparison once the update reaches their service."
           }
         }
@@ -1569,6 +1645,7 @@
     "SN118 HeyDitto switches from recycling to burning 37.5% of emissions",
     "Burns review",
     "SN90 KubeTEE reports pausing access to REAX 1.5",
+    "SN92 REAX documents how its own API handles text and images",
     "SN22 Desearch reports 2.7 million API requests in November",
     "SN41 Almanac ties miner rewards to trading performance over 30 days",
     "SN70 Fugal raises the miner share to 52.85%",
@@ -1582,6 +1659,7 @@
     "SN76 Ormas says it resumed grading public jobs",
     "SN134 Chain Insights opens query credits to users",
     "SN57 Roa enables Gamma payments",
+    "SN129 Microtensor cuts its document test from 300 pages to 195",
     "SN116 Carbon doubles the time limit for one CPU test",
     "SN137 Prexon AI adds the scores behind model verdicts to its code",
     "SN28 SayGM updates how it keeps idle Chutes connections ready",
