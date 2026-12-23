@@ -364,7 +364,39 @@
     {
       "netuid": 50,
       "name": "Synth",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN50 Synth opens a public test of trading strategies",
+          "summary": "Synth now lets anyone compare how three strategies use its forecasts across 13 Hyperliquid markets. The tracker shows what each strategy would have earned or lost after fees and funding. It simulates trades without placing real orders.",
+          "rating": 3,
+          "ratingReason": "Anyone can inspect the rules and compare results. The simulator does not show how the strategies would perform with real money.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Strategy tracker",
+              "url": "https://synth.arbos.life/strategy/"
+            },
+            {
+              "label": "Simulation rules",
+              "url": "https://github.com/unarbos/synth/blob/d88c9376c30bc02ae07feecf890ca7c6802114d4/strategy/README.md"
+            },
+            {
+              "label": "Two new strategies",
+              "url": "https://github.com/unarbos/synth/commit/d88c9376c30bc02ae07feecf890ca7c6802114d4"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN50 Synth opens a public test of trading strategies",
+            "evidence": "Strategy tracker, Simulation rules, Two new strategies",
+            "scope": "SN50",
+            "uncertainty": "Simulated results only. Any future competition remains separate.",
+            "adjacentRatingReason": "Anyone can inspect the rules and compare results. The simulator does not show how the strategies would perform with real money."
+          }
+        }
+      ]
     },
     {
       "netuid": 112,
@@ -1495,7 +1527,7 @@
     },
     {
       "headline": "Subnet registrations and deregistrations",
-      "summary": "Finney recorded zero registrations, zero deregistrations and zero re-registrations in 7,200 consecutive blocks. The review runs from block 9,779,002 on December 22 at 15:14:36 UTC through block 9,786,201 on December 23 at 15:14:24 UTC. SN44 kept its slot when it changed names. Earlier removal history before block 9,714,240 remains incomplete.",
+      "summary": "Finney recorded zero registrations, zero deregistrations and zero re-registrations in 7,200 consecutive blocks. The review runs from block 9,779,002 on December 22 at 15:14:36 UTC through block 9,786,201 on December 23 at 15:14:24 UTC. SN44 kept its slot when it changed names. Earlier removal history before block 9,713,940 remains incomplete.",
       "rating": 2,
       "ratingReason": "The check distinguishes a change of name from a new registration.",
       "status": "verified",
@@ -1544,6 +1576,7 @@
     "Opentensor Federation extends the hackathon deadline to January 19",
     "SN91 Cascade lists a financial forecasting model on Ephemeris",
     "SN51 Lium fixes a startup problem with encrypted storage",
+    "SN50 Synth opens a public test of trading strategies",
     "SN81 Reliquary lists batch testing and training as open to everyone",
     "SN38 ChronoLLM adds an option to run its validator in a secure CPU environment",
     "SN76 Ormas says it resumed grading public jobs",
@@ -1560,7 +1593,7 @@
     ],
     "gaps": [
       "The eTAO transaction index and the full historical block scan have different coverage. The older block scan remains incomplete.",
-      "Historical burns after block 9,543,798 and earlier subnet removals before block 9,714,240 have gaps.",
+      "Historical burns after block 9,543,798 and earlier subnet removals before block 9,713,940 have gaps.",
       "Discord, project, partner and fund coverage is partial. Some source links require a Discord login."
     ]
   },
