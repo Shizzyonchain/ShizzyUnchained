@@ -2,7 +2,7 @@ import Activity from "./activity";
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "../../data/gamma.json";
-import config from "../../../public/evidence/gamma-enabled-9785826.json";
+import config from "../../../public/evidence/gamma-enabled-9786201.json";
 import activity from "../../data/gamma-activity.json";
 import { withSocialMetadata } from "../../lib/social-metadata";
 import { SubnetNewsHeader } from "../subnet-news-header";
@@ -43,10 +43,10 @@ export default function GammaPage() {
     <h2>{config.rows.length} subnets enabled for Gamma on December 23</h2>
     <p>At block {config.block.toLocaleString("en-US")} on {new Date(config.chainTime).toISOString().slice(0,10)} UTC, {config.rows.filter(row=>row.providers.length).length} had a service listing. A listing alone does not show whether anyone paid for the service.</p>
     <p><a href="https://taostats.io/extrinsic/9779593-0009">Roa (SN57) enabled Gamma</a> on December 22. It had no service listed at the December 23 check. Of the 43 enabled subnets, 10 had no published service address.</p>
-    <p><strong>December 22 to 23</strong> · We verified <a href="/evidence/gamma-spending-2026-12-23.json">257 spending events</a> across 11 subnets in blocks 9,778,627 through 9,785,826. SN24 accounted for 109, SN116 for 58 and SN64 for 38. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-22-freeze.json">Earlier snapshot</a></p>
+    <p><strong>December 22 to 23</strong> · We verified <a href="/evidence/gamma-spending-2026-12-23-freeze.json">244 spending events</a> across 11 subnets in blocks 9,779,002 through 9,786,201. SN24 accounted for 104, SN116 for 57 and SN64 for 35. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-22-freeze.json">Earlier snapshot</a></p>
       <details><summary>See the enabled subnets and their listings</summary>
       <ul>{config.rows.map(row=><li key={row.netuid}>SN{row.netuid} · {row.name} · {row.providers.length ? "Service listed" : "No service listed"}</li>)}</ul>
-      <a href="/evidence/gamma-enabled-9785826.json">View finalized configuration</a>
+      <a href="/evidence/gamma-enabled-9786201.json">View finalized configuration</a>
     </details>
     <p>Activity, balances and provider profiles below reflect the earlier review on {displayDate}. Newer activity appears in the tracker above.</p>
   </section>
