@@ -18,6 +18,15 @@ def stake(name, sn, tao, alpha=100, cold="cold"):
 SUCCESS = event("ExtrinsicSuccess", {}, "System")
 
 
+def test_runtime_602_basket_redemption_does_not_double_count_swaps_or_root_payouts():
+    redeemed = event("BasketRedeemed", {
+        "hotkey": "hot", "coldkey": "cold", "shares": 10, "tao": 150, "remaining_shares": 0
+    })
+    sold = event("BasketSwapped", {"origin_netuid": 12, "destination_netuid": 0, "tao_mid": 100})
+    assert trade_totals([redeemed, SUCCESS]) == {"buy": 0, "sell": 0, "trades": 0}
+    assert trade_totals([sold, redeemed, SUCCESS]) == {"buy": 0, "sell": 100, "trades": 1}
+
+
 def test_trades_use_native_amounts_exclude_root_failed_and_explicit_alpha_fees():
     rows = [
         stake("StakeAdded", 1, 5000000000),
