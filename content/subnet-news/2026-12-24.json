@@ -139,7 +139,7 @@
       "updates": [
         {
           "headline": "SN120 Affine raises miners’ share from 10% to 25%",
-          "summary": "At 01:54 UTC on December 24, Affine raised the share of emissions going to miners to 25% and lowered the burn allocation from 80% to 65%. Validators kept 10% and the owner share stayed at zero. The change follows an earlier increase to 10% for miners.",
+          "summary": "At 01:54 UTC on December 24, Affine raised the share of emissions going to miners to 25% and lowered the burn allocation from 80% to 65%. Validators kept 10% and the owner share stayed at zero. The change follows an earlier increase to 10% for miners.\n\nAffine also reopened its Generator competition on December 24. Miners submit math problems that challenge the model without stumping it every time. Generator receives 10% of the miner allocation. Affine’s status page confirmed that submissions and payments had reopened after the December 22 pause.",
           "rating": 4,
           "ratingReason": "An additional 15 percentage points of emissions now go to miners across the subnet.",
           "status": "verified",
@@ -152,6 +152,14 @@
             {
               "label": "Emission history",
               "url": "https://shizzyunchained.com/subnet-news/etao"
+            },
+            {
+              "label": "Generator rules",
+              "url": "https://github.com/AffineFoundation/affine/commit/f372261bdaf5d2d4405516774e05654b8db2b900"
+            },
+            {
+              "label": "Mining status",
+              "url": "https://affine.io/public/mining.json"
             }
           ],
           "ratingAssessment": {
@@ -1246,7 +1254,7 @@
     },
     {
       "headline": "Subnet registrations and deregistrations",
-      "summary": "SN143 registered on December 24 at 07:01:48 UTC in block 9,790,938, event 494. The new subnet had no registered name at the time and took a new slot. Finney recorded one registration, zero deregistrations and zero re-registrations across 7,200 consecutive blocks, from 9,786,202 on December 23 at 15:14:36 UTC through 9,793,401 on December 24 at 15:14:24 UTC. Earlier removal history before block 9,712,500 remains incomplete.",
+      "summary": "SN143 registered on December 24 at 07:01:48 UTC in block 9,790,938, event 494. The new subnet had no registered name at the time and took a new slot. Finney recorded one registration, zero deregistrations and zero re-registrations across 7,200 consecutive blocks, from 9,786,202 on December 23 at 15:14:36 UTC through 9,793,401 on December 24 at 15:14:24 UTC. A separate check of December 13 from 08:41 to 09:30 UTC found no changes in blocks 9,712,250 to 9,712,499. Earlier removal history remains incomplete.",
       "rating": 3,
       "ratingReason": "A new slot increases the number of subnets without replacing an existing one.",
       "status": "verified",
@@ -1275,6 +1283,14 @@
         {
           "label": "End block",
           "url": "https://taostats.io/block/9793401"
+        },
+        {
+          "label": "December 13 start",
+          "url": "https://taostats.io/block/9712250"
+        },
+        {
+          "label": "December 13 end",
+          "url": "https://taostats.io/block/9712499"
         }
       ],
       "ratingAssessment": {
@@ -1286,12 +1302,48 @@
         "uncertainty": "Counts apply only to the stated range.",
         "adjacentRatingReason": "A new slot increases the number of subnets without replacing an existing one."
       }
+    },
+    {
+      "headline": "Const highlights three ways miners contribute to AI research",
+      "summary": "On December 24, Bittensor co-founder Const highlighted three projects where miners earn rewards for improving a shared result. On SN120 Affine, miners submit training batches for a 35-billion-parameter model. SN3 Teutonic combines contributions from different miners as it trains its own model. SN50 Synth tests whether adding a miner’s forecasts improves the group’s predictions of Bitcoin prices.",
+      "rating": 3,
+      "ratingReason": "The comparison explains how the three projects measure a useful contribution. Their work was already underway.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Const’s December 24 post",
+          "url": "https://x.com/const_reborn/status/2136102464998842779"
+        },
+        {
+          "label": "Affine miner results",
+          "url": "https://affine.io/live#miners"
+        },
+        {
+          "label": "Teutonic training rounds",
+          "url": "https://teutonic.ai/"
+        },
+        {
+          "label": "Synth scoring",
+          "url": "https://synth.arbos.life/"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "research",
+        "consequence": "Const highlights three ways miners contribute to AI research",
+        "evidence": "Original dated announcement and three project dashboards.",
+        "scope": "SN120, SN3, SN50",
+        "uncertainty": "The projects already existed. No performance forecasts included.",
+        "adjacentRatingReason": "The post explains active research without announcing a network change."
+      }
     }
   ],
   "storyOrder": [
     "SN4 Targon lets AI agents pay for private computing with Gamma",
     "SN22 Desearch pauses rewards for crawling the web",
     "SN120 Affine raises miners’ share from 10% to 25%",
+    "Const highlights three ways miners contribute to AI research",
     "SN44 Autonomy records a lock of 185,087 alpha",
     "SN131 Unidroid accepts Gamma for service credits",
     "Subnet registrations and deregistrations",
@@ -1316,9 +1368,11 @@
     ],
     "gaps": [
       "The eTAO transaction index and the full historical block scan have different coverage. The older block scan remains incomplete.",
-      "Historical burns after block 9,543,798 and earlier subnet removals before block 9,712,500 have gaps.",
+      "Historical burns after block 9,543,798 and earlier subnet removals before block 9,712,250 have gaps.",
       "Discord, project, partner and fund coverage is partial. The official Discord required sign-in. Some social feeds and older sources remain unavailable."
     ]
   },
-  "publishedAt": "2026-12-24T15:15:39.829799+00:00"
+  "publishedAt": "2026-12-24T15:15:39.829799+00:00",
+  "correctedAt": "2026-12-24T15:29:59.231403+00:00",
+  "correctionNote": "Updated with Affine’s reopened competition, Const’s research overview and a separate check of 250 earlier blocks."
 }
