@@ -1,0 +1,1324 @@
+{
+  "version": 1,
+  "date": "2026-12-24",
+  "title": "Subnet News - December 24, 2026",
+  "coverageStart": "2026-12-23T15:14:24+00:00",
+  "coverageEnd": "2026-12-24T15:14:24+00:00",
+  "summary": "Targon lets AI agents pay for private computing with Gamma. Desearch paused web crawling rewards, Affine raised the miner share to 25% and SN143 joined Bittensor.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "SN51 Lium updates its checks for machines with up to 16 GPUs",
+          "summary": "Lium changed its validator code on December 24 to test machines with nine to 16 graphics processors in two groups. The change lets validators check larger servers. It does not show how many are available to rent.",
+          "rating": 2,
+          "ratingReason": "The change expands the size of machine that validators can test.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Validation update",
+              "url": "https://github.com/Datura-ai/lium-io/commit/1ab6178ed5040a49e00e02c407436a663d1d90f5"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN51 Lium updates its checks for machines with up to 16 GPUs",
+            "evidence": "Validation update",
+            "scope": "SN51",
+            "uncertainty": "Availability depends on providers and deployment.",
+            "adjacentRatingReason": "The change expands the size of machine that validators can test."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": [
+        {
+          "headline": "SN64 Chutes fixes a problem starting large computing jobs",
+          "summary": "Chutes released version 1.6.2 of its server software on December 23. The previous checks could reject jobs on machines with more than about 230 virtual CPUs, including a B300 configuration with 252. The fix lets affected operators start those jobs after they upgrade.",
+          "rating": 3,
+          "ratingReason": "Operators of large machines can resolve a documented failure to accept jobs.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Release notes",
+              "url": "https://github.com/chutesai/sek8s/releases/tag/v1.6.2"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN64 Chutes fixes a problem starting large computing jobs",
+            "evidence": "Release notes",
+            "scope": "SN64",
+            "uncertainty": "The release does not confirm installation on every machine.",
+            "adjacentRatingReason": "Operators of large machines can resolve a documented failure to accept jobs."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": [
+        {
+          "headline": "SN4 Targon lets AI agents pay for private computing with Gamma",
+          "summary": "Targon announced on December 23 that an agent can use a Bittensor hotkey to pay for a confidential virtual machine or sandbox. Each SN4 Gamma buys $1 of Targon credit. An agent with a funded hotkey can rent computing power through the API without a credit card or a person signing in.",
+          "rating": 4,
+          "ratingReason": "Agents can pay for and start private workloads using a subnet token. The team has documented the payment steps.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Targon announcement",
+              "url": "https://x.com/TargonCompute/status/2135819129307148644"
+            },
+            {
+              "label": "Payment guide",
+              "url": "https://docs.targon.com/guides/how-to-pay"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN4 Targon lets AI agents pay for private computing with Gamma",
+            "evidence": "Targon announcement, Payment guide",
+            "scope": "SN4",
+            "uncertainty": "The release provides no measure of customer demand.",
+            "adjacentRatingReason": "Agents can pay for and start private workloads using a subnet token. The team has documented the payment steps."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": [
+        {
+          "headline": "SN8 Vanta adds a cushion for price changes when opening accounts",
+          "summary": "Vanta changed its standard account code on December 23 to request 3% less collateral than the quote at opening. A small drop in the token price between the quote and the transaction could previously block the account from opening.",
+          "rating": 2,
+          "ratingReason": "The change targets failed account openings during small price moves.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Account change",
+              "url": "https://github.com/taoshidev/vanta-network/commit/afe9855430a86f01e4eebd644aa5e943bba1e67a"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN8 Vanta adds a cushion for price changes when opening accounts",
+            "evidence": "Account change",
+            "scope": "SN8",
+            "uncertainty": "This is a change in the code. Deployment timing is unconfirmed.",
+            "adjacentRatingReason": "The change targets failed account openings during small price moves."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine raises miners’ share from 10% to 25%",
+          "summary": "At 01:54 UTC on December 24, Affine raised the share of emissions going to miners to 25% and lowered the burn allocation from 80% to 65%. Validators kept 10% and the owner share stayed at zero. The change follows an earlier increase to 10% for miners.",
+          "rating": 4,
+          "ratingReason": "An additional 15 percentage points of emissions now go to miners across the subnet.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Finalized transaction",
+              "url": "https://taostats.io/extrinsic/9789403-0014"
+            },
+            {
+              "label": "Emission history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN120 Affine raises miners’ share from 10% to 25%",
+            "evidence": "Finalized transaction, Emission history",
+            "scope": "SN120",
+            "uncertainty": "An allocation sets the split. Actual payouts depend on performance.",
+            "adjacentRatingReason": "An additional 15 percentage points of emissions now go to miners across the subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 44,
+      "name": "Autonomy",
+      "updates": [
+        {
+          "headline": "SN44 Autonomy records a lock of 185,087 alpha",
+          "summary": "A holder locked 185,087.24 SN44 alpha at 05:08 UTC on December 24. Autonomy described the lock as permanent. The signing wallet differs from the registered owner wallet, so the transaction alone cannot establish how much of the owner’s balance is locked.",
+          "rating": 3,
+          "ratingReason": "A sizable lock is confirmed, but the identity and share of the owner balance remain unverified.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Stake lock",
+              "url": "https://taostats.io/extrinsic/9790372-0013"
+            },
+            {
+              "label": "Autonomy statement",
+              "url": "https://x.com/webuildautonomy/status/2136030349096575434"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "stake",
+            "consequence": "SN44 Autonomy records a lock of 185,087 alpha",
+            "evidence": "Stake lock, Autonomy statement",
+            "scope": "SN44",
+            "uncertainty": "The team supplied the duration claim.",
+            "adjacentRatingReason": "A sizable lock is confirmed, but the identity and share of the owner balance remain unverified."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "Arbos",
+      "updates": [
+        {
+          "headline": "SN66 Arbos changes its operating key",
+          "summary": "On December 24 Arbos replaced the hotkey tied to subnet operations. The owner coldkey stayed the same, so control of the subnet remains with the same registered wallet.",
+          "rating": 2,
+          "ratingReason": "The operating key changed while the owner account remained in place.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Hotkey change",
+              "url": "https://taostats.io/event/9790874-0341"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "operations",
+            "consequence": "SN66 Arbos changes its operating key",
+            "evidence": "Hotkey change",
+            "scope": "SN66",
+            "uncertainty": "The event does not explain the reason for rotation.",
+            "adjacentRatingReason": "The operating key changed while the owner account remained in place."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": [
+        {
+          "headline": "SN81 Reliquary fixes a bug that counted failed starts as attempts",
+          "summary": "A December 24 code change prevents a failed connection to the training gateway from using up a miner’s attempt. That leaves the attempt available for a retry once the update reaches the service.",
+          "rating": 2,
+          "ratingReason": "This protects a specific training attempt when the connection fails.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Code change",
+              "url": "https://github.com/reliquadotai/reliquary/commit/bcbe3f60569a839ab44679a0cce88c81651e3ec6"
+            },
+            {
+              "label": "Training app",
+              "url": "https://app.reliqua.ai/home"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN81 Reliquary fixes a bug that counted failed starts as attempts",
+            "evidence": "Code change, Training app",
+            "scope": "SN81",
+            "uncertainty": "The change does not establish refunds for past failures.",
+            "adjacentRatingReason": "This protects a specific training attempt when the connection fails."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": [
+        {
+          "headline": "SN97 Ingot changes its owner wallet",
+          "summary": "Finney recorded a change to Ingot’s owner coldkey on December 24 at 13:31 UTC. The operating hotkey stayed the same. The chain confirms a new wallet but gives no reason for the change.",
+          "rating": 3,
+          "ratingReason": "The account controlling the subnet has changed. The event alone cannot establish a sale.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Owner change",
+              "url": "https://taostats.io/extrinsic/9792884-0016"
+            },
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2136092416604016746"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "ownership",
+            "consequence": "SN97 Ingot changes its owner wallet",
+            "evidence": "Owner change, Tensia alert",
+            "scope": "SN97",
+            "uncertainty": "The identity behind either account is unconfirmed.",
+            "adjacentRatingReason": "The account controlling the subnet has changed. The event alone cannot establish a sale."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": [
+        {
+          "headline": "SN22 Desearch pauses rewards for crawling the web",
+          "summary": "Desearch said on December 23 that it paused crawling rewards after collecting 3.3 billion URLs in seven days. In the next phase, miners can improve the sources, ranking or passages used in search results. To earn rewards, their changes must beat the existing system and win adoption by Desearch.",
+          "rating": 4,
+          "ratingReason": "The team has changed what miners must deliver to get paid across the subnet.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Desearch announcement",
+              "url": "https://x.com/desearch_ai/status/2135761261279478202"
+            },
+            {
+              "label": "The TAO Daily",
+              "url": "https://taodaily.io/desearch-sn22-shifts-rewards-from-more-pages-to-better-answers-after-3-3-billion-url-crawl/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN22 Desearch pauses rewards for crawling the web",
+            "evidence": "Desearch announcement, The TAO Daily",
+            "scope": "SN22",
+            "uncertainty": "The crawl total comes from the team. The announcement does not establish future earnings.",
+            "adjacentRatingReason": "The team has changed what miners must deliver to get paid across the subnet."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "SN116 Carbon tests physics models together in Atlas",
+          "summary": "Carbon introduced Atlas on December 24 as an internal system that runs winning models together around the clock. It compares their results with full 3D physics simulations. The team uses the differences to calibrate its tests and design harder challenges for miners.",
+          "rating": 3,
+          "ratingReason": "The combined tests show where individual winners fall short when used together.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Carbon overview",
+              "url": "https://x.com/carbonphysicsai/status/2136101677266567414"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "testing",
+            "consequence": "SN116 Carbon tests physics models together in Atlas",
+            "evidence": "Carbon overview",
+            "scope": "SN116",
+            "uncertainty": "Carbon describes an internal system. No customer deployment was announced.",
+            "adjacentRatingReason": "The combined tests show where individual winners fall short when used together."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": [
+        {
+          "headline": "SN131 Unidroid accepts Gamma for service credits",
+          "summary": "Unidroid enabled Gamma payments on December 23 at 16:01 UTC. Its service lists one SN131 Gamma for $1 of credit on a linked hotkey. Two transactions recorded spending of 40 and 2.48 Gamma shortly after activation.",
+          "rating": 3,
+          "ratingReason": "The payment option has recorded use. Two payments are too few to establish broader demand.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Activation",
+              "url": "https://taostats.io/extrinsic/9786438-0033"
+            },
+            {
+              "label": "Service terms",
+              "url": "https://api.unidroid.ai/v1/gamma/service.json"
+            },
+            {
+              "label": "First spend",
+              "url": "https://taostats.io/extrinsic/9786480-0022"
+            },
+            {
+              "label": "Second spend",
+              "url": "https://taostats.io/extrinsic/9786592-0010"
+            },
+            {
+              "label": "Gamma directory",
+              "url": "https://shizzyunchained.com/subnet-news/gamma"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service",
+            "consequence": "SN131 Unidroid accepts Gamma for service credits",
+            "evidence": "Activation, Service terms, First spend, Second spend, Gamma directory",
+            "scope": "SN131",
+            "uncertainty": "Payment counts do not identify unique customers or net revenue.",
+            "adjacentRatingReason": "The payment option has recorded use. Two payments are too few to establish broader demand."
+          }
+        },
+        {
+          "headline": "SN131 Unidroid sets a robot training challenge with 60 hidden tasks",
+          "summary": "Unidroid outlined its second phase on December 23. Miners train a π0.5 model for a Franka robot arm using 60 public tasks. Another 60 hidden tasks test whether the model can handle unfamiliar work. Uploads close January 2 at 11:00 UTC.",
+          "rating": 3,
+          "ratingReason": "Miners have a new set of tasks and a separate test for performance beyond the training set.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Unidroid rules",
+              "url": "https://x.com/UnidroidAI/status/2135827786694607322"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition",
+            "consequence": "SN131 Unidroid sets a robot training challenge with 60 hidden tasks",
+            "evidence": "Unidroid rules",
+            "scope": "SN131",
+            "uncertainty": "The schedule comes from the organizer.",
+            "adjacentRatingReason": "Miners have a new set of tasks and a separate test for performance beyond the training set."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 141,
+      "name": "TensorArx",
+      "updates": []
+    },
+    {
+      "netuid": 140,
+      "name": "Honmono",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": [
+        {
+          "headline": "SN132 Kitani lets operators select individual hotkeys for paid work",
+          "summary": "Kitani added an option in its code on December 23 for verified operators to put individual hotkeys on the list for paid Open tasks. Each operator can choose which of its keys to include. Selection for work remains separate.",
+          "rating": 2,
+          "ratingReason": "The option gives operators finer control over eligibility.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Eligibility update",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/8096c7b6e66a0c0e3da6260bb60531570bc4ab18"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN132 Kitani lets operators select individual hotkeys for paid work",
+            "evidence": "Eligibility update",
+            "scope": "SN132",
+            "uncertainty": "Joining the list does not guarantee paid work.",
+            "adjacentRatingReason": "The option gives operators finer control over eligibility."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": [
+        {
+          "headline": "SN139 Tisney moves one percentage point from validators to the owner",
+          "summary": "At 06:47 UTC on December 24, Tisney raised the owner share of emissions from 25% to 26% and reduced the validator share from 39% to 38%. The miner share stayed at 36%.",
+          "rating": 3,
+          "ratingReason": "The change shifts a small portion of recurring rewards between two groups.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Allocation transaction",
+              "url": "https://taostats.io/extrinsic/9790865-0007"
+            },
+            {
+              "label": "Emission history",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN139 Tisney moves one percentage point from validators to the owner",
+            "evidence": "Allocation transaction, Emission history",
+            "scope": "SN139",
+            "uncertainty": "The percentages do not predict the value of payouts.",
+            "adjacentRatingReason": "The change shifts a small portion of recurring rewards between two groups."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 142,
+      "name": "RADiant",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    },
+    {
+      "netuid": 143,
+      "name": "SN143",
+      "updates": []
+    }
+  ],
+  "ecosystem": [
+    {
+      "headline": "TaoStats adds a breakdown of TAO flow by subnet",
+      "summary": "On December 23 TaoStats introduced a table showing how much TAO flow counts toward a subnet’s ranking and how much is still waiting to mature. Readers can compare seven days of flows and check the status of the ranking rule. The table showed the rule was off during this review.",
+      "rating": 3,
+      "ratingReason": "Readers can distinguish credited amounts from pending amounts and see the rule’s status.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "TaoStats release",
+          "url": "https://x.com/taostats/status/2135764420504748204"
+        },
+        {
+          "label": "TAO Flow table",
+          "url": "https://taostats.io/subnets"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "analytics",
+        "consequence": "TaoStats adds a breakdown of TAO flow by subnet",
+        "evidence": "TaoStats release, TAO Flow table",
+        "scope": "Finney",
+        "uncertainty": "A new chart does not activate a network rule.",
+        "adjacentRatingReason": "Readers can distinguish credited amounts from pending amounts and see the rule’s status."
+      }
+    },
+    {
+      "headline": "Taoswap shows what traders could get back on open positions",
+      "summary": "On December 23 Taoswap added open longs and shorts to its wallet portfolio. Traders can see an estimate of what they would receive on closing a position, including collateral, profit or loss and interest.",
+      "rating": 3,
+      "ratingReason": "Wallet holders can compare their estimated proceeds against their collateral in one view.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Taoswap release",
+          "url": "https://x.com/taoswap_org/status/2135830858779283664"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product",
+        "consequence": "Taoswap shows what traders could get back on open positions",
+        "evidence": "Taoswap release",
+        "scope": "Finney",
+        "uncertainty": "Prices and final execution may change the amount.",
+        "adjacentRatingReason": "Wallet holders can compare their estimated proceeds against their collateral in one view."
+      }
+    },
+    {
+      "headline": "Nullbox opens an AI workspace that uses Bittensor subnets",
+      "summary": "Developer NDubbs released an early version of Nullbox on December 24 UTC. The chat interface lists Chutes on SN64 as its model provider. The developer also lists Desearch for search and Hippius for storage, and warned that features could fail during early testing.",
+      "rating": 3,
+      "ratingReason": "Users can open the new workspace without creating an account. The developer flags early reliability issues.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Launch announcement",
+          "url": "https://x.com/TheNDubbs/status/2135926315869937834"
+        },
+        {
+          "label": "Nullbox interface",
+          "url": "https://nullbox.ai/"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product",
+        "consequence": "Nullbox opens an AI workspace that uses Bittensor subnets",
+        "evidence": "Launch announcement, Nullbox interface",
+        "scope": "Finney",
+        "uncertainty": "Only the public interface was checked. Other integrations are developer claims.",
+        "adjacentRatingReason": "Users can open the new workspace without creating an account. The developer flags early reliability issues."
+      }
+    },
+    {
+      "headline": "Burns review",
+      "summary": "From December 23 at 15:14:36 UTC through December 24 at 15:14:24 UTC, 25 individual burns reached at least 100 alpha each across 4 subnets. Holders burned 3,500.00 alpha on SN132 kitani. Holders burned 2,772.14 alpha on SN114 bitts.io. Holders burned 607.74 alpha on SN8 Vanta. Holders burned 324.00 alpha on SN141 TensorArx. Each total counts that subnet’s own token. These figures exclude recycling and automatic emission allocations.",
+      "rating": 3,
+      "ratingReason": "These are actual transactions from a continuous interval, with separate totals for each token.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "SN114 bitts.io example",
+          "url": "https://taostats.io/extrinsic/9793076-0010"
+        },
+        {
+          "label": "SN8 Vanta example",
+          "url": "https://taostats.io/extrinsic/9788534-0019"
+        },
+        {
+          "label": "SN132 kitani example",
+          "url": "https://taostats.io/extrinsic/9789024-0012"
+        },
+        {
+          "label": "SN141 TensorArx example",
+          "url": "https://taostats.io/extrinsic/9789360-0012"
+        },
+        {
+          "label": "Network TAO burn tracker",
+          "url": "https://shizzyunchained.com/subnet-news/burns"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "burns",
+        "consequence": "Burns review",
+        "evidence": "SN114 bitts.io example, SN8 Vanta example, SN132 kitani example, SN141 TensorArx example, Network TAO burn tracker",
+        "scope": "Finney",
+        "uncertainty": "Older burn history remains incomplete after block 9,543,798.",
+        "adjacentRatingReason": "These are actual transactions from a continuous interval, with separate totals for each token."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "SN143 registered on December 24 at 07:01:48 UTC in block 9,790,938, event 494. The new subnet had no registered name at the time and took a new slot. Finney recorded one registration, zero deregistrations and zero re-registrations across 7,200 consecutive blocks, from 9,786,202 on December 23 at 15:14:36 UTC through 9,793,401 on December 24 at 15:14:24 UTC. Earlier removal history before block 9,712,500 remains incomplete.",
+      "rating": 3,
+      "ratingReason": "A new slot increases the number of subnets without replacing an existing one.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Registration event",
+          "url": "https://taostats.io/event/9790938-0494"
+        },
+        {
+          "label": "Registration transaction",
+          "url": "https://taostats.io/extrinsic/9790938-0011"
+        },
+        {
+          "label": "Tensia alert",
+          "url": "https://x.com/TensiaBot/status/2135994445719884262"
+        },
+        {
+          "label": "Finalized evidence",
+          "url": "https://shizzyunchained.com/evidence/2026-12-24-registration-143.json"
+        },
+        {
+          "label": "Start block",
+          "url": "https://taostats.io/block/9786202"
+        },
+        {
+          "label": "End block",
+          "url": "https://taostats.io/block/9793401"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "registration",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Registration event, Registration transaction, Tensia alert, Finalized evidence, Start block, End block",
+        "scope": "Finney",
+        "uncertainty": "Counts apply only to the stated range.",
+        "adjacentRatingReason": "A new slot increases the number of subnets without replacing an existing one."
+      }
+    }
+  ],
+  "storyOrder": [
+    "SN4 Targon lets AI agents pay for private computing with Gamma",
+    "SN22 Desearch pauses rewards for crawling the web",
+    "SN120 Affine raises miners’ share from 10% to 25%",
+    "SN44 Autonomy records a lock of 185,087 alpha",
+    "SN131 Unidroid accepts Gamma for service credits",
+    "Subnet registrations and deregistrations",
+    "SN116 Carbon tests physics models together in Atlas",
+    "TaoStats adds a breakdown of TAO flow by subnet",
+    "Taoswap shows what traders could get back on open positions",
+    "Burns review",
+    "Nullbox opens an AI workspace that uses Bittensor subnets",
+    "SN97 Ingot changes its owner wallet",
+    "SN139 Tisney moves one percentage point from validators to the owner",
+    "SN131 Unidroid sets a robot training challenge with 60 hidden tasks",
+    "SN64 Chutes fixes a problem starting large computing jobs",
+    "SN81 Reliquary fixes a bug that counted failed starts as attempts",
+    "SN51 Lium updates its checks for machines with up to 16 GPUs",
+    "SN8 Vanta adds a cushion for price changes when opening accounts",
+    "SN132 Kitani lets operators select individual hotkeys for paid work",
+    "SN66 Arbos changes its operating key"
+  ],
+  "coverage": {
+    "searched": [
+      "Finalized Finney blocks, TaoStats, project posts and code, TensiaBot, AlphaGap, The TAO Daily, 1T1B, SubnetRadar and Tao Outsider."
+    ],
+    "gaps": [
+      "The eTAO transaction index and the full historical block scan have different coverage. The older block scan remains incomplete.",
+      "Historical burns after block 9,543,798 and earlier subnet removals before block 9,712,500 have gaps.",
+      "Discord, project, partner and fund coverage is partial. The official Discord required sign-in. Some social feeds and older sources remain unavailable."
+    ]
+  },
+  "publishedAt": "2026-12-24T15:15:39.829799+00:00"
+}
