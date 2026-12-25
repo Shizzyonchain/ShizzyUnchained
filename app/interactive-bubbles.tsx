@@ -130,6 +130,16 @@ export function InteractiveBubbleField({ items, selected, onSelect, onChart, per
     skipClick.current = held.moved || cancelled;
     const body = bodies.current.find(b => b.id === held.id);
     if (body && (cancelled || paused || event.timeStamp - held.time > 140)) { body.vx = 0; body.vy = 0; }
+    // A touch can end before the next animation frame. In a paused map, resolve
+    // the drop now so another ball cannot cover the one the user just moved.
+    if (paused && held.moved && field.current) {
+      const { clientWidth, clientHeight } = field.current;
+      for (const b of bodies.current) { b.vx = 0; b.vy = 0; }
+      for (let i = 0; i < 8; i++) {
+        stepBubbles(bodies.current, clientWidth, clientHeight, 1, 0, false, held.id);
+      }
+      for (const b of bodies.current) { b.vx = 0; b.vy = 0; }
+    }
     if (!held.moved && !cancelled) {onSelect(held.id);setInspecting(held.id);}
     drag.current = null; syncButtons.current(); setDragging(null); if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId); wake.current();
   };
