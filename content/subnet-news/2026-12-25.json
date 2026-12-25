@@ -934,7 +934,35 @@
     {
       "netuid": 132,
       "name": "kitani",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN132 Kitani sets paid capacity rules for miners who win a spot",
+          "summary": "Kitani published new rules on December 25 for miners who win a spot on its paid roster. A winner gets first claim on the capacity held by the miner it replaces, up to its proven capacity and the available budget. Other miners can then expand into any space left over. Existing rosters stay unchanged.\n\nKitani also added a check for pairs of reviewers who disagree at least 70% of the time across 20 or more conclusive comparisons. That triggers extra checks without assigning blame to either reviewer.",
+          "rating": 2,
+          "ratingReason": "The change affects how future paid slots are distributed. The team published code and tests, but live payouts under the new rules remain unconfirmed.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Paid roster rules",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/4bd3d6aad8bea815f0e4eb1c7c0fb03141aa5ac8"
+            },
+            {
+              "label": "Reviewer checks",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/7b40616a1b0ab515588558beb611a086228f8857"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN132 Kitani sets paid capacity rules for miners who win a spot",
+            "evidence": "Paid roster rules, Reviewer checks",
+            "scope": "SN132",
+            "uncertainty": "Deployment and the effect on actual payouts remain unverified.",
+            "adjacentRatingReason": "The change affects how future paid slots are distributed. The team published code and tests, but live payouts under the new rules remain unconfirmed."
+          }
+        }
+      ]
     },
     {
       "netuid": 108,
@@ -1314,6 +1342,7 @@
     "Burns review",
     "SN25 UR publishes a new rule for delayed usage reports",
     "SN116 Carbon publishes the reward split for 12 engineering challenges",
+    "SN132 Kitani sets paid capacity rules for miners who win a spot",
     "SN81 Reliquary restores scoring for a science test",
     "Bittensor developers shrink the software used for network upgrades",
     "Subnet registrations and deregistrations"

@@ -1,8 +1,8 @@
 {
   "date": "2026-12-25",
-  "checkedAt": "2026-12-25T15:15:53.003615+00:00",
+  "checkedAt": "2026-12-25T15:50:22.645255+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "marketReview": {
     "source": "https://shizzyunchained.com/api/backend/v1/screener",
@@ -1314,16 +1314,16 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-25T15:15:53.003615+00:00",
-      "evidence": "public/evidence/2026-12-25-etao-verified.json",
-      "reason": "Historical block-by-block coverage is incomplete after the published checkpoint at 9,723,408. The archive scan is separate from the indexed review.",
-      "newsDisposition": "Two allocation changes through 9,800,240. Both index filters and before and after storage checked."
+      "checkedAt": "2026-12-25T15:50:22.645255+00:00",
+      "evidence": "public/evidence/2026-12-25-etao-freeze-verified.json",
+      "reason": "Historical block-by-block coverage is incomplete after the published checkpoint at 9,728,408. The archive scan is separate from the indexed review.",
+      "newsDisposition": "Two allocation changes in the daily window. Both filters reviewed through 9,800,601. Before and after storage verified for both changes."
     },
     "burns": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-25T15:15:53.003615+00:00",
+      "checkedAt": "2026-12-25T15:50:22.645255+00:00",
       "evidence": "app/data/burns.json",
-      "reason": "Legacy historical coverage has gaps after 9,723,408. The daily scan is independent.",
+      "reason": "Legacy historical coverage has gaps after 9,728,408. The daily scan is independent.",
       "newsDisposition": "35 qualifying burns from 9793402 to 9800601. Counted separately by token. The old report route redirects to the TAO tracker."
     }
   },
@@ -3297,7 +3297,7 @@
     {
       "id": "subnet:132",
       "status": "IN_PROGRESS",
-      "reason": "Partial review. Additional sources or time ranges outstanding."
+      "reason": "Compared the December 25 roster and verification rules with their source code and test cases. Live payout evidence remains outstanding."
     },
     {
       "id": "subnet:108",
@@ -3383,12 +3383,12 @@
     }
   ],
   "gammaReview": {
-    "proof": "public/evidence/gamma-spending-2026-12-25.json",
+    "proof": "public/evidence/gamma-spending-2026-12-25-freeze.json",
     "enabled": 43,
     "listed": 34,
-    "spends": 341,
-    "subnets": 14,
-    "cutoff": 9800240,
+    "spends": 308,
+    "subnets": 13,
+    "cutoff": 9800601,
     "note": "Finalized Gamma spending with wrapper checks. Directory listings and payment counts are separate."
   },
   "revenueReview": {
@@ -3567,11 +3567,20 @@
       "scope": "SN134",
       "uncertainty": "The results come from the team. The announcement gives the date without a precise time.",
       "adjacentRatingReason": "The team published the four adapters and disclosed a weaker result as well as its best one."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "software",
+      "consequence": "SN132 Kitani sets paid capacity rules for miners who win a spot",
+      "evidence": "Paid roster rules, Reviewer checks",
+      "scope": "SN132",
+      "uncertainty": "Deployment and the effect on actual payouts remain unverified.",
+      "adjacentRatingReason": "The change affects how future paid slots are distributed. The team published code and tests, but live payouts under the new rules remain unconfirmed."
     }
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-25T15:15:59.775350+00:00",
+    "checkedAt": "2026-12-25T15:50:22.645255+00:00",
     "lead": "SN78 Sentinel opens private AI chat with a hardware check",
     "rationale": "Sentinel moved from publishing code to offering an AI chat page. The interface, verification screen, model choices and team release agree.",
     "alternatives": [
@@ -3595,6 +3604,7 @@
       "Burns review",
       "SN25 UR publishes a new rule for delayed usage reports",
       "SN116 Carbon publishes the reward split for 12 engineering challenges",
+      "SN132 Kitani sets paid capacity rules for miners who win a spot",
       "SN81 Reliquary restores scoring for a science test",
       "Bittensor developers shrink the software used for network upgrades",
       "Subnet registrations and deregistrations"
@@ -3697,6 +3707,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN132 Kitani sets paid capacity rules for miners who win a spot",
+        "classification": "news",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN81 Reliquary restores scoring for a science test",
         "classification": "news",
         "section": "briefs",
@@ -3721,15 +3737,15 @@
     "finalizedCutoff": "2026-12-25T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "Initial edition. Dated page and index require live verification. Verify the public release separately.",
-    "gap": "Verify production layout and single roundup after publishing.",
+    "publicationStatus": "Initial edition and one linked roundup verified. Kitani follow-up checked separately.",
+    "gap": "Individual source review and historical chain checks are ongoing.",
     "initialPublicationTimestamp": "2026-12-25T15:15:59.775350+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 266,
-    "MISSING": 330,
+    "IN_PROGRESS": 320,
     "BLOCKED": 6,
-    "DONE": 6
+    "MISSING": 271,
+    "DONE": 11
   }
 }
