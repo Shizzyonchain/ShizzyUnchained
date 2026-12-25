@@ -134,11 +134,11 @@ export function InteractiveBubbleField({ items, selected, onSelect, onChart, per
     // the drop now so another ball cannot cover the one the user just moved.
     if (paused && held.moved && field.current) {
       const { clientWidth, clientHeight } = field.current;
-      for (const b of bodies.current) { b.vx = 0; b.vy = 0; }
+      const settled = bodies.current.map(b => ({ ...b, vx: 0, vy: 0 }));
       for (let i = 0; i < 8; i++) {
-        stepBubbles(bodies.current, clientWidth, clientHeight, 1, 0, false, held.id);
+        stepBubbles(settled, clientWidth, clientHeight, 1, 0, false, held.id);
       }
-      for (const b of bodies.current) { b.vx = 0; b.vy = 0; }
+      bodies.current = settled.map(b => ({ ...b, vx: 0, vy: 0 }));
     }
     if (!held.moved && !cancelled) {onSelect(held.id);setInspecting(held.id);}
     drag.current = null; syncButtons.current(); setDragging(null); if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId); wake.current();
