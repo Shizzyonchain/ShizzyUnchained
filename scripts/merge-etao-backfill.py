@@ -30,6 +30,17 @@ def main():
   if verified['registrations'].get(n)==r['registrationBlock'] and (r['after']!=scan['weights'].get(n) or r['afterGamma']!=gamma.get(n,[])):raise ValueError('Latest transaction does not reconcile current storage')
  publicEvidence={**verified,'discovery':scan.get('discovery'),'runtime':scan['runtime'],'throughTime':scan['chainTime'],'source':'TaoStats event discovery, independently decoded and verified with finalized Opentensor archive events and storage'}
  if verified['coverageMethod']=='targeted-discovery-chain-verified':publicEvidence['source']='Targeted finalized storage-transition discovery and saved TaoStats references, independently decoded and verified against execution events and before/after storage. Not an exhaustive interval scan.'
+ if verified['coverageMethod']=='all-block-events':
+  if scan['scannedThrough']!=scan['toBlock']:raise ValueError('Full scan incomplete')
+  publicEvidence.update(source='All finalized blocks scanned using execution runtime metadata. Allocation events independently checked against execution and before/after storage.',previousEvidence=old['eventReview'].get('evidence'))
+  if scan.get('batches'):
+   import hashlib
+   next_block=scan['fromBlock']
+   for segment in scan['batches']:
+    if segment['fromBlock']!=next_block or segment['toBlock']<next_block or len(bytes.fromhex(segment['eventStorageSha256']))!=32:raise ValueError('Noncontiguous event batches')
+    next_block=segment['toBlock']+1
+   if next_block!=scan['toBlock']+1:raise ValueError('Last event batch does not match cutoff')
+   publicEvidence['batchManifestSha256']=hashlib.sha256(json.dumps(scan['batches'],sort_keys=True,separators=(',',':')).encode()).hexdigest()
  save(a.evidence,publicEvidence)
  out={**old,'checkedAt':verified['checkedAt'],'block':scan['toBlock'],'hash':scan['finalizedHash'],'chainTime':scan['chainTime'],'runtime':scan['runtime'],'weights':scan['weights'],'gamma':gamma,'names':{**old['names'],**verified['names']},'changes':sorted(changes.values(),key=lambda x:(x['block'],x['extrinsic'],x['netuid']))}
  if verified['coverageMethod']=='indexed-discovery-chain-verified':
@@ -40,7 +51,18 @@ def main():
   out['targetedReview']={'checkedAt':verified['checkedAt'],'snapshotBlock':scan['toBlock'],'transactionCount':len(verified['changes']),'evidence':'/'+a.evidence.removeprefix('public/'),'coverage':'Exact listed transactions only. Intervening or reversed changes may remain undiscovered.'}
  else:
   if scan['scannedThrough']!=scan['toBlock']:raise ValueError('Full scan incomplete')
-  out['eventReview']={**old['eventReview'],'toBlock':scan['toBlock'],'finalizedHash':scan['finalizedHash'],'checkedAt':verified['checkedAt'],'throughTime':scan['chainTime'],'eventCount':sum(1 for r in out['changes'] if r['block']>=old['eventReview']['fromBlock']),'evidence':'/'+a.evidence.removeprefix('public/')}
+  included=[r for r in out['changes'] if scan['fromBlock']<=r['block']<=scan['toBlock']]
+  if len(included)!=len(actual):raise ValueError('Full review and prior allocation history disagree')
+  out['eventReview']={**old['eventReview'],'toBlock':scan['toBlock'],'finalizedHash':scan['finalizedHash'],'checkedAt':verified['checkedAt'],'throughTime':scan['chainTime'],'eventCount':sum(1 for r in out['changes'] if old['eventReview']['fromBlock']<=r['block']<=scan['toBlock']),'evidence':'/'+a.evidence.removeprefix('public/')}
+  # The contiguous review can lag indexed discovery. Keep the newer snapshot and row evidence.
+  if scan['toBlock']<old['block']:
+   for key in ('block','hash','chainTime','runtime','checkedAt','weights','gamma','names'):out[key]=old[key]
+   prior={(r['block'],r['extrinsic'],r['netuid']):r for r in old['changes']}
+   for row in included:
+    prev=prior.get((row['block'],row['extrinsic'],row['netuid']))
+    if prev:
+     if any(row.get(k)!=prev.get(k) for k in ('hash','name','registrationBlock','before','after','beforeGamma','afterGamma')):raise ValueError('Conflicting indexed evidence')
+     if prev.get('evidence'):row['evidence']=prev['evidence']
  save('app/data/etao.json',out);print('Merged',len(verified['changes']),'transactions; total',len(out['changes']),'method',verified['coverageMethod'])
 
 if __name__=='__main__':main()
