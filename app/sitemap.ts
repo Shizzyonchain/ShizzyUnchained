@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/validators",
     "/validators/root",
     "/subnet-news",
+    "/subnet-news/timeline",
     "/subnet-news/toolkit",
     "/subnet-news/gamma",
     "/subnet-news/revenue",

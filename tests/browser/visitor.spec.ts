@@ -75,6 +75,29 @@ test("a reset subnet counter does not hide complete finalized network turnover",
 });
 const search = (page: Page) => page.getByRole("searchbox", { name: "Search subnets by name or subnet number" });
 
+test('Rewind follows the Gamma evidence, hides show answers and loads the archive', async ({ page }) => {
+  await page.goto('/subnet-news/timeline');
+  const main = page.locator('main.rewind26');
+  await expect(page.getByRole('link', {name: 'Timeline →'})).toHaveAttribute('aria-current', 'page');
+  await expect(main.locator('.month')).toHaveCount(12);
+  await main.locator('.route select').selectOption('gamma');
+  await main.getByRole('button', { name: /First mint/ }).click();
+  await expect(main.locator('a[href$="9477009-11"]')).toBeVisible();
+  await main.getByRole('button', { name: /What happened next/ }).click();
+  await expect(main.locator('a[href$="9477012-24"]')).toBeVisible();
+  await main.getByRole('button', { name: 'Show', exact: true }).click();
+  await expect(main.locator('.fact')).toHaveCount(0);
+  await main.getByRole('button', { name: /Reveal answer/ }).click();
+  await expect(main.locator('.fact')).toContainText('0.417339334');
+  await main.getByRole('button', { name: 'Movers', exact: true }).click();
+  await expect(main.locator('.mover')).toHaveCount(6);
+  await noOverflow(page);
+  await main.getByRole('button', { name: 'Archive', exact: true }).click();
+  await main.getByRole('searchbox').fill('Gamma');
+  await expect(main.locator('.matches a').first()).toBeVisible();
+  await noOverflow(page);
+});
+
 test('news archive search keeps filters in the URL, finds history and handles empty results', async ({ page }) => {
   await page.goto('/subnet-news/search');
   await page.getByRole('searchbox', { name: 'Keywords', exact: true }).fill('Vanta');
