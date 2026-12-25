@@ -889,7 +889,8 @@ test("Gamma separates service status from activity and simplifies news navigatio
  await expect(tracker).toContainText("$1,234.00");
  await noOverflow(page);
  const nav=page.getByRole('navigation',{name:'Subnet news tools'});
- await expect(nav.getByRole('link')).toHaveCount(7);
+ await expect(nav.getByRole('link')).toHaveCount(8);
+ await expect(nav.getByRole('link',{name:'Timeline →',exact:true})).toHaveAttribute('href','/subnet-news/timeline');
  await expect(nav.getByRole('link',{name:'Gamma →',exact:true})).toHaveAttribute('aria-current','page');
  await expect(nav.getByRole('link',{name:/Watchlist|Recovery|Split|Seasonality|Holding/})).toHaveCount(0);
  const gamma=JSON.parse(readFileSync(new URL('../../app/data/gamma.json',import.meta.url),'utf8'));
