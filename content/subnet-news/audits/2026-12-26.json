@@ -1,8 +1,8 @@
 {
   "date": "2026-12-26",
-  "checkedAt": "2026-12-26T15:16:31.911741+00:00",
+  "checkedAt": "2026-12-26T16:24:09.416321+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "marketReview": {
     "source": "https://shizzyunchained.com/api/backend/v1/screener",
@@ -3869,6 +3869,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "software",
+      "consequence": "Contributors receive one automated review focused on changes since the previous pass.",
+      "evidence": "Merged change and review figures, Review rules",
+      "scope": "Subtensor code review",
+      "uncertainty": "The sample describes the previous process. It does not measure the new reviewer.",
+      "adjacentRatingReason": "This changes how developers get feedback on code they submit. The change is limited to the repository."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "incentives",
       "consequence": "SN120 Affine changes how extreme scores affect other miners",
       "evidence": "Scoring guide, Rule change, Dashboard change",
@@ -3911,6 +3920,15 @@
       "scope": "SN23",
       "uncertainty": "These are the provider’s checks. No third-party audit, customer demand or benchmark result was established.",
       "adjacentRatingReason": "The model catalog, prices and public hardware checks give developers a new service they can evaluate."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "routine-competition",
+      "consequence": "Two engineering tasks replace the previous pair in the public challenge list.",
+      "evidence": "Carbon challenge changes, Open challenges, Miner guide",
+      "scope": "SN116",
+      "uncertainty": "The published tasks establish what miners can work on. No claims about field performance or completed submissions.",
+      "adjacentRatingReason": "The change replaces two scored tasks and gives miners new data and tests for each one."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -3969,7 +3987,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-26T15:16:39.085333+00:00",
+    "checkedAt": "2026-12-26T16:24:09.416321+00:00",
     "lead": "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
     "rationale": "The 48-run Teutonic study shows how early training signals can mislead. The original thread and both direct replies establish the exchange.",
     "alternatives": [
@@ -3982,6 +4000,7 @@
       "SN47 Optia sets a seven-day minimum score for miner pay",
       "SN135 Layer 1 sets a six-hour wait for full GPU pay",
       "SN91 Cascade adds checks for copies of private model submissions",
+      "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
       "SN120 Affine changes how extreme scores affect other miners",
       "SN132 Kitani adds temporary protection for miners waiting to start",
       "SN76 Ormas updates its guide for miners working on private code",
@@ -3989,6 +4008,7 @@
       "Subnet registrations and deregistrations",
       "SN3 Teutonic shows how it combined model submissions",
       "SN81 Reliquary changes how training jobs recover after a restart",
+      "Subtensor switches from two AI code reviewers to one",
       "SubnetRadar explains all 11 December upgrades to Bittensor",
       "SN137 Prexon adjusts the clock for slow model downloads"
     ],
@@ -4019,6 +4039,12 @@
       },
       {
         "headline": "SN91 Cascade adds checks for copies of private model submissions",
+        "classification": "news",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
         "classification": "news",
         "section": "news",
         "disposition": "selected"
@@ -4066,6 +4092,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "Subtensor switches from two AI code reviewers to one",
+        "classification": "news",
+        "section": "briefs",
+        "disposition": "selected"
+      },
+      {
         "headline": "SubnetRadar explains all 11 December upgrades to Bittensor",
         "classification": "news",
         "section": "briefs",
@@ -4084,9 +4116,27 @@
     "finalizedCutoff": "2026-12-26T15:14:24+00:00",
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Public English copy with private evidence kept separate.",
-    "publicationStatus": "Initial edition. Dated page and index require live verification. Verify the public release separately.",
-    "gap": "Verify production layout and single roundup after publishing.",
-    "initialPublicationTimestamp": "2026-12-26T15:16:39.085333+00:00"
+    "publicationStatus": "Initial edition and one linked roundup verified. Two additional items reviewed within the original reporting window.",
+    "gap": "Some channel, media and older chain checks remain incomplete.",
+    "initialPublicationTimestamp": "2026-12-26T15:16:39.085333+00:00",
+    "updates": [
+      {
+        "checkedAt": "2026-12-26T16:24:09.416321+00:00",
+        "reason": "Two source checks confirmed additional developments in the same reporting window. The lead and the first publication time remain unchanged.",
+        "stories": [
+          {
+            "headline": "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
+            "occurredAt": "2026-12-26T15:05:10Z",
+            "source": "https://github.com/carbonphysicsai/Carbon/commit/b2871dc3c1e50e68d9e44f44314b69762e551751"
+          },
+          {
+            "headline": "Subtensor switches from two AI code reviewers to one",
+            "occurredAt": "2026-12-25T20:41:36Z",
+            "source": "https://github.com/RaoFoundation/subtensor/pull/3571"
+          }
+        ]
+      }
+    ]
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
@@ -4094,5 +4144,11 @@
     "MISSING": 337,
     "BLOCKED": 6,
     "DONE": 0
+  },
+  "initialPublication": {
+    "reportVerifiedAt": "2026-12-26T15:20:16.162386+00:00",
+    "xVerifiedAt": "2026-12-26T15:21:52.015128+00:00",
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-26",
+    "xUrl": "https://x.com/ShizzyUnchained/status/2136844730105294919"
   }
 }

@@ -554,7 +554,39 @@
     {
       "netuid": 116,
       "name": "Carbon",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
+          "summary": "On December 26, Carbon replaced two engineering challenges for miners. One asks models to predict how much vapor forms in a coolant connector. The other asks how hot a capacitor gets in an electric aircraft. Carbon closed the ribbed bracket and flexible gear challenges and kept their files available for checking past results.",
+          "rating": 3,
+          "ratingReason": "The change replaces two scored tasks and gives miners new data and tests for each one.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Carbon challenge changes",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/b2871dc3c1e50e68d9e44f44314b69762e551751"
+            },
+            {
+              "label": "Open challenges",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/54f0729297f7b9d0273baf12b6c85915fa24f0a6"
+            },
+            {
+              "label": "Miner guide",
+              "url": "https://raw.githubusercontent.com/carbonphysicsai/Carbon/b2871dc3c1e50e68d9e44f44314b69762e551751/docs/MINING.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "routine-competition",
+            "consequence": "Two engineering tasks replace the previous pair in the public challenge list.",
+            "evidence": "Carbon challenge changes, Open challenges, Miner guide",
+            "scope": "SN116",
+            "uncertainty": "The published tasks establish what miners can work on. No claims about field performance or completed submissions.",
+            "adjacentRatingReason": "The change replaces two scored tasks and gives miners new data and tests for each one."
+          }
+        }
+      ]
     },
     {
       "netuid": 27,
@@ -1161,6 +1193,33 @@
         "uncertainty": "Smaller individual burns are outside the threshold.",
         "adjacentRatingReason": "Each subtotal comes from successful burn events across consecutive finalized blocks."
       }
+    },
+    {
+      "headline": "Subtensor switches from two AI code reviewers to one",
+      "summary": "On December 25, the Subtensor team merged a change to how it reviews proposed code. The team examined 29 pull requests and found that 63% of review threads repeated earlier findings. A single reviewer now checks what changed after each new push and follows up on open issues.",
+      "rating": 2,
+      "ratingReason": "This changes how developers get feedback on code they submit. The change is limited to the repository.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Merged change and review figures",
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3571"
+        },
+        {
+          "label": "Review rules",
+          "url": "https://github.com/RaoFoundation/subtensor/blob/2e576278b0119f3d7dd2596228895d2b04681122/.github/ai-review/README.md"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "software",
+        "consequence": "Contributors receive one automated review focused on changes since the previous pass.",
+        "evidence": "Merged change and review figures, Review rules",
+        "scope": "Subtensor code review",
+        "uncertainty": "The sample describes the previous process. It does not measure the new reviewer.",
+        "adjacentRatingReason": "This changes how developers get feedback on code they submit. The change is limited to the repository."
+      }
     }
   ],
   "storyOrder": [
@@ -1169,6 +1228,7 @@
     "SN47 Optia sets a seven-day minimum score for miner pay",
     "SN135 Layer 1 sets a six-hour wait for full GPU pay",
     "SN91 Cascade adds checks for copies of private model submissions",
+    "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
     "SN120 Affine changes how extreme scores affect other miners",
     "SN132 Kitani adds temporary protection for miners waiting to start",
     "SN76 Ormas updates its guide for miners working on private code",
@@ -1176,6 +1236,7 @@
     "Subnet registrations and deregistrations",
     "SN3 Teutonic shows how it combined model submissions",
     "SN81 Reliquary changes how training jobs recover after a restart",
+    "Subtensor switches from two AI code reviewers to one",
     "SubnetRadar explains all 11 December upgrades to Bittensor",
     "SN137 Prexon adjusts the clock for slow model downloads"
   ],
