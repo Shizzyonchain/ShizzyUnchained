@@ -18,7 +18,9 @@ The main headline has the strongest visual emphasis. Secondary stories share a c
 
 ## 3. The same story structure everywhere
 
-Write an informative headline stating the actor and concrete change. Prefer a short active sentence, usually 8-16 words; clarity takes priority over a rigid limit. Put the verified SN before a subnet name. Explain unfamiliar names or acronyms promptly. Avoid promotional adjectives, vague 'major announcements' and headlines built around a personality when the actual news is a product or protocol change.
+Give each headline a separate editorial pass. Lead with the strongest verified reason to tune in. That could be a recognizable person actually joining a debate, a surprising result, a dollar amount, a new product or a change in who gets paid. Keep the verified SN before the subnet name. Read the headline on its own. Does it tell the audience who did what and give them a reason to hear the story?
+
+The plain-language rewrite belongs in the paragraphs. Keep the hook in the headline when simplifying the body. When Elon Musk directly replied to SN3 Teutonic’s experiment, his participation belonged up front. Never turn a reply into an endorsement, partnership or fight. When editing published copy, preserve existing strong headlines unless there is a specific reason to change them.
 
 Owner correction, December 26, 2026. Shizzy reads the edition live. Write for a listener hearing the project name for the first time. Apply this to the lead, all other stories, briefs, registrations, burns and same-day additions. A viewer who joins halfway through must be able to follow the next item without reading earlier ones.
 
