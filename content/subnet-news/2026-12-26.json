@@ -4,7 +4,7 @@
   "title": "Subnet News - December 26, 2026",
   "coverageStart": "2026-12-25T15:14:24+00:00",
   "coverageEnd": "2026-12-26T15:14:24+00:00",
-  "summary": "Teutonic ran 48 AI training experiments and found the early favorite finished last on a different test. Elon Musk weighed in on how model size affects the results. Trishool opened access to a modified GLM 5.4 model. Optia changed which miners qualify for pay.",
+  "summary": "SN3 Teutonic’s early favorite finished last on unfamiliar text. Elon Musk weighed in on whether the technique works for small AI models. SN23 Trishool opened access to a new version of GLM 5.4, and SN47 Optia changed how miners qualify for pay.",
   "highlights": [],
   "upcomingUnlocks": [],
   "subnets": [
@@ -38,10 +38,10 @@
       "name": "Affine",
       "updates": [
         {
-          "headline": "SN120 Affine changes how extreme scores affect other miners",
-          "summary": "Affine’s new scoring guide says unusually high or low results still count for the miner who submitted them. Affine excludes outliers at both ends when it estimates how far apart the group’s scores are. Affine also added code to compare the leading model with a baseline on tests kept out of training.",
+          "headline": "SN120 Affine limits how much one extreme score can affect everyone else",
+          "summary": "Imagine nine people score between 70 and 75 on a test and the tenth scores 5. Include that 5 and it looks like the whole group is spread far apart, even though nine people practically tied.\n\nAffine faces the same problem when it compares the AI models people submit. Its scoring guide says it leaves out unusually high and low results when it measures how far apart the group’s scores are. Each person still keeps their own score.\n\nThe team also added a way to compare the leading AI with a reference model on a separate set of questions held back for testing.",
           "rating": 3,
-          "ratingReason": "The documented change limits how much one unusual result can affect the evaluation of other miners.",
+          "ratingReason": "One unusual result has less influence over how Affine judges everyone else. The change alone doesn’t tell us who earned more.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -61,11 +61,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "incentives",
-            "consequence": "SN120 Affine changes how extreme scores affect other miners",
+            "consequence": "One unusual result has less influence over how Affine judges everyone else. The change alone doesn’t tell us who earned more.",
             "evidence": "Scoring guide, Rule change, Dashboard change",
             "scope": "SN120",
             "uncertainty": "A rule description and dashboard code do not establish changes to paid amounts.",
-            "adjacentRatingReason": "The documented change limits how much one unusual result can affect the evaluation of other miners."
+            "adjacentRatingReason": "One unusual result has less influence over how Affine judges everyone else. The change alone doesn’t tell us who earned more."
           }
         }
       ]
@@ -85,10 +85,10 @@
       "name": "Teutonic",
       "updates": [
         {
-          "headline": "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
-          "summary": "In 48 training runs, Teutonic tested what happens when a small AI model uses the same layers several times. After 20 million tokens, the conventional model led on training loss, a measure of how well it predicted its training text. By 250 million tokens, it ranked last among 20 entries on text the models had never seen.\n\nElon Musk replied that repeating layers tends to work better in larger models. Teutonic’s Hux said his team saw an advantage even at 404 million parameters once training had run long enough. Too many repetitions hurt performance.",
+          "headline": "SN3 Teutonic’s early favorite finishes last when the AI gets new text",
+          "summary": "The AI that looked best in practice came dead last when it had to read something new. That’s what Teutonic, the team behind Bittensor’s Subnet 3, found when it compared 20 designs.\n\nThink of a student who gets every answer right on a practice sheet. Hand them a new set of problems and you’ll find out whether they can use what they learned.\n\nTeutonic wanted to see if a small AI could get better without getting bigger. Some versions ran each piece of text through the same part of the AI several times. It’s a bit like reading a tricky sentence twice.\n\nTeutonic shared results from 48 experiments on December 25. Early on, the standard design, which skipped those extra passes, did the best job of predicting what came next in the practice text.\n\nThe team kept training the models, going from 20 million to 250 million pieces of text, called tokens. Then it gave the models text they’d never seen. The early leader finished 20th out of 20.\n\nElon Musk replied that repeating those steps works better with bigger models. Teutonic researcher Hux said their small model benefited too, once it had enough practice. Too many repeats slowed it down so much that the extra time wasn’t worth it.",
           "rating": 4,
-          "ratingReason": "A direct comparison shows why an early result could steer researchers toward the wrong design. The exchange clarifies where the approach might work.",
+          "ratingReason": "If the team had picked a winner early, it would have backed the weakest performer on fresh text. Both the amount of practice and the test changed, so we can’t give the extra passes all the credit.",
           "status": "verified",
           "importance": "high",
           "sources": [
@@ -116,18 +116,18 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "research",
-            "consequence": "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
+            "consequence": "If the team had picked a winner early, it would have backed the weakest performer on fresh text. Both the amount of practice and the test changed, so we can’t give the extra passes all the credit.",
             "evidence": "Teutonic research thread, Model design, Test results, Musk’s reply, Hux’s follow-up",
             "scope": "SN3",
             "uncertainty": "The researchers report the results. The early and later tests measure different things. No general performance advantage or endorsement is established.",
-            "adjacentRatingReason": "A direct comparison shows why an early result could steer researchers toward the wrong design. The exchange clarifies where the approach might work."
+            "adjacentRatingReason": "The early favorite finished last on fresh text across a 20-way comparison. That gives teams a concrete reason to question early rankings. One small-model study does not establish the same result at other scales."
           }
         },
         {
-          "headline": "SN3 Teutonic shows how it combined model submissions",
-          "summary": "Teutonic published a record of the steps it used to combine miners’ submissions in round 101. The file shows the order of nine miner IDs and the final weights. The same field was missing from the previous round’s public file.",
+          "headline": "SN3 Teutonic shows how nine miners contributed to one AI model",
+          "summary": "When several people submit improvements to the same AI, how much does each person’s work count? Teutonic’s latest public record gives contributors a way to check.\n\nFor round 101, Teutonic lists the order in which it combined work from nine contributors, called miners, and how much influence each had on the result. That detail was missing from the public file for round 100.",
           "rating": 2,
-          "ratingReason": "The added detail helps miners inspect a single result.",
+          "ratingReason": "Contributors can now check how their work went into the combined model for this round. The file doesn’t show what anyone earned.",
           "status": "verified",
           "importance": "informational",
           "sources": [
@@ -147,11 +147,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "software",
-            "consequence": "SN3 Teutonic shows how it combined model submissions",
+            "consequence": "Contributors can now check how their work went into the combined model for this round. The file doesn’t show what anyone earned.",
             "evidence": "Team update, Round 101, Round 100",
             "scope": "SN3",
             "uncertainty": "The file does not show a performance gain or a change in rewards.",
-            "adjacentRatingReason": "The added detail helps miners inspect a single result."
+            "adjacentRatingReason": "Contributors can now check how their work went into the combined model for this round. The file doesn’t show what anyone earned."
           }
         }
       ]
@@ -306,10 +306,10 @@
       "name": "Reliquary",
       "updates": [
         {
-          "headline": "SN81 Reliquary changes how training jobs recover after a restart",
-          "summary": "Reliquary changed its software to give miners time to reconnect after a restart. A training job can now wait for a miner to report back before the system treats it as missing.",
+          "headline": "SN81 Reliquary gives miners time to reconnect after a restart",
+          "summary": "When a computer comes back online, it can take a moment to tell the rest of the network it’s ready. Check too soon and a machine that’s still working can look like it disappeared.\n\nMiners supply the computers that help train AI on Reliquary. The updated software can now wait for each machine to reconnect before marking it missing.",
           "rating": 2,
-          "ratingReason": "This fixes a specific timing problem for active jobs.",
+          "ratingReason": "This could prevent false alarms after a restart. We don’t yet know how many live jobs it will help.",
           "status": "verified",
           "importance": "informational",
           "sources": [
@@ -321,11 +321,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "software",
-            "consequence": "SN81 Reliquary changes how training jobs recover after a restart",
+            "consequence": "This could prevent false alarms after a restart. We don’t yet know how many live jobs it will help.",
             "evidence": "Merged change",
             "scope": "SN81",
             "uncertainty": "The change is in the repository. Its impact on live jobs has not been measured.",
-            "adjacentRatingReason": "This fixes a specific timing problem for active jobs."
+            "adjacentRatingReason": "This could prevent false alarms after a restart. We don’t yet know how many live jobs it will help."
           }
         }
       ]
@@ -375,10 +375,10 @@
       "name": "Trishool",
       "updates": [
         {
-          "headline": "SN23 Trishool opens access to a modified GLM 5.4 model",
-          "summary": "On December 25, Trishool announced it was serving GLM 5.4 Abliterated through its API. It charges $0.98 per million input tokens, $0.18 for cached input and $3.08 for output. Developers can use the OpenAI software kit to send requests.\n\nTrishool also lets users check which hardware serves the model. Its public page showed a system with four Nvidia B300 GPUs passing all seven of the provider’s checks on December 26.",
+          "headline": "SN23 Trishool opens access to an AI designed to turn down fewer requests",
+          "summary": "Imagine an app developer wants an AI to help check software for security problems. Sometimes the AI refuses because it can’t tell why someone is asking. Trishool says its version of GLM 5.4 turns down fewer requests. That’s what the word “Abliterated” means in the model’s name.\n\nTrishool opened access on December 25. Developers can use the same software tools they already use to connect their apps to OpenAI.\n\nTrishool charges by the amount of text the AI reads and writes. A million small pieces of text, called tokens, cost 98 cents to send in or 18 cents if the service can reuse them. A million tokens of answers cost $3.08.\n\nCustomers can also check which computers run the service. On December 26, Trishool showed a machine with four Nvidia B300 graphics processors passing all seven of its own checks.",
           "rating": 4,
-          "ratingReason": "The model catalog, prices and public hardware checks give developers a new service they can evaluate.",
+          "ratingReason": "Developers can try the service and check the hardware today. Those checks alone can’t tell them whether the answers will be accurate.",
           "status": "verified",
           "importance": "high",
           "sources": [
@@ -397,16 +397,20 @@
             {
               "label": "Hardware checks",
               "url": "https://trishool.ai/proofs"
+            },
+            {
+              "label": "How Trishool describes the model",
+              "url": "https://trishool.ai/"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "product",
-            "consequence": "SN23 Trishool opens access to a modified GLM 5.4 model",
-            "evidence": "Release, Public model catalog, Prices and access, Hardware checks",
+            "consequence": "Developers can try the service and check the hardware today. Those checks alone can’t tell them whether the answers will be accurate.",
+            "evidence": "Release, Public model catalog, Prices and access, Hardware checks, How Trishool describes the model",
             "scope": "SN23",
             "uncertainty": "These are the provider’s checks. No third-party audit, customer demand or benchmark result was established.",
-            "adjacentRatingReason": "The model catalog, prices and public hardware checks give developers a new service they can evaluate."
+            "adjacentRatingReason": "Developers can use the model now and check the posted hardware and pricing. The evidence goes beyond an announcement but does not establish broad adoption or demand."
           }
         }
       ]
@@ -556,10 +560,10 @@
       "name": "Carbon",
       "updates": [
         {
-          "headline": "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
-          "summary": "On December 26, Carbon replaced two engineering challenges for miners. One asks models to predict how much vapor forms in a coolant connector. The other asks how hot a capacitor gets in an electric aircraft. Carbon closed the ribbed bracket and flexible gear challenges and kept their files available for checking past results.",
+          "headline": "SN116 Carbon asks AI to predict heat in aircraft parts and vapor in cooling systems",
+          "summary": "How hot will an electrical part get inside an electric aircraft? That’s one of two new problems Carbon gave competitors on December 26.\n\nThe part is a capacitor, which stores electrical energy. In the second challenge, competitors have to predict how much of the liquid passing through a cooling connector turns into vapor. Carbon supplies data so teams can test their predictions.\n\nThese problems replace the ribbed bracket and flexible gear contests. Carbon kept the old files available so teams can still check past results.",
           "rating": 3,
-          "ratingReason": "The change replaces two scored tasks and gives miners new data and tests for each one.",
+          "ratingReason": "These are new tests for teams competing on Carbon. An accurate prediction in the contest still needs real-world testing before anyone relies on it in an aircraft.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -579,11 +583,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "routine-competition",
-            "consequence": "Two engineering tasks replace the previous pair in the public challenge list.",
+            "consequence": "These are new tests for teams competing on Carbon. An accurate prediction in the contest still needs real-world testing before anyone relies on it in an aircraft.",
             "evidence": "Carbon challenge changes, Open challenges, Miner guide",
             "scope": "SN116",
             "uncertainty": "The published tasks establish what miners can work on. No claims about field performance or completed submissions.",
-            "adjacentRatingReason": "The change replaces two scored tasks and gives miners new data and tests for each one."
+            "adjacentRatingReason": "These are new tests for teams competing on Carbon. An accurate prediction in the contest still needs real-world testing before anyone relies on it in an aircraft."
           }
         }
       ]
@@ -703,10 +707,10 @@
       "name": "Layer 1",
       "updates": [
         {
-          "headline": "SN135 Layer 1 sets a six-hour wait for full GPU pay",
-          "summary": "Layer 1 now lists four places for providers of servers with eight Nvidia B300 GPUs each. The first hour earns nothing. The rate then rises in hourly steps until it reaches $5 per GPU per hour after six hours of verified uptime. An interruption restarts the clock, and the provider keeps earlier earnings.",
+          "headline": "SN135 Layer 1 servers can earn $40 an hour after six hours online",
+          "summary": "If you supply a server to Layer 1, you earn nothing in the first hour. Keep it running for six straight hours and that same machine can earn $40 an hour.\n\nLayer 1 lists four spots for people who supply computers, each with eight Nvidia B300 graphics processors, or GPUs. After the first hour, the rate climbs in steps. Once the network verifies six hours of service, the rate reaches $5 an hour for each of the eight chips.\n\nIf the server goes offline, its owner keeps what it already earned. When it comes back, the six-hour clock starts over.",
           "rating": 3,
-          "ratingReason": "The public provider status confirms the number of slots and the pay schedule that applies when hardware joins.",
+          "ratingReason": "An outage costs the operator more than the time offline. They also have to work their way back up to the full rate.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -722,11 +726,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "incentives",
-            "consequence": "SN135 Layer 1 sets a six-hour wait for full GPU pay",
+            "consequence": "An outage costs the operator more than the time offline. They also have to work their way back up to the full rate.",
             "evidence": "Provider rules, Live provider status",
             "scope": "SN135",
             "uncertainty": "The stated rate is conditional on verified uptime. This is not a record of payments made.",
-            "adjacentRatingReason": "The public provider status confirms the number of slots and the pay schedule that applies when hardware joins."
+            "adjacentRatingReason": "An outage costs the operator more than the time offline. They also have to work their way back up to the full rate."
           }
         }
       ]
@@ -751,10 +755,10 @@
       "name": "cascade",
       "updates": [
         {
-          "headline": "SN91 Cascade adds checks for copies of private model submissions",
-          "summary": "Cascade added a check that compares entries in its Lane B contest with other miners’ unpublished models. The new code can reject a close match before anyone rents hardware to test it. A separate change clears private model files from rented machines after evaluation.\n\nMiners also gained commands to list winning designs and download the ones Cascade publishes on Hippius.",
+          "headline": "SN91 Cascade checks for copied AI entries before paying for a test",
+          "summary": "People who compete on Cascade send in AI models that other contestants may never get to see. Cascade has added a way to spot an entry that closely matches someone else’s private work.\n\nIn the part of the contest called Lane B, the software can now reject a close match before anyone spends money renting a computer to test it. It also clears private files from rented machines after the test.\n\nSome winning entries are public. Competitors can now see a list of winners and download the ones Cascade shares through Hippius, a file storage service.",
           "rating": 3,
-          "ratingReason": "The changes affect what miners can reuse, how submissions are screened and which entries others can retrieve.",
+          "ratingReason": "Competitors get a clearer way to study public winners while Cascade adds protection for work that people submitted privately.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -774,11 +778,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "software",
-            "consequence": "SN91 Cascade adds checks for copies of private model submissions",
+            "consequence": "Competitors get a clearer way to study public winners while Cascade adds protection for work that people submitted privately.",
             "evidence": "Submission rules, File cleanup, Winner downloads",
             "scope": "SN91",
             "uncertainty": "The source changes do not establish enforcement across all hosts, a theft or the publication of any particular winning model.",
-            "adjacentRatingReason": "The changes affect what miners can reuse, how submissions are screened and which entries others can retrieve."
+            "adjacentRatingReason": "Competitors get a clearer way to study public winners while Cascade adds protection for work that people submitted privately."
           }
         }
       ]
@@ -883,10 +887,10 @@
       "name": "Ormas",
       "updates": [
         {
-          "headline": "SN76 Ormas updates its guide for miners working on private code",
-          "summary": "Ormas now says outside miners can apply to grade work from private GitHub repositories. Its December 25 guide requires approval for a slot and a hardware check on AWS Nitro. The website’s getting-started page still says independent onboarding is deferred. Miners should confirm admission with Ormas before renting hardware.",
+          "headline": "SN76 Ormas says miners can apply for private work. Its website still says to wait",
+          "summary": "Ormas wants outside operators to help grade work on software that companies keep private. The catch for anyone looking to get started is that Ormas has published two different sets of instructions.\n\nIts December 25 guide says outside operators can apply for a spot. They need approval and have to pass a check that verifies the work runs inside a protected part of an Amazon server called AWS Nitro.\n\nThe getting-started page still says outside signups are on hold. Anyone thinking about renting a server should check with Ormas first.",
           "rating": 3,
-          "ratingReason": "The revised qualification guide identifies a path into private work and explains who can apply.",
+          "ratingReason": "There’s now a guide explaining how to qualify. We couldn’t confirm that an outside applicant has actually started work.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -906,11 +910,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "operations",
-            "consequence": "SN76 Ormas updates its guide for miners working on private code",
+            "consequence": "There’s now a guide explaining how to qualify. We couldn’t confirm that an outside applicant has actually started work.",
             "evidence": "Dated guide, Documentation update, Website instructions",
             "scope": "SN76",
             "uncertainty": "The website and repository differ. No outside miner or completed job was verified.",
-            "adjacentRatingReason": "The revised qualification guide identifies a path into private work and explains who can apply."
+            "adjacentRatingReason": "There’s now a guide explaining how to qualify. We couldn’t confirm that an outside applicant has actually started work."
           }
         }
       ]
@@ -930,10 +934,10 @@
       "name": "kitani",
       "updates": [
         {
-          "headline": "SN132 Kitani adds temporary protection for miners waiting to start",
-          "summary": "Miners who have qualified for a future spot on Kitani’s roster can receive extra reward weight for up to 24 hours while they wait. They must stay online and keep the same verified hardware and operator. The extra weight comes from rewards that would otherwise burn, with a combined limit of 0.05% of the miner pool.",
+          "headline": "SN132 Kitani offers a temporary boost while miners wait to start",
+          "summary": "People who supply computing power to Kitani are called miners. They can qualify for a spot and still have to keep their computers ready for hours before work starts.\n\nKitani can now give qualifying miners a bigger share of rewards for up to 24 hours while they wait. They have to stay online with the same verified equipment and operator.\n\nThe tokens would otherwise be destroyed. All the waiting miners together can receive up to 0.05% of the miner rewards. That’s at most one token out of every 2,000 in the pool.",
           "rating": 3,
-          "ratingReason": "The new rule addresses the gap between selection and active work, separate from the capacity rules for active miners.",
+          "ratingReason": "Kitani gives people a reason to keep their equipment ready while they wait. The temporary boost can’t guarantee they’ll keep their place.",
           "status": "verified",
           "importance": "medium",
           "sources": [
@@ -945,11 +949,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "incentives",
-            "consequence": "SN132 Kitani adds temporary protection for miners waiting to start",
+            "consequence": "Kitani gives people a reason to keep their equipment ready while they wait. The temporary boost can’t guarantee they’ll keep their place.",
             "evidence": "Eligibility and funding",
             "scope": "SN132",
             "uncertainty": "Protection depends on eligibility and the available budget. It does not guarantee that a miner keeps a slot.",
-            "adjacentRatingReason": "The new rule addresses the gap between selection and active work, separate from the capacity rules for active miners."
+            "adjacentRatingReason": "Kitani gives people a reason to keep their equipment ready while they wait. The temporary boost can’t guarantee they’ll keep their place."
           }
         }
       ]
@@ -989,26 +993,30 @@
       "name": "Optia",
       "updates": [
         {
-          "headline": "SN47 Optia sets a seven-day minimum score for miner pay",
-          "summary": "Optia says miners now need an average Pangram score of at least 0.5 over seven days to get paid. Rewards for unfilled ranks roll over. The team announced version 1.2.0 on December 25 and asked validators to update and restart.",
+          "headline": "SN47 Optia ties miner pay to a full week of scores",
+          "summary": "Optia tracks which businesses AI assistants recommend when someone asks for advice. The people who do work for the network, called miners, now have to clear a weekly minimum to qualify for pay.\n\nOptia calls the measure its Pangram score. A seven-day average of 0.49 misses the cutoff. An average of 0.50 clears this requirement. One great day only helps if it brings the whole average up far enough.\n\nOptia announced the rule on December 25 and asked the people who check the work, called validators, to restart with version 1.2.0. Rewards for any places nobody fills carry over.",
           "rating": 3,
-          "ratingReason": "The threshold directly affects which miners qualify for rewards.",
+          "ratingReason": "That cutoff can decide whether a week of work earns anything. A score of 0.50 clears one requirement, but it doesn’t guarantee a payout.",
           "status": "verified",
           "importance": "medium",
           "sources": [
             {
               "label": "Optia announcement",
               "url": "https://discord.com/channels/799672011265015819/1571858613406797976/1586163787822534780"
+            },
+            {
+              "label": "What Optia tracks",
+              "url": "https://tryoptia.com/"
             }
           ],
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "incentives",
-            "consequence": "SN47 Optia sets a seven-day minimum score for miner pay",
-            "evidence": "Optia announcement",
+            "consequence": "That cutoff can decide whether a week of work earns anything. A score of 0.50 clears one requirement, but it doesn’t guarantee a payout.",
+            "evidence": "Optia announcement, What Optia tracks",
             "scope": "SN47",
             "uncertainty": "The owner reported the release. Adoption across all validators and individual payouts remain unverified.",
-            "adjacentRatingReason": "The threshold directly affects which miners qualify for rewards."
+            "adjacentRatingReason": "That cutoff can decide whether a week of work earns anything. A score of 0.50 clears one requirement, but it doesn’t guarantee a payout."
           }
         }
       ]
@@ -1028,10 +1036,10 @@
       "name": "Prexon AI",
       "updates": [
         {
-          "headline": "SN137 Prexon adjusts the clock for slow model downloads",
-          "summary": "Prexon changed its validator code so the one-hour test starts when the machine first reports progress. The team said a download took 37 minutes of one miner’s test window on December 25. The overall job deadline still applies.",
+          "headline": "SN137 Prexon changes when the clock starts on a one-hour AI test",
+          "summary": "On December 25, Prexon said one competitor spent 37 minutes of a one-hour test just downloading the AI. That left 23 minutes to actually run it.\n\nPrexon changed the software that times the test. The hour now starts when the machine first reports progress. There’s still a separate deadline for finishing the entire job.",
           "rating": 2,
-          "ratingReason": "Miners with slow downloads can preserve more of the testing window.",
+          "ratingReason": "That extra time could give a competitor a fairer shot at showing what their AI can do. It’s still unclear how many of the people running the tests have updated their software.",
           "status": "verified",
           "importance": "informational",
           "sources": [
@@ -1043,11 +1051,11 @@
           "ratingAssessment": {
             "rubricVersion": "2026-11-11",
             "claimType": "software",
-            "consequence": "SN137 Prexon adjusts the clock for slow model downloads",
+            "consequence": "That extra time could give a competitor a fairer shot at showing what their AI can do. It’s still unclear how many of the people running the tests have updated their software.",
             "evidence": "Timing change",
             "scope": "SN137",
             "uncertainty": "Deployment across all validators has not been confirmed.",
-            "adjacentRatingReason": "Miners with slow downloads can preserve more of the testing window."
+            "adjacentRatingReason": "That extra time could give a competitor a fairer shot at showing what their AI can do. It’s still unclear how many of the people running the tests have updated their software."
           }
         }
       ]
@@ -1090,10 +1098,10 @@
   ],
   "ecosystem": [
     {
-      "headline": "SubnetRadar explains all 11 December upgrades to Bittensor",
-      "summary": "SubnetRadar published a guide to the 11 network upgrades it lists for December. Each entry explains what changed for stakers, miners and validators. The page separates proposals from software already running on the network and shows when each version took effect.",
+      "headline": "SubnetRadar puts 11 December changes to Bittensor in one guide",
+      "summary": "Seeing an announcement about a rule change doesn’t tell you whether that rule applies yet. SubnetRadar has put 11 December network upgrades in one place so you can check when each took effect.\n\nThe guide separates proposed changes from rules Bittensor already uses. It explains what each one means for people who put up tokens, people who do the work and people who check it. Those are the roles often called stakers, miners and validators.",
       "rating": 2,
-      "ratingReason": "The guide makes the effects of individual upgrades easier to check.",
+      "ratingReason": "If you’re wondering whether a change already affects your rewards, you can look up the date it took effect. The guide itself doesn’t change anyone’s pay.",
       "status": "verified",
       "importance": "informational",
       "sources": [
@@ -1109,18 +1117,18 @@
       "ratingAssessment": {
         "rubricVersion": "2026-11-11",
         "claimType": "product",
-        "consequence": "SubnetRadar explains all 11 December upgrades to Bittensor",
+        "consequence": "If you’re wondering whether a change already affects your rewards, you can look up the date it took effect. The guide itself doesn’t change anyone’s pay.",
         "evidence": "Runtime guide, SubnetRadar announcement",
         "scope": "Finney",
         "uncertainty": "The announcement concerns the guide. It does not signal a new runtime launch.",
-        "adjacentRatingReason": "The guide makes the effects of individual upgrades easier to check."
+        "adjacentRatingReason": "If you’re wondering whether a change already affects your rewards, you can look up the date it took effect. The guide itself doesn’t change anyone’s pay."
       }
     },
     {
       "headline": "Subnet registrations and deregistrations",
-      "summary": "Finney registered SN144 on December 25 at 19:02 UTC in block 9,801,739, event 483. The registration listed no project name. The new pool began with 144.91 TAO.\n\nThe 7,200 consecutive finalized blocks from 9,800,602 through 9,807,801 contained one registration, zero deregistrations and zero re-registrations. The interval runs from December 25 at 15:14:36 UTC to December 26 at 15:14:24 UTC. The older record of removals before block 9,710,464 remains incomplete.",
+      "summary": "Bittensor added one new subnet, SN144, on December 25. No subnet lost its place and nobody registered a previously used slot again during the 24 hours we checked.\n\nA subnet gives a team its own place on Bittensor to run a project and reward contributors. SN144 started with 144.91 TAO in its trading pool. The registration didn’t list a project name, so the record tells us very little about what anyone will build there.\n\nThe registration went through at 2:02 p.m. Eastern on Christmas Day. We checked 7,200 consecutive batches of confirmed transactions through 10:14 a.m. Eastern on December 26. There are still gaps in the older records of removals.",
       "rating": 3,
-      "ratingReason": "A new subnet slot was added. The event and its initial reserve were verified at the registration block.",
+      "ratingReason": "The 144.91 TAO tells us how much was in the trading pool when it opened. It tells us nothing about sales or how many people use the project.",
       "status": "verified",
       "importance": "medium",
       "sources": [
@@ -1148,18 +1156,18 @@
       "ratingAssessment": {
         "rubricVersion": "2026-11-11",
         "claimType": "registration",
-        "consequence": "Subnet registrations and deregistrations",
+        "consequence": "The 144.91 TAO tells us how much was in the trading pool when it opened. It tells us nothing about sales or how many people use the project.",
         "evidence": "Registration event, Registration transaction, Tensia alert, First block, Last block",
         "scope": "Finney",
         "uncertainty": "The event does not establish that a product is available.",
-        "adjacentRatingReason": "A new subnet slot was added. The event and its initial reserve were verified at the registration block."
+        "adjacentRatingReason": "The 144.91 TAO tells us how much was in the trading pool when it opened. It tells us nothing about sales or how many people use the project."
       }
     },
     {
       "headline": "Burns review",
-      "summary": "From December 25 at 15:14:36 UTC through December 26 at 15:14:24 UTC, 27 individual burns reached at least 100 alpha each across 5 subnets. SN114 bitts.io recorded 2,771.98 alpha burned. SN99 Axonry recorded 2,600.00 alpha burned. SN140 Honmono recorded 408.85 alpha burned. SN141 TensorArx recorded 289.44 alpha burned. SN8 Vanta recorded 167.74 alpha burned. Each amount is in that subnet’s own token. The figures exclude recycling and automatic emission allocations.",
+      "summary": "Bittensor recorded 27 large token burns across five subnets in the day ending December 26 at 10:14 a.m. Eastern. A burn permanently removes tokens from supply. Here, the tokens were each subnet’s own currency, known as alpha.\n\nSN114 bitts.io saw 2,771.98 tokens burned and SN99 Axonry saw 2,600. Those tokens have different prices, so the bigger number doesn’t necessarily mean more money.\n\nThe other burns totaled 408.85 tokens on SN140 Honmono, 289.44 on SN141 TensorArx and 167.74 on SN8 Vanta.\n\nWe counted individual burns of at least 100 tokens each. Smaller burns, tokens set aside for reuse and automatic reward allocations fall outside this count.",
       "rating": 3,
-      "ratingReason": "Each subtotal comes from successful burn events across consecutive finalized blocks.",
+      "ratingReason": "These transactions reduced the supply of five different subnet tokens. Adding them together and calling the total TAO burned would give you the wrong number.",
       "status": "verified",
       "importance": "medium",
       "sources": [
@@ -1187,18 +1195,18 @@
       "ratingAssessment": {
         "rubricVersion": "2026-11-11",
         "claimType": "burns",
-        "consequence": "Burns review",
+        "consequence": "These transactions reduced the supply of five different subnet tokens. Adding them together and calling the total TAO burned would give you the wrong number.",
         "evidence": "SN114 bitts.io example, SN99 Axonry example, SN140 Honmono example, SN141 TensorArx example, SN8 Vanta example",
         "scope": "Finney",
         "uncertainty": "Smaller individual burns are outside the threshold.",
-        "adjacentRatingReason": "Each subtotal comes from successful burn events across consecutive finalized blocks."
+        "adjacentRatingReason": "These transactions reduced the supply of five different subnet tokens. Adding them together and calling the total TAO burned would give you the wrong number."
       }
     },
     {
-      "headline": "Subtensor switches from two AI code reviewers to one",
-      "summary": "On December 25, the Subtensor team merged a change to how it reviews proposed code. The team examined 29 pull requests and found that 63% of review threads repeated earlier findings. A single reviewer now checks what changed after each new push and follows up on open issues.",
+      "headline": "Bittensor switches from two AI code reviewers to one after repeated feedback",
+      "summary": "Two AI reviewers were checking changes to Bittensor’s code, and developers often heard the same feedback twice. The team behind Subtensor, the software that runs Bittensor, found that 63% of the review discussions it examined repeated an earlier finding.\n\nThe team looked at 29 proposed changes. On December 25, it switched from two automated reviewers to one. When developers send in a revision, that reviewer checks what changed and follows up on anything still open.",
       "rating": 2,
-      "ratingReason": "This changes how developers get feedback on code they submit. The change is limited to the repository.",
+      "ratingReason": "The new approach could save developers time. The 63% figure tells us how often the old system repeated itself, and we’ll need new numbers to judge the fix.",
       "status": "verified",
       "importance": "informational",
       "sources": [
@@ -1214,31 +1222,31 @@
       "ratingAssessment": {
         "rubricVersion": "2026-11-11",
         "claimType": "software",
-        "consequence": "Contributors receive one automated review focused on changes since the previous pass.",
+        "consequence": "The new approach could save developers time. The 63% figure tells us how often the old system repeated itself, and we’ll need new numbers to judge the fix.",
         "evidence": "Merged change and review figures, Review rules",
         "scope": "Subtensor code review",
         "uncertainty": "The sample describes the previous process. It does not measure the new reviewer.",
-        "adjacentRatingReason": "This changes how developers get feedback on code they submit. The change is limited to the repository."
+        "adjacentRatingReason": "The new approach could save developers time. The 63% figure tells us how often the old system repeated itself, and we’ll need new numbers to judge the fix."
       }
     }
   ],
   "storyOrder": [
-    "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
-    "SN23 Trishool opens access to a modified GLM 5.4 model",
-    "SN47 Optia sets a seven-day minimum score for miner pay",
-    "SN135 Layer 1 sets a six-hour wait for full GPU pay",
-    "SN91 Cascade adds checks for copies of private model submissions",
-    "SN116 Carbon asks miners to model coolant valves and electric aircraft parts",
-    "SN120 Affine changes how extreme scores affect other miners",
-    "SN132 Kitani adds temporary protection for miners waiting to start",
-    "SN76 Ormas updates its guide for miners working on private code",
+    "SN3 Teutonic’s early favorite finishes last when the AI gets new text",
+    "SN23 Trishool opens access to an AI designed to turn down fewer requests",
+    "SN47 Optia ties miner pay to a full week of scores",
+    "SN135 Layer 1 servers can earn $40 an hour after six hours online",
+    "SN91 Cascade checks for copied AI entries before paying for a test",
+    "SN116 Carbon asks AI to predict heat in aircraft parts and vapor in cooling systems",
+    "SN120 Affine limits how much one extreme score can affect everyone else",
+    "SN132 Kitani offers a temporary boost while miners wait to start",
+    "SN76 Ormas says miners can apply for private work. Its website still says to wait",
     "Burns review",
     "Subnet registrations and deregistrations",
-    "SN3 Teutonic shows how it combined model submissions",
-    "SN81 Reliquary changes how training jobs recover after a restart",
-    "Subtensor switches from two AI code reviewers to one",
-    "SubnetRadar explains all 11 December upgrades to Bittensor",
-    "SN137 Prexon adjusts the clock for slow model downloads"
+    "SN3 Teutonic shows how nine miners contributed to one AI model",
+    "SN81 Reliquary gives miners time to reconnect after a restart",
+    "Bittensor switches from two AI code reviewers to one after repeated feedback",
+    "SubnetRadar puts 11 December changes to Bittensor in one guide",
+    "SN137 Prexon changes when the clock starts on a one-hour AI test"
   ],
   "coverage": {
     "searched": [

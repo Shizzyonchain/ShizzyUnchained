@@ -443,7 +443,8 @@ test("latest news opens the full edition and retains the archive", async ({ page
   expect(count).toBe(unique.length);
   for(const item of unique){
     const story=page.locator(".news-item").filter({has:page.getByRole("heading",{name:item.headline,exact:true})});
-    await expect(story).toContainText(item.summary);
+    const paragraphs = item.summary.split(/\r?\n\s*\r?\n/).map((p:string) => p.trim()).filter(Boolean);
+    await expect(story.locator("p.story-copy")).toHaveText(paragraphs);
   }
   const headline=page.getByRole("heading",{level:1});
   await expect(headline).toBeVisible();
@@ -452,6 +453,16 @@ test("latest news opens the full edition and retains the archive", async ({ page
     expect(await page.locator(".news-item h1, .news-item h3").allTextContents()).toEqual(brief.storyOrder);
   }
   await expect(page.getByRole("region",{name:"Main story"}).getByRole("heading",{level:1})).toHaveCount(1);
+  if (brief.date >= "2026-12-26") {
+    const textLayout = await page.locator(".news-item").evaluateAll(articles => articles.every(article => {
+      const paragraphs = Array.from(article.querySelectorAll("p.story-copy"));
+      return paragraphs.length >= 2 && paragraphs.every((p, i) =>
+        parseFloat(getComputedStyle(p).fontSize) >= 16 &&
+        (i === 0 || p.getBoundingClientRect().top - paragraphs[i-1].getBoundingClientRect().bottom >= 8)
+      );
+    }));
+    expect(textLayout, "Every story, including briefs, needs readable paragraphs and visible breaks").toBe(true);
+  }
   const headlineBounds=await headline.boundingBox();
   expect(headlineBounds!.y).toBeLessThan(520);
   await expect(page.getByRole("heading",{name:"The lead story",exact:true})).toHaveCount(0);

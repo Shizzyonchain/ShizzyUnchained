@@ -33,6 +33,13 @@ function item(value, field, date) {
   validateNewsRating(value, date, field);
   string(value.headline, `${field}.headline`);
   string(value.summary, `${field}.summary`);
+  // Check structure only. The editor reviews the actual meaning against the sources.
+  if (date >= "2026-12-26") {
+    const parts = value.summary.split(/\r?\n\s*\r?\n/).map(part => part.trim()).filter(Boolean);
+    if (new Set(parts).size < 2) {
+      fail(field + " needs separate paragraphs for the news and its practical meaning. See docs/NEWS_HOUSE_STYLE.md.");
+    }
+  }
   if (!importances.has(value.importance)) fail(`${field}.importance is invalid.`);
   if (!statuses.has(value.status)) fail(`${field}.status is invalid.`);
   if (!Array.isArray(value.sources) || !value.sources.length) fail(`${field}.sources must not be empty.`);
