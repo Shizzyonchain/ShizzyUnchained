@@ -1,0 +1,1192 @@
+{
+  "version": 1,
+  "date": "2026-12-26",
+  "title": "Subnet News - December 26, 2026",
+  "coverageStart": "2026-12-25T15:14:24+00:00",
+  "coverageEnd": "2026-12-26T15:14:24+00:00",
+  "summary": "Teutonic ran 48 AI training experiments and found the early favorite finished last on a different test. Elon Musk weighed in on how model size affects the results. Trishool opened access to a modified GLM 5.4 model. Optia changed which miners qualify for pay.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": []
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine changes how extreme scores affect other miners",
+          "summary": "Affine’s new scoring guide says unusually high or low results still count for the miner who submitted them. Affine excludes outliers at both ends when it estimates how far apart the group’s scores are. Affine also added code to compare the leading model with a baseline on tests kept out of training.",
+          "rating": 3,
+          "ratingReason": "The documented change limits how much one unusual result can affect the evaluation of other miners.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Scoring guide",
+              "url": "https://affine.io/llms.txt"
+            },
+            {
+              "label": "Rule change",
+              "url": "https://github.com/AffineFoundation/affine/commit/a942f3468142d6967a46ed3525e829b8e6f9ce02"
+            },
+            {
+              "label": "Dashboard change",
+              "url": "https://github.com/AffineFoundation/affine/commit/66c94d5a75beed02645e6bd9fcb6f8829bfe88d2"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN120 Affine changes how extreme scores affect other miners",
+            "evidence": "Scoring guide, Rule change, Dashboard change",
+            "scope": "SN120",
+            "uncertainty": "A rule description and dashboard code do not establish changes to paid amounts.",
+            "adjacentRatingReason": "The documented change limits how much one unusual result can affect the evaluation of other miners."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 44,
+      "name": "Autonomy",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": [
+        {
+          "headline": "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
+          "summary": "In 48 training runs, Teutonic tested what happens when a small AI model uses the same layers several times. After 20 million tokens, the conventional model led on training loss, a measure of how well it predicted its training text. By 250 million tokens, it ranked last among 20 entries on text the models had never seen.\n\nElon Musk replied that repeating layers tends to work better in larger models. Teutonic’s Hux said his team saw an advantage even at 404 million parameters once training had run long enough. Too many repetitions hurt performance.",
+          "rating": 4,
+          "ratingReason": "A direct comparison shows why an early result could steer researchers toward the wrong design. The exchange clarifies where the approach might work.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Teutonic research thread",
+              "url": "https://x.com/h_korzeniewski/status/2136590634446373331"
+            },
+            {
+              "label": "Model design",
+              "url": "https://x.com/h_korzeniewski/status/2136590638011322845"
+            },
+            {
+              "label": "Test results",
+              "url": "https://x.com/h_korzeniewski/status/2136590640309788739"
+            },
+            {
+              "label": "Musk’s reply",
+              "url": "https://x.com/elonmusk/status/2136683301104451955"
+            },
+            {
+              "label": "Hux’s follow-up",
+              "url": "https://x.com/h_korzeniewski/status/2136735170694668607"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "research",
+            "consequence": "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
+            "evidence": "Teutonic research thread, Model design, Test results, Musk’s reply, Hux’s follow-up",
+            "scope": "SN3",
+            "uncertainty": "The researchers report the results. The early and later tests measure different things. No general performance advantage or endorsement is established.",
+            "adjacentRatingReason": "A direct comparison shows why an early result could steer researchers toward the wrong design. The exchange clarifies where the approach might work."
+          }
+        },
+        {
+          "headline": "SN3 Teutonic shows how it combined model submissions",
+          "summary": "Teutonic published a record of the steps it used to combine miners’ submissions in round 101. The file shows the order of nine miner IDs and the final weights. The same field was missing from the previous round’s public file.",
+          "rating": 2,
+          "ratingReason": "The added detail helps miners inspect a single result.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Team update",
+              "url": "https://discord.com/channels/799672011265015819/1493243812263362660/1586108708276932725"
+            },
+            {
+              "label": "Round 101",
+              "url": "https://pub-fbd87559ca60418a9c49e9fc1c66d7fc.r2.dev/published/epoch_0101/eval_audit.json"
+            },
+            {
+              "label": "Round 100",
+              "url": "https://pub-fbd87559ca60418a9c49e9fc1c66d7fc.r2.dev/published/epoch_0100/eval_audit.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN3 Teutonic shows how it combined model submissions",
+            "evidence": "Team update, Round 101, Round 100",
+            "scope": "SN3",
+            "uncertainty": "The file does not show a performance gain or a change in rewards.",
+            "adjacentRatingReason": "The added detail helps miners inspect a single result."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "Arbos",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": [
+        {
+          "headline": "SN81 Reliquary changes how training jobs recover after a restart",
+          "summary": "Reliquary changed its software to give miners time to reconnect after a restart. A training job can now wait for a miner to report back before the system treats it as missing.",
+          "rating": 2,
+          "ratingReason": "This fixes a specific timing problem for active jobs.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Merged change",
+              "url": "https://github.com/reliquadotai/reliquary/commit/3c798e1443d0f2cf5048374c44d24249b9e7ffb5"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN81 Reliquary changes how training jobs recover after a restart",
+            "evidence": "Merged change",
+            "scope": "SN81",
+            "uncertainty": "The change is in the repository. Its impact on live jobs has not been measured.",
+            "adjacentRatingReason": "This fixes a specific timing problem for active jobs."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": [
+        {
+          "headline": "SN23 Trishool opens access to a modified GLM 5.4 model",
+          "summary": "On December 25, Trishool announced it was serving GLM 5.4 Abliterated through its API. It charges $0.98 per million input tokens, $0.18 for cached input and $3.08 for output. Developers can use the OpenAI software kit to send requests.\n\nTrishool also lets users check which hardware serves the model. Its public page showed a system with four Nvidia B300 GPUs passing all seven of the provider’s checks on December 26.",
+          "rating": 4,
+          "ratingReason": "The model catalog, prices and public hardware checks give developers a new service they can evaluate.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Release",
+              "url": "https://x.com/trishoolai/status/2136500189796175988"
+            },
+            {
+              "label": "Public model catalog",
+              "url": "https://api.trishool.ai/v1/public/models"
+            },
+            {
+              "label": "Prices and access",
+              "url": "https://x.com/trishoolai/status/2136500203574419628"
+            },
+            {
+              "label": "Hardware checks",
+              "url": "https://trishool.ai/proofs"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN23 Trishool opens access to a modified GLM 5.4 model",
+            "evidence": "Release, Public model catalog, Prices and access, Hardware checks",
+            "scope": "SN23",
+            "uncertainty": "These are the provider’s checks. No third-party audit, customer demand or benchmark result was established.",
+            "adjacentRatingReason": "The model catalog, prices and public hardware checks give developers a new service they can evaluate."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": [
+        {
+          "headline": "SN135 Layer 1 sets a six-hour wait for full GPU pay",
+          "summary": "Layer 1 now lists four places for providers of servers with eight Nvidia B300 GPUs each. The first hour earns nothing. The rate then rises in hourly steps until it reaches $5 per GPU per hour after six hours of verified uptime. An interruption restarts the clock, and the provider keeps earlier earnings.",
+          "rating": 3,
+          "ratingReason": "The public provider status confirms the number of slots and the pay schedule that applies when hardware joins.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Provider rules",
+              "url": "https://github.com/layer1compute/layer1/commit/2ed3c93a5485552603c24f8b19481e6cd9c0d93b"
+            },
+            {
+              "label": "Live provider status",
+              "url": "https://layer1compute.com/api/open/status"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN135 Layer 1 sets a six-hour wait for full GPU pay",
+            "evidence": "Provider rules, Live provider status",
+            "scope": "SN135",
+            "uncertainty": "The stated rate is conditional on verified uptime. This is not a record of payments made.",
+            "adjacentRatingReason": "The public provider status confirms the number of slots and the pay schedule that applies when hardware joins."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": [
+        {
+          "headline": "SN91 Cascade adds checks for copies of private model submissions",
+          "summary": "Cascade added a check that compares entries in its Lane B contest with other miners’ unpublished models. The new code can reject a close match before anyone rents hardware to test it. A separate change clears private model files from rented machines after evaluation.\n\nMiners also gained commands to list winning designs and download the ones Cascade publishes on Hippius.",
+          "rating": 3,
+          "ratingReason": "The changes affect what miners can reuse, how submissions are screened and which entries others can retrieve.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Submission rules",
+              "url": "https://github.com/TensorLink-AI/cascade/commit/2c9acecc6879fe84eda812e00f7a76e95b1a90db"
+            },
+            {
+              "label": "File cleanup",
+              "url": "https://github.com/TensorLink-AI/cascade/commit/654e7d25e320664b63ec2a1342a3973ccd0d8583"
+            },
+            {
+              "label": "Winner downloads",
+              "url": "https://github.com/TensorLink-AI/cascade/commit/70a80a34b94c26b056febefe244639ee4908abc6"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN91 Cascade adds checks for copies of private model submissions",
+            "evidence": "Submission rules, File cleanup, Winner downloads",
+            "scope": "SN91",
+            "uncertainty": "The source changes do not establish enforcement across all hosts, a theft or the publication of any particular winning model.",
+            "adjacentRatingReason": "The changes affect what miners can reuse, how submissions are screened and which entries others can retrieve."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 141,
+      "name": "TensorArx",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 140,
+      "name": "Honmono",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": [
+        {
+          "headline": "SN76 Ormas updates its guide for miners working on private code",
+          "summary": "Ormas now says outside miners can apply to grade work from private GitHub repositories. Its December 25 guide requires approval for a slot and a hardware check on AWS Nitro. The website’s getting-started page still says independent onboarding is deferred. Miners should confirm admission with Ormas before renting hardware.",
+          "rating": 3,
+          "ratingReason": "The revised qualification guide identifies a path into private work and explains who can apply.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Dated guide",
+              "url": "https://raw.githubusercontent.com/heroncovelabs/ormas-subnet/e07ae04d7dc121723dbc9213ecae8befaab5ab02/docs/PROTECTED.md"
+            },
+            {
+              "label": "Documentation update",
+              "url": "https://github.com/heroncovelabs/ormas-subnet/commit/e07ae04d7dc121723dbc9213ecae8befaab5ab02"
+            },
+            {
+              "label": "Website instructions",
+              "url": "https://ormas.ai/docs/getting-started"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "operations",
+            "consequence": "SN76 Ormas updates its guide for miners working on private code",
+            "evidence": "Dated guide, Documentation update, Website instructions",
+            "scope": "SN76",
+            "uncertainty": "The website and repository differ. No outside miner or completed job was verified.",
+            "adjacentRatingReason": "The revised qualification guide identifies a path into private work and explains who can apply."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": [
+        {
+          "headline": "SN132 Kitani adds temporary protection for miners waiting to start",
+          "summary": "Miners who have qualified for a future spot on Kitani’s roster can receive extra reward weight for up to 24 hours while they wait. They must stay online and keep the same verified hardware and operator. The extra weight comes from rewards that would otherwise burn, with a combined limit of 0.05% of the miner pool.",
+          "rating": 3,
+          "ratingReason": "The new rule addresses the gap between selection and active work, separate from the capacity rules for active miners.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Eligibility and funding",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/a47ddfdb01d12790bdfe0b67ab38563d726ae975"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN132 Kitani adds temporary protection for miners waiting to start",
+            "evidence": "Eligibility and funding",
+            "scope": "SN132",
+            "uncertainty": "Protection depends on eligibility and the available budget. It does not guarantee that a miner keeps a slot.",
+            "adjacentRatingReason": "The new rule addresses the gap between selection and active work, separate from the capacity rules for active miners."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": [
+        {
+          "headline": "SN47 Optia sets a seven-day minimum score for miner pay",
+          "summary": "Optia says miners now need an average Pangram score of at least 0.5 over seven days to get paid. Rewards for unfilled ranks roll over. The team announced version 1.2.0 on December 25 and asked validators to update and restart.",
+          "rating": 3,
+          "ratingReason": "The threshold directly affects which miners qualify for rewards.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Optia announcement",
+              "url": "https://discord.com/channels/799672011265015819/1571858613406797976/1586163787822534780"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN47 Optia sets a seven-day minimum score for miner pay",
+            "evidence": "Optia announcement",
+            "scope": "SN47",
+            "uncertainty": "The owner reported the release. Adoption across all validators and individual payouts remain unverified.",
+            "adjacentRatingReason": "The threshold directly affects which miners qualify for rewards."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": [
+        {
+          "headline": "SN137 Prexon adjusts the clock for slow model downloads",
+          "summary": "Prexon changed its validator code so the one-hour test starts when the machine first reports progress. The team said a download took 37 minutes of one miner’s test window on December 25. The overall job deadline still applies.",
+          "rating": 2,
+          "ratingReason": "Miners with slow downloads can preserve more of the testing window.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Timing change",
+              "url": "https://github.com/prexon-ai/prexon-subnet/commit/d53f4a64540942dcbbce4fe97cb5707e902fb9b1"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN137 Prexon adjusts the clock for slow model downloads",
+            "evidence": "Timing change",
+            "scope": "SN137",
+            "uncertainty": "Deployment across all validators has not been confirmed.",
+            "adjacentRatingReason": "Miners with slow downloads can preserve more of the testing window."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 142,
+      "name": "RADiant",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 144,
+      "name": "SN144",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    },
+    {
+      "netuid": 143,
+      "name": "SN143",
+      "updates": []
+    }
+  ],
+  "ecosystem": [
+    {
+      "headline": "SubnetRadar explains all 11 December upgrades to Bittensor",
+      "summary": "SubnetRadar published a guide to the 11 network upgrades it lists for December. Each entry explains what changed for stakers, miners and validators. The page separates proposals from software already running on the network and shows when each version took effect.",
+      "rating": 2,
+      "ratingReason": "The guide makes the effects of individual upgrades easier to check.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "Runtime guide",
+          "url": "https://subnetradar.com/radar/dev/runtimes"
+        },
+        {
+          "label": "SubnetRadar announcement",
+          "url": "https://x.com/SubnetRadar/status/2136760781253288257"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "product",
+        "consequence": "SubnetRadar explains all 11 December upgrades to Bittensor",
+        "evidence": "Runtime guide, SubnetRadar announcement",
+        "scope": "Finney",
+        "uncertainty": "The announcement concerns the guide. It does not signal a new runtime launch.",
+        "adjacentRatingReason": "The guide makes the effects of individual upgrades easier to check."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "Finney registered SN144 on December 25 at 19:02 UTC in block 9,801,739, event 483. The registration listed no project name. The new pool began with 144.91 TAO.\n\nThe 7,200 consecutive finalized blocks from 9,800,602 through 9,807,801 contained one registration, zero deregistrations and zero re-registrations. The interval runs from December 25 at 15:14:36 UTC to December 26 at 15:14:24 UTC. The older record of removals before block 9,710,464 remains incomplete.",
+      "rating": 3,
+      "ratingReason": "A new subnet slot was added. The event and its initial reserve were verified at the registration block.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Registration event",
+          "url": "https://taostats.io/event/9801739-0483"
+        },
+        {
+          "label": "Registration transaction",
+          "url": "https://taostats.io/extrinsic/9801739-0007"
+        },
+        {
+          "label": "Tensia alert",
+          "url": "https://x.com/TensiaBot/status/2136538112465457302"
+        },
+        {
+          "label": "First block",
+          "url": "https://taostats.io/block/9800602"
+        },
+        {
+          "label": "Last block",
+          "url": "https://taostats.io/block/9807801"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "registration",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Registration event, Registration transaction, Tensia alert, First block, Last block",
+        "scope": "Finney",
+        "uncertainty": "The event does not establish that a product is available.",
+        "adjacentRatingReason": "A new subnet slot was added. The event and its initial reserve were verified at the registration block."
+      }
+    },
+    {
+      "headline": "Burns review",
+      "summary": "From December 25 at 15:14:36 UTC through December 26 at 15:14:24 UTC, 27 individual burns reached at least 100 alpha each across 5 subnets. SN114 bitts.io recorded 2,771.98 alpha burned. SN99 Axonry recorded 2,600.00 alpha burned. SN140 Honmono recorded 408.85 alpha burned. SN141 TensorArx recorded 289.44 alpha burned. SN8 Vanta recorded 167.74 alpha burned. Each amount is in that subnet’s own token. The figures exclude recycling and automatic emission allocations.",
+      "rating": 3,
+      "ratingReason": "Each subtotal comes from successful burn events across consecutive finalized blocks.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "SN114 bitts.io example",
+          "url": "https://taostats.io/extrinsic/9807476-0008"
+        },
+        {
+          "label": "SN99 Axonry example",
+          "url": "https://taostats.io/extrinsic/9800792-0020"
+        },
+        {
+          "label": "SN140 Honmono example",
+          "url": "https://taostats.io/extrinsic/9801879-0007"
+        },
+        {
+          "label": "SN141 TensorArx example",
+          "url": "https://taostats.io/extrinsic/9803718-0013"
+        },
+        {
+          "label": "SN8 Vanta example",
+          "url": "https://taostats.io/extrinsic/9805058-0006"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "burns",
+        "consequence": "Burns review",
+        "evidence": "SN114 bitts.io example, SN99 Axonry example, SN140 Honmono example, SN141 TensorArx example, SN8 Vanta example",
+        "scope": "Finney",
+        "uncertainty": "Smaller individual burns are outside the threshold.",
+        "adjacentRatingReason": "Each subtotal comes from successful burn events across consecutive finalized blocks."
+      }
+    }
+  ],
+  "storyOrder": [
+    "Elon Musk weighs in after SN3 Teutonic tests a different way to train AI",
+    "SN23 Trishool opens access to a modified GLM 5.4 model",
+    "SN47 Optia sets a seven-day minimum score for miner pay",
+    "SN135 Layer 1 sets a six-hour wait for full GPU pay",
+    "SN91 Cascade adds checks for copies of private model submissions",
+    "SN120 Affine changes how extreme scores affect other miners",
+    "SN132 Kitani adds temporary protection for miners waiting to start",
+    "SN76 Ormas updates its guide for miners working on private code",
+    "Burns review",
+    "Subnet registrations and deregistrations",
+    "SN3 Teutonic shows how it combined model submissions",
+    "SN81 Reliquary changes how training jobs recover after a restart",
+    "SubnetRadar explains all 11 December upgrades to Bittensor",
+    "SN137 Prexon adjusts the clock for slow model downloads"
+  ],
+  "coverage": {
+    "searched": [
+      "Finalized Finney blocks, TaoStats, team announcements, code and public dashboards, owner bookmarks, TensiaBot, AlphaGap, The TAO Daily, 1T1B, SubnetRadar and Tao Outsider."
+    ],
+    "gaps": [
+      "Some project accounts, Discord discussions, videos and fund disclosures received only a partial review.",
+      "Older records of subnet removals, eTAO changes and burns have gaps. The daily counts cover the blocks specified below."
+    ]
+  },
+  "publishedAt": "2026-12-26T15:16:39.085333+00:00"
+}
