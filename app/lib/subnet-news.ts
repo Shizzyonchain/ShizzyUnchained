@@ -14,6 +14,7 @@ import { validateEditorialOrder } from "./news-editorial-order.mjs";
 export type NewsItem = {
   headline: string;
   summary: string;
+  technicalDetails?: string;
   importance: NewsImportance;
   status: NewsStatus;
   rating?: number;
@@ -92,6 +93,7 @@ function assertNewsItem(value: unknown, field: string) {
   if (!isRecord(value)) throw new Error(`Subnet News: ${field} must be an object.`);
   assertString(value.headline, `${field}.headline`);
   assertString(value.summary, `${field}.summary`);
+  if (value.technicalDetails !== undefined) assertString(value.technicalDetails, `${field}.technicalDetails`);
   if (!["high", "medium", "informational"].includes(value.importance as string)) {
     throw new Error(`Subnet News: ${field}.importance is invalid.`);
   }

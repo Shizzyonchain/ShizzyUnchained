@@ -33,6 +33,7 @@ function item(value, field, date) {
   validateNewsRating(value, date, field);
   string(value.headline, `${field}.headline`);
   string(value.summary, `${field}.summary`);
+  if (value.technicalDetails !== undefined) string(value.technicalDetails, `${field}.technicalDetails`);
   // Check structure only. The editor reviews the actual meaning against the sources.
   if (date >= "2026-12-26") {
     const parts = value.summary.split(/\r?\n\s*\r?\n/).map(part => part.trim()).filter(Boolean);

@@ -86,7 +86,7 @@
       "updates": [
         {
           "headline": "SN3 Teutonic’s early favorite finishes last when the AI gets new text",
-          "summary": "The AI that looked best in practice came dead last when it had to read something new. That’s what Teutonic, the team behind Bittensor’s Subnet 3, found when it compared 20 designs.\n\nThink of a student who gets every answer right on a practice sheet. Hand them a new set of problems and you’ll find out whether they can use what they learned.\n\nTeutonic wanted to see if a small AI could get better without getting bigger. Some versions ran each piece of text through the same part of the AI several times. It’s a bit like reading a tricky sentence twice.\n\nTeutonic shared results from 48 experiments on December 25. Early on, the standard design, which skipped those extra passes, did the best job of predicting what came next in the practice text.\n\nThe team kept training the models, going from 20 million to 250 million pieces of text, called tokens. Then it gave the models text they’d never seen. The early leader finished 20th out of 20.\n\nElon Musk replied that repeating those steps works better with bigger models. Teutonic researcher Hux said their small model benefited too, once it had enough practice. Too many repeats slowed it down so much that the extra time wasn’t worth it.",
+          "summary": "The AI that looked best in practice came dead last when it had to read something new. That’s what Teutonic, the team behind Bittensor’s Subnet 3, found when it compared 20 designs.\n\nThink of a student who gets every answer right on a practice sheet. Hand them a new set of problems and you’ll find out whether they can use what they learned.\n\nTeutonic wanted to see if a small AI could get better without getting bigger. Some versions ran each piece of text through the same part of the AI several times. It’s a bit like reading a tricky sentence twice.\n\nTeutonic shared results from 48 experiments on December 25. Early on, the standard design, which skipped those extra passes, did the best job of predicting what came next in the practice text.\n\nAfter more than 12 times as much practice, the team gave the models text they’d never seen. That’s when the early leader finished 20th out of 20.\n\nElon Musk replied that repeating those steps works better with bigger models. Teutonic researcher Hux said their small model benefited too, once it had enough practice. Too many repeats slowed it down so much that the extra time wasn’t worth it.",
           "rating": 4,
           "ratingReason": "If the team had picked a winner early, it would have backed the weakest performer on fresh text. Both the amount of practice and the test changed, so we can’t give the extra passes all the credit.",
           "status": "verified",
@@ -121,7 +121,8 @@
             "scope": "SN3",
             "uncertainty": "The researchers report the results. The early and later tests measure different things. No general performance advantage or endorsement is established.",
             "adjacentRatingReason": "The early favorite finished last on fresh text across a 20-way comparison. That gives teams a concrete reason to question early rankings. One small-model study does not establish the same result at other scales."
-          }
+          },
+          "technicalDetails": "Teutonic tested a model with about 404 million parameters, the settings an AI adjusts as it learns. The early comparison measured errors on training text after 20 million tokens. The later comparison used fresh text after 250 million tokens. A token is a small piece of text, sometimes just part of a word."
         },
         {
           "headline": "SN3 Teutonic shows how nine miners contributed to one AI model",
@@ -1161,7 +1162,8 @@
         "scope": "Finney",
         "uncertainty": "The event does not establish that a product is available.",
         "adjacentRatingReason": "The 144.91 TAO tells us how much was in the trading pool when it opened. It tells us nothing about sales or how many people use the project."
-      }
+      },
+      "technicalDetails": "Finney recorded SN144 on December 25 at 19:02 UTC in block 9,801,739, event 483. Across 7,200 consecutive blocks from 9,800,602 through 9,807,801, we found one registration, zero deregistrations and zero re-registrations. The review ran from December 25 at 15:14:36 UTC through December 26 at 15:14:24 UTC. Records of removals before block 9,710,464 remain incomplete."
     },
     {
       "headline": "Burns review",
@@ -1200,7 +1202,8 @@
         "scope": "Finney",
         "uncertainty": "Smaller individual burns are outside the threshold.",
         "adjacentRatingReason": "These transactions reduced the supply of five different subnet tokens. Adding them together and calling the total TAO burned would give you the wrong number."
-      }
+      },
+      "technicalDetails": "The review covers blocks 9,800,602 through 9,807,801, from December 25 at 15:14:36 UTC through December 26 at 15:14:24 UTC. The 100 alpha minimum applies to each individual burn, before adding up the totals for each subnet."
     },
     {
       "headline": "Bittensor switches from two AI code reviewers to one after repeated feedback",

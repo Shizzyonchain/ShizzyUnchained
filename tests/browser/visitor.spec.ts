@@ -441,13 +441,23 @@ test("latest news opens the full edition and retains the archive", async ({ page
   const items=[...brief.highlights,...brief.ecosystem,...brief.subnets.flatMap((subnet: {updates:unknown[]})=>subnet.updates)];
   const unique=[...new Map(items.map(item=>[JSON.stringify(item),item])).values()];
   expect(count).toBe(unique.length);
+  const headline=page.getByRole("heading",{level:1});
+  await expect(headline).toBeVisible();
+  const headlineBounds=await headline.boundingBox();
+  expect(headlineBounds!.y).toBeLessThan(520);
   for(const item of unique){
     const story=page.locator(".news-item").filter({has:page.getByRole("heading",{name:item.headline,exact:true})});
     const paragraphs = item.summary.split(/\r?\n\s*\r?\n/).map((p:string) => p.trim()).filter(Boolean);
     await expect(story.locator("p.story-copy")).toHaveText(paragraphs);
+    if (item.technicalDetails) {
+      const details = story.locator("details.news-details");
+      await expect(details.locator("p")).toBeHidden();
+      await details.locator("summary").click();
+      await expect(details.locator("p")).toBeVisible();
+      await expect(details.locator("p")).toHaveText(item.technicalDetails);
+      await details.locator("summary").click();
+    }
   }
-  const headline=page.getByRole("heading",{level:1});
-  await expect(headline).toBeVisible();
   if (brief.storyOrder) {
     await expect(headline).toHaveText(brief.storyOrder[0]);
     expect(await page.locator(".news-item h1, .news-item h3").allTextContents()).toEqual(brief.storyOrder);
@@ -463,8 +473,6 @@ test("latest news opens the full edition and retains the archive", async ({ page
     }));
     expect(textLayout, "Every story, including briefs, needs readable paragraphs and visible breaks").toBe(true);
   }
-  const headlineBounds=await headline.boundingBox();
-  expect(headlineBounds!.y).toBeLessThan(520);
   await expect(page.getByRole("heading",{name:"The lead story",exact:true})).toHaveCount(0);
   await noOverflow(page);
   await page.goto(`/subnet-news/${dates[0]}`);
