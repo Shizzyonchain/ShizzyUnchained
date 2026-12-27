@@ -51,3 +51,16 @@ def test_live_lane_prioritizes_current_head_after_long_outage():
     assert list(live_trade_numbers(1998, 2000)) == [1999, 2000]
     assert list(live_trade_numbers(2000, 2000)) == []
     assert list(live_trade_numbers(None, 20)) == list(range(1, 21))
+
+
+async def test_dual_write_keeps_legacy_totals_separate():
+    stamp = datetime.now(timezone.utc)
+    read = AsyncMock(return_value=["events"])
+    chain = SimpleNamespace(client=SimpleNamespace(_substrate=SimpleNamespace(query=read)))
+    result = await read_trade_block(
+        chain, 123, lambda rows: {"buy": 17, "sell": 9, "trades": 5,
+                                  "legacy": {"buy": 7, "sell": 3, "trades": 2}},
+        {"block_hash": "0x123", "block_time": stamp},
+    )
+    assert result == (123, "0x123", stamp, 17, 9, 5, 7, 3, 2)
+    read.assert_awaited_once()

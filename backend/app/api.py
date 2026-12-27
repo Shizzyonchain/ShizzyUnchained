@@ -55,12 +55,17 @@ app.add_middleware(
 
 
 @app.get("/v1/market/trading")
-async def node_trading(period: str = Query('24h', pattern='^(1h|24h)$'), x_api_key: str | None = Header(None)):
+async def node_trading(
+    period: str = Query('24h', pattern='^(1h|24h)$'),
+    x_api_key: str | None = Header(None),
+    coverage: str = Query('legacy', pattern='^(legacy|all)$'),
+):
     await authorize(x_api_key)
     try:
-        return await trading_snapshot(app.state.db, period)
+        return await trading_snapshot(app.state.db, period, all_subnets=coverage == "all")
     except ValueError as exc:
-        since = await app.state.db.fetchval("SELECT min(block_time) FROM market_trade_blocks_v2")
+        table = "market_trade_blocks_v3" if coverage == "all" else "market_trade_blocks_v2"
+        since = await app.state.db.fetchval(f"SELECT min(block_time) FROM {table}")
         headers = {"X-Trade-History-Since": since.isoformat()} if since else {}
         raise HTTPException(503, str(exc), headers=headers) from exc
 

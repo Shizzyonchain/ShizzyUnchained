@@ -42,7 +42,12 @@ def require_trade_runtime(version):
         raise ValueError(f"Trade event semantics need runtime review (spec {version})")
 
 
-INSERT = """INSERT INTO market_trade_blocks_v2
+# Write both totals atomically from the same finalized events. Keep readers
+# on v2 working while the history lane fills v3 in reverse order.
+INSERT = """WITH legacy AS (INSERT INTO market_trade_blocks_v2
+ (block_number,block_hash,block_time,buy_rao,sell_rao,trades)
+ VALUES($1,$2,$3,$7,$8,$9) ON CONFLICT DO NOTHING)
+ INSERT INTO market_trade_blocks_v3
  (block_number,block_hash,block_time,buy_rao,sell_rao,trades)
  VALUES($1,$2,$3,$4,$5,$6) ON CONFLICT DO NOTHING"""
 
@@ -62,7 +67,7 @@ async def read_trade_block(chain, number, parse, known=None):
     values = parse(records)
     if not isinstance(stamp, datetime) or not block_hash:
         raise ValueError("Missing finalized block provenance")
-    return (
+    row = (
         number,
         str(block_hash),
         stamp,
@@ -70,6 +75,10 @@ async def read_trade_block(chain, number, parse, known=None):
         Decimal(values["sell"]),
         values["trades"],
     )
+    if "legacy" in values:
+        old = values["legacy"]
+        return (*row, Decimal(old["buy"]), Decimal(old["sell"]), old["trades"])
+    return row
 
 
 def live_trade_numbers(last, end):
@@ -103,7 +112,7 @@ async def run_trading(db, settings, parse):
                         require_trade_runtime(await chain.client.spec_version())
                         if history:
                             end = await db.fetchval(
-                                "SELECT max(block_number) FROM market_trade_blocks_v2"
+                                "SELECT max(block_number) FROM market_trade_blocks_v3"
                             )
                             if end is None:
                                 await asyncio.sleep(5)
@@ -113,7 +122,7 @@ async def run_trading(db, settings, parse):
                             # Newest holes first restores the hourly window before 24h.
                             missing = await db.fetch(
                                 """SELECT n FROM generate_series($1::bigint,$2::bigint) n
-                                LEFT JOIN market_trade_blocks_v2 b ON b.block_number=n
+                                LEFT JOIN market_trade_blocks_v3 b ON b.block_number=n
                                 WHERE b.block_number IS NULL ORDER BY n DESC LIMIT 64""",
                                 target, end,
                             )
@@ -125,7 +134,7 @@ async def run_trading(db, settings, parse):
                             head = await asyncio.wait_for(anext(heads), 45)
                             end = head["number"]
                             last = await db.fetchval(
-                                "SELECT max(block_number) FROM market_trade_blocks_v2"
+                                "SELECT max(block_number) FROM market_trade_blocks_v3"
                             )
                             numbers = live_trade_numbers(last, end)
                         pending = list(numbers)
@@ -147,7 +156,8 @@ async def run_trading(db, settings, parse):
                         else:
                             log.info("trade live through=%s repaired=%s", end, len(pending))
                             await db.execute(
-                                "DELETE FROM market_trade_blocks_v2 WHERE block_time<now()-interval '3 days'"
+                                """DELETE FROM market_trade_blocks_v2 WHERE block_time<now()-interval '3 days';
+                                DELETE FROM market_trade_blocks_v3 WHERE block_time<now()-interval '3 days'"""
                             )
             except asyncio.CancelledError:
                 raise

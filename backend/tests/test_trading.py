@@ -175,3 +175,51 @@ def test_runtime495_gamma_purchase_retains_exact_flow_and_rejects_unknown_layout
     assert trade_totals([event("GammaMinted", {**gamma, "tao": 0}), SUCCESS]) == {"buy": 0, "sell": 0, "trades": 0}
     with pytest.raises(ValueError, match="GammaMinted"):
         trade_totals([event("GammaMinted", {**gamma, "unknown": 1}), SUCCESS])
+
+
+def test_all_markets_and_legacy_use_the_same_events_without_double_counting():
+    gamma = {"netuid": 145, "coldkey": "cold", "hotkey": "hot", "daily_spend_cap": None,
+             "tao": 23, "alpha": 700, "value": 800, "gamma": 900}
+    records = [
+        stake("StakeAdded", 128, 10), stake("StakeAdded", 129, 20),
+        stake("StakeRemoved", 144, 30), stake("StakeRemoved", 0, 50),
+        event("GammaMinted", gamma),
+        event("BasketSwapped", {"origin_netuid": 65535, "destination_netuid": 0, "tao_mid": 7}),
+        event("BasketSwapped", {"origin_netuid": 133, "destination_netuid": 144, "tao_mid": 9}),
+        event("BasketSwapped", {"origin_netuid": 0, "destination_netuid": 144, "tao_mid": 11}),
+        SUCCESS,
+    ]
+    all_trades = {"buy": 64, "sell": 37, "trades": 6}
+    assert trade_totals(records) == all_trades
+    assert trade_totals(records, include_legacy=True) == {
+        **all_trades, "legacy": {"buy": 10, "sell": 0, "trades": 1}
+    }
+    with pytest.raises(ValueError, match="subnet ID"):
+        trade_totals([stake("StakeAdded", 65536, 1), SUCCESS])
+
+
+async def test_all_markets_require_independent_window_and_fresh_unique_roster():
+    class DynamicWindow(Window):
+        ids = [1, 129, 152]
+
+        async def fetch(self, query):
+            assert "subnet_latest_samples" in query
+            return [{"netuid": i, "time": self.end} for i in self.ids]
+
+        async def fetchval(self, query, *args):
+            assert "market_trade_blocks_v3" in query
+            return await super().fetchval(query, *args)
+
+        async def fetchrow(self, query, *args):
+            assert "market_trade_blocks_v3" in query and "v2" not in query
+            return await super().fetchrow(query, *args)
+
+    db = DynamicWindow()
+    r = await trading_snapshot(db, "24h", all_subnets=True)
+    assert r["count"] == 3 and r["netuids"] == db.ids and r["methodVersion"] == 3
+    for ids in ([], [1, 2, 2], [0, 1]):
+        db.ids = ids
+        with pytest.raises(ValueError, match="roster"):
+            await trading_snapshot(db, "1h", all_subnets=True)
+    with pytest.raises(ValueError, match="Gap"):
+        await trading_snapshot(DynamicWindow(gap=True), "1h", all_subnets=True)
