@@ -207,6 +207,38 @@
             "uncertainty": "Confirmed on either side of block 9,814,719. The earlier minimum was not a flat rate.",
             "adjacentRatingReason": "Miners can now work out their costs before submitting. The fixed price applies to channel 1."
           }
+        },
+        {
+          "headline": "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
+          "summary": "On December 27, Teutonic changed what it takes to contribute to its shared AI model. In the previous round, a miner could work on one section at a time. The new rules call for small changes spread across nearly the entire model in one submission.\n\nThink of editing a book. Before, you could rewrite one chapter. Now you have to make a few edits in nearly every chapter. Under the new rules, an edit to just one chapter can get thrown out before anyone grades it.\n\nTeutonic’s dashboard shows the new round is running and miners are already getting scores. It’s still too early to tell whether the new approach makes the AI better.",
+          "technicalDetails": "Teutonic calls this Run 5. The rules require a change in at least 362 of the model’s 381 sections. Each section is checked in smaller batches. Miners can change up to 408 numbers in each full batch of 4,096. That roughly 10% limit applies to edits. It says nothing about how much miners get paid.",
+          "rating": 3,
+          "ratingReason": "Anyone still using the old submission method risks spending time and computing power on work that can’t earn a score.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "New submission rules",
+              "url": "https://github.com/unarbos/teutonic/blob/e373306c132d6fd69ef12e7707321eb197dfad45/docs/async_stream_llms.txt"
+            },
+            {
+              "label": "December 27 release",
+              "url": "https://github.com/unarbos/teutonic/commit/e373306c132d6fd69ef12e7707321eb197dfad45"
+            },
+            {
+              "label": "Live scoring data",
+              "url": "https://www.teutonic.ai/dashboard-v4/live.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
+            "evidence": "New submission rules, December 27 release, Live scoring data",
+            "scope": "SN3",
+            "uncertainty": "Run 5 and scoring are visible. The precise enforcement block and any improvement in AI quality are unconfirmed.",
+            "adjacentRatingReason": "Anyone still using the old submission method risks spending time and computing power on work that can’t earn a score."
+          }
         }
       ]
     },
@@ -1403,6 +1435,7 @@
     "SN11 TrajectoryRL plans to send up to 90% of miner rewards to GPU providers",
     "SN3 Teutonic fixes a scoring bug that could reward the same AI improvement twice",
     "SN3 Teutonic sets a flat price for miners to submit AI updates",
+    "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
     "SN118 HeyDitto now counts both test scores and work that improves its AI",
     "SN42 CADmind gives engineering designs a one-in-five chance of an extra test",
     "SN134 Chain Insights now gives validators half the rewards",
