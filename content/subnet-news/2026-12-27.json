@@ -1202,7 +1202,39 @@
     {
       "netuid": 132,
       "name": "kitani",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
+          "summary": "Say you ask an AI to summarize a private contract. You want the answer, but you don’t want the service keeping a copy of the contract. Kitani offers a setting for that. It says it discards the question and answer when the job ends and keeps a billing record.\n\nWhat happens if the computers set aside for those jobs are all busy? On December 27, Kitani published code that lets another operator running the same AI model take the job. Even an operator who normally handles standard requests can step in, provided they have separate approval to handle private ones.\n\nIf nobody qualifies, the request fails. The code shows how Kitani plans to handle the extra work. We haven’t confirmed whether this change is live for customers yet.",
+          "rating": 3,
+          "ratingReason": "This could spare customers a retry at busy times. Having a spare computer is only useful if its operator also meets the privacy requirements.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Routing change and test",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/618d5bdb3190e6643661a35755ab7fddc0433e3a"
+            },
+            {
+              "label": "Who can handle overflow",
+              "url": "https://github.com/kitani-inc/kitani-subnet/blob/618d5bdb3190e6643661a35755ab7fddc0433e3a/docs/PAID-CAPACITY.md"
+            },
+            {
+              "label": "What Kitani keeps",
+              "url": "https://kitani.ai/zero-data-retention"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
+            "evidence": "Routing change and test, Who can handle overflow, What Kitani keeps",
+            "scope": "SN132",
+            "uncertainty": "The change is in the published code. Deployment, actual traffic and customer wait times remain unverified.",
+            "adjacentRatingReason": "This could spare customers a retry at busy times. Having a spare computer is only useful if its operator also meets the privacy requirements."
+          }
+        }
+      ]
     },
     {
       "netuid": 108,
@@ -1438,6 +1470,7 @@
     "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
     "SN118 HeyDitto now counts both test scores and work that improves its AI",
     "SN42 CADmind gives engineering designs a one-in-five chance of an extra test",
+    "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
     "SN134 Chain Insights now gives validators half the rewards",
     "SN33 raises its burn share to 17% and ends its Lium credit allocation",
     "SN111 Claims redirects its SayGM credit budget to miners",

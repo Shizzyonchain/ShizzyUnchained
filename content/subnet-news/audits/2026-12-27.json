@@ -4561,6 +4561,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "software",
+      "consequence": "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
+      "evidence": "Routing change and test, Who can handle overflow, What Kitani keeps",
+      "scope": "SN132",
+      "uncertainty": "The change is in the published code. Deployment, actual traffic and customer wait times remain unverified.",
+      "adjacentRatingReason": "This could spare customers a retry at busy times. Having a spare computer is only useful if its operator also meets the privacy requirements."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "incentives",
       "consequence": "SN134 Chain Insights now gives validators half the rewards",
       "evidence": "Transaction, Reward settings, Before and after",
@@ -4592,6 +4601,7 @@
       "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
       "SN118 HeyDitto now counts both test scores and work that improves its AI",
       "SN42 CADmind gives engineering designs a one-in-five chance of an extra test",
+      "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
       "SN134 Chain Insights now gives validators half the rewards",
       "SN33 raises its burn share to 17% and ends its Lium credit allocation",
       "SN111 Claims redirects its SayGM credit budget to miners",
@@ -4676,6 +4686,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
+        "classification": "software",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN134 Chain Insights now gives validators half the rewards",
         "classification": "incentives",
         "section": "news",
@@ -4745,6 +4761,12 @@
       "headline": "SN3 Teutonic asks miners to update nearly the whole AI model in one go",
       "announcementAt": "2026-12-27T15:12:27Z",
       "review": "Checked the team rules and public Run 5 scoring separately. Reviewed the headline, example, impact on miners, and remaining uncertainty as spoken copy. The chain totals and morning research window remain unchanged."
+    },
+    "kitaniReview": {
+      "checkedAt": "2026-12-27T16:28:49.980194+00:00",
+      "headline": "SN132 Kitani publishes a backup plan for private AI requests when servers fill up",
+      "codePublishedAt": "2026-12-27T04:19:13Z",
+      "review": "Compared the routing change and its test with the provider policy. Read the headline and the three paragraphs as a single spoken example. Actual service use remains unverified. This update leaves the initial chain window unchanged."
     }
   },
   "checklist": "news-10-to-11-checklist.json",
