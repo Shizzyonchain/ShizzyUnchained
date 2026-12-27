@@ -25,7 +25,7 @@ const test = base.extend<{ contracts: { failed: Set<string>; calls: string[] } }
           detail:{total:0.138345,other:0.020735302,items:[{id:64,name:"Chutes",tax:0.1,reserve:2000},{id:4,name:"Targon",tax:0.038345,reserve:850}]}};
       } else if (path === "/api/subnet-shorts") {
         value = {asOf:Date.now(),block:9736263,longs:[{netuid:78,count:1,buying:1,borrowed:12,locked:100}],wallets:1,groups:[{netuid:78,count:1,alpha:10,proceeds:22,collateral:60}]};
-      } else if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:128},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
+      } else if (path === "/api/market-signals") value = {buying:{buy:url.searchParams.get("period")==="1h"?300:600,sell:400,asOf:new Date().toISOString(),count:markets.length,netuids:markets.map(row=>row.netuid).sort((a,b)=>a-b),methodVersion:3,scope:"all-non-root"},sectors:[{id:"compute",name:"Compute & Cloud"}],tags:[{netuid:51,sectors:["compute"]},{netuid:64,sectors:["compute"]}]};
       else if (path === "/api/tao-price") value = { usd: 250, updatedAt: Math.floor(Date.now() / 1000), source: "ci-contract-fixture" };
       else if (path === "/api/wallet-activity") {
         const transfer = url.searchParams.get("kind") === "transfers", older = url.searchParams.get("page") === "2";
@@ -65,7 +65,7 @@ test("a reset subnet counter does not hide complete finalized network turnover",
   } }));
   await page.goto("/");
   const tile = page.getByRole("button", { name: "About 24h volume", exact: true }).locator("..");
-  await expect(tile).toContainText("Buys + sells · 128 subnets · 24 hours");
+  await expect(tile).toContainText(`Buys + sells · ${markets.length} subnets · 24 hours`);
   await expect(tile.locator("strong")).toHaveText("$250,000");
   const mover = page.getByRole("button", { name: "About Top mover", exact: true }).locator("..");
   await expect(mover.locator("strong")).toHaveText("SN78");
