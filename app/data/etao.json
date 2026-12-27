@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-26T15:26:56.657198+00:00",
-  "block": 9807801,
-  "hash": "0x0095e162fb0aec11359ce437981bf9e41cf5283e172a4231493c86a3bb31b2e0",
-  "chainTime": 1798298064000,
+  "checkedAt": "2026-12-27T14:05:40.601427+00:00",
+  "block": 9814636,
+  "hash": "0xb008338d9fd81cd32b47a7426f74c4d2760a9cf8c80b51057f230943b30876a1",
+  "chainTime": 1798380084000,
   "runtime": 602,
   "source": "Opentensor archive RPC",
   "weights": {
@@ -231,7 +231,7 @@
       "7563207292111677686"
     ],
     "33": [
-      "1291272085159668615",
+      "3135946492530623776",
       "0",
       "6087425544324152032",
       "9223372036854775807",
@@ -781,7 +781,7 @@
       "0",
       "4796153459164483419",
       "7563165070220916164",
-      "5607810198407703712"
+      "6087425544324152032"
     ],
     "112": [
       "0",
@@ -941,8 +941,8 @@
       "0",
       "0",
       "5534023222112865484",
-      "7563165070220916162",
-      "5349555781375769969"
+      "9223372036854775807",
+      "3689348814741910324"
     ],
     "135": [
       "0",
@@ -5284,6 +5284,97 @@
       "beforeGamma": [],
       "afterGamma": [],
       "evidence": "/evidence/2026-12-25-etao-verified.json"
+    },
+    {
+      "netuid": 33,
+      "block": 9810080,
+      "hash": "0x025652bd7ee5b2bacda7a60554a855042a037a872ff05dd81c6d7129604a4e19",
+      "timestamp": 1798325412000,
+      "extrinsic": 12,
+      "eventIndex": 385,
+      "name": "SN33",
+      "registrationBlock": 2943950,
+      "before": [
+        "1291272085159668615",
+        "0",
+        "6087425544324152032",
+        "9223372036854775807",
+        "0"
+      ],
+      "after": [
+        "3135946492530623776",
+        "0",
+        "6087425544324152032",
+        "9223372036854775807",
+        "0"
+      ],
+      "beforeGamma": [
+        {
+          "netuid": 51,
+          "weight": "1844674407370955161"
+        }
+      ],
+      "afterGamma": [],
+      "evidence": "/evidence/2026-12-27-etao-index-9814636.json"
+    },
+    {
+      "netuid": 111,
+      "block": 9811687,
+      "hash": "0x3b7d14a414e0e5d8cb30c04ea77411ae9e1b23d09de28bdf7e9ec4a155fa6e08",
+      "timestamp": 1798344696000,
+      "extrinsic": 14,
+      "eventIndex": 402,
+      "name": "Claims",
+      "registrationBlock": 5615562,
+      "before": [
+        "0",
+        "0",
+        "4796153459164483419",
+        "7563165070220916164",
+        "5607810198407703712"
+      ],
+      "after": [
+        "0",
+        "0",
+        "4796153459164483419",
+        "7563165070220916164",
+        "6087425544324152032"
+      ],
+      "beforeGamma": [
+        {
+          "netuid": 28,
+          "weight": "479615345916448320"
+        }
+      ],
+      "afterGamma": [],
+      "evidence": "/evidence/2026-12-27-etao-index-9814636.json"
+    },
+    {
+      "netuid": 134,
+      "block": 9812129,
+      "hash": "0xc4a73d736abe7b822b64bb08ca823dc770b47d7a769d30fe7408ff95044d5148",
+      "timestamp": 1798350000000,
+      "extrinsic": 8,
+      "eventIndex": 341,
+      "name": "Chain Insights",
+      "registrationBlock": 9660010,
+      "before": [
+        "0",
+        "0",
+        "5534023222112865484",
+        "7563165070220916162",
+        "5349555781375769969"
+      ],
+      "after": [
+        "0",
+        "0",
+        "5534023222112865484",
+        "9223372036854775807",
+        "3689348814741910324"
+      ],
+      "beforeGamma": [],
+      "afterGamma": [],
+      "evidence": "/evidence/2026-12-27-etao-index-9814636.json"
     }
   ],
   "names": {
@@ -5567,15 +5658,15 @@
   },
   "eventReview": {
     "fromBlock": 9326442,
-    "toBlock": 9733408,
-    "finalizedHash": "0x053e30a8b15a3e7332ae743c005eaee31580fa43dcc3c9bf42b9334a1170d1e3",
-    "checkedAt": "2026-12-26T15:57:17.454206+00:00",
+    "toBlock": 9734208,
+    "finalizedHash": "0x100591972b06d5808e36d9747a56977f5005326280dd73d6048abe1d6a7cf854",
+    "checkedAt": "2026-12-27T14:08:22.073063+00:00",
     "eventCount": 84,
     "method": "Every finalized block inspected over contiguous archived reviews, including intermediate/reversed changes. Reviewed runtime definitions, positive decoding controls and per-block runtime checks retained. Historical allocation and registration labels preserved.",
     "gaps": [],
     "historyLimit": "This complete interval starts at block 9326442. No complete-event claim is made for earlier history.",
-    "evidence": "/evidence/2026-12-26-etao-history-9733408.json",
-    "throughTime": 1797405228000
+    "evidence": "/evidence/2026-12-27-etao-history-9734208.json",
+    "throughTime": 1797414840000
   },
   "lifecycleResets": [
     {
@@ -5645,12 +5736,6 @@
     }
   ],
   "gamma": {
-    "33": [
-      {
-        "netuid": 51,
-        "weight": "1844674407370955161"
-      }
-    ],
     "44": [
       {
         "netuid": 4,
@@ -5727,12 +5812,6 @@
         "weight": "1844674407370955161"
       }
     ],
-    "111": [
-      {
-        "netuid": 28,
-        "weight": "479615345916448320"
-      }
-    ],
     "117": [
       {
         "netuid": 51,
@@ -5781,13 +5860,13 @@
     ]
   },
   "indexedReview": {
-    "checkedAt": "2026-12-26T15:26:56.657198+00:00",
-    "throughTime": 1798298064000,
-    "fromBlock": 9807454,
-    "toBlock": 9807801,
-    "eventCount": 0,
-    "transactionCount": 0,
-    "evidence": "/evidence/2026-12-26-etao-index-9807801.json"
+    "checkedAt": "2026-12-27T14:05:40.601427+00:00",
+    "throughTime": 1798380084000,
+    "fromBlock": 9807802,
+    "toBlock": 9814636,
+    "eventCount": 6,
+    "transactionCount": 3,
+    "evidence": "/evidence/2026-12-27-etao-index-9814636.json"
   },
   "targetedReview": {
     "checkedAt": "2026-12-17T15:05:42.907150+00:00",
