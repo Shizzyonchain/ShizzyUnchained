@@ -314,7 +314,7 @@ function loadChartHistory(netuid: number | "tao", timeframe: string, before?: nu
   return request;
 }
 
-// A finalized 128-subnet scan plus the regional relay cache normally lands
+// A finalized full-roster scan plus the regional relay cache normally lands
 // within two minutes. Reserve the delayed state for a real missed cycle.
 function marketSnapshotAge(rows: ScreenerRow[]) {
   const newest = latestSnapshotTime(rows);
@@ -1121,7 +1121,7 @@ export function Dashboard({
               <div>
                 <OverviewHelp title="24h volume" />
                 <strong>{totalVolume === null ? "—" : money(totalVolume)}</strong>
-                <small>{totalVolume === null ? "Waiting for complete trading data" : dailyTrading && (dailyTrading.delayed || fxNow - Date.parse(dailyTrading.asOf) > 900000) ? `Last verified · ${new Date(dailyTrading.asOf).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" })} UTC · feed delayed` : "Buys + sells · 128 subnets · 24 hours"}</small>
+                <small>{totalVolume === null ? "Waiting for complete trading data" : dailyTrading && (dailyTrading.delayed || fxNow - Date.parse(dailyTrading.asOf) > 900000) ? `Last verified · ${new Date(dailyTrading.asOf).toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" })} UTC · feed delayed` : `Buys + sells · ${dailyTrading?.count} subnets · 24 hours`}</small>
               </div>
               <div>
                 <OverviewHelp title="Top mover" />

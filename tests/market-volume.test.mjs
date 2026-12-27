@@ -17,7 +17,7 @@ test("valid zero is activity data, missing history is not, and Root is excluded"
 
 test("complete finalized trade totals survive a registration reset and reject unusable windows", () => {
  const now=Date.parse("2026-11-10T07:30:00Z");
- const snapshot={buy:68766,sell:75382,count:128,asOf:new Date(now).toISOString(),windowStart:new Date(now-86400000).toISOString()};
+ const snapshot={buy:68766,sell:75382,count:3,netuids:[1,129,144],scope:'all-non-root',asOf:new Date(now).toISOString(),windowStart:new Date(now-86400000).toISOString()};
  assert.equal(finalizedMarketVolume(snapshot,now),144148);
  assert.equal(finalizedMarketVolume({...snapshot,buy:0,sell:0},now),0);
  for(const bad of [null,{...snapshot,count:127},{...snapshot,buy:-1},{...snapshot,asOf:"invalid"},{...snapshot,windowStart:new Date(now-3600000).toISOString()}]) assert.equal(finalizedMarketVolume(bad,now),null);

@@ -17,14 +17,17 @@ export function sectorHeat(rows: SignalRow[], sectors: {id:string;name:string}[]
  const lookup = new Map(rows.map(row => [row.netuid,row]));
  return sectors.flatMap(sector => { const members = tags.filter(row => row.sectors.includes(sector.id) && eligible(row.netuid)); const values = members.map(member => numberOrNull(lookup.get(member.netuid)?.[period === "1h" ? "change_1h" : "change_24h"])).filter((n): n is number => n !== null); if (values.length < 2 || values.length < members.length*.8) return []; return [{...sector, value: values.reduce((sum,value)=>sum+value,0)/values.length, count:values.length,total:members.length}]; }).sort((a,b)=>b.value-a.value);
 }
-export function buyingTotals(data: unknown, now = Date.now()) {
+export function buyingTotals(data: unknown, expected: number[], now = Date.now()) {
  if (!Array.isArray(data)) throw new Error("Missing pool aggregates");
- const rows=data.filter(row=>Number.isInteger(row.netuid)&&row.netuid>0&&row.netuid<=128);
- if (rows.length!==128 || new Set(rows.map(row=>row.netuid)).size!==128) throw new Error("Incomplete subnet coverage");
+ const netuids = [...expected].sort((a,b)=>a-b);
+ const rows = data.filter(row=>row.netuid!==0).sort((a,b)=>a.netuid-b.netuid);
+ if (!netuids.length || rows.length!==netuids.length ||
+     netuids.some((n,i)=>!Number.isInteger(n) || n<1 || n>65535 || netuids[i-1]===n || rows[i].netuid!==n))
+   throw new Error("Incomplete subnet coverage");
  let buy=BigInt(0),sell=BigInt(0);const times:number[]=[];
  for(const row of rows){ const time=Date.parse(row.timestamp); if(!Number.isFinite(time)||time>now+60000||now-time>900000||!/^\d+$/.test(row.tao_buy_volume_24_hr)||!/^\d+$/.test(row.tao_sell_volume_24_hr))throw new Error("Incomplete or delayed trading data");buy+=BigInt(row.tao_buy_volume_24_hr);sell+=BigInt(row.tao_sell_volume_24_hr);times.push(time); }
  if(Math.max(...times)-Math.min(...times)>180000)throw new Error("Inconsistent trading snapshots");
- return {buy:Number(buy)/1e9,sell:Number(sell)/1e9,asOf:new Date(Math.min(...times)).toISOString(),count:rows.length};
+ return {buy:Number(buy)/1e9,sell:Number(sell)/1e9,asOf:new Date(Math.min(...times)).toISOString(),count:rows.length,netuids};
 }
 
 

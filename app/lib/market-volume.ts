@@ -16,12 +16,14 @@ export function marketVolume(rows: { netuid: number; volume_24h_tao?: unknown }[
   };
 }
 
-export type TradingVolumeSnapshot = { buy: number; sell: number; count: number; asOf: string; windowStart?: string; delayed?: boolean };
+export type TradingVolumeSnapshot = { buy: number; sell: number; count: number; netuids?: number[]; asOf: string; windowStart?: string; delayed?: boolean };
 
 // The aggregate trade window survives subnet re-registration, unlike the sum
 // of lifetime subnet counter differences. Reuse the Buyers vs Sellers feed.
 export function finalizedMarketVolume(snapshot: TradingVolumeSnapshot | null, now: number): number | null {
-  if (!snapshot || snapshot.count !== 128) return null;
+  if (!snapshot || !Array.isArray(snapshot.netuids) || !snapshot.netuids.length ||
+      snapshot.count !== snapshot.netuids.length ||
+      snapshot.netuids.some((n,i,ids) => !Number.isInteger(n) || n <= 0 || n > 65535 || (i > 0 && n <= ids[i-1]))) return null;
   const age = now - Date.parse(snapshot.asOf);
   if (!Number.isFinite(age) || age < -60000 || age > 21600000) return null;
   if (snapshot.windowStart && Date.parse(snapshot.asOf) - Date.parse(snapshot.windowStart) !== 86400000) return null;
