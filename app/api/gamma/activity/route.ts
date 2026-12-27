@@ -1,6 +1,6 @@
 import {getCache} from "@vercel/functions";
 import seed from "../../../data/gamma-checkpoint.json";
-import directory from "../../../../public/evidence/gamma-enabled-9814636.json";
+import directory from "../../../../public/evidence/gamma-enabled-9815001.json";
 import {getInitialMarkets} from "../../../lib/market-data";
 import {responseCoalescer} from "../../../lib/request-protection";
 import {client} from "../../../lib/tao-burn";

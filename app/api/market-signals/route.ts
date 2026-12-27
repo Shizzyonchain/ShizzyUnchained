@@ -4,7 +4,7 @@ import { unstable_cache } from "next/cache";
 import sectors from "../../data/sectors.json";
 import { buyingTotals, requireFreshTrading } from "../../lib/market-signals";
 import { nodeFirstTrading } from "../../lib/node-first-trading";
-import { nodeTrading } from "../../lib/node-trading-source";
+import { nodeTrading, allSubnetTrading } from "../../lib/node-trading-source";
 import { getCache } from "@vercel/functions";
 const tags=sectors.subnets.map(({netuid,sectors})=>({netuid,sectors}));
 const load=unstable_cache(async(anchor:number)=>{
@@ -45,8 +45,9 @@ export async function GET(request:Request){
  if(!["1h","24h"].includes(period))return Response.json({error:"Choose 1h or 24h"},{status:400});
  // Operational check of the same public totals, never a forced provider call.
  // This lets us verify node readiness without consuming fallback credits.
- if(new URL(request.url).searchParams.get('source')==='node')return coalesce(`node:${period}`,async()=>{
-  try{return Response.json({buying:await nodeTrading(period as '1h'|'24h')},{headers:{'Cache-Control':'public, s-maxage=30'}});}
+ const all = new URL(request.url).searchParams.get('coverage') === 'all';
+ if(new URL(request.url).searchParams.get('source')==='node')return coalesce(`node:${period}:${all}`,async()=>{
+  try{return Response.json({buying:await (all ? allSubnetTrading : nodeTrading)(period as '1h'|'24h')},{headers:{'Cache-Control':'public, s-maxage=30'}});}
   catch(error){return Response.json({buying:null,error:error instanceof Error?error.message:'Node trading unavailable'},{status:503,headers:{'Cache-Control':'no-store'}});}
  },1000);
  if(period==="1h")return coalesce("1h",async()=>{try{return Response.json({buying:await resilientTrading("1h",()=>primary('1h'))},{headers:{"Cache-Control":"public, s-maxage=60, stale-while-revalidate=30"}});}catch(error){console.warn("Hourly market trades unavailable",error instanceof Error?error.message:"Unknown provider failure");return Response.json({buying:null},{status:503,headers:{"Cache-Control":"no-store"}});}},1000);
