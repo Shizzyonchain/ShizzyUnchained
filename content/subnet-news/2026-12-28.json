@@ -349,6 +349,29 @@
             "uncertainty": "Published routing rules, with no verified rollout time.",
             "adjacentRatingReason": "Providers can see how price and speed will affect the work they get. The effect on actual bills is still unknown."
           }
+        },
+        {
+          "headline": "SN81 Reliquary fixes a payment gap for work done when billing switches on",
+          "summary": "Imagine you rent out your computer to train an AI. You start a job just as the service switches on payments. One part of the system says your first stretch of work counts. Another says you have to wait until the next billing period. That disagreement can put your first payment on hold.\n\nReliquary fixed that mismatch in its December 26 code. The software now checks the order record to see when paid work starts. The team also added a test to make sure that first period gets paid exactly once. The update doesn’t say how many people were affected or whether any outstanding payments have gone through.",
+          "rating": 2,
+          "ratingReason": "The fix covers orders placed during a change in billing. The number of affected orders is unknown.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Payment fix and first-period test",
+              "url": "https://github.com/reliquadotai/reliquary/commit/eb85bf205e31b7cb0c710d944467c29ce5b069e1"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN81 Reliquary fixes a payment gap for work done when billing switches on",
+            "evidence": "Payment fix and first-period test",
+            "scope": "SN81",
+            "uncertainty": "December 26 follow-up. Code and test verified. Settlement of any individual payment remains unconfirmed.",
+            "adjacentRatingReason": "The fix covers orders placed during a change in billing. The number of affected orders is unknown."
+          }
         }
       ]
     },
@@ -720,7 +743,31 @@
     {
       "netuid": 71,
       "name": "Leadpoet",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN71 Leadpoet requires a separate receipt for each refund in its Sales 1000 test",
+          "summary": "People entering AI models in Leadpoet’s Sales 1000 test can set aside money for different parts of the job, like running the model and grading its answers. What happens if the test ends early and some of that money is left over?\n\nUnder Leadpoet’s December 27 software update, each unused balance needs its own receipt showing the money went back to the original payer. If both parts of the job cost less than expected, the same receipt can’t count twice. The software checks the records before it lets anyone close the bill.",
+          "rating": 2,
+          "ratingReason": "This gives entrants a way to check a specific bill. The change says nothing about how long other payments take.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Sales 1000 refund requirements and tests",
+              "url": "https://github.com/leadpoet/leadpoet/commit/ef58eb5eb7b2482a4e1a8c71e671a30e89529c74"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN71 Leadpoet requires a separate receipt for each refund in its Sales 1000 test",
+            "evidence": "Sales 1000 refund requirements and tests",
+            "scope": "SN71",
+            "uncertainty": "Rules for one test only. Neither a network-wide delay nor its resolution is established.",
+            "adjacentRatingReason": "This gives entrants a way to check a specific bill. The change says nothing about how long other payments take."
+          }
+        }
+      ]
     },
     {
       "netuid": 45,
@@ -1110,7 +1157,31 @@
     {
       "netuid": 129,
       "name": "Microtensor",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN129 Microtensor checks when AI fills in a blank with a made-up answer",
+          "summary": "If an invoice leaves the delivery date blank and an AI puts down Friday, the software reading that invoice has invented a detail. How often does that happen?\n\nMicrotensor added a way to measure that mistake on December 28. Its test compares the information an AI pulls from a document with an answer key. It counts how often the AI fills in a space that should have stayed empty. That helps people testing small AI models tell the difference between reading a date incorrectly and supplying one that was never there.",
+          "rating": 2,
+          "ratingReason": "The test gives developers another way to compare models. Microtensor hasn’t reported a drop in errors in this update.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "How Microtensor counts unsupported answers",
+              "url": "https://github.com/microtensor-io/microtensor-subnet/commit/d2460483632f87d6809cc50ab83db2d501a1d30c"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN129 Microtensor checks when AI fills in a blank with a made-up answer",
+            "evidence": "How Microtensor counts unsupported answers",
+            "scope": "SN129",
+            "uncertainty": "The scoring code is public. No competition launch, improvement in performance or customer deployment inferred.",
+            "adjacentRatingReason": "The test gives developers another way to compare models. Microtensor hasn’t reported a drop in errors in this update."
+          }
+        }
+      ]
     },
     {
       "netuid": 108,
@@ -1556,10 +1627,13 @@
     "What does it cost to run REAX 1.5? Two new listings show what developers would pay",
     "SN118 HeyDitto pulls an AI memory upgrade but keeps the miner’s reward intact",
     "SN81 Reliquary puts the cheapest computer first if it can finish on time",
+    "SN81 Reliquary fixes a payment gap for work done when billing switches on",
     "SN91 Cascade adds surprise tests to see if a forecast holds up",
     "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
     "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
     "SN132 Kitani sets limits on what a temporary GPU replacement can earn",
+    "SN129 Microtensor checks when AI fills in a blank with a made-up answer",
+    "SN71 Leadpoet requires a separate receipt for each refund in its Sales 1000 test",
     "SN97 Ingot puts GPU rentals on hold after three failures in a row",
     "SN78 Sentinel drops two older versions of its chat software from the approved list",
     "SN67 Harnyx explains which AI answers count toward rewards"
