@@ -12,6 +12,7 @@ type ChannelVideo = {
   membersOnly?: boolean;
   upcoming?: boolean;
   startsAt?: string;
+  tags?: string[];
 };
 
 const channelVideos: ChannelVideo[] = [
@@ -396,6 +397,22 @@ const channelVideos: ChannelVideo[] = [
   },
 ];
 const liveStreams: ChannelVideo[] = [
+  {
+    id: "7l30ZTBM74E",
+    title: "Max Sebti Is Building Bittensor’s AI Workforce | Autonomy SN44",
+    meta: "January 6, 2027 · 11:00 AM ET",
+    startsAt: "2027-01-06T16:00:00Z",
+    upcoming: true,
+    tags: ["Subnet 44", "Score SN44", "BotBench", "yuBot", "Manako", "AI agents", "computer vision", "@MaxSebti", "@webuildautonomy"],
+  },
+  {
+    id: "Qn8GF71CcJY",
+    title: "REAX Labs: Building AI That Decides | Bittensor SN92",
+    meta: "January 7, 2027 · 12:00 PM ET · Florian Standhartinger",
+    startsAt: "2027-01-07T17:00:00Z",
+    upcoming: true,
+    tags: ["Subnet 92", "REAX SN92", "REAX 1.5", "Decision Models", "AI agents", "AI model routing", "@reaxlabs", "@airesearch12"],
+  },
   { id: "XDiDAzoJRjU", title: "Bittensor’s Next Chapter with Mog Machine | Taostats, Say GM & Hippius", meta: "1 hr 17 min · Livestream replay · December 2026" },
   { id: "KuYMZ4Rd_X0", title: "Your Face Is the Key | BioWallet by Yanez, Bittensor SN54", meta: "48 min · Livestream replay · December 2026" },
   { id: "wzHca8OFDlk", title: "AI That Remembers: Inside Ditto SN118 with Payton Spencer | Bittensor", meta: "50 min · Livestream replay · December 2026" },
@@ -571,7 +588,8 @@ const streamReplays = liveStreams.filter(video => !video.upcoming);
 function episodeSubnets(title: string) { return [...new Set([...title.matchAll(/\bSN\s*(\d{1,3})\b/gi)].map(match => Number(match[1])).filter(id => id > 0 && id <= 128))]; }
 export function VideoLibrary() {
  const [query, setQuery] = useState("");
- const matches = (video: ChannelVideo) => `${video.title} ${video.meta}`.toLowerCase().includes(query.trim().toLowerCase().replace(/^sn\s+(\d+)$/i, "sn$1"));
+ const search = query.trim().toLowerCase().replace(/^sn\s+(\d+)$/i, "sn$1");
+ const matches = (video: ChannelVideo) => [video.title, video.meta, ...(video.tags ?? [])].join(" ").toLowerCase().includes(search);
  const [activeVideo, setActiveVideo] = useState<ChannelVideo>(recentVideos.find(video => !video.membersOnly) ?? recentVideos[0]);
  return (
         <section className="videos-page">
@@ -601,12 +619,23 @@ export function VideoLibrary() {
               <span>{activeVideo.membersOnly ? "Members video" : activeVideo.upcoming ? "Upcoming live stream" : "Now playing"}</span>
               <h2>{activeVideo.title}</h2>
               <small>{activeVideo.meta}</small>
+              {activeVideo.upcoming && (
+                <a className="channel-promo-button stream-reminder" href={`https://www.youtube.com/watch?v=${activeVideo.id}`} target="_blank" rel="noreferrer">
+                  Set a reminder on YouTube <span aria-hidden="true">↗</span>
+                </a>
+              )}
               <p>{episodeSubnets(activeVideo.title).map(id => <Link key={id} href={`/charts/${id}`} prefetch={false} style={{display:"inline-block",padding:"12px",color:"white",textDecoration:"underline"}}>SN{id} · chart, news &amp; history →</Link>)}</p>
               {activeVideo.membersOnly && <a className="channel-promo-button membership-join video-membership-join" href={youtubeMembershipUrl} target="_blank" rel="noreferrer">Join on YouTube <span aria-hidden="true">↗</span></a>}
             </div>
           </div>
           <MembershipPromo />
-          <div style={{padding:"16px",border:"1px solid #333",margin:"16px 0"}}><label htmlFor="episode-search">Find an episode by title, date or SN</label><input id="episode-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try SN51 or robotics" style={{display:"block",width:"100%",padding:"14px",background:"#111",color:"white",border:"1px solid #555",marginTop:"10px"}} /><p>Searches titles and dates. Chapters and transcripts are not indexed.</p>{query && <button onClick={() => setQuery("")} style={{background:"white",color:"black",padding:"12px"}}>Clear episode search</button>}{![...liveStreams,...channelVideos].some(matches) && <p role="status">No matching episodes. Try a subnet number or a shorter title.</p>}</div>
+          <div style={{padding:"16px",border:"1px solid #333",margin:"16px 0"}}>
+            <label htmlFor="episode-search">Find an episode by title, guest, date or SN</label>
+            <input id="episode-search" type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Try SN44 or REAX" style={{display:"block",width:"100%",padding:"14px",background:"#111",color:"white",border:"1px solid #555",marginTop:"10px"}} />
+            <p>Search includes episode tags. Chapters and transcripts are not indexed.</p>
+            {query && <button onClick={() => setQuery("")} style={{background:"white",color:"black",padding:"12px"}}>Clear episode search</button>}
+            {![...liveStreams,...channelVideos].some(matches) && <p role="status">No matching episodes. Try a subnet number or a shorter title.</p>}
+          </div>
           {[
             { id: "upcoming-livestreams", title: "Upcoming livestreams", eyebrow: "Scheduled · Set a reminder", videos: upcomingStreams, upcoming: true },
             { id: "livestream-replays", title: "Livestream replays", eyebrow: "Shizzy live", videos: streamReplays, upcoming: false },

@@ -487,7 +487,7 @@ test("latest news opens the full edition and retains the archive", async ({ page
 test("canceled Carbon stream stays out of upcoming, recent videos and replays", async ({ page }) => {
   await page.goto("/video");
   const upcoming=page.getByRole("region",{name:"Upcoming livestreams",exact:true});
-  await expect(upcoming).toHaveCount(0);
+  await expect(upcoming.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(page.getByRole("region",{name:"Shizzy livestream announcement"})).toHaveCount(0);
   await expect(page.locator(".video-library").getByRole("button",{name:/Leadpoet’s Latest/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
@@ -520,6 +520,24 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(page.locator(".video-caption")).toContainText("Now playing");
   await expect(page.locator('.video-library a[href*="dGwR6XOE9tU"], .live-library a[href*="dGwR6XOE9tU"]')).toHaveCount(0);
   await noOverflow(page);
+});
+
+test("upcoming interviews show in date order and open the correct YouTube event", async ({ page }) => {
+  await page.goto("/video");
+  const upcoming = page.getByRole("region", { name: "Upcoming livestreams", exact: true });
+  const cards = upcoming.getByRole("button");
+  await expect(cards).toHaveText([/Autonomy SN44.*January 6, 2027 · 11:00 AM ET/, /REAX Labs.*January 7, 2027 · 12:00 PM ET/]);
+  await expect(page.locator(".video-library, [aria-labelledby='livestream-replays']").getByRole("button", { name: /Autonomy SN44|REAX Labs/ })).toHaveCount(0);
+  const search = page.getByRole("searchbox", { name: /Find an episode/ });
+  for (const [term, subnet, id] of [["BotBench", "44", "7l30ZTBM74E"], ["Florian", "92", "Qn8GF71CcJY"]]) {
+    await search.fill(term);
+    await expect(cards).toHaveCount(1);
+    await expect(cards).toContainText("SN" + subnet);
+    await cards.click();
+    await expect(page.locator(".video-frame iframe")).toHaveAttribute("src", "https://www.youtube-nocookie.com/embed/" + id + "?rel=0");
+    await expect(page.getByRole("link", { name: "Set a reminder on YouTube" })).toHaveAttribute("href", "https://www.youtube.com/watch?v=" + id);
+    await noOverflow(page);
+  }
 });
 
 test("Balls supports search, paused dragging, legacy links and chart details", async ({ page }) => {
