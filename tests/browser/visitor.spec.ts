@@ -879,6 +879,18 @@ test("toolkit answers research questions and opens a working tool on mobile",asy
 test("eTAO shows burn and recycle allocations alongside reward recipients", async ({ page }) => {
   await page.goto("/subnet-news/etao");
   const allocationSnapshot = JSON.parse(readFileSync(new URL("../../app/data/etao.json", import.meta.url), "utf8"));
+  const coverage = page.getByRole("region", { name: "Chain coverage" });
+  for (const [name, review] of [
+    ["Indexed review evidence", allocationSnapshot.indexedReview],
+    ["Latest block-by-block evidence", allocationSnapshot.eventReview],
+  ] as const) {
+    const link = coverage.getByRole("link", { name });
+    await expect(link).toBeVisible();
+    await expect(link).toHaveAttribute("href", review.evidence);
+    const evidence = await page.request.get(review.evidence);
+    expect(evidence.ok()).toBeTruthy();
+    expect(await evidence.json()).toMatchObject({ complete: true, toBlock: review.toBlock });
+  }
   const change = allocationSnapshot.changes.find((row: { after: string[] }) => BigInt(row.after[0]) > BigInt(0));
   expect(change, "Exercise a real reviewed nonzero burn allocation").toBeTruthy();
   const transaction = page.getByRole("article").filter({ has: page.getByRole("link", { name: new RegExp(`^Transaction ${change.block}-${change.extrinsic} `) }) });
