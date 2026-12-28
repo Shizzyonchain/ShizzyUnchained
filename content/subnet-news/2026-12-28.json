@@ -95,6 +95,41 @@
       "name": "Affine",
       "updates": [
         {
+          "headline": "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
+          "summary": "On December 28, Affine tested rival AI models against its reigning champion. Each model got the same 2,000 math problems in a round. In round four, the best challenger got 1,631 right. The champion got 1,602.\n\nWhy did the champion keep its spot? With a close score, a different set of questions could change the result. Affine requires a big enough lead to account for that uncertainty. This time the challenger led by 1.45 percentage points. The cutoff was about 1.60 points.\n\nOnly the top challenger can earn points toward its share of rewards. In each of the first four rounds, a challenger beat the champion’s score but missed the cutoff. Nobody earned new points. Affine says the previous reward shares stay in place until someone clears that bar.",
+          "rating": 3,
+          "ratingReason": "These four rounds show why a higher score alone can leave a team’s reward share unchanged. It’s too early to tell how often the champion will change.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "First four scorecards",
+              "url": "https://shizzyunchained.com/evidence/2026-12-28-affine-first-four.json"
+            },
+            {
+              "label": "Affine scoring rules",
+              "url": "https://affine.io/llms.txt"
+            },
+            {
+              "label": "Round results",
+              "url": "https://affine.io/public/telemetry/sync-rounds.json"
+            },
+            {
+              "label": "Rule change",
+              "url": "https://github.com/AffineFoundation/affine/commit/4155d7a67d99b1224f1e5bb41bde5b176b5bc14c"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition rules",
+            "consequence": "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
+            "evidence": "First four scorecards, Affine scoring rules, Round results, Rule change",
+            "scope": "SN120",
+            "uncertainty": "First four completed rounds only. The scorecards establish competition results. Individual token payments were outside this test.",
+            "adjacentRatingReason": "These four rounds show why a higher score alone can leave a team’s reward share unchanged. It’s too early to tell how often the champion will change."
+          }
+        },
+        {
           "headline": "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
           "summary": "Affine tests AI programs against one another. People checking a round could see a message saying the history was unavailable even when the results were there. The website was trying to read the results as if they were a price chart.\n\nAffine published a fix on December 28 so the table can show which entries finished, how many answers were right or wrong and which attempts ran into errors. A second change keeps tasks pulled for poor quality out of future rounds.",
           "rating": 2,
@@ -1621,6 +1656,7 @@
     "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
     "Burns review",
     "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
+    "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
     "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
     "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
     "SN113 Elo closes its browser speed contest and lays out three new ways to earn",

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "checkedAt": "2026-12-28T15:55:01.880696+00:00",
+  "checkedAt": "2026-12-28T16:16:35.046467+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -5300,6 +5300,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "competition rules",
+      "consequence": "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
+      "evidence": "First four scorecards, Affine scoring rules, Round results, Rule change",
+      "scope": "SN120",
+      "uncertainty": "First four completed rounds only. The scorecards establish competition results. Individual token payments were outside this test.",
+      "adjacentRatingReason": "These four rounds show why a higher score alone can leave a team’s reward share unchanged. It’s too early to tell how often the champion will change."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "software",
       "consequence": "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
       "evidence": "Results table, Withdrawn tasks",
@@ -5490,7 +5499,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-28T15:55:01.880696+00:00",
+    "checkedAt": "2026-12-28T16:16:35.046467+00:00",
     "lead": "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
     "rationale": "The live fix affects how the network recognizes demand across subnets. Separate the mechanism from evidence of usage. Then explain the supply change and the products people can test.",
     "alternatives": [
@@ -5512,6 +5521,7 @@
       "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
       "Burns review",
       "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
+      "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
       "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
       "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
       "SN113 Elo closes its browser speed contest and lays out three new ways to earn",
@@ -5605,6 +5615,12 @@
       {
         "headline": "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
         "classification": "miner rules",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
+        "classification": "competition rules",
         "section": "news",
         "disposition": "selected"
       },
@@ -5750,6 +5766,12 @@
         "source": "https://github.com/leadpoet/leadpoet/commit/ef58eb5eb7b2482a4e1a8c71e671a30e89529c74",
         "posted": "2026-12-27T15:33:54Z",
         "scope": "Rules for one test only. Neither a network-wide delay nor its resolution is established."
+      },
+      {
+        "headline": "SN120 Affine’s champion kept its spot even though a rival got 29 more answers right",
+        "source": "https://affine.io/public/telemetry/sync-rounds.json",
+        "posted": "2026-12-28T14:12:10Z",
+        "scope": "First four completed rounds only. The scorecards establish competition results. Individual token payments were outside this test."
       }
     ],
     "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-28",
@@ -5762,7 +5784,8 @@
       ],
       "review": "Checked attribution and example in the original December 27 discussion. Distinguish mandatory use of Root rewards from a separate suggestion for voluntary spending from one subnet. No rollout reported."
     },
-    "supplementalReview": "Reviewed the three additional briefs as spoken copy. Checked the order and all earlier headlines. Preserved dates, the initial lead and both publication times. A code change does not establish actual payments or model performance."
+    "supplementalReview": "Reviewed the three additional briefs as spoken copy. Checked the order and all earlier headlines. Preserved dates, the initial lead and both publication times. A code change does not establish actual payments or model performance.",
+    "affineReview": "Confirmed four completed rounds against the published rules. Checked the fourth-round difference of 29 correct answers and the required margin. Later rounds excluded. Reviewed the headline and the spoken explanation separately."
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
