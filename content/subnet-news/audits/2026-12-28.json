@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
-  "checkedAt": "2026-12-28T15:17:20.965953+00:00",
+  "checkedAt": "2026-12-28T15:32:44.466348+00:00",
   "dailyWorkflowComplete": false,
-  "publicationComplete": false,
+  "publicationComplete": true,
   "coverageComplete": false,
   "marketReview": {
     "source": "https://shizzyunchained.com/api/backend/v1/screener",
@@ -5345,6 +5345,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "software",
+      "consequence": "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+      "evidence": "Rental rules and tests",
+      "scope": "SN97",
+      "uncertainty": "This describes the published rental rules. Actual savings are unverified.",
+      "adjacentRatingReason": "The pause could cut wasted spending while other tests keep running. Ingot has not put a dollar figure on the savings in this update."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "miner challenges",
       "consequence": "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
       "evidence": "Challenge release, Starter kits, Acceptance tests",
@@ -5390,6 +5399,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "competition rules",
+      "consequence": "SN67 Harnyx explains which AI answers count toward rewards",
+      "evidence": "How Harnyx calculates the rate",
+      "scope": "SN67",
+      "uncertainty": "The published change affects the written instructions only.",
+      "adjacentRatingReason": "Competitors can check the percentage themselves. This is a clarification of the rules, with no confirmed change in payments."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "emissions",
       "consequence": "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
       "evidence": "On-chain change, Tensia alert, Contest announcement, Prize split",
@@ -5417,6 +5435,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "software",
+      "consequence": "SN78 Sentinel drops two older versions of its chat software from the approved list",
+      "evidence": "Approved versions and instructions for checking them",
+      "scope": "SN78",
+      "uncertainty": "The approved versions are public. A network-wide rollout date has not been confirmed.",
+      "adjacentRatingReason": "People running the older software can check their version now. The list alone cannot tell us how many machines still need an update."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "competition rules",
       "consequence": "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
       "evidence": "RADiant’s rules, Team interview",
@@ -5427,7 +5454,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-28T15:17:21.349837+00:00",
+    "checkedAt": "2026-12-28T15:32:44.466348+00:00",
     "lead": "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
     "rationale": "The live fix affects how the network recognizes demand across subnets. Separate the mechanism from evidence of usage. Then explain the supply change and the products people can test.",
     "alternatives": [
@@ -5457,7 +5484,10 @@
       "SN91 Cascade adds surprise tests to see if a forecast holds up",
       "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
       "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
-      "SN132 Kitani sets limits on what a temporary GPU replacement can earn"
+      "SN132 Kitani sets limits on what a temporary GPU replacement can earn",
+      "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+      "SN78 Sentinel drops two older versions of its chat software from the approved list",
+      "SN67 Harnyx explains which AI answers count toward rewards"
     ],
     "stories": [
       {
@@ -5591,6 +5621,24 @@
         "classification": "miner rules",
         "section": "brief",
         "disposition": "selected"
+      },
+      {
+        "headline": "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+        "classification": "software",
+        "section": "brief",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN78 Sentinel drops two older versions of its chat software from the approved list",
+        "classification": "software",
+        "section": "brief",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN67 Harnyx explains which AI answers count toward rewards",
+        "classification": "competition rules",
+        "section": "brief",
+        "disposition": "selected"
       }
     ],
     "attribution": "Distinguish chain records, dated team explanations, illustrative examples and code changes.",
@@ -5599,9 +5647,31 @@
     "finalizedCutoff": 9822201,
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Reviewed for live reading, short paragraphs, examples, limits and original dates.",
-    "publicationStatus": "Awaiting production verification.",
+    "publicationStatus": "Original issue and daily roundup verified. Three additional briefs reviewed for the same edition.",
     "gap": "Source and historical gaps remain open.",
-    "initialPublicationTimestamp": "2026-12-28T15:17:21.349837+00:00"
+    "initialPublicationTimestamp": "2026-12-28T15:17:21.349837+00:00",
+    "additionalBriefs": [
+      {
+        "headline": "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+        "source": "https://github.com/DendriteLabs/ingot/commit/109e20e0cd25656a082a605d2866c77ebc742282",
+        "posted": "2026-12-28T08:53:26Z",
+        "scope": "This describes the published rental rules. Actual savings are unverified."
+      },
+      {
+        "headline": "SN78 Sentinel drops two older versions of its chat software from the approved list",
+        "source": "https://github.com/Ayoshiss/sentinel-subnet/commit/09e174be531d101958298500f6ab786df78379e3",
+        "posted": "2026-12-27T16:46:43Z",
+        "scope": "The approved versions are public. A network-wide rollout date has not been confirmed."
+      },
+      {
+        "headline": "SN67 Harnyx explains which AI answers count toward rewards",
+        "source": "https://github.com/harnyx/harnyx/commit/b3a1d57daa4d382b2ab8f50a24fee25eed09b113",
+        "posted": "2026-12-28T02:26:33Z",
+        "scope": "The published change affects the written instructions only."
+      }
+    ],
+    "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-28",
+    "roundupUrl": "https://x.com/ShizzyUnchained/status/2137570294667637180"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {

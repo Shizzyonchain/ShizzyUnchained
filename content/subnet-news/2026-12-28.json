@@ -534,7 +534,31 @@
     {
       "netuid": 97,
       "name": "Ingot",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+          "summary": "Ingot rents powerful computers to test the AI models people enter in its competitions. If a test keeps failing because of a setup problem, renting another computer right away can mean paying to run into the same problem again.\n\nIngot’s December 28 code puts a six-hour pause on new rentals for that group of competitions after three rentals in a row end in errors. The clock starts with the last failure. Other competitions can still get computers, and an operator can lift the pause early once the problem is fixed.",
+          "rating": 2,
+          "ratingReason": "The pause could cut wasted spending while other tests keep running. Ingot has not put a dollar figure on the savings in this update.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Rental rules and tests",
+              "url": "https://github.com/DendriteLabs/ingot/commit/109e20e0cd25656a082a605d2866c77ebc742282"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+            "evidence": "Rental rules and tests",
+            "scope": "SN97",
+            "uncertainty": "This describes the published rental rules. Actual savings are unverified.",
+            "adjacentRatingReason": "The pause could cut wasted spending while other tests keep running. Ingot has not put a dollar figure on the savings in this update."
+          }
+        }
+      ]
     },
     {
       "netuid": 79,
@@ -951,7 +975,31 @@
     {
       "netuid": 67,
       "name": "Harnyx",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN67 Harnyx explains which AI answers count toward rewards",
+          "summary": "Harnyx runs quick tests and more demanding ones it calls deep tasks. On a deep task, a competing AI can qualify by matching or beating the answer Harnyx uses as a benchmark. The share of deep tasks where an answer qualifies helps determine rewards.\n\nSay six answers qualify across ten deep tasks. That gives you 60%. Even if the same round includes five quick tests, you still divide by ten. Counting all 15 would make the result look like 40%.\n\nHarnyx clarified that calculation in its December 28 instructions. The update changes the explanation. It gives no evidence that anyone’s payout changed.",
+          "rating": 2,
+          "ratingReason": "Competitors can check the percentage themselves. This is a clarification of the rules, with no confirmed change in payments.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "How Harnyx calculates the rate",
+              "url": "https://github.com/harnyx/harnyx/commit/b3a1d57daa4d382b2ab8f50a24fee25eed09b113"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition rules",
+            "consequence": "SN67 Harnyx explains which AI answers count toward rewards",
+            "evidence": "How Harnyx calculates the rate",
+            "scope": "SN67",
+            "uncertainty": "The published change affects the written instructions only.",
+            "adjacentRatingReason": "Competitors can check the percentage themselves. This is a clarification of the rules, with no confirmed change in payments."
+          }
+        }
+      ]
     },
     {
       "netuid": 119,
@@ -1168,7 +1216,31 @@
     {
       "netuid": 78,
       "name": "Sentinel",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN78 Sentinel drops two older versions of its chat software from the approved list",
+          "summary": "Sentinel lets an operator run its chat service and take part in the subnet’s tests on the same computer. The computers that check the work use a list of approved software versions to see what each operator is running.\n\nOn December 27, Sentinel added version 9-1 and kept version 9. It removed versions 7 and 8. If you run one of those older versions, the new list no longer recognizes it. The update gives no date by which every operator must switch.",
+          "rating": 2,
+          "ratingReason": "People running the older software can check their version now. The list alone cannot tell us how many machines still need an update.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Approved versions and instructions for checking them",
+              "url": "https://github.com/Ayoshiss/sentinel-subnet/commit/09e174be531d101958298500f6ab786df78379e3"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN78 Sentinel drops two older versions of its chat software from the approved list",
+            "evidence": "Approved versions and instructions for checking them",
+            "scope": "SN78",
+            "uncertainty": "The approved versions are public. A network-wide rollout date has not been confirmed.",
+            "adjacentRatingReason": "People running the older software can check their version now. The list alone cannot tell us how many machines still need an update."
+          }
+        }
+      ]
     },
     {
       "netuid": 134,
@@ -1451,7 +1523,10 @@
     "SN91 Cascade adds surprise tests to see if a forecast holds up",
     "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
     "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
-    "SN132 Kitani sets limits on what a temporary GPU replacement can earn"
+    "SN132 Kitani sets limits on what a temporary GPU replacement can earn",
+    "SN97 Ingot puts GPU rentals on hold after three failures in a row",
+    "SN78 Sentinel drops two older versions of its chat software from the approved list",
+    "SN67 Harnyx explains which AI answers count toward rewards"
   ],
   "coverage": {
     "searched": [
