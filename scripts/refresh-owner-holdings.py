@@ -50,7 +50,8 @@ def decode_stake_total(raw,address,netuid):
 
 def main():
  parser=argparse.ArgumentParser();parser.add_argument('--output',default='app/data/owner-holdings.json');args=parser.parse_args()
- for line in Path('.env.local').read_text(encoding='utf-8-sig').splitlines():
+ env_file=Path('.env.local')
+ for line in (env_file.read_text(encoding='utf-8-sig').splitlines() if env_file.is_file() else []):
   if line.startswith('ETAO_RPC_URL='):os.environ.setdefault('ETAO_RPC_URL',line.split('=',1)[1].strip().strip('\"\''))
  c=SubstrateInterface(url=os.environ.get('ETAO_RPC_URL','wss://archive.chain.opentensor.ai:443'),ws_options={'timeout':60})
  h=c.get_chain_finalised_head();block=c.get_block_number(h);c.init_runtime(block_hash=h)
@@ -62,7 +63,9 @@ def main():
  # StakeInfo calls and the owner, emission and registration maps intact.
  # v601 to v602: StakeInfoRuntimeApi, stake_info.rs and the seven account,
  # registration, ownership and emission storage layouts used here match.
- if runtime not in (484, 490, 494, 495, 497, 508, 601, 602):raise ValueError('Review runtime holdings schema before publishing this version')
+ # v603: identical StakeInfo API and implementation. Verified the account,
+ # ownership, registration, emission and time schemas at 9816432 and 9821873.
+ if runtime not in (484, 490, 494, 495, 497, 508, 601, 602, 603):raise ValueError('Review runtime holdings schema before publishing this version')
  timestamp=int(c.query('Timestamp','Now',block_hash=h).value)
  registrations={int(k.value):int(v.value) for k,v in c.query_map('SubtensorModule','NetworkRegisteredAt',block_hash=h)}
  active=sorted(sn for sn in registrations if sn>0)

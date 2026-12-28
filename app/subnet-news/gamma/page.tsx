@@ -2,7 +2,7 @@ import Activity from "./activity";
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "../../data/gamma.json";
-import config from "../../../public/evidence/gamma-enabled-9815001.json";
+import config from "../../../public/evidence/gamma-enabled-9822201.json";
 import activity from "../../data/gamma-activity.json";
 import { withSocialMetadata } from "../../lib/social-metadata";
 import { SubnetNewsHeader } from "../subnet-news-header";
@@ -40,13 +40,13 @@ export default function GammaPage() {
   <h2>Provider directory and historical reviews</h2>
   <p className={styles.note}>Archived activity through {displayDate}, {displayTime} Eastern. Use the tracker above for current totals.</p>
   <section className={styles.explainer}>
-    <h2>{config.rows.length} subnets enabled for Gamma on December 27</h2>
+    <h2>{config.rows.length} subnets enabled for Gamma on December 28</h2>
     <p>At block {config.block.toLocaleString("en-US")} on {new Date(config.chainTime).toISOString().slice(0,10)} UTC, {config.rows.filter(row=>row.providers.length).length} had a service listing. A listing alone does not show whether anyone paid for the service.</p>
-    <p>We could read 33 service listings, including the new one from rec4ll (SN31). SN80 and SN103 returned web pages instead of service files. Nine enabled subnets had no published service address.</p>
-    <p><strong>December 26 to 27</strong> · We verified <a href="/evidence/gamma-spending-2026-12-27-freeze.json">232 spending events</a> across 11 subnets in blocks 9,807,802 through 9,815,001. SN24 accounted for 92, SN116 for 73 and SN51 for 24. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-27.json">Earlier snapshot</a></p>
+    <p>We could read 33 service listings. SN80 and SN103 returned web pages instead of service files. Nine enabled subnets had no published service address.</p>
+    <p><strong>December 27 to 28</strong> · We verified <a href="/evidence/gamma-spending-9822201.json">227 spending events</a> across 9 subnets in blocks 9,815,002 through 9,822,201. The busiest were SN24 with 74, SN116 with 66 and SN80 with 37. A wallet can spend more than once. <a href="/evidence/gamma-spending-2026-12-27-freeze.json">Previous snapshot</a></p>
       <details><summary>See the enabled subnets and their listings</summary>
       <ul>{config.rows.map(row=><li key={row.netuid}>SN{row.netuid} · {row.name} · {row.providers.length ? "Service listed" : "No service listed"}</li>)}</ul>
-      <a href="/evidence/gamma-enabled-9815001.json">View finalized configuration</a>
+      <a href="/evidence/gamma-enabled-9822201.json">View finalized configuration</a>
     </details>
     <p>Activity, balances and provider profiles below reflect the earlier review on {displayDate}. Newer activity appears in the tracker above.</p>
   </section>

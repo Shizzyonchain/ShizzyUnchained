@@ -1,0 +1,1466 @@
+{
+  "version": 1,
+  "date": "2026-12-28",
+  "title": "Subnet News - December 28, 2026",
+  "coverageStart": "2026-12-27T15:14:24+00:00",
+  "coverageEnd": "2026-12-28T15:14:24+00:00",
+  "summary": "Bittensor fixed two ways its numbers could give the wrong impression about money entering or leaving a subnet. The network also passed 12,000 TAO burned. Autonomy lets you see what an AI manager’s mistakes might cost, and REAX beat Salesforce in a test of specialist decision models.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
+          "summary": "If you rent a powerful computer for an AI job and your program immediately quits, you need to know what failed before you try again.\n\nLium’s December 28 software update sends the program’s last few lines of output along with the error. A renter could see that a file was missing, for example. The update also tries to hide private settings in those messages. We haven’t confirmed which rental machines have it yet.",
+          "rating": 2,
+          "ratingReason": "The extra detail could save a renter another failed attempt. The public code gives us the design, with rollout still unconfirmed.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Lium’s startup fix",
+              "url": "https://github.com/Datura-ai/lium-io/commit/5b5bca93ea85505d12a089d80ceaaeb58c04a11d"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
+            "evidence": "Lium’s startup fix",
+            "scope": "SN51",
+            "uncertainty": "No guarantee of complete masking or availability.",
+            "adjacentRatingReason": "The extra detail could save a renter another failed attempt. The public code gives us the design, with rollout still unconfirmed."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Autonomy",
+      "updates": [
+        {
+          "headline": "Would you let AI run your hotel? SN44 Autonomy lets you see what could go wrong",
+          "summary": "Imagine an AI manager schedules too many people for every shift. Business looks good for the first few months. How long would it take you to notice the extra payroll eating into your profits?\n\nAutonomy opened its new site on December 27. One of its tests lets an AI agent run a simulated hotel for three years. The agent deals with guests, employees and suppliers. You get to see what happened to the hotel’s profit and where the agent made costly decisions.\n\nThe site also offers tests for everyday jobs like handling invoices and booking trips. You can find out how the software handles a mistake before giving it access to a real business.",
+          "rating": 4,
+          "ratingReason": "People can now put an agent through a realistic job and inspect its mistakes. A simulation still can’t guarantee how it will perform at work.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Autonomy’s announcement",
+              "url": "https://x.com/webuildautonomy/status/2137325095635021996"
+            },
+            {
+              "label": "Try the simulations",
+              "url": "https://atnm.ai/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "Would you let AI run your hotel? SN44 Autonomy lets you see what could go wrong",
+            "evidence": "Autonomy’s announcement, Try the simulations",
+            "scope": "SN44",
+            "uncertainty": "No customer contracts or real losses inferred from sample reports.",
+            "adjacentRatingReason": "People can now put an agent through a realistic job and inspect its mistakes. A simulation still can’t guarantee how it will perform at work."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
+          "summary": "Affine tests AI programs against one another. People checking a round could see a message saying the history was unavailable even when the results were there. The website was trying to read the results as if they were a price chart.\n\nAffine published a fix on December 28 so the table can show which entries finished, how many answers were right or wrong and which attempts ran into errors. A second change keeps tasks pulled for poor quality out of future rounds.",
+          "rating": 2,
+          "ratingReason": "Competitors get an explanation for the missing results and a way to check a round. We haven’t confirmed that every past result is visible.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Results table",
+              "url": "https://github.com/AffineFoundation/affine/commit/08e8a893c2da81559d214b61644189d70bb1e17a"
+            },
+            {
+              "label": "Withdrawn tasks",
+              "url": "https://github.com/AffineFoundation/affine/commit/6aad6268cf3cc4aaa9c200c637d9a169c6bcfff1"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "software",
+            "consequence": "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
+            "evidence": "Results table, Withdrawn tasks",
+            "scope": "SN120",
+            "uncertainty": "Repository changes only.",
+            "adjacentRatingReason": "Competitors get an explanation for the missing results and a way to check a round. We haven’t confirmed that every past result is visible."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": [
+        {
+          "headline": "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
+          "summary": "Teutonic lets people all over the world submit improvements to the same AI model. Yesterday we reported that submitting an update cost 0.08 TAO. That flat fee has already changed.\n\nThe price on the main submission channel can now move between 0.01 and 1 TAO. We checked both limits on Bittensor on Monday. Teutonic says the goal is about eight submissions an hour. When lots of people are sending in work, the next attempt gets more expensive. The price falls when things slow down.\n\nThe team also changed the software for its sixth training run. A miner can send a small add-on that changes how the model behaves without having to package the work in the one format previously required.",
+          "rating": 3,
+          "ratingReason": "Anyone paying to submit work needs to check the price first. The minimum and maximum are live, while the new file options come from the team’s code.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Fee rules",
+              "url": "https://github.com/unarbos/teutonic/commit/d11b54afa4c0719522f60c795f121485da004192"
+            },
+            {
+              "label": "Monday’s check",
+              "url": "https://taostats.io/block/9822036"
+            },
+            {
+              "label": "Run 6 changes",
+              "url": "https://github.com/unarbos/teutonic/commit/23fdeaaf2044d646ba6a241100aa9178b1af4d2d"
+            },
+            {
+              "label": "Previous report",
+              "url": "https://shizzyunchained.com/subnet-news/2026-12-27"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "miner rules",
+            "consequence": "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
+            "evidence": "Fee rules, Monday’s check, Run 6 changes, Previous report",
+            "scope": "SN3",
+            "uncertainty": "A price in one block is not a quote for a future submission.",
+            "adjacentRatingReason": "Anyone paying to submit work needs to check the price first. The minimum and maximum are live, while the new file options come from the team’s code."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "Arbos",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": [
+        {
+          "headline": "SN81 Reliquary puts the cheapest computer first if it can finish on time",
+          "summary": "When a customer sends in a large batch of AI work, the lowest bidder might only be able to finish part of it. Reliquary has written a new rule for dividing up those jobs.\n\nThe cheapest qualified providers get the work they can finish on time. If that leaves 100 questions unanswered, the next price level gets a shot at those 100. Once an order is late, everyone can compete for it.\n\nThe team published the change on December 27 and says it applies from the cutoff announced to miners. We couldn’t confirm the first order under the new rules or how much customers have saved.",
+          "rating": 3,
+          "ratingReason": "Providers can see how price and speed will affect the work they get. The effect on actual bills is still unknown.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Order rules",
+              "url": "https://github.com/reliquadotai/reliquary/commit/dc54f1f7e6006e4ff9187e9d76ae01fc9929a0da"
+            },
+            {
+              "label": "First request timing",
+              "url": "https://github.com/reliquadotai/reliquary/commit/a4bdac2bd47f1ff40aeeab8d82e9f91cb98069d1"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "pricing",
+            "consequence": "SN81 Reliquary puts the cheapest computer first if it can finish on time",
+            "evidence": "Order rules, First request timing",
+            "scope": "SN81",
+            "uncertainty": "Published routing rules, with no verified rollout time.",
+            "adjacentRatingReason": "Providers can see how price and speed will affect the work they get. The effect on actual bills is still unknown."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": [
+        {
+          "headline": "SN33 reverses course and puts 10% of its rewards back into Lium credits",
+          "summary": "Yesterday we reported that SN33 had stopped setting aside rewards for Lium. On December 27 at 5:17 p.m. Eastern, SN33 turned that funding back on. Lium is the network where people rent computing power.\n\nFor every 100 tokens in the reward split, 10 now go toward credits for Lium services. The amount set aside to burn fell from 17 to seven. The chain confirms that SN33 has already created credits under the new split. It doesn’t tell us how much computing time anyone used.",
+          "rating": 3,
+          "ratingReason": "The reversal gives Lium a source of credit purchases again and reduces how much SN33 sets aside to destroy.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Previous split",
+              "url": "https://shizzyunchained.com/subnet-news/2026-12-27"
+            },
+            {
+              "label": "New split",
+              "url": "https://taostats.io/event/9817118-0366"
+            },
+            {
+              "label": "Credit creation",
+              "url": "https://taostats.io/event/9817274-0188"
+            },
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2137312136539849097"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN33 reverses course and puts 10% of its rewards back into Lium credits",
+            "evidence": "Previous split, New split, Credit creation, Tensia alert",
+            "scope": "SN33",
+            "uncertainty": "The buyer is another subnet. Credit creation is separate from service usage.",
+            "adjacentRatingReason": "The reversal gives Lium a source of credit purchases again and reduces how much SN33 sets aside to destroy."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": [
+        {
+          "headline": "SN92 REAX beats Salesforce by 39 answers in a 1,456-question AI test",
+          "summary": "When an email arrives, should it go to billing, customer support or sales? That’s the kind of decision a company might want AI to make thousands of times a day. A decision model picks from a list of options.\n\nIn a preliminary test across 43 categories, Eldad Tsabary found that REAX 1.5 got 1,111 answers right. Salesforce’s Koa got 1,072. That put REAX first among the models built specifically for decisions. A general-purpose model, GPT-6.1 Terra, still beat it overall.\n\nThe REAX run took place December 23. Salesforce finished on December 26, and the REAX team shared the comparison the next day. At 76.3% correct, REAX still missed 345 questions. That’s worth remembering if the wrong decision could cost someone money.",
+          "rating": 4,
+          "ratingReason": "Readers can compare the same questions across competing services and see how often the winner still got things wrong. The test is preliminary.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Full results and test dates",
+              "url": "https://etsabary.github.io/system-1-decision-benchmark/v5/report.html#reax15"
+            },
+            {
+              "label": "Decision Models post",
+              "url": "https://x.com/DecisionModels/status/2137227871881937266"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "benchmark",
+            "consequence": "SN92 REAX beats Salesforce by 39 answers in a 1,456-question AI test",
+            "evidence": "Full results and test dates, Decision Models post",
+            "scope": "SN92",
+            "uncertainty": "Illustrative routing example only. The hosted text test covers one set of tasks.",
+            "adjacentRatingReason": "Readers can compare the same questions across competing services and see how often the winner still got things wrong. The test is preliminary."
+          }
+        },
+        {
+          "headline": "What does it cost to run REAX 1.5? Two new listings show what developers would pay",
+          "summary": "A developer who already uses TrustedRouter can now send a question to REAX 1.5 and get a probability for each answer they allow. A store could ask whether a message is a return, a shipping issue or a new order, then send uncertain cases to a person.\n\nOn December 27, REAX announced listings on TrustedRouter and the price comparison site Infrabase. TrustedRouter shows a price of $0.043 for a million pieces of input text, called tokens. Infrabase lists $0.041 for that same amount directly through Decision Models. Neither price includes an extra charge for the answer.\n\nThat’s $4.30 versus $4.10 for 100 million text tokens. How many emails that buys depends on their length.",
+          "rating": 3,
+          "ratingReason": "The listing gives developers another place to use the model and a price they can compare. It tells us nothing about how many have signed up.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "REAX announcement",
+              "url": "https://x.com/reaxlabs/status/2137245989119611035"
+            },
+            {
+              "label": "TrustedRouter listing",
+              "url": "https://trustedrouter.com/models/decisionmodelsio-eu/reax-1.5"
+            },
+            {
+              "label": "REAX on Infrabase",
+              "url": "https://x.com/reaxlabs/status/2137246047915110414"
+            },
+            {
+              "label": "Direct price comparison",
+              "url": "https://infrabase.ai/models/reax-1-5"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "distribution",
+            "consequence": "What does it cost to run REAX 1.5? Two new listings show what developers would pay",
+            "evidence": "REAX announcement, TrustedRouter listing, REAX on Infrabase, Direct price comparison",
+            "scope": "SN92",
+            "uncertainty": "This is the public text route only.",
+            "adjacentRatingReason": "The listing gives developers another place to use the model and a price they can compare. It tells us nothing about how many have signed up."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
+          "summary": "Heat can pull two bonded parts of a chip apart. It can also bend the platform holding a thin sheet of silicon while a machine works on it. Carbon wants AI models that can predict problems like these.\n\nOn December 28, the team published three new challenges. Two deal with those chip problems. The third looks at how a cooling device moves heat away from a hot spot. Carbon released training examples and practice tests for all three. It kept the old challenges in the software so jobs already in line can finish.",
+          "rating": 3,
+          "ratingReason": "Builders have three new problems to work on and public examples to practice with. The tests alone tell us little about performance inside a factory.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Challenge release",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/55238dfd39f3a3f82aad59e7fdee1c5c841e2414"
+            },
+            {
+              "label": "Starter kits",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/751da23d7566cfcbbf7b1ab3c182547285d7381f"
+            },
+            {
+              "label": "Acceptance tests",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/43fc68649499924abec3dac6dd76584996860703"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "miner challenges",
+            "consequence": "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
+            "evidence": "Challenge release, Starter kits, Acceptance tests",
+            "scope": "SN116",
+            "uncertainty": "Scope is the published challenges and kits.",
+            "adjacentRatingReason": "Builders have three new problems to work on and public examples to practice with. The tests alone tell us little about performance inside a factory."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": [
+        {
+          "headline": "SN118 HeyDitto drops eight service allocations and raises its burn share to 45%",
+          "summary": "HeyDitto used to put 7.5% of its rewards toward service credits on eight other subnets. On December 27 it redirected that entire share to burning its own tokens. That raises the planned burn from 37.5% to 45%.\n\nThe change ends automatic funding for SayGM, engy, Chutes, Hippius, Vidaio, Cascade, Cathedral and everyframe.studio through this split. HeyDitto can still buy services separately. The shares for miners, validators and the owner stayed the same.",
+          "rating": 3,
+          "ratingReason": "Eight service providers lose an automatic allocation from one buyer. The amount actually burned will depend on future rewards.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Allocation change",
+              "url": "https://taostats.io/event/9815392-0399"
+            },
+            {
+              "label": "Transaction",
+              "url": "https://taostats.io/extrinsic/9815392-0013"
+            },
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2137225291353227293"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN118 HeyDitto drops eight service allocations and raises its burn share to 45%",
+            "evidence": "Allocation change, Transaction, Tensia alert",
+            "scope": "SN118",
+            "uncertainty": "No claim about separate commercial arrangements.",
+            "adjacentRatingReason": "Eight service providers lose an automatic allocation from one buyer. The amount actually burned will depend on future rewards."
+          }
+        },
+        {
+          "headline": "SN118 HeyDitto pulls an AI memory upgrade but keeps the miner’s reward intact",
+          "summary": "If an AI assistant can remember your orders, can it also tell you how much you spent between Monday and Friday? A contributor to HeyDitto built a way to help with questions like that.\n\nHeyDitto credited the work on December 27. In a follow-up test, its assistant did better on questions about a period of time. The improvement was smaller than in the first test because the assistant could already find many answers by searching.\n\nOn December 28, HeyDitto said it had pulled its version of the feature from the main code before switching it on for users. The team may try a simpler version. The contributor keeps the reward for showing the idea worked in testing.",
+          "rating": 3,
+          "ratingReason": "This shows what a miner can earn credit for even if customers never get the feature.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Ditto receipt log",
+              "url": "https://dittobench.com/popi"
+            },
+            {
+              "label": "Dated receipt changes",
+              "url": "https://dittobench.com/api/v1/public/popi/receipt-audit?limit=200"
+            },
+            {
+              "label": "How contributors qualify",
+              "url": "https://dittobench.com/docs/agent-popi"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "incentives",
+            "consequence": "SN118 HeyDitto pulls an AI memory upgrade but keeps the miner’s reward intact",
+            "evidence": "Ditto receipt log, Dated receipt changes, How contributors qualify",
+            "scope": "SN118",
+            "uncertainty": "The public record confirms the reward decision. It does not give a cash payout.",
+            "adjacentRatingReason": "This shows what a miner can earn credit for even if customers never get the feature."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": [
+        {
+          "headline": "SN91 Cascade adds surprise tests to see if a forecast holds up",
+          "summary": "A model can look good because it has learned the quirks of a test. Cascade wants to know how well it predicts what comes next when the pattern looks a little different.\n\nOn December 28, Cascade added software that can set aside variations of its tests and try them on a leading model. A big drop in performance would give the team a reason to investigate. Cascade says the checks start switched off and can run alongside the main contest without changing anyone’s pay.",
+          "rating": 2,
+          "ratingReason": "The code shows how Cascade plans to check a model’s score. It hasn’t established a change in results or rewards.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Cascade’s test design",
+              "url": "https://github.com/TensorLink-AI/cascade/commit/a42d1e1c7581ded7a4c12fadb4277b40a0c8acd0"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "testing",
+            "consequence": "SN91 Cascade adds surprise tests to see if a forecast holds up",
+            "evidence": "Cascade’s test design",
+            "scope": "SN91",
+            "uncertainty": "No finding of cheating.",
+            "adjacentRatingReason": "The code shows how Cascade plans to check a model’s score. It hasn’t established a change in results or rewards."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": [
+        {
+          "headline": "SN113 Elo closes its browser speed contest and lays out three new ways to earn",
+          "summary": "Elo builds an AI assistant that uses a computer. Its first contest paid people to make the browser faster. In a December 27 update to its instructions, Elo said the contest is closed. New entries won’t count toward rewards.\n\nThe team plans to open three kinds of work in stages. One group will run the AI models that answer requests. Another will provide fresh browser sessions for the assistant. A third will record completed tasks and build places where the AI can practice.\n\nElo says it will hold each group’s share in a treasury for miners until that work opens. Check which jobs are accepting entries before putting equipment to work.",
+          "rating": 3,
+          "ratingReason": "People working on the old contest have a reason to change plans. The team hasn’t established that all three replacements are open.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Updated competition rules",
+              "url": "https://github.com/elobrowser/subnet113/commit/d560a198c3ee869eaa797e08fcc71a76ae8dfbf0"
+            },
+            {
+              "label": "How rewards are divided",
+              "url": "https://github.com/elobrowser/subnet113/blob/main/docs/emissions.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "miner rules",
+            "consequence": "SN113 Elo closes its browser speed contest and lays out three new ways to earn",
+            "evidence": "Updated competition rules, How rewards are divided",
+            "scope": "SN113",
+            "uncertainty": "December 27 dates the instructions, not necessarily the last scoring round.",
+            "adjacentRatingReason": "People working on the old contest have a reason to change plans. The team hasn’t established that all three replacements are open."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 141,
+      "name": "TensorArx",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": [
+        {
+          "headline": "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
+          "summary": "Unidroid runs competitions where people train a robot arm to perform tasks in a simulation. On Monday at 8:35 a.m. Eastern, the owner’s share of the subnet’s rewards went from 30.76% to 33%. The validators who check the work went from 36.24% to 34%. Miners kept 33%.\n\nThere’s a separate split inside the current robot challenge. Unidroid says the top three entries divide the contest rewards 70%, 20% and 10%. Competitors get 60 tasks to practice on. Another 60 that they haven’t seen decide who wins. Uploads close January 2 at 11 a.m. UTC.",
+          "rating": 3,
+          "ratingReason": "The owner receives more of the network rewards while the contest keeps its own prize rules. The two percentages answer different questions.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "On-chain change",
+              "url": "https://taostats.io/event/9821704-0356"
+            },
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2137542992126706146"
+            },
+            {
+              "label": "Contest announcement",
+              "url": "https://x.com/UnidroidAI/status/2135827786694607322"
+            },
+            {
+              "label": "Prize split",
+              "url": "https://x.com/UnidroidAI/status/2137546155961749703"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
+            "evidence": "On-chain change, Tensia alert, Contest announcement, Prize split",
+            "scope": "SN131",
+            "uncertainty": "The deadline and competition terms are from the team.",
+            "adjacentRatingReason": "The owner receives more of the network rewards while the contest keeps its own prize rules. The two percentages answer different questions."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 140,
+      "name": "Honmono",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": [
+        {
+          "headline": "SN132 Kitani sets limits on what a temporary GPU replacement can earn",
+          "summary": "Kitani pays people to provide computing power. If a check goes wrong when it’s time to put together the next group of providers, a seat can sit empty.\n\nIn rules published December 28 UTC, Kitani describes how a returning provider can cover that gap. The failure has to go through a review, and the replacement must supply the same type of service. A single missed check by itself won’t qualify.\n\nThe pay comes out of rewards that would otherwise be destroyed for the empty capacity. If nothing is left in that pool, the temporary provider gets no payment and can’t carry a claim into the next round.",
+          "rating": 2,
+          "ratingReason": "The rules explain who can fill a gap and where the money could come from. They do not establish that anyone received a payment.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Kitani’s payment rules",
+              "url": "https://github.com/kitani-inc/kitani-subnet/commit/975c220cfd37f008b73902afb4b71ce3b9f8dd3a"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "miner rules",
+            "consequence": "SN132 Kitani sets limits on what a temporary GPU replacement can earn",
+            "evidence": "Kitani’s payment rules",
+            "scope": "SN132",
+            "uncertainty": "Written eligibility and settlement rules only.",
+            "adjacentRatingReason": "The rules explain who can fill a gap and where the money could come from. They do not establish that anyone received a payment."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Optia",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": [
+        {
+          "headline": "SN139 Tisney more than doubles the share going to miners",
+          "summary": "Tisney’s miners, the people doing the work on the subnet, now share 35% of its rewards. They previously split 14.4%. The change took effect Sunday evening Eastern time.\n\nWhere did the extra share come from? Tisney stopped setting aside 21.6% to burn. Miners got 20.6 percentage points of that amount and the owner got the remaining point, bringing the owner’s share to 27%. Validators kept 38%.\n\nTisney also lowered the minimum cost of registering a miner from 0.2 TAO to 0.001 TAO. The actual cost to join can still rise above that minimum.",
+          "rating": 3,
+          "ratingReason": "Two changes affect how much it can cost to compete and how much of the reward pool miners can earn. Individual earnings depend on results.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Reward change",
+              "url": "https://taostats.io/event/9818156-0370"
+            },
+            {
+              "label": "Registration minimum",
+              "url": "https://taostats.io/event/9818105-0372"
+            },
+            {
+              "label": "Tensia alert",
+              "url": "https://x.com/TensiaBot/status/2137364375375667224"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN139 Tisney more than doubles the share going to miners",
+            "evidence": "Reward change, Registration minimum, Tensia alert",
+            "scope": "SN139",
+            "uncertainty": "A floor is different from the current price.",
+            "adjacentRatingReason": "Two changes affect how much it can cost to compete and how much of the reward pool miners can earn. Individual earnings depend on results."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": []
+    },
+    {
+      "netuid": 142,
+      "name": "RADiant",
+      "updates": [
+        {
+          "headline": "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
+          "summary": "On RADiant, people compete to build better AI for medical images. You could submit the best model on Monday, still be in first place on Friday and have just one fifth of your original weight in the reward calculation.\n\nIn a December 27 explanation, the team said that weight starts falling on day one. The point is to give the leader a reason to keep improving the model even when nobody else has beaten it.\n\nOther teams usually get to see the winning model and its code after 48 hours. If its quality score is below 0.5, they see it after six hours instead. Either way, the decline in reward weight takes four days. The actual payout also depends on how many tokens are available.",
+          "rating": 3,
+          "ratingReason": "The rule gives challengers a look at the leader’s work and puts pressure on the winner to improve. The team was explaining its design, without announcing a new payout.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "RADiant’s rules",
+              "url": "https://x.com/RADiantNet/status/2137171679126397394"
+            },
+            {
+              "label": "Team interview",
+              "url": "https://x.com/bitstarterAI/status/2137252749192655115"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition rules",
+            "consequence": "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
+            "evidence": "RADiant’s rules, Team interview",
+            "scope": "SN142",
+            "uncertainty": "This is the team’s explanation of the competition.",
+            "adjacentRatingReason": "The rule gives challengers a look at the leader’s work and puts pressure on the winner to improve. The team was explaining its design, without announcing a new payout."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 145,
+      "name": "SN145",
+      "updates": []
+    },
+    {
+      "netuid": 144,
+      "name": "SN144",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    },
+    {
+      "netuid": 143,
+      "name": "SN143",
+      "updates": []
+    }
+  ],
+  "ecosystem": [
+    {
+      "headline": "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
+      "summary": "Say two subnets each use 10 TAO worth of network rewards to buy services from the other. They’ve traded with each other, but nobody outside that pair has put in a cent. Bittensor could still give both of them credit for bringing money in.\n\nThat changed on December 27, when Bittensor switched on Release 603. The network now counts the money going out to buy those service credits, called Gamma, as well as the money coming in. In our example, the two payments roughly cancel out. The update explains how the numbers could be inflated. It doesn’t tell us that any particular team did it.\n\nThere was a problem in the other direction, too. When a trader bets against a subnet, they borrow its token and sell it. Buying it back to close the trade could still leave the subnet looking like money had been flowing out for weeks. Bittensor now credits that buyback right away, up to the amount it originally counted against the subnet.",
+      "rating": 4,
+      "ratingReason": "The same bookkeeping rules apply across Bittensor. They change what the network counts as demand, but the fix alone tells us nothing about a particular team’s payout.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Upgrade details",
+          "url": "https://www.bittensor.com/releases/v603-upgrade"
+        },
+        {
+          "label": "Release 603",
+          "url": "https://github.com/RaoFoundation/subtensor/releases/tag/v603"
+        },
+        {
+          "label": "Code and tests",
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3566"
+        },
+        {
+          "label": "Activation at block 9,816,432",
+          "url": "https://taostats.io/event/9816432-0339"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
+        "evidence": "Upgrade details, Release 603, Code and tests, Activation at block 9,816,432",
+        "scope": "Finney",
+        "uncertainty": "The example illustrates the rules. No allegation of misuse.",
+        "adjacentRatingReason": "The same bookkeeping rules apply across Bittensor. They change what the network counts as demand, but the fix alone tells us nothing about a particular team’s payout."
+      }
+    },
+    {
+      "headline": "Bittensor passes 12,000 TAO burned. How much new TAO is still coming in?",
+      "summary": "Bittensor crossed 12,000 TAO permanently burned at 1:45 a.m. Eastern on Monday, December 28. The network takes a small amount of TAO out of the pools people trade against and destroys it. Every TAO burned cuts the total that can ever exist.\n\nSo why is there still more TAO today than yesterday? In the 24 hours ending at 9:35 a.m. Eastern, Bittensor created 3,600 TAO and burned 1,040.14. That took nearly 29% of the new supply out of the equation. The amount of TAO in existence still grew by 2,559.86.",
+      "rating": 4,
+      "ratingReason": "The burn is large enough to offset more than a quarter of one day’s new supply. The amount changes with each block.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "Just before 12,000",
+          "url": "https://taostats.io/block/9819657"
+        },
+        {
+          "label": "First block over 12,000",
+          "url": "https://taostats.io/block/9819658"
+        },
+        {
+          "label": "Start of the 24 hours",
+          "url": "https://taostats.io/block/9814804"
+        },
+        {
+          "label": "End of the 24 hours",
+          "url": "https://taostats.io/block/9822004"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "burns",
+        "consequence": "Bittensor passes 12,000 TAO burned. How much new TAO is still coming in?",
+        "evidence": "Just before 12,000, First block over 12,000, Start of the 24 hours, End of the 24 hours",
+        "scope": "Finney",
+        "uncertainty": "One day does not establish a future rate.",
+        "adjacentRatingReason": "The burn is large enough to offset more than a quarter of one day’s new supply. The amount changes with each block."
+      }
+    },
+    {
+      "headline": "Bittensor eases a new rule for smaller trading pools less than two hours after switching it on",
+      "summary": "Two subnet tokens can trade at the same price even if one has far less TAO available to buy and sell against. Bittensor now gives the price in that smaller pool less weight in the first step of working out how to divide network rewards.\n\nHere’s what changed on Sunday. At 3:07 p.m. Eastern, Bittensor set the adjustment to 3,000 TAO. At 4:56 p.m., it lowered that number to 1,000 TAO. It was still 1,000 when we checked Monday at 9:35 a.m.\n\nTake a pool holding 1,000 TAO. With the first setting, this part of the calculation used a quarter of the token’s price. With the second, it uses half. That doesn’t change the price you pay to buy the token, and it doesn’t mean the team’s rewards doubled.",
+      "rating": 4,
+      "ratingReason": "The setting changed twice on the live network. Smaller pools feel more of the adjustment, and the final payout also depends on other inputs.",
+      "status": "verified",
+      "importance": "high",
+      "sources": [
+        {
+          "label": "First setting",
+          "url": "https://taostats.io/event/9816466-0493"
+        },
+        {
+          "label": "Second setting",
+          "url": "https://taostats.io/event/9817013-0425"
+        },
+        {
+          "label": "How the calculation works",
+          "url": "https://github.com/RaoFoundation/subtensor/pull/3566"
+        },
+        {
+          "label": "Monday check",
+          "url": "https://taostats.io/block/9822004"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "protocol",
+        "consequence": "Bittensor eases a new rule for smaller trading pools less than two hours after switching it on",
+        "evidence": "First setting, Second setting, How the calculation works, Monday check",
+        "scope": "Finney",
+        "uncertainty": "Example holds all other inputs constant.",
+        "adjacentRatingReason": "The setting changed twice on the live network. Smaller pools feel more of the adjustment, and the final payout also depends on other inputs."
+      }
+    },
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "Bittensor added SN145 on December 27 at 18:07:24 UTC. The owner locked 147.661602785 TAO to register the slot. The chain didn’t give a project name at registration. Nobody lost a slot to make room for SN145.\n\nFrom block 9,815,002 through 9,822,201, we counted one registration, zero deregistrations and zero re-registrations. That covers December 27 at 15:14:36 UTC through December 28 at 15:14:24 UTC. A miner joining an existing subnet doesn’t count as a new subnet.\n\nOur earlier records of removals still have a gap from block 9,513,319 through 9,707,799.",
+      "rating": 3,
+      "ratingReason": "The network added a slot without removing another team. The registration confirms a place on Bittensor, with no product details yet.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "SN145 registration",
+          "url": "https://taostats.io/event/9815866-0413"
+        },
+        {
+          "label": "Owner transaction",
+          "url": "https://taostats.io/extrinsic/9815866-0006"
+        },
+        {
+          "label": "Tensia alert",
+          "url": "https://x.com/TensiaBot/status/2137249129625440553"
+        },
+        {
+          "label": "First block",
+          "url": "https://taostats.io/block/9815002"
+        },
+        {
+          "label": "Last block",
+          "url": "https://taostats.io/block/9822201"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "registration",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "SN145 registration, Owner transaction, Tensia alert, First block, Last block",
+        "scope": "Finney",
+        "uncertainty": "The gap lies outside the daily window.",
+        "adjacentRatingReason": "The network added a slot without removing another team. The registration confirms a place on Bittensor, with no product details yet."
+      }
+    },
+    {
+      "headline": "Burns review",
+      "summary": "Each subnet has its own token, called alpha. From December 27 at 15:14:36 UTC to December 28 at 15:14:24 UTC, we verified 31 individual burns of at least 100 alpha each across 5 subnets.\n\nSN114 bitts.io burned 2,772.00 alpha. SN31 rec4ll burned 1,600.00 alpha. SN99 Axonry burned 1,600.00 alpha. SN141 TensorArx burned 424.40 alpha. SN8 Vanta burned 142.17 alpha.\n\nThese tokens are gone for good. Each total describes a different currency, so we keep them separate. The count leaves out smaller burns, recycled rewards and future plans to burn tokens. The network’s TAO burn is a separate figure.",
+      "rating": 3,
+      "ratingReason": "The figures show completed transactions and how much each subnet removed from its own supply.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "SN114 bitts.io example",
+          "url": "https://taostats.io/extrinsic/9821876-0012"
+        },
+        {
+          "label": "SN31 rec4ll example",
+          "url": "https://taostats.io/extrinsic/9820204-0010"
+        },
+        {
+          "label": "SN99 Axonry example",
+          "url": "https://taostats.io/extrinsic/9818645-0010"
+        },
+        {
+          "label": "SN141 TensorArx example",
+          "url": "https://taostats.io/extrinsic/9816638-0006"
+        },
+        {
+          "label": "SN8 Vanta example",
+          "url": "https://taostats.io/extrinsic/9819580-0031"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "burns",
+        "consequence": "Burns review",
+        "evidence": "SN114 bitts.io example, SN31 rec4ll example, SN99 Axonry example, SN141 TensorArx example, SN8 Vanta example",
+        "scope": "Finney",
+        "uncertainty": "Only finalized burns of at least 100 alpha per transaction event.",
+        "adjacentRatingReason": "The figures show completed transactions and how much each subnet removed from its own supply."
+      }
+    }
+  ],
+  "storyOrder": [
+    "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
+    "Bittensor passes 12,000 TAO burned. How much new TAO is still coming in?",
+    "Would you let AI run your hotel? SN44 Autonomy lets you see what could go wrong",
+    "SN92 REAX beats Salesforce by 39 answers in a 1,456-question AI test",
+    "Bittensor eases a new rule for smaller trading pools less than two hours after switching it on",
+    "Subnet registrations and deregistrations",
+    "SN33 reverses course and puts 10% of its rewards back into Lium credits",
+    "SN118 HeyDitto drops eight service allocations and raises its burn share to 45%",
+    "SN139 Tisney more than doubles the share going to miners",
+    "SN131 Unidroid raises the owner’s share to 33% and leaves miner rewards alone",
+    "Burns review",
+    "SN3 Teutonic drops its flat fee for AI updates. What do miners pay now?",
+    "SN116 Carbon adds three challenges for AI that can spot trouble in computer chips",
+    "SN142 RADiant explains how a winner can stay in first place and still lose 80% of its reward weight",
+    "SN113 Elo closes its browser speed contest and lays out three new ways to earn",
+    "What does it cost to run REAX 1.5? Two new listings show what developers would pay",
+    "SN118 HeyDitto pulls an AI memory upgrade but keeps the miner’s reward intact",
+    "SN81 Reliquary puts the cheapest computer first if it can finish on time",
+    "SN91 Cascade adds surprise tests to see if a forecast holds up",
+    "SN120 Affine fixes a blank results table and keeps rejected tasks out of new rounds",
+    "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
+    "SN132 Kitani sets limits on what a temporary GPU replacement can earn"
+  ],
+  "coverage": {
+    "searched": [
+      "Finalized Bittensor blocks, TaoStats events, team announcements, owner bookmarks, TensiaBot, AlphaGap, public code, product pages, research, news outlets and selected Discord messages."
+    ],
+    "gaps": [
+      "We could only check parts of some team channels, social feeds, videos, fund updates and linked reports. A price move alone does not tell us what caused it.",
+      "Earlier records of subnet removals, eTAO reward changes and token burns have gaps. The daily figures below cover the blocks listed in each story."
+    ]
+  },
+  "publishedAt": "2026-12-28T15:17:21.349837+00:00"
+}
