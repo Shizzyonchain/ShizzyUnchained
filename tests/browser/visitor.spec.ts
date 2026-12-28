@@ -497,8 +497,9 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/B1LI7xaZyck/);
-  await expect(page.locator(".video-caption")).toContainText("21:40 · Public video · December 26, 2026");
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/k63l1HwS-nw/);
+  await expect(page.locator(".video-caption")).toContainText("20:17 · Public video · December 28, 2026");
+  await expect(page.locator(".video-library").getByRole("button",{name:/Elon Musk Is Watching/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Bittensor vs\. Anthropic/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Why I’m TAO Only/})).toHaveCount(1);
   await expect(replays.getByRole("button",{name:/Are We Buying the Bottom/})).toHaveCount(1);
@@ -545,6 +546,7 @@ test("video archive keeps older uploads, member links and completed interviews s
     await expect(page.locator(".video-frame iframe")).toHaveCount(0);
   }
   for (const [term, id, shelf] of [
+    ["Bounce Over", "k63l1HwS-nw", uploads],
     ["KubeTEE", "tMxTUG4sNGQ", replays], ["Crucible Labs", "PUXz-fWrV2I", replays],
     ["Attune SN58", "3i9F3_Ku8Fo", replays], ["Goodbye RESI", "sj4hnxnmQEM", replays],
     ["Emergency Live Bittensor", "c_u83dKJSbA", replays], ["Kensington", "Ks696rfT1jU", uploads],
