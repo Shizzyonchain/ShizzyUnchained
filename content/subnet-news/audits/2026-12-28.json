@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "checkedAt": "2026-12-28T15:32:44.466348+00:00",
+  "checkedAt": "2026-12-28T15:43:37.062511+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -5273,6 +5273,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "proposal",
+      "consequence": "Const asks if TAO stakers should have to spend their Root rewards on Bittensor",
+      "evidence": "Original Rao discussion, follow-up example, adjacent clarification and public screenshot",
+      "scope": "Root rewards",
+      "uncertainty": "A suggestion in the Bittensor Discord. No adoption, final design or activation inferred.",
+      "adjacentRatingReason": "This would affect what people can do with their staking rewards. The discussion gives holders a specific tradeoff to consider, but there’s no announced start date."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "software",
       "consequence": "SN51 Lium gives GPU renters a clue when a program shuts down at startup",
       "evidence": "Lium’s startup fix",
@@ -5454,7 +5463,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-28T15:32:44.466348+00:00",
+    "checkedAt": "2026-12-28T15:43:37.062511+00:00",
     "lead": "Bittensor closes a loophole that let two subnets make demand look bigger than it was",
     "rationale": "The live fix affects how the network recognizes demand across subnets. Separate the mechanism from evidence of usage. Then explain the supply change and the products people can test.",
     "alternatives": [
@@ -5468,6 +5477,7 @@
       "Would you let AI run your hotel? SN44 Autonomy lets you see what could go wrong",
       "SN92 REAX beats Salesforce by 39 answers in a 1,456-question AI test",
       "Bittensor eases a new rule for smaller trading pools less than two hours after switching it on",
+      "Const asks if TAO stakers should have to spend their Root rewards on Bittensor",
       "Subnet registrations and deregistrations",
       "SN33 reverses course and puts 10% of its rewards back into Lium credits",
       "SN118 HeyDitto drops eight service allocations and raises its burn share to 45%",
@@ -5518,6 +5528,12 @@
         "headline": "Bittensor eases a new rule for smaller trading pools less than two hours after switching it on",
         "classification": "protocol",
         "section": "major news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "Const asks if TAO stakers should have to spend their Root rewards on Bittensor",
+        "classification": "proposal",
+        "section": "news",
         "disposition": "selected"
       },
       {
@@ -5647,7 +5663,7 @@
     "finalizedCutoff": 9822201,
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "Reviewed for live reading, short paragraphs, examples, limits and original dates.",
-    "publicationStatus": "Original issue and daily roundup verified. Three additional briefs reviewed for the same edition.",
+    "publicationStatus": "Initial edition and single roundup verified. Additional reporting preserves both the cutoff and the original release time.",
     "gap": "Source and historical gaps remain open.",
     "initialPublicationTimestamp": "2026-12-28T15:17:21.349837+00:00",
     "additionalBriefs": [
@@ -5671,7 +5687,15 @@
       }
     ],
     "reportUrl": "https://shizzyunchained.com/subnet-news/2026-12-28",
-    "roundupUrl": "https://x.com/ShizzyUnchained/status/2137570294667637180"
+    "roundupUrl": "https://x.com/ShizzyUnchained/status/2137570294667637180",
+    "rootDiscussion": {
+      "utc": [
+        "2026-12-27T17:26:00.207000+00:00",
+        "2026-12-27T17:29:15.662000+00:00",
+        "2026-12-27T17:29:54.681000+00:00"
+      ],
+      "review": "Checked attribution and example in the original December 27 discussion. Distinguish mandatory use of Root rewards from a separate suggestion for voluntary spending from one subnet. No rollout reported."
+    }
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
