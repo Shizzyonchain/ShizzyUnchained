@@ -497,8 +497,8 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/1bgJzRayav0/);
-  await expect(page.locator(".video-caption")).toContainText("22:04 · Public video · December 21, 2026");
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/B1LI7xaZyck/);
+  await expect(page.locator(".video-caption")).toContainText("21:40 · Public video · December 26, 2026");
   await expect(page.locator(".video-library").getByRole("button",{name:/Bittensor vs\. Anthropic/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Why I’m TAO Only/})).toHaveCount(1);
   await expect(replays.getByRole("button",{name:/Are We Buying the Bottom/})).toHaveCount(1);
@@ -519,6 +519,41 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(upcoming.getByRole("button",{name:/Yanez/})).toHaveCount(0);
   await expect(page.locator(".video-caption")).toContainText("Now playing");
   await expect(page.locator('.video-library a[href*="dGwR6XOE9tU"], .live-library a[href*="dGwR6XOE9tU"]')).toHaveCount(0);
+  await noOverflow(page);
+});
+
+test("video archive keeps older uploads, member links and completed interviews searchable", async ({ page }) => {
+  await page.goto("/video");
+  const uploads = page.locator(".video-library");
+  const replays = page.getByRole("region", { name: "Livestream replays", exact: true });
+  for (const shelf of [uploads, replays]) {
+    const ids = await shelf.locator("button img").evaluateAll(images =>
+      images.map(img => decodeURIComponent(img.getAttribute("src") ?? "").match(/\/vi\/([\w-]{11})\//)?.[1])
+    );
+    expect(ids).not.toContain(undefined);
+    expect(new Set(ids).size).toBe(ids.length);
+  }
+  const latest = await uploads.locator("button").filter({has: page.locator(".members-badge")}).first().locator("img").getAttribute("src");
+  const memberId = decodeURIComponent(latest ?? "").match(/\/vi\/([\w-]{11})\//)?.[1];
+  expect(memberId).toBeTruthy();
+  await expect(page.locator(".membership-preview")).toHaveAttribute("href", "https://www.youtube.com/watch?v=" + memberId);
+  const search = page.getByRole("searchbox", { name: /Find an episode/ });
+  for (const [term, id] of [["11/13/26", "gksV5Yb8gRI"], ["11/10/26", "Tm55CufIcCM"]]) {
+    await search.fill(term);
+    await uploads.getByRole("button", { name: /Members only/ }).click();
+    await expect(page.locator(".member-video-link")).toHaveAttribute("href", "https://www.youtube.com/watch?v=" + id);
+    await expect(page.locator(".video-frame iframe")).toHaveCount(0);
+  }
+  for (const [term, id, shelf] of [
+    ["KubeTEE", "tMxTUG4sNGQ", replays], ["Crucible Labs", "PUXz-fWrV2I", replays],
+    ["Attune SN58", "3i9F3_Ku8Fo", replays], ["Goodbye RESI", "sj4hnxnmQEM", replays],
+    ["Emergency Live Bittensor", "c_u83dKJSbA", replays], ["Kensington", "Ks696rfT1jU", uploads],
+    ["Quantum Resistance, Subnet Shorting", "h4xKIvMecHo", uploads],
+  ] as const) {
+    await search.fill(term);
+    await shelf.getByRole("button").click();
+    await expect(page.locator(".video-frame iframe")).toHaveAttribute("src", "https://www.youtube-nocookie.com/embed/" + id + "?rel=0");
+  }
   await noOverflow(page);
 });
 

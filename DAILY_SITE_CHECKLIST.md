@@ -39,7 +39,8 @@ Reference: https://taostats.io/docs/new ; market aggregates: https://taostats.io
 ## Full video refresh — separate from news and promotions
 
 - [ ] Inspect BOTH the channel's Videos and Live tabs for new uploads, completed streams, upcoming streams, removals and reschedules.
-- [ ] Compare actual YouTube IDs against the site's video library and promotions; record each new candidate's disposition.
+- [ ] Load both channel tabs through the final row. Compare the complete ID lists with the rendered Videos page by section (upload, replay, upcoming). Count unique IDs, not cards. Record missing IDs, duplicates within a section, membership mismatches and each candidate's disposition. Preserve the separate guest appearances. Shorts are outside this comparison.
+- [ ] Keep each members-only upload in the archive independently of the rotating promotion. After deployment, repeat the ID comparison on the live site. Verify the newest public player, members link and upcoming event times. Keep any unexplained gaps open.
 - [ ] Verify title, availability, duration, public/members status and scheduled time/time zone before editing.
 - [ ] Update the public library/default player as appropriate, latest members video and next verified stream. Updating only the members promotion does not complete this section.
 - [ ] Preserve owner-requested removals and postponements; keep enabled/listed flags consistent.

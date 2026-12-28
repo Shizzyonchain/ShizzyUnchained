@@ -3,7 +3,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { MembershipPromo } from "../membership-promo";
-import { latestMemberVideo, promotedLivestream, youtubeMembershipUrl } from "../lib/channel-promotions";
+import { promotedLivestream, youtubeMembershipUrl } from "../lib/channel-promotions";
 
 type ChannelVideo = {
   id: string;
@@ -15,8 +15,17 @@ type ChannelVideo = {
   tags?: string[];
 };
 
+const attuneReplay: ChannelVideo = {
+  id: "3i9F3_Ku8Fo",
+  title: "Bittensor’s Next Big Robotics Breakthrough? | Attune SN58",
+  meta: "46:18 · Livestream replay · October 21, 2026",
+};
+
+// Keep permanent entries independent of the rotating membership promotion.
 const channelVideos: ChannelVideo[] = [
+  { id: "B1LI7xaZyck", title: "Elon Musk Is Watching Bittensor! Is $200 TAO Next?", meta: "21:40 · Public video · December 26, 2026", tags: ["SN3", "Teutonic", "Hux"] },
   { id: "1bgJzRayav0", title: "Bittensor vs. Anthropic | The Fight for Open-Source AI Just Hit SNL", meta: "22:04 · Public video · December 21, 2026" },
+  { id: "h4xKIvMecHo", title: "Bittensor Just Changed Forever! Quantum Resistance, Subnet Shorting & a Massive AI Breakthrough", meta: "22:49 · Public video · December 16, 2026" },
   { id: "ILVhd9Kfc_M", title: "Bittensor Is Building What They Fear | Why I’m TAO Only", meta: "29:01 · Public video · December 14, 2026" },
   { id: "WtTm_4kNxj4", title: "All That FUD… For What? | Why I’m Still Buying Bittensor Subnets", meta: "26 min · Public video · December 2026" },
   { id: "faeGIGXdQEE", title: "Bittensor: Scenario of the Best Case | Why I’m Buying More TAO", meta: "17 min · Public video · December 2026" },
@@ -27,23 +36,28 @@ const channelVideos: ChannelVideo[] = [
   { id: "rGpnTLCsilI", title: "Bitcoin at $62K, TAO Under $200: Are We Buying the Bottom?", meta: "1:04:48 · Livestream replay · November 19, 2026" },
   { id: "yND0J2d3g08", title: "TAO’s Last Stand: Why I’m Doubling Down on Bittensor Subnets", meta: "24:49 · Public video · November 17, 2026" },
   { id: "47ETbLAe_Js", title: "TAO Below $200: Is the Market Missing What Bittensor Is Building?", meta: "23:59 · Public video · November 16, 2026" },
-  { id: "JwyGqeMnsCs", title: "TAO Insider: What Matters Today | 11/11/26", meta: "9:20 · Members-only video · November 11 edition", membersOnly: true },
+  { id: "gksV5Yb8gRI", title: "TAO Insider: What Matters Today | 11/13/26", meta: "10:56 · Members-only video · November 13, 2026", membersOnly: true },
   { id: "DLQ0PwhvQos", title: "Is This The Bottom For Crypto? Live Market Breakdown (w/ @Shizzyunchained @ 4PM EST)", meta: "1:46:20 · JM Crypto · Guest appearance · November 13, 2026" },
   { id: "kgbeIugqJk8", title: "I Challenged a TAO Bull on Value Capture. Here's What He Said", meta: "47:48 · LongView Compute · Guest appearance · November 13, 2026" },
   { id: "LW1_8hsCTgA", title: "TAO: More Pain Ahead? My Next Move in Bittensor", meta: "22:24 · Public video · November 12, 2026" },
   { id: "Dr1coVZkXpo", title: "Crypto Crash: More Pain or a Turning Point? | Bitcoin, TAO & Altcoins", meta: "1:09:14 · Livestream replay · November 12, 2026" },
-  { id: "UYK4oIbF45w", title: "11/5/26 Bittensor News Updates & TAO Price Action | Members Video", meta: "7:04 · Members-only video · November 5 edition", membersOnly: true },
+  { id: "JwyGqeMnsCs", title: "TAO Insider: What Matters Today | 11/11/26", meta: "9:20 · Members-only video · November 11, 2026", membersOnly: true },
+  { id: "Tm55CufIcCM", title: "TAO Insider: What Matters Today | 11/10/26", meta: "8:09 · Members-only video · November 10, 2026", membersOnly: true },
   { id: "AsNyOPEElo4", title: "Can TAO Hold? Bittensor Price Action vs. Real Progress", meta: "18:35 · Public video · November 9, 2026" },
   { id: "e4glmPHoEvw", title: "It’s About to Happen… REAX Is Moving. Is TAO Next?", meta: "19:04 · Public video · November 6, 2026" },
+  { id: "UYK4oIbF45w", title: "11/5/26 Bittensor News Updates & TAO Price Action | Members Video", meta: "7:04 · Members-only video · November 5, 2026", membersOnly: true },
   { id: "q2pGNLUvCm4", title: "Leadpoet’s Latest Updates: From Leads to Action | Bittensor SN71", meta: "37:26 · Livestream replay · November 5, 2026" },
+  { id: "Uo8S71s9DZc", title: "11/4/26 Bittensor News Updates & TAO Price Action | Members Video", meta: "8:03 · Members-only video · November 4, 2026", membersOnly: true },
   { id: "1ajAfGr_dh0", title: "AI on Your Terms? | True Performance Network | Bittensor Subnet 65", meta: "55:32 · Livestream replay · November 3, 2026" },
   { id: "3ADXtheo1YE", title: "TAO Ready to Fly? My November Outlook | Bittensor & Subnet Update", meta: "22:12 · Public video · November 2, 2026" },
   { id: "KJBm_SVjIeY", title: "Bittensor Bloodbath! My Next Move in the 10 to 100 TAO Challenge", meta: "22:32 · Public video · October 30, 2026" },
   { id: "RnnWezJOuE8", title: "Bittensor Gets Expressive and Conviction Runs Deep with TAO Templar", meta: "1:17:21 · Livestream replay · October 29, 2026" },
-  { id: "bVrdbn5CsHc", title: "Bittensor’s Make or Break Week? TAO Price, Lium & Subnet Updates", meta: "22:21 · Public video · October 26, 2026" },
+  { id: "JSvw2WhaDks", title: "10/28/26 Bittensor News Updates & TAO Price Action | Members Video", meta: "8:38 · Members-only video · October 28, 2026", membersOnly: true },
   { id: "STPM5BtE-ts", title: "Can You Prove You’re Human? Yanez Bittensor Subnet 54 with Jose Caldera", meta: "57:00 · Livestream replay · October 27, 2026" },
+  { id: "bVrdbn5CsHc", title: "Bittensor’s Make or Break Week? TAO Price, Lium & Subnet Updates", meta: "22:21 · Public video · October 26, 2026" },
+  { id: "96Edr_DLpcE", title: "10/24/26 Bittensor News Updates & TAO Price Action | Members Video", meta: "14:54 · Members-only video · October 24, 2026", membersOnly: true },
   { id: "9orJTIbMwmQ", title: "Bittensor Subnets CRASHING! Sell Now or MORE PAIN Ahead?", meta: "20:48 · Public video · October 22, 2026" },
-  { id: "3i9F3_Ku8Fo", title: "Bittensor’s Next Big Robotics Breakthrough? | Attune SN58", meta: "46:18 · Livestream replay · October 21, 2026" },
+  attuneReplay,
   ...(promotedLivestream.listed && !promotedLivestream.upcoming ? [promotedLivestream] : []),
   {
     id: "ac6bldErBFU",
@@ -162,7 +176,7 @@ const channelVideos: ChannelVideo[] = [
   {
     id: "300LNwdErug",
     title: "Zcash Tags Out, Bittensor TAO Enters the Ring",
-    meta: "24:37 · Latest episode · September 21, 2026",
+    meta: "24:38 · Public video · September 21, 2026",
   },
   {
     id: "le63VDOvQoA",
@@ -174,7 +188,6 @@ const channelVideos: ChannelVideo[] = [
     title: "TAO CLARITY NOW! | Bittensor Market Update",
     meta: "20:56 · September 14, 2026",
   },
-  latestMemberVideo,
   {
     id: "PmO2ELJ4q2g",
     title: "10/21/26 Bittensor News Updates & TAO Price Action | Members Video",
@@ -395,6 +408,48 @@ const channelVideos: ChannelVideo[] = [
     title: "Subnet Summer Just Got Real",
     meta: "25:35",
   },
+  { id: "TuNmIi5NEI4", title: "He Mined Bitcoin in 2009. Now He’s Betting on TAO", meta: "1:29:28 · Public video · June 13, 2026" },
+  { id: "zWPPQVkn9n0", title: "Week 5 10 TAO to 100 TAO Challenge", meta: "16:00 · Public video · June 11, 2026" },
+  { id: "ZiVtio59Z7s", title: "Bittensor Snapback! Will It Continue?", meta: "29:07 · Public video · June 8, 2026" },
+  { id: "jfDjKoDDwtQ", title: "It Gets Worse? Week 4 Of The 10 TAO To 100 TAO Challenge", meta: "15:46 · Public video · June 4, 2026" },
+  { id: "DK1_nZdHVw8", title: "BITTENSOR PROOF OF TALK TOMORROW + CONVICTION IS LIVE", meta: "27:14 · Public video · June 1, 2026" },
+  { id: "T19_j-bER4c", title: "Down Bad? Week 3 Of The 10 TAO To 100 TAO Challenge", meta: "15:35 · Public video · May 28, 2026" },
+  { id: "RMQW4J-fjCQ", title: "Stake and Chill: Bittensor Subnet Update", meta: "22:18 · Public video · May 27, 2026" },
+  { id: "IRJGpP48DyU", title: "Find The Next Bittensor Subnet Runner", meta: "16:38 · Public video · May 25, 2026" },
+  { id: "B9mhAENkNck", title: "BITTENSOR SNAPS BACK", meta: "23:51 · Public video · May 23, 2026" },
+  { id: "v5JquAosYpw", title: "Road to 100 TAO : Week 2", meta: "19:35 · Public video · May 21, 2026" },
+  { id: "zrROnurtwEo", title: "Bittensor Is Still Bleeding. No Bottom Yet?", meta: "24:37 · Public video · May 18, 2026" },
+  { id: "7GcxI-XRceY", title: "Bittensor Subnet Blood Bath! How Low Do We Go?", meta: "17:55 · Public video · May 16, 2026" },
+  { id: "2G87OabLc5c", title: "Road to 100 TAO : Week 1", meta: "21:21 · Public video · May 14, 2026" },
+  { id: "iVEeKybE5ZE", title: "Bittensor Subnets Just Changed Forever With Locked Conviction", meta: "33:52 · Public video · May 11, 2026" },
+  { id: "NJZBHVcFzyk", title: "TAO Hits Solana, Bittensor Subnets Heat Up, And The Compute Market Is Coming", meta: "27:29 · Public video · May 7, 2026" },
+  { id: "gcmz15fpMHI", title: "Building the BEST Bittensor Subnet Portfolio", meta: "12:04 · Public video · May 5, 2026" },
+  { id: "xtB5vUkIThQ", title: "Calm Before The Bittensor Storm", meta: "20:35 · Public video · May 4, 2026" },
+  { id: "aQP8Wn6oKBU", title: "Bittensor Subnet 118 Ditto AI Revealed", meta: "34:15 · Public video · May 2, 2026", tags: ["SN118"] },
+  { id: "1MAGqGQUYk8", title: "Bittensor Is the Only Opportunity", meta: "32:31 · Public video · April 30, 2026" },
+  { id: "8aCEqaDO6_I", title: "Finding the Next Bittensor Subnet Runner", meta: "9:05 · Public video · April 29, 2026" },
+  { id: "gfUUxm1zkFw", title: "Bitcoin Has Been Hijacked / Bittensor Subnet Update", meta: "21:34 · Public video · April 27, 2026" },
+  { id: "yGPLg_8ZfjA", title: "TAO Breakout Market Update: Subnet Surge, Institutional Flows, and the Next Leg Up", meta: "29:12 · Public video · April 23, 2026" },
+  { id: "-Yn6AYfNOVI", title: "Bittensor Subnet Update | Subnets Taking Over DePIN?", meta: "26:08 · Public video · April 20, 2026" },
+  { id: "YC-E7LDxWy0", title: "TAO Falling Off a Cliff! Rebound Soon?", meta: "22:44 · Public video · April 16, 2026" },
+  { id: "9IWhkrH4zoA", title: "Bittensor Is Heating Up, Ridges Goes Silent, and Chutes Breaks Through", meta: "19:21 · Public video · April 13, 2026" },
+  { id: "ADTmw1DGuS8", title: "TAO Volatility, Templar Dump, and Bittensor’s Next Move", meta: "19:19 · Public video · April 10, 2026" },
+  { id: "nXykq3tHv5c", title: "Covenant AI Just Called Out Bittensor And Left. Templar to 0?", meta: "8:44 · Public video · April 9, 2026" },
+  { id: "cO_ud4ZJEMY", title: "Subnet 97 Distil, Arbos, and the Future of Agent-Run Bittensor", meta: "17:39 · Public video · April 8, 2026", tags: ["SN97"] },
+  { id: "OLZOXa5XkUw", title: "TAO ETF, Subnet Risk, and the Future of Decentralized AI", meta: "29:10 · Public video · April 6, 2026" },
+  { id: "y1k7ZsNG2ss", title: "Bittensor Subnet Market Update: TAO, Ridges, Templar, and the Covenant Stack", meta: "19:06 · Public video · March 24, 2026" },
+  { id: "UlOEVeBL5QI", title: "The TAO flywheel is spinning up fast.", meta: "22:06 · Public video · March 20, 2026" },
+  { id: "1_-bAGtRdHY", title: "Getting Started with Bittensor Tao Subnets", meta: "10:21 · Public video · March 15, 2026" },
+  { id: "31P2-LSBBbo", title: "TAO Subnets Are Absolutely Ripping Right Now", meta: "21:33 · Public video · March 13, 2026" },
+  { id: "pAH9auzOqdo", title: "Sell Bitcoin, Buy Bittensor? TAO and Subnets Are Heating Up", meta: "23:07 · Public video · March 9, 2026" },
+  { id: "gvjPJpxAjNs", title: "Bittensor Market Update: TAO Price Action, Venice, Ridges Beta, OpenClaw Builders", meta: "26:07 · Public video · March 3, 2026" },
+  { id: "OnPTglAFzO0", title: "Bittensor TAO Market Update | Yuma Index, Ridges Beta, Subnet Chaos", meta: "22:20 · Public video · February 27, 2026" },
+  { id: "7AsrjwSB1Zs", title: "Chutes Explained: Pricing, Backend, Chatbot, Search, and Why It Should Be $160M MC", meta: "17:54 · Public video · February 25, 2026" },
+  { id: "xuDjHk7dMTY", title: "Bittensor TAO Market Update: Decentralized AI Startups Are Taking Over", meta: "21:59 · Public video · February 23, 2026" },
+  { id: "LsJ9qAH3gPA", title: "Bittensor TAO Subnet Alpha Market Update", meta: "19:46 · Public video · February 18, 2026" },
+  { id: "Bh8vlleh6M8", title: "AI Is the Only Thing That Matters Right Now", meta: "11:39 · Public video · February 15, 2026" },
+  { id: "ipkjDOogY2w", title: "Why I Left Onchain Revolutuion", meta: "36:31 · Public video · February 15, 2026" },
+  { id: "Ks696rfT1jU", title: "Shizzy's Untold Story  From Kensington to Machinist", meta: "20:58 · Public video · February 15, 2026" },
 ];
 const liveStreams: ChannelVideo[] = [
   {
@@ -413,6 +468,8 @@ const liveStreams: ChannelVideo[] = [
     upcoming: true,
     tags: ["Subnet 92", "REAX SN92", "REAX 1.5", "Decision Models", "AI agents", "AI model routing", "@reaxlabs", "@airesearch12"],
   },
+  { id: "tMxTUG4sNGQ", title: "KubeTEE: Powering Private AI on Bittensor | SN90 with Pierre-André Manseau", meta: "1:01:43 · Livestream replay · December 17, 2026", tags: ["Subnet 90", "Pierre-Andre Manseau"] },
+  { id: "PUXz-fWrV2I", title: "Bittensor Made Simple: How Crucible Labs Is Building for Mass Adoption", meta: "31:59 · Livestream replay · December 15, 2026", tags: ["Kelly Woodward", "Victor Chang"] },
   { id: "XDiDAzoJRjU", title: "Bittensor’s Next Chapter with Mog Machine | Taostats, Say GM & Hippius", meta: "1 hr 17 min · Livestream replay · December 2026" },
   { id: "KuYMZ4Rd_X0", title: "Your Face Is the Key | BioWallet by Yanez, Bittensor SN54", meta: "48 min · Livestream replay · December 2026" },
   { id: "wzHca8OFDlk", title: "AI That Remembers: Inside Ditto SN118 with Payton Spencer | Bittensor", meta: "50 min · Livestream replay · December 2026" },
@@ -420,9 +477,9 @@ const liveStreams: ChannelVideo[] = [
   { id: "Dr1coVZkXpo", title: "Crypto Crash: More Pain or a Turning Point? | Bitcoin, TAO & Altcoins", meta: "1:09:14 · Livestream replay · November 12, 2026" },
   { id: "q2pGNLUvCm4", title: "Leadpoet’s Latest Updates: From Leads to Action | Bittensor SN71", meta: "37:26 · Livestream replay · November 5, 2026" },
   { id: "1ajAfGr_dh0", title: "AI on Your Terms? | True Performance Network | Bittensor Subnet 65", meta: "55:32 · Livestream replay · November 3, 2026" },
-  { id: "STPM5BtE-ts", title: "Can You Prove You’re Human? Yanez Bittensor Subnet 54 with Jose Caldera", meta: "57:00 · Livestream replay · October 27, 2026" },
   { id: "RnnWezJOuE8", title: "Bittensor Gets Expressive and Conviction Runs Deep with TAO Templar", meta: "1:17:21 · Livestream replay · October 29, 2026" },
-
+  { id: "STPM5BtE-ts", title: "Can You Prove You’re Human? Yanez Bittensor Subnet 54 with Jose Caldera", meta: "57:00 · Livestream replay · October 27, 2026" },
+  attuneReplay,
   {
     id: "ac6bldErBFU",
     title: "Can Bittensor Make AI Faster and Cheaper? Inside Pareton SN10",
@@ -580,6 +637,8 @@ const liveStreams: ChannelVideo[] = [
     title: "Can Bittensor Get Its Own Stablecoin? LIVE with TensorUSD",
     meta: "57:35 · Streamed May 26, 2026",
   },
+  { id: "sj4hnxnmQEM", title: "Goodbye RESI, Hello Zipcode | Live With Seby from ZipcodeAI", meta: "1:23:22 · Livestream replay · May 19, 2026" },
+  { id: "c_u83dKJSbA", title: "Emergency Live Bittensor TAO Looks Ready to Blast Off", meta: "56:05 · Livestream replay · May 1, 2026" },
 ];
 // Upcoming streams never belong in the completed episode/replay shelves.
 const recentVideos = channelVideos.filter(video => !video.upcoming);
