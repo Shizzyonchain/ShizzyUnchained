@@ -882,6 +882,19 @@ test("eTAO shows burn and recycle allocations alongside reward recipients", asyn
   await page.goto("/subnet-news/etao");
   const allocationSnapshot = JSON.parse(readFileSync(new URL("../../app/data/etao.json", import.meta.url), "utf8"));
   const coverage = page.getByRole("region", { name: "Chain coverage" });
+  const status = coverage.locator("summary");
+  await expect(status).toContainText(`${Object.keys(allocationSnapshot.weights).length} subnets monitored`);
+  await expect(status).toContainText("Checked every 15 minutes");
+  await expect(status).toContainText("Last updated");
+  await expect(status).toContainText("View verification details");
+  await expect(coverage.locator("details")).not.toHaveAttribute("open");
+  await expect(coverage.locator("a").first()).toBeHidden();
+  await expect(page.getByRole("heading", { name: "Latest changes" })).toBeVisible();
+  await expect(page.getByRole("article").first().locator("p")).toContainText(/More for|Less for|rounded/);
+  await noOverflow(page);
+  await status.click();
+  await expect(coverage.getByRole("link", { name: "Transaction verification evidence" })).toHaveAttribute("href", allocationSnapshot.targetedReview.evidence);
+  await noOverflow(page);
   for (const [name, review] of [
     ["Indexed review evidence", allocationSnapshot.indexedReview],
     ["Latest block-by-block evidence", allocationSnapshot.eventReview],
@@ -893,6 +906,10 @@ test("eTAO shows burn and recycle allocations alongside reward recipients", asyn
     expect(evidence.ok()).toBeTruthy();
     expect(await evidence.json()).toMatchObject({ complete: true, toBlock: review.toBlock });
   }
+  await status.press("Enter");
+  await expect(coverage.locator("a").first()).toBeHidden();
+  await page.getByRole("link", { name: "Find a subnet’s current split" }).click();
+  await expect(page.getByLabel("Find a subnet", { exact: true })).toBeInViewport();
   const change = allocationSnapshot.changes.find((row: { after: string[] }) => BigInt(row.after[0]) > BigInt(0));
   expect(change, "Exercise a real reviewed nonzero burn allocation").toBeTruthy();
   const transaction = page.getByRole("article").filter({ has: page.getByRole("link", { name: new RegExp(`^Transaction ${change.block}-${change.extrinsic} `) }) });

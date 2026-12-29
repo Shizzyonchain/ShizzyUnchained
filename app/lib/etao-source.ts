@@ -19,7 +19,15 @@ export async function getEtaoSnapshot(): Promise<EtaoSnapshot> {
   }
   catch { return seed; }
 }
-export async function getEtaoPageData() { const data = await getEtaoSnapshot(); return { data, stale: Date.now() - Date.parse(data.checkedAt) > 30 * 60_000, historyStale: emissionHistoryIsStale(data.indexedReview?.throughTime ?? data.eventReview.checkedAt) }; }
+export async function getEtaoPageData() {
+  const data = await getEtaoSnapshot();
+  const historyThrough = data.indexedReview?.throughTime ?? data.eventReview.throughTime;
+  return {
+    data, historyThrough,
+    stale: Date.now() - Date.parse(data.checkedAt) > 30 * 60_000,
+    historyStale: emissionHistoryIsStale(historyThrough),
+  };
+}
 export async function refreshEtao() {
   const previous = await getEtaoSnapshot();
   const endpoint = process.env.ETAO_RPC_URL || "wss://archive.chain.opentensor.ai:443";

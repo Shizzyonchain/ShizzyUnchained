@@ -30,6 +30,34 @@ export function decodeEmission(value: string, gamma: GammaAllocation[] = []): st
   return weights.map(String);
 }
 export const emissionPercent = (value: string) => `${(Number(value) / 18446744073709551615 * 100).toFixed(2)}%`;
+export const emissionLabels = ["Burn", "Recycle", "Owner", "Validators", "Miners"] as const;
+
+export function allocationChanges(change: EmissionChange) {
+  const recipients = ["burns", "recycling", "the owner", "validators and stakers", "miners"];
+  function compare(before: string, after: string) {
+    const from = emissionPercent(before);
+    const to = emissionPercent(after);
+    // Don't call a rounding difference a gain or loss when the displayed shares match.
+    return { from, to, direction: from === to ? 0 : BigInt(after) > BigInt(before) ? 1 : -1 };
+  }
+  const shares = emissionLabels.map((label, i) => ({
+    label, ...compare(change.before[i], change.after[i]),
+  }));
+  const previous = new Map(change.beforeGamma?.map(row => [row.netuid, row.weight]));
+  const current = new Map(change.afterGamma?.map(row => [row.netuid, row.weight]));
+  const gamma = [...new Set([...previous.keys(), ...current.keys()])].map(netuid => ({
+    netuid, ...compare(previous.get(netuid) ?? "0", current.get(netuid) ?? "0"),
+  }));
+  function describe(direction: number, word: string) {
+    const groups = shares.flatMap((share, i) => share.direction === direction ? [recipients[i]] : []);
+    const services = gamma.filter(row => row.direction === direction);
+    if (services.length === 1) groups.push(`Gamma services from SN${services[0].netuid}`);
+    if (services.length > 1) groups.push(`Gamma services from ${services.length} subnets`);
+    return groups.length ? `${word} for ${new Intl.ListFormat("en").format(groups)}.` : "";
+  }
+  const summary = [describe(1, "More"), describe(-1, "Less")].filter(Boolean).join(" ");
+  return { shares, gamma, summary: summary || "The split looks the same when rounded to two decimals." };
+}
 export type EmissionObservation = { netuid: number; before: string[] | null; after: string[] | null; beforeGamma?: GammaAllocation[]; afterGamma?: GammaAllocation[]; fromBlock: number; toBlock: number; detectedAt: string };
 export function observationIsResolved(row: EmissionObservation, verified: { netuid: number; block: number; after: string[]; afterGamma?: GammaAllocation[] }[]) {
   return verified.some(change => change.netuid === row.netuid && change.block > row.fromBlock && change.block <= row.toBlock && JSON.stringify(change.after) === JSON.stringify(row.after) && (row.afterGamma === undefined || JSON.stringify(change.afterGamma ?? []) === JSON.stringify(row.afterGamma)));

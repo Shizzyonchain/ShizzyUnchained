@@ -1,24 +1,140 @@
-import { withSocialMetadata } from "../../lib/social-metadata";
 import type { Metadata } from "next";
-import Link from "next/link";
+import { withSocialMetadata } from "../../lib/social-metadata";
 import { SubnetNewsHeader } from "../subnet-news-header";
 import { getEtaoPageData } from "../../lib/etao-source";
-import { emissionPercent } from "../../lib/etao";
+import { allocationChanges, emissionPercent, type EmissionChange } from "../../lib/etao";
 import { EmissionDirectory } from "./splits";
 import { EmissionLabel } from "./emission-label";
 import styles from "./page.module.css";
+
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = withSocialMetadata({ title: "eTAO Emission Changes | Shizzy Unchained", description: "Verified Bittensor subnet emission changes, current owner, validator and miner allocations, and dated chain coverage.", alternates: { canonical: "/subnet-news/etao" } }, "/subnet-news/etao");
-const time = (value: string | number) => new Date(value).toLocaleString("en-US", { timeZone: "UTC", hour12: false }) + " UTC";
+export const metadata: Metadata = withSocialMetadata({
+  title: "eTAO Emission Changes | Shizzy Unchained",
+  description: "See which Bittensor subnets changed their reward splits, who gets a bigger share and when each change happened.",
+  alternates: { canonical: "/subnet-news/etao" },
+}, "/subnet-news/etao");
+
+const dateTime = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "UTC" });
+const clock = new Intl.DateTimeFormat("en-US", { timeStyle: "short", timeZone: "UTC" });
+const time = (value: string | number) => dateTime.format(new Date(value)) + " UTC";
+const block = (value: number) => value.toLocaleString("en-US");
+
+function Verification({ data, stale, historyStale }: Awaited<ReturnType<typeof getEtaoPageData>>) {
+  const { indexedReview: index, eventReview: full, targetedReview: targeted } = data;
+  return <section aria-label="Chain coverage" className={styles.coverage}>
+    <details>
+      <summary>
+        <span className={styles.status}>
+          <strong data-delayed={stale || historyStale}>{Object.keys(data.weights).length} subnets monitored</strong>
+          <span>Checked every 15 minutes</span>
+          <span>Last updated {stale ? time(data.checkedAt) : clock.format(new Date(data.checkedAt)) + " UTC"}</span>
+        </span>
+        <span className={styles.toggle}>View verification details</span>
+      </summary>
+      <div className={styles.evidence}>
+        <strong>Current splits</strong>
+        <p>We read the latest confirmed splits from {data.source} at {time(data.checkedAt)} (block {block(data.block)}, runtime {data.runtime}).
+          A change that gets reversed between checks can go unnoticed. We verify the transaction separately to confirm the exact time and the split before and after.</p>
+        {index && <>
+          <strong>Latest transaction search</strong>
+          <p>We searched blocks {block(index.fromBlock)} to {block(index.toBlock)} through {time(index.throughTime)}.
+            {" "}{index.transactionCount === 0 ? "The search found no matching changes in that range." :
+              `We verified ${index.transactionCount} ${index.transactionCount === 1 ? "transaction" : "transactions"} in that range.`}
+            {" "}<a href={index.evidence}>Indexed review evidence ↗</a></p>
+        </>}
+        <strong>Block-by-block review</strong>
+        <p>We checked every block from {block(full.fromBlock)} to {block(full.toBlock)} and found {full.eventCount} transactions that changed splits.
+          This includes changes reversed between checks. The full review covers only this range. Reviewed {time(full.checkedAt)}.
+          {" "}<a href={full.evidence}>Latest block-by-block evidence ↗</a></p>
+        {targeted && <>
+          <strong>Individual transaction check</strong>
+          <p>On {time(targeted.checkedAt)} we checked the splits before and after {targeted.transactionCount} {targeted.transactionCount === 1 ? "transaction" : "transactions"} using a snapshot at block {block(targeted.snapshotBlock)}.
+            This check only covers the listed transactions. <a href={targeted.evidence}>Transaction verification evidence ↗</a></p>
+        </>}
+      </div>
+    </details>
+    {(stale || historyStale) && <div role="status" className={styles.warning}>
+      {stale && <p>Subnet updates are delayed. The last known splits are shown.</p>}
+      {historyStale && <p>Transaction history is delayed. Recent changes may be missing.</p>}
+    </div>}
+  </section>;
+}
+
+function Share({ from, to, direction }: { from: string; to: string; direction: number }) {
+  return <dd>{direction === 0 ? to : <>{from} → <b className={direction > 0 ? styles.up : styles.down}>{to}</b></>}</dd>;
+}
+
+function ChangeCard({ change, name }: { change: EmissionChange; name?: string }) {
+  const { shares, gamma, summary } = allocationChanges(change);
+  const id = `SN${change.netuid}`;
+  return <article>
+    <h3>{id}{name && name !== id ? ` · ${name}` : ""}</h3>
+    <time dateTime={new Date(change.timestamp).toISOString()}>{time(change.timestamp)}</time>
+    <p>{summary}</p>
+    <dl>
+      {shares.map(row => <div key={row.label}>
+        <dt><EmissionLabel label={row.label} /></dt><Share {...row} />
+      </div>)}
+      {gamma.map(row => <div key={row.netuid}>
+        <dt>Gamma to SN{row.netuid}</dt><Share {...row} />
+      </div>)}
+    </dl>
+    <a href={`https://taostats.io/extrinsic/${change.block}-${String(change.extrinsic).padStart(4, "0")}`} target="_blank" rel="noreferrer">
+      Transaction {change.block}-{change.extrinsic} ↗
+    </a>
+  </article>;
+}
+
 export default async function EtaoPage() {
-  const { data, stale, historyStale } = await getEtaoPageData();
-  return <main className="news-shell"><SubnetNewsHeader /><div className={styles.page}>
-    <Link href="/subnet-news">← Subnet News</Link><p className={styles.eyebrow}>FINALIZED CHAIN DATA</p><h1>eTAO Changes</h1><p>Follow how subnets divide their alpha emissions between owners, validators and miners.</p>
-    <section className={styles.coverage} aria-label="Chain coverage"><strong>{stale ? "Snapshot needs a refresh" : "Recent finalized snapshot"}</strong><p>Checked {time(data.checkedAt)} · block {data.block.toLocaleString("en-US")} · runtime {data.runtime} · {Object.keys(data.weights).length} subnet splits · {data.source}</p><p role="status"><strong>{historyStale ? "Transaction history is overdue for review" : "Transaction history recently checked"}</strong>. Snapshot freshness and transaction-history coverage are checked separately.</p><p>Background snapshots run every 15 minutes. A snapshot can detect a changed split, but cannot establish its exact transaction or catch a change reversed between checks. Verified transactions are listed separately below. No “zero changes today” claim is made.</p>{data.indexedReview && <p>Indexed history checked through {time(data.indexedReview.throughTime)} · block {data.indexedReview.toBlock.toLocaleString("en-US")}. The latest check covered blocks {data.indexedReview.fromBlock.toLocaleString("en-US")} to {data.indexedReview.toBlock.toLocaleString("en-US")}. {data.indexedReview.transactionCount === 0 ? "Neither allocation event filter returned a match in that range. Earlier changes are listed below." : <>We verified {data.indexedReview.transactionCount} allocation {data.indexedReview.transactionCount === 1 ? "transaction" : "transactions"} on chain from {data.indexedReview.eventCount} indexed {data.indexedReview.eventCount === 1 ? "event" : "events"} in that range.</>} This indexed review is separate from the complete block-by-block review below. <a href={data.indexedReview.evidence}>Indexed review evidence ↗</a></p>}{data.eventReview && <p>Latest complete event review: blocks {data.eventReview.fromBlock.toLocaleString("en-US")}–{data.eventReview.toBlock.toLocaleString("en-US")} · reviewed {time(data.eventReview.checkedAt)} · {data.eventReview.eventCount} allocation transactions. Each block’s events were inspected, including changes that could be reversed between snapshots. {data.eventReview.historyLimit} <a href={data.eventReview.evidence}>Latest block-by-block evidence ↗</a></p>}</section>
-    {data.targetedReview && <section className={styles.coverage} aria-label="Latest transaction verification"><strong>Targeted check on {time(data.targetedReview.checkedAt)}</strong><p>This review checked {data.targetedReview.transactionCount} {data.targetedReview.transactionCount === 1 ? "transaction" : "transactions"} against execution and storage before and after the change. The snapshot for that check was at block {data.targetedReview.snapshotBlock.toLocaleString("en-US")}.</p><p>{data.targetedReview.coverage} Complete history coverage remains at the dates above. <a href={data.targetedReview.evidence}>Transaction verification evidence ↗</a></p></section>}
-    <section><h2>Transaction-verified changes</h2><p>All times are UTC. These {data.changes.length} updates were verified against chain events and storage immediately before and after execution.</p><div className={styles.cards}>{[...data.changes].sort((a,b)=>b.block-a.block).map(change => <article key={`${change.block}-${change.extrinsic}-${change.netuid}`}><h3>SN{change.netuid} · {change.name || data.names[String(change.netuid)] || "Unknown"}</h3><time>{time(change.timestamp)}</time><dl>{(["Burn", "Recycle", "Owner", "Validators", "Miners"] as const).map((label,i)=><div key={label}><dt><EmissionLabel label={label} /></dt><dd>{emissionPercent(change.before[i])} → <b>{emissionPercent(change.after[i])}</b></dd></div>)}{Array.from(new Set([...(change.beforeGamma ?? []), ...(change.afterGamma ?? [])].map(row => row.netuid))).map(netuid => <div key={`gamma-${netuid}`}><dt>Gamma to SN{netuid}</dt><dd>{emissionPercent(change.beforeGamma?.find(row => row.netuid === netuid)?.weight ?? "0")} → <b>{emissionPercent(change.afterGamma?.find(row => row.netuid === netuid)?.weight ?? "0")}</b></dd></div>)}</dl><p>{Number(change.after[3]) < Number(change.before[3]) ? "Smaller validator allocation: alpha-staking returns may adjust as new rewards reach the reported yield window." : Number(change.after[3]) > Number(change.before[3]) ? "Larger validator allocation: more emission enters the validator bucket; individual returns still depend on stake, performance and take." : "Validator allocation unchanged; compare the other allocation buckets above."}</p><a href={`https://taostats.io/extrinsic/${change.block}-${String(change.extrinsic).padStart(4, "0")}`} target="_blank" rel="noreferrer">Transaction {change.block}-{change.extrinsic} ↗</a></article>)}</div></section>
-    <section><h2>Changes awaiting transaction verification</h2>{data.observations.length ? data.observations.map(row=><article className={styles.coverage} key={`${row.toBlock}-${row.netuid}`}><h3>SN{row.netuid}</h3><p>Observed between blocks {row.fromBlock} and {row.toBlock}; detected {time(row.detectedAt)}. This is an observation window, not an execution time.</p><p>{row.before ? row.before.map(emissionPercent).join(" / ") : "New storage entry"} → {row.after ? row.after.map(emissionPercent).join(" / ") : "Storage removed"} (burn / recycle / owner / validators / miners)</p>{row.afterGamma !== undefined && <p>Gamma: {row.beforeGamma?.map(g => `SN${g.netuid} ${emissionPercent(g.weight)}`).join(", ") || "None"} → {row.afterGamma.map(g => `SN${g.netuid} ${emissionPercent(g.weight)}`).join(", ") || "None"}</p>}</article>) : <p>No pending differences in the stored snapshot comparison. This does not prove that no transactions occurred between snapshots.</p>}</section>
-    <section><h2>Current emission splits</h2><p>Percentages of each subnet’s alpha emission at the snapshot, rounded to two decimals. Validator allocation includes Root’s share. Gamma rows show the recipient subnet and allocated share, not proof of completed service purchases or burns. SN74’s inherited 0 / 50 / 50 split is not counted as a new eTAO change.</p><EmissionDirectory weights={data.weights} names={data.names} gamma={data.gamma} /></section>
-    <section className={styles.coverage}><h2>What this means</h2><p>These allocations divide alpha emissions; they are different from the subnet’s share of network emissions on the market page. Root is paid its live baseline first, capped by the validator allocation. Alpha validators share what remains. An allocation change does not guarantee a specific APR, APY or price move.</p><p>Historical yield can include rewards from the previous split. Compare the change time with the yield window before drawing conclusions. Burn and recycle slots allocate future emissions; they are distinct from completed burn transactions. A configured burn percentage does not prove a specific amount has already been destroyed. The background cache is temporary; daily reviewed records are preserved in the site’s source archive.</p><a href="https://www.bittensor.com/docs/guides/etao" target="_blank" rel="noreferrer">Official eTAO rules and Root payout methodology ↗</a></section>
-  </div></main>;
+  const page = await getEtaoPageData();
+  const { data, historyThrough } = page;
+  const changes = [...data.changes].sort((a, b) => b.block - a.block || b.extrinsic - a.extrinsic);
+  return <main className="news-shell">
+    <SubnetNewsHeader />
+    <div className={styles.page}>
+      <div className={styles.heading}>
+        <div>
+          <h1>eTAO Changes</h1>
+          <p>See how each subnet divides its new tokens and who gets a bigger share.</p>
+        </div>
+        <a href="#splits">Find a subnet’s current split ↓</a>
+      </div>
+      <Verification {...page} />
+      <section>
+        <div className={styles.heading}>
+          <h2>Latest changes</h2>
+          <span>{changes.length} verified changes · History checked through {time(historyThrough)}</span>
+        </div>
+        {data.observations.length > 0 && <a className={styles.pending} href="#pending">
+          {data.observations.length} awaiting verification ↓
+        </a>}
+        <div className={styles.cards}>
+          {changes.map(change => <ChangeCard key={`${change.block}-${change.extrinsic}-${change.netuid}`} change={change} name={change.name || data.names[String(change.netuid)]} />)}
+        </div>
+      </section>
+      {data.observations.length > 0 && <section id="pending">
+        <h2>Awaiting verification</h2>
+        <p>We spotted these differences between checks. The exact transaction and time are still unconfirmed.</p>
+        {data.observations.map(row => <article className={styles.note} key={`${row.toBlock}-${row.netuid}`}>
+          <h3>SN{row.netuid}</h3>
+          <p>Detected {time(row.detectedAt)} between blocks {block(row.fromBlock)} and {block(row.toBlock)}.</p>
+          <p>{row.before ? row.before.map(emissionPercent).join(" / ") : "New split"} → {row.after ? row.after.map(emissionPercent).join(" / ") : "Split removed"} (burn / recycle / owner / validators / miners)</p>
+          {row.afterGamma !== undefined && <p>Gamma {row.beforeGamma?.map(g => `SN${g.netuid} ${emissionPercent(g.weight)}`).join(", ") || "None"} → {row.afterGamma.map(g => `SN${g.netuid} ${emissionPercent(g.weight)}`).join(", ") || "None"}</p>}
+        </article>)}
+      </section>}
+      <section id="splits">
+        <h2>Current splits</h2>
+        <p>Each percentage shows how much of the subnet’s new token supply goes to that group or use. Tap a label for details.</p>
+        <EmissionDirectory weights={data.weights} names={data.names} gamma={data.gamma} />
+      </section>
+      <section className={styles.note}>
+        <h2>How to read the numbers</h2>
+        <p>These percentages show how a subnet divides its own tokens, called alpha. The market page shows the subnet’s share of rewards across the whole network. We round splits to two decimals.</p>
+        <p>Root gets paid first from the validator share, up to that share’s limit. Other validators split the rest. Past returns can still reflect an older split. A larger share doesn’t guarantee a higher return or price.</p>
+        <p>Burn and recycle percentages apply to future tokens. A configured burn percentage does not prove a specific amount has already been destroyed. Gamma shows how much is set aside for services from another subnet. It doesn’t confirm a purchase.</p>
+        <p>SN74 inherited its 0 / 50 / 50 split, so we don’t count it as a new change.</p>
+        <a href="https://www.bittensor.com/docs/guides/etao" target="_blank" rel="noreferrer">Official eTAO rules ↗</a>
+      </section>
+    </div>
+  </main>;
 }

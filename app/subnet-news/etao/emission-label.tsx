@@ -1,9 +1,9 @@
 "use client";
 
 import { useId, useState } from "react";
+import type { emissionLabels } from "../../lib/etao";
 import styles from "./page.module.css";
 
-export const emissionLabels = ["Burn", "Recycle", "Owner", "Validators", "Miners"] as const;
 type EmissionLabelName = typeof emissionLabels[number];
 
 const explanations: Record<EmissionLabelName, string> = {
