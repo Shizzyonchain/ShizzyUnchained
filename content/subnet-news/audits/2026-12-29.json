@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "checkedAt": "2026-12-29T16:16:20.830901+00:00",
+  "checkedAt": "2026-12-29T16:37:19.211709+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -1832,7 +1832,7 @@
     {
       "netuid": 136,
       "status": "IN_PROGRESS",
-      "decision": "excluded",
+      "decision": "Team announcement covered separately. No evidence establishes the cause of the price move.",
       "observed": {
         "time": "2026-12-29T15:13:12+00:00",
         "price_tao": 0.008443942,
@@ -1922,7 +1922,7 @@
     {
       "netuid": 140,
       "status": "IN_PROGRESS",
-      "decision": "excluded",
+      "decision": "Team announcement covered separately. No evidence establishes the cause of the price move.",
       "observed": {
         "time": "2026-12-29T15:13:12+00:00",
         "price_tao": 0.014019802,
@@ -3884,13 +3884,13 @@
     },
     {
       "id": "discord:141",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "BLOCKED",
+      "reason": "The team channel could not be located by name or number."
     },
     {
       "id": "discord:59",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:131",
@@ -3909,18 +3909,18 @@
     },
     {
       "id": "discord:136",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:140",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:129",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:108",
@@ -3934,8 +3934,8 @@
     },
     {
       "id": "discord:57",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:70",
@@ -3944,8 +3944,8 @@
     },
     {
       "id": "discord:132",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:7",
@@ -3954,8 +3954,8 @@
     },
     {
       "id": "discord:133",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:47",
@@ -3964,8 +3964,8 @@
     },
     {
       "id": "discord:139",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:78",
@@ -3979,18 +3979,18 @@
     },
     {
       "id": "discord:16",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:137",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:142",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:138",
@@ -3999,13 +3999,13 @@
     },
     {
       "id": "discord:145",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:144",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:109",
@@ -4014,8 +4014,8 @@
     },
     {
       "id": "discord:143",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected channel messages. Other history, threads and media remain open."
     },
     {
       "id": "discord:official-announcements",
@@ -5568,6 +5568,24 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "planned miner rewards",
+      "consequence": "SN136 Livedreams plans to start paying its top miner on December 31",
+      "evidence": "Owner’s reward plan, Practice test, Livedreams dashboard",
+      "scope": "SN136",
+      "uncertainty": "The change applies to the miner reward pool only. The announcement did not specify a time zone. No payout confirmed.",
+      "adjacentRatingReason": "The change would let a winning miner earn tokens across several rounds. The team has announced a date, and the first payment still needs to be verified."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "early developer access",
+      "consequence": "SN140 Honmono opens its forgery checker to developers. The first 100 pages are free",
+      "evidence": "Early access announcement, Free credits, Sample receipt and results, Three mining spots, Follow-up for miners",
+      "scope": "SN140",
+      "uncertainty": "The product and documentation describe the offer. The receipt is a demonstration. No independent accuracy test or confirmation of paid use.",
+      "adjacentRatingReason": "Developers can try the checker on their own documents. The example shows what it reports, but we don’t know how often it flags a genuine receipt."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "service listing",
       "consequence": "SN57 Roa adds a public guide for AI agents to Bittensor’s service directory",
       "evidence": "Service transaction, Roa’s guide",
@@ -5623,7 +5641,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-29T16:16:20.830901+00:00",
+    "checkedAt": "2026-12-29T16:37:19.211709+00:00",
     "lead": "Const sets 3 p.m. for Bittensor’s new reward rule. Which subnets stand to gain?",
     "rationale": "Const scheduled a network-wide change in how Bittensor ranks demand. The explicit date and impact outrank the launch on one subnet and a single wallet moving stake. Those two follow the lead.",
     "alternatives": [
@@ -5641,6 +5659,7 @@
       "SN114 bitts says at least 100 people now pay for their own AI teams",
       "SN91 Cascade let AI trade on paper. After 1,107 trades, the group was down $68.20",
       "SN3 Teutonic takes one miner out at a time to see who actually improved the AI",
+      "SN140 Honmono opens its forgery checker to developers. The first 100 pages are free",
       "SN78 Sentinel offers eight AI tools without a login. What can it see?",
       "SN80 OpenRoboto tests gloves to teach robots how we use our hands",
       "SN66 Arbos offers 10% back on AI spending. Which purchases count?",
@@ -5652,6 +5671,7 @@
       "SN120 Affine sets a 1,200-question test for AI challengers",
       "SN50 Synth tests new rules that would shift 23% of daily crypto forecast rewards",
       "SN76 Ormas says three code fixes passed 125 tests for 57 cents",
+      "SN136 Livedreams plans to start paying its top miner on December 31",
       "SN39 Kokoah switches its trading skill reward to the last seven days",
       "SN56 Gradients plans a bigger prize for AI that follows instructions",
       "SN81 Reliquary says two unfinished jobs left its computers idle for over an hour",
@@ -5720,6 +5740,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN140 Honmono opens its forgery checker to developers. The first 100 pages are free",
+        "classification": "early developer access",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN78 Sentinel offers eight AI tools without a login. What can it see?",
         "classification": "public AI tools",
         "section": "news",
@@ -5782,6 +5808,12 @@
       {
         "headline": "SN76 Ormas says three code fixes passed 125 tests for 57 cents",
         "classification": "coding trial results",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN136 Livedreams plans to start paying its top miner on December 31",
+        "classification": "planned miner rewards",
         "section": "news",
         "disposition": "selected"
       },
@@ -5857,16 +5889,16 @@
     "orderChecked": true,
     "finalizedCutoff": 9829401,
     "sourceLimitationsDisclosed": true,
-    "readerFacingCopy": "Reviewed the headlines and spoken paragraphs separately. Kept all earlier headlines and their order. Distinguished paying users from subscriptions, tool availability from privacy claims, accepted fixes from attempts and a contest idea from a launch. Dated the Attune catch-up and checked the Fuse transition instructions.",
-    "publicationStatus": "Same-day additions to the verified edition. The initial publication time and reporting cutoff are unchanged.",
+    "readerFacingCopy": "Reviewed the headlines and spoken paragraphs in show order. Explained how many pages the trial covers and separated a document warning from proof of forgery. Kept the developer trial separate from mining. Described the Livedreams payout as a plan for the next round and left the first payment unconfirmed.",
+    "publicationStatus": "Same-day additions based on two team announcements from December 28. The original publication time, social roundup and cutoff are unchanged.",
     "gap": "Source and historical gaps remain open.",
     "initialPublicationTimestamp": "2026-12-29T15:16:13.869823+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 477,
-    "BLOCKED": 5,
-    "MISSING": 125,
-    "DONE": 7
+    "IN_PROGRESS": 490,
+    "BLOCKED": 6,
+    "MISSING": 110,
+    "DONE": 8
   }
 }
