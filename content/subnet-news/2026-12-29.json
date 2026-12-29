@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "title": "Subnet News - December 29, 2026",
   "coverageStart": "2026-12-28T15:14:24+00:00",
-  "coverageEnd": "2026-12-29T15:14:24+00:00",
+  "coverageEnd": "2026-12-29T15:34:24+00:00",
   "summary": "Const set a 3 p.m. Eastern start for a rule that could change how Bittensor divides rewards. SN47 Optia became Fuse, with a plan to pay people who bring in customers. One wallet pulled 13,508 TAO out of 25 subnets.",
   "highlights": [],
   "upcomingUnlocks": [],
@@ -616,7 +616,35 @@
     {
       "netuid": 92,
       "name": "REAX",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN92 REAX checks a chatbot’s promises before the customer sees them",
+          "summary": "Imagine your store gives customers 14 days to return an order. Your chatbot tells someone they have 90 days. Who catches that before the customer gets the email?\n\nOn December 29, REAX introduced a tool called Evidence Gate. You give it the store’s policy and the reply the chatbot wants to send. It checks each sentence against the policy.\n\nIn this example, the 90-day promise contradicts the policy. If the bot also promises free shipping and the policy never mentions shipping, that’s a different problem. There’s nothing in the document to back it up.\n\nA support team can use that warning to ask for a rewrite or send the question to a person. The public demo offers 20 free checks a day without a login.",
+          "rating": 3,
+          "ratingReason": "The check could catch an expensive mistake before anyone promises a refund. It still depends on the store supplying the right policy.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "REAX announcement",
+              "url": "https://discord.com/channels/799672011265015819/1551633427038736454/1587493776992239810"
+            },
+            {
+              "label": "Try Evidence Gate",
+              "url": "https://evidence.decisionmodels.io/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product release",
+            "consequence": "SN92 REAX checks a chatbot’s promises before the customer sees them",
+            "evidence": "REAX announcement, Try Evidence Gate",
+            "scope": "SN92",
+            "uncertainty": "The refund scenario illustrates how the tool works. We verified the public offer and the stated features. We did not measure accuracy.",
+            "adjacentRatingReason": "The check could catch an expensive mistake before anyone promises a refund. It still depends on the store supplying the right policy."
+          }
+        }
+      ]
     },
     {
       "netuid": 25,
@@ -944,7 +972,39 @@
     {
       "netuid": 118,
       "name": "HeyDitto",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
+          "summary": "On HeyDitto, you can earn rewards for writing the tests that AI assistants take. Competitors build programs called generators that create fresh questions. A useful question helps tell the assistants apart. Some get it right and others miss it.\n\nRegular rounds have been on hold since December 23. HeyDitto says it plans to restart them around 3:08 p.m. Eastern on December 29. If that time slips, the next opening is about five hours later.\n\nUp to eight generators can compete in a round. The top five on the leaderboard earn rewards. The team expects about 29 to 34 hours between rounds, so the rankings could change almost every day.\n\nThe restart is for generators already in the competition. HeyDitto asked newcomers to wait for uploads to reopen before sending any fees.",
+          "rating": 3,
+          "ratingReason": "Scores normally expire after seven days. With the oldest results dropping off, a fresh round could change who gets paid.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Team schedule and fee notice",
+              "url": "https://discord.com/channels/799672011265015819/1499448472246419608/1587224318524526713"
+            },
+            {
+              "label": "Generator leaderboard",
+              "url": "https://dittobench.com/generators"
+            },
+            {
+              "label": "How the tests work",
+              "url": "https://github.com/ditto-assistant/ditto-subnet/blob/main/research/dittobench-datagen/docs/generator-competition.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "planned competition restart",
+            "consequence": "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
+            "evidence": "Team schedule and fee notice, Generator leaderboard, How the tests work",
+            "scope": "SN118",
+            "uncertainty": "The time is an estimate in the December 28 announcement. Neither a completed round nor reopened uploads were confirmed.",
+            "adjacentRatingReason": "Scores normally expire after seven days. With the oldest results dropping off, a fresh round could change who gets paid."
+          }
+        }
+      ]
     },
     {
       "netuid": 55,
@@ -1682,7 +1742,7 @@
     },
     {
       "headline": "Subnet registrations and deregistrations",
-      "summary": "No subnet joined Bittensor, lost its slot or registered again in the period we checked. SN47 did change its name from Optia to Fuse. The owner and the original registration stayed the same, so we counted that as a rename.\n\nWe checked all 7,200 blocks from 9,822,202 through 9,829,401. That covers December 28 at 15:14:36 UTC through December 29 at 15:14:24 UTC. Registrations, deregistrations and re-registrations were all zero in that stretch.\n\nOur earlier records of removals still have a gap from block 9,513,319 through 9,705,039. That gap falls outside this count.",
+      "summary": "No subnet joined Bittensor, lost its slot or registered again in the period we checked. SN47 did change its name from Optia to Fuse. The owner and the original registration stayed the same, so we counted that as a rename.\n\nWe checked all 7,300 blocks from 9,822,202 through 9,829,501. That covers December 28 at 15:14:36 UTC through December 29 at 15:34:24 UTC. Registrations, deregistrations and re-registrations were all zero in that stretch.\n\nOur earlier records of removals still have a gap from block 9,513,319 through 9,705,039. That gap falls outside this count.",
       "rating": 2,
       "ratingReason": "The check explains why a new name appeared without a new subnet taking a slot.",
       "status": "verified",
@@ -1694,7 +1754,7 @@
         },
         {
           "label": "Last block",
-          "url": "https://taostats.io/block/9829401"
+          "url": "https://taostats.io/block/9829501"
         },
         {
           "label": "SN47 rename",
@@ -1771,7 +1831,7 @@
     },
     {
       "headline": "Burns review",
-      "summary": "Each subnet has its own token, called alpha. From December 28 at 15:14:36 UTC to December 29 at 15:14:24 UTC, we verified 27 individual burns of at least 100 alpha each across 5 subnets.\n\nSN56 Gradients burned 21,840.41 alpha.\n\nSN84 Soren burned 10,228.00 alpha.\n\nSN114 bitts.io burned 2,772.42 alpha.\n\nSN99 Axonry burned 2,650.38 alpha.\n\nSN8 Vanta burned 464.76 alpha.\n\nThese tokens are gone for good. Each total describes a different currency, so we keep them separate. The count leaves out smaller burns, recycled rewards and future plans to burn tokens. The network’s TAO burn is a separate figure.",
+      "summary": "Each subnet has its own token, called alpha. From December 28 at 15:14:36 UTC to December 29 at 15:14:24 UTC, we verified 27 individual burns of at least 100 alpha each across 5 subnets.\n\nSN56 Gradients burned 21,840.41 alpha.\n\nSN84 Soren burned 10,228.00 alpha.\n\nSN114 bitts.io burned 2,772.42 alpha.\n\nSN99 Axonry burned 2,650.38 alpha.\n\nSN8 Vanta burned 464.76 alpha.\n\nIn the next 20 minutes, we found one more burn above that cutoff. SN114 bitts.io burned another 138.68 alpha at 15:21 UTC. That’s separate from the 24-hour totals above.\n\nThese tokens are gone for good. Each total describes a different currency, so we keep them separate. The count leaves out smaller burns, recycled rewards and future plans to burn tokens. The network’s TAO burn is a separate figure.",
       "rating": 3,
       "ratingReason": "The figures show completed transactions and how much each subnet removed from its own supply.",
       "status": "verified",
@@ -1796,13 +1856,21 @@
         {
           "label": "SN8 Vanta example",
           "url": "https://taostats.io/extrinsic/9827278-0012"
+        },
+        {
+          "label": "Additional SN114 burn",
+          "url": "https://taostats.io/extrinsic/9829436-0013"
+        },
+        {
+          "label": "Network TAO burn tracker",
+          "url": "https://shizzyunchained.com/subnet-news/burns"
         }
       ],
       "ratingAssessment": {
         "rubricVersion": "2026-11-11",
         "claimType": "burns",
         "consequence": "Burns review",
-        "evidence": "SN56 Gradients example, SN84 Soren example, SN114 bitts.io example, SN99 Axonry example, SN8 Vanta example",
+        "evidence": "SN56 Gradients example, SN84 Soren example, SN114 bitts.io example, SN99 Axonry example, SN8 Vanta example, Additional SN114 burn, Network TAO burn tracker",
         "scope": "Finney",
         "uncertainty": "Only finalized burns of at least 100 alpha per transaction event.",
         "adjacentRatingReason": "The figures show completed transactions and how much each subnet removed from its own supply."
@@ -1819,6 +1887,7 @@
     "SN114 bitts says at least 100 people now pay for their own AI teams",
     "SN91 Cascade let AI trade on paper. After 1,107 trades, the group was down $68.20",
     "SN3 Teutonic takes one miner out at a time to see who actually improved the AI",
+    "SN92 REAX checks a chatbot’s promises before the customer sees them",
     "SN140 Honmono opens its forgery checker to developers. The first 100 pages are free",
     "SN78 Sentinel offers eight AI tools without a login. What can it see?",
     "SN80 OpenRoboto tests gloves to teach robots how we use our hands",
@@ -1833,6 +1902,7 @@
     "SN76 Ormas says three code fixes passed 125 tests for 57 cents",
     "SN136 Livedreams plans to start paying its top miner on December 31",
     "SN39 Kokoah switches its trading skill reward to the last seven days",
+    "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
     "SN56 Gradients plans a bigger prize for AI that follows instructions",
     "SN81 Reliquary says two unfinished jobs left its computers idle for over an hour",
     "SN97 Ingot opens two new contests to shrink AI models",

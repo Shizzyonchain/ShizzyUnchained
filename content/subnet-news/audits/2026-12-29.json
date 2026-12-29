@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "checkedAt": "2026-12-29T16:37:19.211709+00:00",
+  "checkedAt": "2026-12-29T17:11:30.876678+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3227,23 +3227,23 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-29T15:15:56.861369+00:00",
-      "evidence": "public/evidence/2026-12-29-etao-index-9829033.json",
-      "reason": "Older block-by-block allocation history beyond 9,796,832 remains incomplete.",
-      "newsDisposition": "Two changes on SN49 and SN139 verified. Both indexed streams checked through 9,829,033 and a consecutive daily block review through 9,829,401. See the two individual stories."
+      "checkedAt": "2026-12-29T17:11:30.876678+00:00",
+      "evidence": "public/evidence/2026-12-29-etao-index-9829875.json",
+      "reason": "The continuous block review covers 9,326,442 through 9,804,032. There is a gap after that point.",
+      "newsDisposition": "SN49 and SN139 changes verified. Both event indexes checked through 9,829,875. All blocks in the news window checked independently through 9,829,501."
     },
     "burns": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-29T15:15:56.861369+00:00",
+      "checkedAt": "2026-12-29T17:11:30.876678+00:00",
       "evidence": "app/data/burns.json",
-      "reason": "The older archive beyond 9,796,832 is incomplete. Current burns were verified independently.",
-      "newsDisposition": "27 separate burns of at least 100 alpha in blocks 9,822,202 through 9,829,401. Counts are separate for each token."
+      "reason": "The older archive reaches block 9,804,032. A gap remains before the current reporting window.",
+      "newsDisposition": "27 individual burns of at least 100 alpha each in the original 24 hours. One more on SN114 in the next 100 blocks through 9,829,501."
     }
   },
   "taoStatsReview": {
     "source": "https://taostats.io/",
-    "ledgerEvidence": "public/evidence/2026-12-29-etao-index-9829033.json",
-    "details": "Two changes on SN49 and SN139 verified. Both indexed streams checked through 9,829,033 and a consecutive daily block review through 9,829,401. See the two individual stories."
+    "ledgerEvidence": "public/evidence/2026-12-29-etao-index-9829875.json",
+    "details": "SN49 and SN139 changes verified. Both event indexes checked through 9,829,875. All blocks in the news window checked independently through 9,829,501."
   },
   "grokReview": [
     {
@@ -3265,16 +3265,16 @@
   "registrationReview": {
     "title": "Subnet registrations and deregistrations",
     "fromBlock": 9822202,
-    "toBlock": 9829401,
+    "toBlock": 9829501,
     "startUTC": "2026-12-28T15:14:36+00:00",
-    "endUTC": "2026-12-29T15:14:24+00:00",
-    "blocks": 7200,
-    "hash": "0xca90b8f6afbe3f13a3fb8ef80e0530c9cb7241c47df96a4134217275892082ee",
+    "endUTC": "2026-12-29T15:34:24+00:00",
+    "blocks": 7300,
+    "hash": "0xa2eb8c0a27d4bf1eb2541ff8200c9a3fd77c6efb532f1bf5a13e19150464c11d",
     "registered": 0,
     "deregistered": 0,
     "reregistered": 0,
     "contiguous": true,
-    "nextBlock": 9829402,
+    "nextBlock": 9829502,
     "sources": [
       {
         "label": "First block",
@@ -3282,7 +3282,7 @@
       },
       {
         "label": "Last block",
-        "url": "https://taostats.io/block/9829401"
+        "url": "https://taostats.io/block/9829501"
       },
       {
         "label": "SN47 rename",
@@ -3304,13 +3304,13 @@
     },
     {
       "id": "discord:4",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:8",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:53",
@@ -3329,8 +3329,8 @@
     },
     {
       "id": "discord:9",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:3",
@@ -3339,23 +3339,23 @@
     },
     {
       "id": "discord:28",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:110",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:75",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:56",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:68",
@@ -3409,8 +3409,8 @@
     },
     {
       "id": "discord:107",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:62",
@@ -3419,8 +3419,8 @@
     },
     {
       "id": "discord:41",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:17",
@@ -3529,8 +3529,8 @@
     },
     {
       "id": "discord:23",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:30",
@@ -3549,8 +3549,8 @@
     },
     {
       "id": "discord:92",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:2",
@@ -3584,8 +3584,8 @@
     },
     {
       "id": "discord:79",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:43",
@@ -3634,8 +3634,8 @@
     },
     {
       "id": "discord:90",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:21",
@@ -3744,8 +3744,8 @@
     },
     {
       "id": "discord:118",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:55",
@@ -3809,8 +3809,8 @@
     },
     {
       "id": "discord:99",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:87",
@@ -3935,7 +3935,7 @@
     {
       "id": "discord:57",
       "status": "IN_PROGRESS",
-      "reason": "Checked selected channel messages. Other history, threads and media remain open."
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:70",
@@ -3960,7 +3960,7 @@
     {
       "id": "discord:47",
       "status": "IN_PROGRESS",
-      "reason": "Selected team messages checked. Other messages, threads and media remain open."
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     },
     {
       "id": "discord:139",
@@ -4024,8 +4024,8 @@
     },
     {
       "id": "discord:security",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked selected messages and references. Other history, threads and media remain open."
     }
   ],
   "outletReview": [
@@ -5390,7 +5390,7 @@
       "rubricVersion": "2026-11-11",
       "claimType": "burns",
       "consequence": "Burns review",
-      "evidence": "SN56 Gradients example, SN84 Soren example, SN114 bitts.io example, SN99 Axonry example, SN8 Vanta example",
+      "evidence": "SN56 Gradients example, SN84 Soren example, SN114 bitts.io example, SN99 Axonry example, SN8 Vanta example, Additional SN114 burn, Network TAO burn tracker",
       "scope": "Finney",
       "uncertainty": "Only finalized burns of at least 100 alpha per transaction event.",
       "adjacentRatingReason": "The figures show completed transactions and how much each subnet removed from its own supply."
@@ -5505,6 +5505,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "product release",
+      "consequence": "SN92 REAX checks a chatbot’s promises before the customer sees them",
+      "evidence": "REAX announcement, Try Evidence Gate",
+      "scope": "SN92",
+      "uncertainty": "The refund scenario illustrates how the tool works. We verified the public offer and the stated features. We did not measure accuracy.",
+      "adjacentRatingReason": "The check could catch an expensive mistake before anyone promises a refund. It still depends on the store supplying the right policy."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "competition lineup",
       "consequence": "SN97 Ingot opens two new contests to shrink AI models",
       "evidence": "Contest settings, Model listings",
@@ -5538,6 +5547,15 @@
       "scope": "SN116",
       "uncertainty": "The team set the cutoff in its rules and software. Individual installations may differ.",
       "adjacentRatingReason": "Every miner entering these contests has to use the new payment method. The published cutoff gives entrants a specific point to check."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "planned competition restart",
+      "consequence": "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
+      "evidence": "Team schedule and fee notice, Generator leaderboard, How the tests work",
+      "scope": "SN118",
+      "uncertainty": "The time is an estimate in the December 28 announcement. Neither a completed round nor reopened uploads were confirmed.",
+      "adjacentRatingReason": "Scores normally expire after seven days. With the oldest results dropping off, a fresh round could change who gets paid."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -5641,7 +5659,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-29T16:37:19.211709+00:00",
+    "checkedAt": "2026-12-29T17:11:30.876678+00:00",
     "lead": "Const sets 3 p.m. for Bittensor’s new reward rule. Which subnets stand to gain?",
     "rationale": "Const scheduled a network-wide change in how Bittensor ranks demand. The explicit date and impact outrank the launch on one subnet and a single wallet moving stake. Those two follow the lead.",
     "alternatives": [
@@ -5659,6 +5677,7 @@
       "SN114 bitts says at least 100 people now pay for their own AI teams",
       "SN91 Cascade let AI trade on paper. After 1,107 trades, the group was down $68.20",
       "SN3 Teutonic takes one miner out at a time to see who actually improved the AI",
+      "SN92 REAX checks a chatbot’s promises before the customer sees them",
       "SN140 Honmono opens its forgery checker to developers. The first 100 pages are free",
       "SN78 Sentinel offers eight AI tools without a login. What can it see?",
       "SN80 OpenRoboto tests gloves to teach robots how we use our hands",
@@ -5673,6 +5692,7 @@
       "SN76 Ormas says three code fixes passed 125 tests for 57 cents",
       "SN136 Livedreams plans to start paying its top miner on December 31",
       "SN39 Kokoah switches its trading skill reward to the last seven days",
+      "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
       "SN56 Gradients plans a bigger prize for AI that follows instructions",
       "SN81 Reliquary says two unfinished jobs left its computers idle for over an hour",
       "SN97 Ingot opens two new contests to shrink AI models",
@@ -5736,6 +5756,12 @@
       {
         "headline": "SN3 Teutonic takes one miner out at a time to see who actually improved the AI",
         "classification": "training incentives",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN92 REAX checks a chatbot’s promises before the customer sees them",
+        "classification": "product release",
         "section": "news",
         "disposition": "selected"
       },
@@ -5824,6 +5850,12 @@
         "disposition": "selected"
       },
       {
+        "headline": "SN118 HeyDitto plans to restart its test-writing contest on December 29. New entries must wait",
+        "classification": "planned competition restart",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN56 Gradients plans a bigger prize for AI that follows instructions",
         "classification": "competition plans",
         "section": "news",
@@ -5887,18 +5919,18 @@
     "attribution": "Distinguish chain records, dated team explanations, illustrative examples and code changes.",
     "coverageGapsDisclosed": true,
     "orderChecked": true,
-    "finalizedCutoff": 9829401,
+    "finalizedCutoff": 9829501,
     "sourceLimitationsDisclosed": true,
-    "readerFacingCopy": "Reviewed the headlines and spoken paragraphs in show order. Explained how many pages the trial covers and separated a document warning from proof of forgery. Kept the developer trial separate from mining. Described the Livedreams payout as a plan for the next round and left the first payment unconfirmed.",
-    "publicationStatus": "Same-day additions based on two team announcements from December 28. The original publication time, social roundup and cutoff are unchanged.",
+    "readerFacingCopy": "Reviewed both new headlines, body paragraphs and rating notes. The refund example illustrates two different errors. The competition schedule is a plan and newcomers cannot upload yet. The registration check now covers 7,300 blocks. Reported the extra burn separately.",
+    "publicationStatus": "Updated the same edition through 10:34 a.m. Eastern. The first release time and social roundup are unchanged. Original 24-hour burns and the later 20 minutes are counted separately.",
     "gap": "Source and historical gaps remain open.",
     "initialPublicationTimestamp": "2026-12-29T15:16:13.869823+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 490,
+    "IN_PROGRESS": 504,
     "BLOCKED": 6,
-    "MISSING": 110,
-    "DONE": 8
+    "MISSING": 94,
+    "DONE": 10
   }
 }
