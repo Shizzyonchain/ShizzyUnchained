@@ -34,8 +34,10 @@ log = logging.getLogger("shizzy.trading")
 # Evidence: public/evidence/2026-12-23-trade-runtime-review.json.
 # v603 changes emission flow accounting, not external stake trade legs.
 # Evidence: public/evidence/2026-12-28-trade-runtime-review.json.
+# v604 changes swap error handling and preserves the executed TAO fields.
+# Evidence: public/evidence/2026-12-30-trade-runtime-review.json.
 REVIEWED_TRADE_RUNTIMES = frozenset({
-    484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 600, 601, 602, 603
+    484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 600, 601, 602, 603, 604
 })
 
 
