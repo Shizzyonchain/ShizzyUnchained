@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checkedAt": "2026-12-30T17:22:56.994150+00:00",
+  "checkedAt": "2026-12-30T17:40:19.829169+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3934,8 +3934,8 @@
     {
       "id": "discord:official-announcements",
       "status": "IN_PROGRESS",
-      "reason": "Const gave a target time. We checked both servers for new blocks separately. Other posts and media still need review.",
-      "checkedAt": "2026-12-30T17:22:56.994150+00:00"
+      "reason": "The most recent announcement we saw at 12:36 p.m. gave 12:30 p.m. as the target. We checked the actual activity separately. Other posts still need review.",
+      "checkedAt": "2026-12-30T17:40:19.829169+00:00"
     },
     {
       "id": "discord:security",
@@ -5355,11 +5355,11 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "security",
-      "consequence": "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
-      "evidence": "Bittensor halt announcement, Const on the fix, recovery and repayment plans, Our transaction count for both bridges, ForeverMoney’s published vault address, First matched vault deposit, Last matched vault deposit, Taoswap’s independent account",
+      "consequence": "TAO transfers resume after an attacker drained 229,157 TAO from five Bittensor wallets",
+      "evidence": "Bittensor halt announcement, Const on the fix, recovery and repayment plans, Confirmed blocks and software changes, Our transaction count for both bridges, ForeverMoney’s published vault address, First matched vault deposit, Last matched vault deposit, Taoswap’s independent account, How version 607 addresses the six wallets, What version 606 switched off, Bittensor’s proposed updates, TraceFast on the sixth wallet and the recovery estimate, The 1,000 TAO payment to the second account, The 1 TAO payment to the sixth wallet, Lookonchain on the second buyer, First batch with both buyers and the seller, Second batch with both buyers and the seller, Second wallet’s last sale before the report, RISC Zero’s December 15 warning and December 30 update, Software listed in Bittensor release 604, Ethereum pause at 3:24 a.m., TraceFast on the timing of the pause, TraceFast on the five shared trades, Three wallets in one transaction, How CoW Swap groups orders, The 5:05 a.m. sale, Lookonchain on the rebound trade, First wrapped TAO purchase, First sale after the rebound, Draft wallet report hosted on Hippius, Earlier payment from the first wallet, Bittensor’s 3:56 a.m. update on the fix, Bittensor’s 3:50 a.m. attack and wallet update, Team update, TAO.com on Wallet, Intents and the halt, ForeverMoney’s bridge update, ForeverMoney reserve report, Bridge vault on Bittensor, TraceFast’s Ethereum bridge review, Bittensor payment at 1:14 a.m., Wrapped TAO issued 95 seconds later, Lookonchain’s block update, TraceFast’s wallet and transfer report, Largest transfer · block 9,833,875, 50,000 TAO sent onward · block 9,833,879, Bittensor wallet update, OpenTensor’s December 18 announcement, Key registration at 1:09:00 a.m., Public key event at 1:09:12 a.m., Block 9,833,943, Lookonchain’s sale report, First ETH transfer, Second ETH transfer, TraceFast’s balance estimate, Receiving address on Taostats, Last confirmed block at the pause, Lookonchain on the third trader, Wrapped TAO transfers on Ethereum, Hyperliquid position history, Coinbase on TAO trading and staking, Bitvavo on keeping TAO trading open, How Bitvavo settles trades, section 9.2, Yuma’s update for customers, RISC Zero’s December 15 software fix, The 0.2 TAO payment to the third wallet, Software listed in Bittensor release 508, Software listed in Bittensor release 509, Software listed in Bittensor release 600, Software listed in Bittensor release 601, Software listed in Bittensor release 602, Software listed in Bittensor release 603",
       "scope": "Bittensor",
-      "uncertainty": "The reopening time is a target. Account access, repayments, the recovery calculation and final losses remain unconfirmed.",
-      "adjacentRatingReason": "The attack stopped transfers across Bittensor. The team has proposed a way to restore access and described how it plans to repay people. Both outcomes matter to anyone who depends on the network."
+      "uncertainty": "The software changes do not confirm that all six owners have access, that every service is back or that anyone has been repaid.",
+      "adjacentRatingReason": "The attack stopped transfers across Bittensor. We verified the two software updates. The wallet owners still need to know how much money they’ll recover."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -5508,8 +5508,8 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-30T17:22:56.994150+00:00",
-    "lead": "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+    "checkedAt": "2026-12-30T17:40:19.829169+00:00",
+    "lead": "TAO transfers resume after an attacker drained 229,157 TAO from five Bittensor wallets",
     "rationale": "Five wallets lost control of funds and transfers stopped across the network. The immediate effects, recovery plan, and unresolved sums affect more readers than any one project update. The next stories show the impact on real customers and frozen markets.",
     "alternatives": [
       "SN42 CADmind says the Bittensor freeze left design jobs waiting for hours",
@@ -5518,7 +5518,7 @@
       "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%"
     ],
     "storyOrder": [
-      "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+      "TAO transfers resume after an attacker drained 229,157 TAO from five Bittensor wallets",
       "SN42 CADmind says the Bittensor freeze left design jobs waiting for hours",
       "SN28 SayGM plans to pay miners in USDC if the freeze drags on",
       "SN51 Lium says it will pay providers for keeping computers running through the freeze",
@@ -5538,7 +5538,7 @@
     ],
     "stories": [
       {
-        "headline": "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+        "headline": "TAO transfers resume after an attacker drained 229,157 TAO from five Bittensor wallets",
         "classification": "security",
         "section": "lead",
         "disposition": "selected"
@@ -5646,9 +5646,10 @@
     "finalizedCutoff": 9833941,
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "The lead separates transferred TAO from losses and repayments. The supporting figures reconcile all six payments from five wallets, including the last 1.389 TAO. The release history is independently checked. Const’s explanation of the attack is attributed to him.",
-    "publicationStatus": "Updated Recall’s customer fix, Teutonic’s publication timing and both network checks at 12:22 p.m. Eastern. The lead and the original roundup remain in place.",
+    "publicationStatus": "Same lead and one original roundup. The financial review stops at the original pause. We checked newer blocks, software versions 606 and 607 and transfer status separately.",
     "gap": "Earlier registration and Gamma history, interviews and complete source windows still need review.",
-    "initialPublicationTimestamp": "2026-12-30T15:15:00.223442+00:00"
+    "initialPublicationTimestamp": "2026-12-30T15:15:00.223442+00:00",
+    "supplementalNetworkCheck": "2026-12-30T17:40:19.829169+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {

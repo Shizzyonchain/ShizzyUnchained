@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-30",
+  "network": "Bittensor Finney",
+  "checkedAt": "2026-12-30T17:40:19.829169+00:00",
+  "source": "wss://archive.chain.opentensor.ai:443",
+  "scope": "Block timestamps come from the chain in UTC. Observations show when our servers could read them. A software update alone does not prove that wallet owners got paid.",
+  "earlierObservations": [
+    {
+      "endpoint": "wss://entrypoint-finney.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:32:06+00:00",
+      "finalized": 9833941,
+      "finalizedHash": "0x6165acf6195c4a37acfb88c1e0ec3e602e4d8cdc5cdad45d6ab8b585986b847d"
+    },
+    {
+      "endpoint": "wss://archive.chain.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:32:07+00:00",
+      "finalized": 9833941,
+      "finalizedHash": "0x6165acf6195c4a37acfb88c1e0ec3e602e4d8cdc5cdad45d6ab8b585986b847d"
+    },
+    {
+      "endpoint": "wss://entrypoint-finney.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:32:45+00:00",
+      "finalized": 9833984,
+      "finalizedHash": "0x60af1e20dccfc2c27728b8654b1ddc2e6c49813abb7bb5345c8774e2ee73fc74"
+    },
+    {
+      "endpoint": "wss://archive.chain.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:32:44+00:00",
+      "finalized": 9833984,
+      "finalizedHash": "0x60af1e20dccfc2c27728b8654b1ddc2e6c49813abb7bb5345c8774e2ee73fc74"
+    }
+  ],
+  "runtimeChanges": [
+    {
+      "block": 9834081,
+      "hash": "0xd55ea060d3f4fa21294ded3ba61e4429d312c5f3626914ac38d94496305bcfad",
+      "version": 604,
+      "time": "2026-12-30T10:18:00+00:00"
+    },
+    {
+      "block": 9834082,
+      "hash": "0xcc3b103977e0570b6cee227a41a86faf8b580e38a0588cbaf7ecb256f11ba9c3",
+      "version": 606,
+      "time": "2026-12-30T10:18:12+00:00"
+    },
+    {
+      "block": 9834083,
+      "hash": "0xde6bca2e7bc423ad464f9e1c4e0e04b3a0682476656a8fccec5baa6ab51daa5e",
+      "version": 606,
+      "time": "2026-12-30T10:18:24+00:00"
+    },
+    {
+      "block": 9834221,
+      "hash": "0x1a9713ecd980ddacf62429cab8d673e796b0b569544a6dfa837d3b34d44d7769",
+      "version": 606,
+      "time": "2026-12-30T11:04:48+00:00"
+    },
+    {
+      "block": 9834222,
+      "hash": "0xab3ad4ef6347b8c4738cbb0ae5b3b1831ba1095a41ad0f0698ca7f6789f9daec",
+      "version": 607,
+      "time": "2026-12-30T11:05:00+00:00"
+    },
+    {
+      "block": 9834223,
+      "hash": "0xad68d835757e00143eb5a47f42d720a8e97c020ac15b8e28ffd2c7fd06f76b28",
+      "version": 607,
+      "time": "2026-12-30T11:05:12+00:00"
+    }
+  ],
+  "codeUpdated": [
+    {
+      "block": 9834082,
+      "hash": "0xcc3b103977e0570b6cee227a41a86faf8b580e38a0588cbaf7ecb256f11ba9c3",
+      "time": "2026-12-30T10:18:12+00:00",
+      "event": "System.CodeUpdated"
+    },
+    {
+      "block": 9834222,
+      "hash": "0xab3ad4ef6347b8c4738cbb0ae5b3b1831ba1095a41ad0f0698ca7f6789f9daec",
+      "time": "2026-12-30T11:05:00+00:00",
+      "event": "System.CodeUpdated"
+    }
+  ],
+  "releaseNotes": [
+    "https://www.bittensor.com/releases/v606-upgrade",
+    "https://www.bittensor.com/releases/v607-upgrade"
+  ],
+  "confirmedTransfer": {
+    "height": 9836185,
+    "hash": "0x288b0c98800e069a18a997f8d368ac00981e6beffd18dd14d1c995aeb525188c",
+    "time": "2026-12-30T17:37:36+00:00",
+    "successfulTransferEvents": [
+      {
+        "index": 53,
+        "event": 440
+      }
+    ],
+    "directSuccessfulTransfers": [
+      {
+        "index": 53,
+        "call": "Balances.transfer_keep_alive"
+      }
+    ]
+  },
+  "finalityChecks": [
+    {
+      "server": "wss://archive.chain.opentensor.ai:443",
+      "confirmedThrough": 9836190,
+      "observedAt": "2026-12-30T17:39:21.131791+00:00"
+    },
+    {
+      "server": "wss://entrypoint-finney.opentensor.ai:443",
+      "confirmedThrough": 9836192,
+      "observedAt": "2026-12-30T17:39:46.250407+00:00"
+    }
+  ],
+  "confirmedBlock": {
+    "height": 9836193,
+    "hash": "0x8d9a41d3af9c6ccdfce40584b72f56ba025d72917bc27828b1a172c3a88a0b7d",
+    "previous": "0x756ecc71e61361c849c283035d51d7716324af04c0202be8c305ea1d60b9f36a",
+    "version": 607,
+    "extrinsics": 79,
+    "time": "2026-12-30T17:39:12+00:00"
+  },
+  "independentReads": [
+    {
+      "server": "wss://entrypoint-finney.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:39:53.232412+00:00",
+      "confirmedHash": "0x8d9a41d3af9c6ccdfce40584b72f56ba025d72917bc27828b1a172c3a88a0b7d"
+    },
+    {
+      "server": "wss://archive.chain.opentensor.ai:443",
+      "observedAt": "2026-12-30T17:39:53.149262+00:00",
+      "confirmedHash": "0x8d9a41d3af9c6ccdfce40584b72f56ba025d72917bc27828b1a172c3a88a0b7d"
+    }
+  ],
+  "limits": "This is an example of a confirmed transfer, not a claim about the first transaction after the pause. It does not establish a repayment, the identity of the sender or recipient, or the status of a specific exchange."
+}
