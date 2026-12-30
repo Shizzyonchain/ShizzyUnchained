@@ -89,7 +89,7 @@ function assertSource(value: unknown, field: string) {
   if (issue) throw new Error(`Subnet News: ${field}: ${issue}.`);
 }
 
-function assertNewsItem(value: unknown, field: string) {
+export function assertNewsItem(value: unknown, field: string): asserts value is NewsItem {
   if (!isRecord(value)) throw new Error(`Subnet News: ${field} must be an object.`);
   assertString(value.headline, `${field}.headline`);
   assertString(value.summary, `${field}.summary`);

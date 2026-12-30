@@ -9,6 +9,9 @@
 .paper .correction{margin:6px 0}
 
 /* Keep the host's place easy to find when reading the edition aloud. */
+.paper .edition.advance { padding-block: 0; }
+.advance .dateline strong { color: #ffba57; text-transform: uppercase; letter-spacing: .1em; }
+.paper .advance .lead :global(.news-item) { border-bottom: 0; }
 .paper .edition :global(.news-item > p.story-copy) {
   max-width: 75ch;
   margin: 0;

@@ -436,16 +436,26 @@ test("latest news opens the full edition and retains the archive", async ({ page
   const edition=page.getByRole("combobox",{name:"Choose news edition"});
   const dates=await edition.locator("option").evaluateAll(options=>options.map(option=>(option as HTMLOptionElement).value));
   expect(dates.length).toBeGreaterThan(70);
-  const count=await page.locator(".news-item").count();
   const brief=JSON.parse(readFileSync(`content/subnet-news/${dates[0]}.json`,"utf8"));
+  const developing=JSON.parse(readFileSync("content/developing-news.json","utf8"));
+  const advance=developing.date > brief.date ? developing.story : undefined;
+  const editionBody=page.locator(`[aria-label="News edition ${brief.date}"]`);
+  const count=await editionBody.locator(".news-item").count();
   const items=[...brief.highlights,...brief.ecosystem,...brief.subnets.flatMap((subnet: {updates:unknown[]})=>subnet.updates)];
   const unique=[...new Map(items.map(item=>[JSON.stringify(item),item])).values()];
   expect(count).toBe(unique.length);
+  await expect(page.locator(".news-item")).toHaveCount(count + (advance ? 1 : 0));
+  await expect(page.locator("#developing")).toHaveCount(advance ? 1 : 0);
+  if (advance) {
+    await expect(page.locator("#developing time")).toHaveAttribute("datetime",developing.updatedAt);
+    await expect(page.locator("#developing .news-sources a")).toHaveCount(advance.sources.length);
+    await expect(page.getByText("Previous edition",{exact:true})).toBeVisible();
+  }
   const headline=page.getByRole("heading",{level:1});
   await expect(headline).toBeVisible();
   const headlineBounds=await headline.boundingBox();
   expect(headlineBounds!.y).toBeLessThan(520);
-  for(const item of unique){
+  for(const item of advance ? [advance,...unique] : unique){
     const story=page.locator(".news-item").filter({has:page.getByRole("heading",{name:item.headline,exact:true})});
     const paragraphs = item.summary.split(/\r?\n\s*\r?\n/).map((p:string) => p.trim()).filter(Boolean);
     await expect(story.locator("p.story-copy")).toHaveText(paragraphs);
@@ -459,8 +469,9 @@ test("latest news opens the full edition and retains the archive", async ({ page
     }
   }
   if (brief.storyOrder) {
-    await expect(headline).toHaveText(brief.storyOrder[0]);
-    expect(await page.locator(".news-item h1, .news-item h3").allTextContents()).toEqual(brief.storyOrder);
+    await expect(headline).toHaveText(advance?.headline ?? brief.storyOrder[0]);
+    expect(await editionBody.locator(".news-item h1, .news-item h3").allTextContents()).toEqual(brief.storyOrder);
+    expect(await page.locator(".news-item h1, .news-item h3").allTextContents()).toEqual(advance ? [advance.headline,...brief.storyOrder] : brief.storyOrder);
   }
   await expect(page.getByRole("region",{name:"Main story"}).getByRole("heading",{level:1})).toHaveCount(1);
   if (brief.date >= "2026-12-26") {
@@ -476,6 +487,7 @@ test("latest news opens the full edition and retains the archive", async ({ page
   await expect(page.getByRole("heading",{name:"The lead story",exact:true})).toHaveCount(0);
   await noOverflow(page);
   await page.goto(`/subnet-news/${dates[0]}`);
+  await expect(page.locator("#developing")).toHaveCount(0);
   await expect(page.locator(".news-item")).toHaveCount(count);
   if (brief.storyOrder) await expect(page.getByRole("heading",{level:1})).toHaveText(brief.storyOrder[0]);
   await page.getByRole("combobox",{name:"Choose news edition"}).selectOption(dates[1]);

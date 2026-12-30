@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { NewsSourceLink } from "../news-source-link";
-import { formatBriefDate, type SubnetNewsBrief } from "../lib/subnet-news";
+import { formatBriefDate, type NewsItem as Story, type SubnetNewsBrief } from "../lib/subnet-news";
 import { rankEdition } from "../lib/news-edition";
 import { NewsItem } from "./news-item";
 import { SubnetNewsHeader } from "./subnet-news-header";
@@ -9,7 +9,7 @@ import { MembershipPromo } from "../membership-promo";
 import { EditionSelect } from "./edition-select";
 import { ConferenceCard } from "./conference-card";
 import styles from "./news-edition.module.css";
-export function NewsEdition({brief,briefs}:{brief:SubnetNewsBrief;briefs:SubnetNewsBrief[]}){
+export function NewsEdition({brief,briefs,advance}:{brief:SubnetNewsBrief;briefs:SubnetNewsBrief[];advance?:{story:Story;updatedAt:string}}){
   const date=brief.date;
   const showPromotions = date >= "2026-09-07";
   const isLatestBrief = date === briefs[0]?.date;
@@ -31,10 +31,19 @@ export function NewsEdition({brief,briefs}:{brief:SubnetNewsBrief;briefs:SubnetN
   return (
     <main className={`news-shell news-report-shell ${styles.paper}`}>
       <SubnetNewsHeader />
+      {advance && (
+        <section className={`news-report ${styles.edition} ${styles.advance}`} aria-label="Main story" id="developing">
+          <div className={styles.dateline}>
+            <strong>Developing</strong>
+            <time dateTime={advance.updatedAt}>Updated {new Date(advance.updatedAt).toLocaleString("en-US", { timeZone:"America/New_York", dateStyle:"long", timeStyle:"short" })} ET</time>
+          </div>
+          <div className={styles.lead}><NewsItem item={advance.story} headingLevel={1} /></div>
+        </section>
+      )}
       <article className={`news-report ${styles.edition}`} aria-label={`News edition ${brief.date}`}>
         <header className={styles.masthead}>
           <div className={styles.topline}>
-            <div className={styles.publication}><p>Bittensor Daily News</p><span>{isLatestBrief ? "Latest edition" : "From the archive"}</span></div>
+            <div className={styles.publication}><p>Bittensor Daily News</p><span>{advance ? "Previous edition" : isLatestBrief ? "Latest edition" : "From the archive"}</span></div>
             <EditionSelect editions={editions} current={date}/>
           </div>
           <div className={styles.dateline}><time dateTime={date}>{formatBriefDate(date)}</time><span>{updatedSubnets.length} subnets with updates · {brief.subnets.length} in coverage roster</span><Link href={`/subnet-news/${date}`} prefetch={false}>Edition permalink ↗</Link>{!isLatestBrief&&<Link href="/subnet-news">Read the latest →</Link>}</div>
@@ -44,7 +53,7 @@ export function NewsEdition({brief,briefs}:{brief:SubnetNewsBrief;briefs:SubnetN
 
         {scoredFormat ? (
           <>
-          {lead&&<section className={styles.lead} aria-label="Main story"><NewsItem item={lead.item} context={lead.context} rank={rankedNews.indexOf(lead)+1} headingLevel={1}/></section>}
+          {lead&&<section className={advance ? styles.stories : styles.lead} aria-label={advance ? "Previous edition lead" : "Main story"}><NewsItem item={lead.item} context={lead.context} rank={rankedNews.indexOf(lead)+1} headingLevel={advance ? 3 : 1}/></section>}
           {correction}
           {remaining.length>0&&<section className={styles.desk} aria-labelledby="more-news"><div className={styles.sectionLabel}><h2 id="more-news">Around Bittensor</h2><span>{remaining.length} more stories</span></div><div className={styles.stories}>{remaining.map(entry=><NewsItem key={JSON.stringify(entry.item)} item={entry.item} context={entry.context} rank={rankedNews.indexOf(entry)+1}/>)}</div></section>}
           {quickBriefs.length>0&&<section className={styles.briefs} aria-labelledby="quick-briefs"><div className={styles.sectionLabel}><h2 id="quick-briefs">Quick briefs &amp; watchlist</h2><span>{quickBriefs.length} updates</span></div><p className={styles.editorNote}>Smaller developments and early plans. Verification labels distinguish confirmed information from developing claims.</p><div className={styles.stories}>{quickBriefs.map(entry=><NewsItem key={JSON.stringify(entry.item)} item={entry.item} context={entry.context} rank={rankedNews.indexOf(entry)+1}/>)}</div></section>}

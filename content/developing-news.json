@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T02:52:15-05:00",
+  "story": {
+    "headline": "Bittensor halts transactions to investigate unusual TAO transfers",
+    "summary": "Bittensor stopped processing transactions early Wednesday morning. If you sent TAO from one wallet to another during the pause, the network couldn’t confirm that payment. A pending transfer alone doesn’t mean your TAO is gone.\n\nThe last block of transactions appeared at 1:22 a.m. Eastern. Two minutes later, the Bittensor team said it had stopped the computers that add new blocks while it investigated unusual transfers. At 1:33 a.m., the team said it believed it had found the problem and was working on a fix.\n\nSo where does the $12.36 million figure come from? Lookonchain reported that one wallet sold 19,049 TAO and 139,204 wrapped TAO for 7,871 ETH, worth about $12.36 million at the time. Wrapped TAO represents TAO on another blockchain. That dollar figure tells us what the wallet received in the sale. It doesn’t tell us whether anyone lost funds or how much.\n\nAt 2:52 a.m. Eastern, we checked two Bittensor data sources. Both still showed block 9,833,943 as the latest block. The team’s announcements hadn’t identified the cause or confirmed a loss amount.",
+    "importance": "high",
+    "status": "verified",
+    "rating": 5,
+    "ratingReason": "The pause affects every subnet. Anyone trying to send TAO, stake it or withdraw a stake has to wait for the network to confirm the transaction.",
+    "technicalDetails": "Both the Finney and archive nodes showed block 9,833,943 as the latest block produced and 9,833,941 as the latest block with final confirmation.",
+    "sources": [
+      { "label": "Bittensor halt announcement", "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587718113036738571" },
+      { "label": "Team update", "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587720344444080139" },
+      { "label": "Block 9,833,943", "url": "https://taostats.io/block/9833943/extrinsics?network=finney" },
+      { "label": "Block 9,833,941", "url": "https://taostats.io/block/9833941/extrinsics?network=finney" },
+      { "label": "Lookonchain’s sale report", "url": "https://x.com/lookonchain/status/2138166523101618538" }
+    ]
+  }
+}
