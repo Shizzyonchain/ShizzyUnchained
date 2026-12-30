@@ -1,0 +1,69 @@
+{
+  "asOf": "2026-12-30T17:50:48.497Z",
+  "source": "https://forevermoney.ai/api/proof-of-reserves",
+  "method": "https://docs.forevermoney.ai/proof-of-reserves",
+  "scope": "TAO only. The two Bittensor servers confirm the free and Root-staked TAO in the vault. The token supplies come from ForeverMoney. The three networks record balances at slightly different times. This check cannot establish whether withdrawals have resumed or any victim has been repaid.",
+  "vaultSs58": "5Gv8p6jx8CuVz9dhPvgq5EkNt119r6FV4FjHDv3PgEr1jaws",
+  "reported": {
+    "asset": "TAO",
+    "netuid": 0,
+    "tokenAddress": "0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67",
+    "base": {
+      "supported": true,
+      "tokenAddress": "0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67",
+      "supply": "26386.431130461355369764",
+      "block": 77313356,
+      "blockHash": "0xa2f33b93652afd1bd42782f96720cf5daf2e0ef3c85afa6bd20065c3034303d3",
+      "timestamp": "2026-12-30T17:50:46.000Z"
+    },
+    "robinhood": {
+      "supported": true,
+      "tokenAddress": "0xf3081494B87e8D5fb7960f066E931D1D0e6E3d67",
+      "supply": "7923.363681188826777285",
+      "block": 149945413,
+      "blockHash": "0xb23f56f7242386566dc3dffd79c793e711a587929424cb93dda2aa86c12215c8",
+      "timestamp": "2026-12-30T17:50:45.000Z"
+    },
+    "solana": {
+      "supported": false,
+      "tokenAddress": null,
+      "supply": "0",
+      "block": null,
+      "blockHash": null,
+      "timestamp": null,
+      "symbol": "TAO"
+    },
+    "totalIssued": "34309.794811650182147049",
+    "reserve": "34356.083241805",
+    "reserveRate": "100.00",
+    "grossReserveRate": "100.13",
+    "finneyBlock": 9836248,
+    "finneyBlockHash": "0xd91578fe8909315841b31a36ad1627f02e0c469f0a560f705f2ccd2125d8696e",
+    "finneyTimestamp": "2026-12-30T17:50:12.000Z"
+  },
+  "raoPerTao": 1000000000,
+  "bittensorChecks": [
+    {
+      "endpoint": "wss://archive.chain.opentensor.ai:443",
+      "at": "2026-12-30T17:52:31.031167+00:00",
+      "block": 9836248,
+      "blockHash": "0xd91578fe8909315841b31a36ad1627f02e0c469f0a560f705f2ccd2125d8696e",
+      "timestamp": 1798653012000,
+      "freeRao": 500,
+      "rootStakedRao": 34356083241305,
+      "positions": 1,
+      "reserveRao": 34356083241805
+    },
+    {
+      "endpoint": "wss://entrypoint-finney.opentensor.ai:443",
+      "at": "2026-12-30T17:52:30.265551+00:00",
+      "block": 9836248,
+      "blockHash": "0xd91578fe8909315841b31a36ad1627f02e0c469f0a560f705f2ccd2125d8696e",
+      "timestamp": 1798653012000,
+      "freeRao": 500,
+      "rootStakedRao": 34356083241305,
+      "positions": 1,
+      "reserveRao": 34356083241805
+    }
+  ]
+}
