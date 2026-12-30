@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checkedAt": "2026-12-30T15:49:14.240206+00:00",
+  "checkedAt": "2026-12-30T16:22:58.573771+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3086,23 +3086,40 @@
   "chainReviews": {
     "etao": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-30T15:14:41.498923+00:00",
-      "evidence": "public/evidence/2026-12-30-etao-index-9833941.json",
-      "reason": "The full scan is published through 9,829,033. Both indexed streams reach 9,833,941. The remaining all-block review is separate.",
-      "newsDisposition": "SN66 changed its reward split. Both indexed event streams were reviewed through block 9,833,941 and every block in the current interval passed a separate scan."
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00",
+      "evidence": "public/evidence/2026-12-30-etao-history-9833941.json",
+      "reason": "Finality halted before the report cutoff. The full scan now reaches block 9,833,941. Both events in the index matched the same SN66 transaction. The complete interval starts at block 9,326,442.",
+      "newsDisposition": "SN66 changed its reward split. Both indexed event streams were reviewed through block 9,833,941 and every block in the current interval passed a separate scan.",
+      "archiveUpdated": true,
+      "toBlock": 9833941,
+      "hash": "0x6165acf6195c4a37acfb88c1e0ec3e602e4d8cdc5cdad45d6ab8b585986b847d",
+      "throughTime": "2026-12-30T06:22:24+00:00",
+      "gaps": [
+        "No finalized block beyond 9,833,941 at the report cutoff."
+      ],
+      "fromBlock": 9829034
     },
     "burns": {
       "status": "BLOCKED",
-      "checkedAt": "2026-12-30T15:14:41.498923+00:00",
-      "evidence": "public/evidence/2026-12-30-subnet-events.json",
-      "reason": "The older historical archive remains incomplete. The current interval has a separate verification record.",
-      "newsDisposition": "28 separate burns of at least 100 units of their own token, in blocks 9,829,502 through 9,833,941."
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00",
+      "evidence": "public/evidence/2026-12-30-burn-history-9833941.json",
+      "reason": "Finality halted before the report cutoff. The archive now includes 130 additional qualifying burns across 29,909 blocks, from 9,804,033 through 9,833,941. The 28 in the daily report are part of those 130.",
+      "newsDisposition": "28 separate burns of at least 100 units of their own token, in blocks 9,829,502 through 9,833,941.",
+      "archiveUpdated": true,
+      "toBlock": 9833941,
+      "hash": "0x6165acf6195c4a37acfb88c1e0ec3e602e4d8cdc5cdad45d6ab8b585986b847d",
+      "throughTime": "2026-12-30T06:22:24+00:00",
+      "gaps": [
+        "No finalized block beyond 9,833,941 at the report cutoff."
+      ],
+      "fromBlock": 9804033,
+      "dailyEvidence": "public/evidence/2026-12-30-subnet-events.json"
     }
   },
   "taoStatsReview": {
     "source": "https://taostats.io/",
     "ledgerEvidence": "public/evidence/2026-12-30-etao-index-9833941.json",
-    "details": "SN66 changed its reward split. Both indexed event streams were reviewed through block 9,833,941 and every block in the current interval passed a separate scan."
+    "details": "The API rate limit interrupted discovery. We checked both filters on the public events page. The full block review matched both events to one SN66 transaction."
   },
   "grokReview": [
     {
@@ -3260,8 +3277,9 @@
     },
     {
       "id": "discord:24",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked the most recent ten visible messages. Earlier posts and media still need review.",
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00"
     },
     {
       "id": "discord:48",
@@ -3406,8 +3424,9 @@
     },
     {
       "id": "discord:23",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Checked the most recent ten visible messages. Earlier posts and media still need review.",
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00"
     },
     {
       "id": "discord:30",
@@ -3576,8 +3595,9 @@
     },
     {
       "id": "discord:27",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "BLOCKED",
+      "reason": "The room was listed but could not be opened for review.",
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00"
     },
     {
       "id": "discord:45",
@@ -4042,6 +4062,12 @@
       "id": "account:barrysilbert",
       "status": "IN_PROGRESS",
       "reason": "Partial review. Additional sources or time ranges outstanding."
+    },
+    {
+      "id": "account:subnetradar",
+      "status": "IN_PROGRESS",
+      "reason": "Checked the current profile and its December 30 thread. Earlier posts and media still need review.",
+      "checkedAt": "2026-12-30T16:22:58.573771+00:00"
     }
   ],
   "fundPeopleReview": [
@@ -5564,13 +5590,13 @@
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "The lead distinguishes the amount moved from final losses, a balance from a transfer and a trade on an exchange from a wallet withdrawal. Example checked against Bitvavo trading rules.",
     "publicationStatus": "Same edition. Verified both public outcomes. Added a comparison of TAO trading at two exchanges during the freeze.",
-    "gap": "Media, full source windows and earlier historical event coverage still open.",
+    "gap": "Earlier registration and Gamma history, interviews and complete source windows still need review.",
     "initialPublicationTimestamp": "2026-12-30T15:15:00.223442+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 472,
-    "BLOCKED": 3,
-    "MISSING": 140
+    "IN_PROGRESS": 475,
+    "BLOCKED": 4,
+    "MISSING": 137
   }
 }
