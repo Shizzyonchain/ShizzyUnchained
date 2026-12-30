@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checkedAt": "2026-12-30T17:40:19.829169+00:00",
+  "checkedAt": "2026-12-30T17:47:07.724350+00:00",
   "dailyWorkflowComplete": false,
   "publicationComplete": true,
   "coverageComplete": false,
@@ -3193,8 +3193,9 @@
     },
     {
       "id": "discord:64",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "Chutes and Alibaba Cloud both reported the weekly volume. Both model listings match the written prices. The promotional video gives different prices. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "discord:4",
@@ -3216,8 +3217,9 @@
     },
     {
       "id": "discord:44",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "A miner reported delays and was directed to the network announcement. We found no separate confirmed service incident in the visible exchange. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "discord:120",
@@ -3227,8 +3229,9 @@
     },
     {
       "id": "discord:9",
-      "status": "MISSING",
-      "reason": "Review outstanding."
+      "status": "IN_PROGRESS",
+      "reason": "The project announcement, release notes and Python package confirm image support in version 4.0.4. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "discord:3",
@@ -3317,8 +3320,8 @@
     {
       "id": "discord:114",
       "status": "IN_PROGRESS",
-      "reason": "Checked team messages. Earlier history, replies and media remain partial.",
-      "checkedAt": "2026-12-30T15:32:30.582644+00:00"
+      "reason": "The visible discussion covered miner onboarding and the creator trial. It did not confirm when the Codex option was introduced. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "discord:41",
@@ -4573,7 +4576,8 @@
     {
       "id": "subnet:64",
       "status": "IN_PROGRESS",
-      "reason": "Partial review. Additional sources or time ranges outstanding."
+      "reason": "Chutes and Alibaba Cloud both reported the weekly volume. Both model listings match the written prices. The promotional video gives different prices. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "subnet:4",
@@ -4595,7 +4599,8 @@
     {
       "id": "subnet:44",
       "status": "IN_PROGRESS",
-      "reason": "Partial review. Additional sources or time ranges outstanding."
+      "reason": "A miner reported delays and was directed to the network announcement. We found no separate confirmed service incident in the visible exchange. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "subnet:120",
@@ -4605,7 +4610,8 @@
     {
       "id": "subnet:9",
       "status": "IN_PROGRESS",
-      "reason": "Partial review. Additional sources or time ranges outstanding."
+      "reason": "The project announcement, release notes and Python package confirm image support in version 4.0.4. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "subnet:3",
@@ -4693,7 +4699,8 @@
     {
       "id": "subnet:114",
       "status": "IN_PROGRESS",
-      "reason": "Partial review. Additional sources or time ranges outstanding."
+      "reason": "The visible discussion covered miner onboarding and the creator trial. It did not confirm when the Codex option was introduced. Some posts and media remain unchecked.",
+      "checkedAt": "2026-12-30T17:47:07.724350+00:00"
     },
     {
       "id": "subnet:41",
@@ -5409,11 +5416,29 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "service",
+      "consequence": "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
+      "evidence": "Alibaba Cloud’s statement, Chutes’ weekly figure, Which versions use private computing, Model 1214 pricing, Model 1017 pricing",
+      "scope": "SN64",
+      "uncertainty": "Both companies describe the same week. The usage figure is their report. We did not audit customer bills or verify net revenue.",
+      "adjacentRatingReason": "Chutes and its cloud provider both reported how much work one model handled. Developers can also check the price and privacy options before choosing it."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "service",
       "consequence": "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
       "evidence": "Carbon, Carbon’s published fees, Updated entry rules, All 158 purchases, First Carbon transaction in this period, Last Carbon transaction in this period, Start of the count, 707 successful SN116 charges across 796 GammaSpent events",
       "scope": "SN116",
       "uncertainty": "Wallet addresses may belong to the same person. Credit purchases alone do not establish revenue.",
       "adjacentRatingReason": "The records show how often people added credits after the change in entry fees. We have no count of paid entries."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "product",
+      "consequence": "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
+      "evidence": "Macrocosmos announcement, Version 4.0.4 release notes, Published Python package",
+      "scope": "SN9",
+      "uncertainty": "The car example illustrates the feature. The team did not report a result for that task.",
+      "adjacentRatingReason": "Developers can use images at both stages of the same job. The release gives them a new way to train and test a model. It doesn’t measure how much more accurate the model becomes."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -5508,7 +5533,7 @@
   ],
   "editorialReview": {
     "status": "IN_PROGRESS",
-    "checkedAt": "2026-12-30T17:40:19.829169+00:00",
+    "checkedAt": "2026-12-30T17:47:07.724350+00:00",
     "lead": "TAO transfers resume after an attacker drained 229,157 TAO from five Bittensor wallets",
     "rationale": "Five wallets lost control of funds and transfers stopped across the network. The immediate effects, recovery plan, and unresolved sums affect more readers than any one project update. The next stories show the impact on real customers and frozen markets.",
     "alternatives": [
@@ -5524,7 +5549,9 @@
       "SN51 Lium says it will pay providers for keeping computers running through the freeze",
       "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%",
       "Bittensor’s new reward rule was off at the freeze, hours after its planned start",
+      "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
       "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
+      "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
       "Why SN12’s new owner bought Horde for biology research",
       "SN53 Engy says customer payments funded its 696.55 TAO buyback",
       "SN66 Arbos raises the share for validators and stakers from 5.62% to 9%",
@@ -5574,8 +5601,20 @@
         "disposition": "selected"
       },
       {
+        "headline": "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
+        "classification": "service",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
         "headline": "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
         "classification": "service",
+        "section": "news",
+        "disposition": "selected"
+      },
+      {
+        "headline": "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
+        "classification": "product",
         "section": "news",
         "disposition": "selected"
       },
@@ -5646,15 +5685,15 @@
     "finalizedCutoff": 9833941,
     "sourceLimitationsDisclosed": true,
     "readerFacingCopy": "The lead separates transferred TAO from losses and repayments. The supporting figures reconcile all six payments from five wallets, including the last 1.389 TAO. The release history is independently checked. Const’s explanation of the attack is attributed to him.",
-    "publicationStatus": "Same lead and one original roundup. The financial review stops at the original pause. We checked newer blocks, software versions 606 and 607 and transfer status separately.",
+    "publicationStatus": "Updated the same report with the Alibaba Cloud and Chutes usage figure, pricing check and Macrocosmos software release. The verified resumption of transfers leads. The original roundup remains the only one.",
     "gap": "Earlier registration and Gamma history, interviews and complete source windows still need review.",
     "initialPublicationTimestamp": "2026-12-30T15:15:00.223442+00:00",
     "supplementalNetworkCheck": "2026-12-30T17:40:19.829169+00:00"
   },
   "checklist": "news-10-to-11-checklist.json",
   "inventory": {
-    "IN_PROGRESS": 483,
+    "IN_PROGRESS": 486,
     "BLOCKED": 3,
-    "MISSING": 130
+    "MISSING": 127
   }
 }

@@ -3,7 +3,7 @@
   "date": "2026-12-30",
   "title": "Subnet News - December 30, 2026",
   "coverageStart": "2026-12-29T15:34:24+00:00",
-  "coverageEnd": "2026-12-30T17:39:53.149262+00:00",
+  "coverageEnd": "2026-12-30T17:46:19.469495+00:00",
   "summary": "We traced 158,994 TAO to two bridges and verified two software updates. The network is processing transfers again. How much the five wallet owners will get back is still unknown.",
   "highlights": [
     {
@@ -380,7 +380,47 @@
     {
       "netuid": 64,
       "name": "Chutes",
-      "updates": []
+      "updates": [
+        {
+          "headline": "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
+          "summary": "Chutes lets developers use AI models without renting their own computers. On December 29, Chutes said it had processed more than 50 billion tokens in a week on one model, DeepSeek V4.1 Flash. Alibaba Cloud backed up that figure on December 30 and said the work went through its Model Studio service.\n\nWhat does 50 billion mean here? A token can be a word or part of a word. Both the question you type and the answer you get use tokens. A single conversation can use thousands. The figure tells us how much text the model handled. It doesn’t tell us how many people paid or how much Chutes earned.\n\nThere’s a detail worth knowing if you use Chutes. The two versions in the announcement run through Alibaba Cloud. Chutes says neither has its extra privacy feature, which isolates a request while the computer works on it. Chutes marks models with that protection by adding “-TEE” to the name.\n\nThe video and the written post show different prices. We checked both model pages on December 30. Both matched the written post. A million tokens sent in cost 20 cents. A million tokens of answers cost 80 cents.",
+          "rating": 4,
+          "ratingReason": "Chutes and its cloud provider both reported how much work one model handled. Developers can also check the price and privacy options before choosing it.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "Alibaba Cloud’s statement",
+              "url": "https://x.com/alibaba_cloud/status/2138168175883931883"
+            },
+            {
+              "label": "Chutes’ weekly figure",
+              "url": "https://x.com/chutes_ai/status/2137982100817039765"
+            },
+            {
+              "label": "Which versions use private computing",
+              "url": "https://x.com/chutes_ai/status/2137984677944209427"
+            },
+            {
+              "label": "Model 1214 pricing",
+              "url": "https://chutes.ai/models/detail/?id=deepseek-ai%2FDeepSeek-V4.1-Flash-1214"
+            },
+            {
+              "label": "Model 1017 pricing",
+              "url": "https://chutes.ai/models/34c7b79d-854b-5e32-981a-774d322062b0/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service",
+            "consequence": "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
+            "evidence": "Alibaba Cloud’s statement, Chutes’ weekly figure, Which versions use private computing, Model 1214 pricing, Model 1017 pricing",
+            "scope": "SN64",
+            "uncertainty": "Both companies describe the same week. The usage figure is their report. We did not audit customer bills or verify net revenue.",
+            "adjacentRatingReason": "Chutes and its cloud provider both reported how much work one model handled. Developers can also check the price and privacy options before choosing it."
+          }
+        }
+      ]
     },
     {
       "netuid": 4,
@@ -482,7 +522,39 @@
     {
       "netuid": 9,
       "name": "iota",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
+          "summary": "Say you want an AI to spot dents in a car. You could show it photos of damaged and undamaged doors and tell it which is which. Then you could give it a new photo and ask where the dent is.\n\nThat’s an example of what developers can try with Iota, the AI training project on Bittensor’s Subnet 9. On December 30, Macrocosmos released version 4.0.4 of its software for developers. They can now use pictures both to teach an AI and to test its answers. The model they choose has to support images.\n\nThe update also warns users if they try to restart a training job while the earlier session is still open. That gives them a chance to check before running the same job twice.",
+          "rating": 3,
+          "ratingReason": "Developers can use images at both stages of the same job. The release gives them a new way to train and test a model. It doesn’t measure how much more accurate the model becomes.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Macrocosmos announcement",
+              "url": "https://discord.com/channels/799672011265015819/1162768567821930597/1587866410279903458"
+            },
+            {
+              "label": "Version 4.0.4 release notes",
+              "url": "https://github.com/macrocosm-os/macrocosmos-py/releases/tag/v4.0.4"
+            },
+            {
+              "label": "Published Python package",
+              "url": "https://pypi.org/project/macrocosmos/4.0.4/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
+            "evidence": "Macrocosmos announcement, Version 4.0.4 release notes, Published Python package",
+            "scope": "SN9",
+            "uncertainty": "The car example illustrates the feature. The team did not report a result for that task.",
+            "adjacentRatingReason": "Developers can use images at both stages of the same job. The release gives them a new way to train and test a model. It doesn’t measure how much more accurate the model becomes."
+          }
+        }
+      ]
     },
     {
       "netuid": 3,
@@ -1645,7 +1717,9 @@
     "SN51 Lium says it will pay providers for keeping computers running through the freeze",
     "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%",
     "Bittensor’s new reward rule was off at the freeze, hours after its planned start",
+    "Alibaba Cloud says SN64 Chutes processed over 50 billion DeepSeek tokens in one week",
     "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
+    "SN9 Iota lets developers teach AI with pictures and ask it what it sees",
     "Why SN12’s new owner bought Horde for biology research",
     "SN53 Engy says customer payments funded its 696.55 TAO buyback",
     "SN66 Arbos raises the share for validators and stakers from 5.62% to 9%",
