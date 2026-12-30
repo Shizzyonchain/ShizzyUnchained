@@ -103,6 +103,22 @@ export function calendarBars(bars: PriceBar[], interval: string): PriceBar[] {
 }
 
 // Live updates touch only the current/recent candle, never backfill stale archives.
+// Delayed quotes can close their own interval only. The node can return
+// flat carry-forward rows during a halt, even without a newer block.
+export function subnetChartCandles(
+  history: Candle[], interval: string, price: number, observedAt: number, now: number, fresh: boolean,
+) {
+  const base = interval === "1w" || interval === "1mo" ? "1d" : interval;
+  if (fresh) return withLiveCandle(history, price, base, now);
+  const step = chartIntervals[base] * 1000;
+  if (!step || !Number.isFinite(observedAt) || observedAt > now) return history;
+  const cutoff = Math.floor(observedAt / step) * step;
+  const observed = history.filter(c => Date.parse(c.time) <= cutoff);
+  const last = observed.at(-1);
+  if (!last || Date.parse(last.time) !== cutoff) return observed;
+  return withLiveCandle(observed, price, base, observedAt);
+}
+
 export function withLiveCandle(candles: Candle[], spotPrice: number, timeframe: string, now = Date.now()) {
   if (!candles.length || !Number.isFinite(spotPrice) || spotPrice <= 0) return candles;
   const interval = ({ "1m": 60_000, "10m": 600_000, "1h": 3_600_000, "1d": 86_400_000 } as Record<string, number>)[timeframe] || 60_000;

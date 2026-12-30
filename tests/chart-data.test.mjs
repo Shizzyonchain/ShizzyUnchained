@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { aggregateBars, dollarBars, priceBars, chartPrecision, taoPriceCandles, futureChartTimes, mergeChartCandles, withLiveCandle, calendarBars } from "../app/lib/chart-data.ts";
+import { aggregateBars, dollarBars, priceBars, chartPrecision, taoPriceCandles, futureChartTimes, mergeChartCandles, withLiveCandle, subnetChartCandles, calendarBars } from "../app/lib/chart-data.ts";
 const candle = (time, close = "1") => ({ time, open: close, high: close, low: close, close });
 
 test("history paging preserves older candles through live refreshes and replaces overlapping bars", () => {
@@ -113,4 +113,29 @@ test('node tail fills stale provider history without replacing OHLC or bridging 
  assert.deepEqual(extendChartHistory(old,[c(14),c(15)],'1d',now).map(c=>Date.parse(c.time)),[12,14,15].map(day=>Date.parse(c(day).time)));
  assert.equal(extendChartHistory(old,[c(13),c(14),c(15),c(16),c(17)],'1d',now).length,5);
  assert.equal(extendChartHistory(old,[{...c(13),close:'NaN'},c(14)],'1d',now).length,2);
+});
+
+test("delayed subnet charts stop at the last observed interval without creating a trade", () => {
+  const history = [candle("2026-12-30T06:00:00Z", "2"), candle("2026-12-30T07:00:00Z", "2")];
+  const observed = Date.parse("2026-12-30T06:22:24Z");
+  const now = Date.parse("2026-12-30T14:00:00Z");
+  const result = subnetChartCandles(history, "1h", 3, observed, now, false);
+  assert.deepEqual(result.map(x => [x.time, x.close, x.high]), [[history[0].time, "3", "3"]]);
+  assert.equal(history[0].close, "2");
+  assert.deepEqual(subnetChartCandles(history.slice(1), "1h", 3, observed, now, false), []);
+  assert.deepEqual(subnetChartCandles(history, "1h", 3, observed + 7200000, now, false), history);
+  assert.deepEqual(subnetChartCandles(history, "1h", 3, NaN, now, false), history);
+  assert.deepEqual(subnetChartCandles(history, "1h", 3, observed, observed, true), withLiveCandle(history, 3, "1h", observed));
+});
+
+test("calendar closes use the recorded daily quote while the subnet is delayed", () => {
+  const observed = Date.parse("2026-12-30T06:22:24Z");
+  const history = [candle("2026-12-30T00:00:00Z", "0.016356273")];
+  for (const period of ["1d", "1w", "1mo"]) {
+    const bars = priceBars(subnetChartCandles(history, period, 0.016254422, observed, observed + 86400000, false));
+    assert.equal(bars.length, 1);
+    assert.equal(calendarBars(bars, period)[0].close, 0.016254422);
+    const usd = dollarBars(bars, priceBars([candle(history[0].time, "164")]));
+    assert.equal(calendarBars(usd, period)[0].close, 0.016254422 * 164);
+  }
 });

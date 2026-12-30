@@ -1,7 +1,7 @@
 import {writeFile,readFile} from 'node:fs/promises';
 import {registrationCandles} from '../app/lib/registration-history.ts';
 const registrations=JSON.parse(await readFile(new URL('../app/data/market-registrations.json',import.meta.url),'utf8'));
-import {extendChartHistory,chartNeedsRecentHistory,withLiveCandle,priceBars,dollarBars,calendarBars} from '../app/lib/chart-data.ts';
+import {extendChartHistory,chartNeedsRecentHistory,withLiveCandle,subnetChartCandles,priceBars,dollarBars,calendarBars} from '../app/lib/chart-data.ts';
 const base=process.env.CHART_AUDIT_BASE||'https://shizzyunchained.com';
 const out=process.argv[2]||'chart-audit.json';
 const get=async path=>{const r=await fetch(base+path,{signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error(`HTTP ${r.status}: ${path}`);return r.json();};
@@ -27,7 +27,7 @@ async function worker(){while(tasks.length){const {row,interval}=tasks.shift();t
  }
  combined=eligible;
  const fresh=now-Date.parse(row.time)<=180000&&Date.parse(row.time)<=now+60000;
- const rendered=withLiveCandle(combined,fresh?Number(row.price_tao):0,interval,now);
+ const rendered=subnetChartCandles(combined,interval,Number(row.price_tao),Date.parse(row.time),now,fresh);
  const fx=withLiveCandle(rates[interval].filter(c=>Date.parse(c.time)<=Math.floor(now/step)*step),quote.usd,interval,now);
  const usd=dollarBars(priceBars(rendered),priceBars(fx));
  const expected=Number(row.price_tao)*quote.usd;
@@ -35,7 +35,7 @@ async function worker(){while(tasks.length){const {row,interval}=tasks.shift();t
  const calendar=interval==='1d'?['1w','1mo'].map(period=>({period,close:calendarBars(usd,period).at(-1)?.close,taoClose:calendarBars(priceBars(rendered),period).at(-1)?.close})):undefined;
  const quoteFresh=now-quote.updatedAt*1000<=180000&&quote.updatedAt*1000<=now+60000;
  const ok=fresh&&quoteFresh&&!chartNeedsRecentHistory(rendered,interval,now)&&Math.abs(Number(last?.close)-Number(row.price_tao))<1e-10&&!!lastUsd&&lastUsd.time===Date.parse(last.time)/1000&&Math.abs(lastUsd.close-expected)<1e-8&&(!calendar||calendar.every(c=>Math.abs(c.close-expected)<1e-8&&Math.abs(c.taoClose-Number(row.price_tao))<1e-10));
- const item={providerError,netuid:row.netuid,interval,status:ok?'PASS':'GAP',snapshotTime:row.time,priceTao:row.price_tao,priceUsd:expected,archiveLast:archive.at(-1)?.time,last:last?.time,chartTao:last?.close,chartUsd:lastUsd?.close,extended:combined.length>archive.length};
+ const item={providerError,snapshotFresh:fresh,netuid:row.netuid,interval,status:ok?'PASS':'GAP',snapshotTime:row.time,priceTao:row.price_tao,priceUsd:expected,archiveLast:archive.at(-1)?.time,last:last?.time,chartTao:last?.close,chartUsd:lastUsd?.close,extended:combined.length>archive.length};
  item.fxLast=fx.at(-1)?.time;item.fxClose=fx.at(-1)?.close;item.quoteFresh=quoteFresh;
  if(calendar)item.calendar=calendar;
  result.rows.push(item);if(!ok)result.gaps.push(item);

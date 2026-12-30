@@ -8,7 +8,7 @@ import Image from "next/image";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
-import { calendarBars, dollarBars, priceBars, extendChartHistory, chartNeedsRecentHistory, mergeChartCandles, withLiveCandle } from "./lib/chart-data";
+import { calendarBars, dollarBars, priceBars, extendChartHistory, chartNeedsRecentHistory, mergeChartCandles, withLiveCandle, subnetChartCandles } from "./lib/chart-data";
 import { SiteHeader } from "./site-header";
 import { LivestreamBanner } from "./livestream-banner";
 import { MembershipPromo } from "./membership-promo";
@@ -385,7 +385,13 @@ export function Dashboard({
   const [sourceRows, setRows] = useState<ScreenerRow[]>(serverRows);
   const rawRows = useMemo(() => sourceRows.map(row => registrationHistory(row, registrations)), [sourceRows]);
   const [dollarHistory, setDollarHistory] = useState<FxPoint[]>(initialDollarHistory);
-  const rows = useMemo(() => rawRows.map(row => currencyReturns({ ...row, name: row.name?.trim() || "Unknown" }, currency, dollarHistory)), [rawRows, currency, dollarHistory]);
+  const rows = useMemo(() => rawRows.map(row => {
+    const data = { ...row, name: row.name?.trim() || "Unknown" };
+    if (!snapshotIsFresh(Date.parse(row.time || ""), fxNow)) {
+      return { ...data, change_10m: undefined, change_1h: undefined, change_24h: undefined, change_7d: undefined };
+    }
+    return currencyReturns(data, currency, dollarHistory);
+  }), [rawRows, currency, dollarHistory, fxNow]);
   const [dataState, setDataState] = useState<"loading" | "live" | "stale" | "error">(
     "loading",
   );
@@ -773,14 +779,15 @@ export function Dashboard({
     () => chartData.key !== requestedChartKey ? [] : showTaoChart ? chartData.candles : registrationCandles(chartData.candles, selected, registrations),
     [chartData, requestedChartKey, showTaoChart, selected],
   );
-  const chartCandles = useMemo(
-    () => chartDate !== null ? candles : withLiveCandle(
-      candles,
-      showTaoChart ? fxFresh ? taoUsd : 0 : snapshotIsFresh(Date.parse(active?.time || ""), fxNow) ? Number(active?.price_tao || 0) : 0,
-      timeframe === "1w" || timeframe === "1mo" ? "1d" : timeframe,
-    ),
-    [candles, showTaoChart, taoUsd, fxFresh, fxNow, active?.price_tao, active?.time, timeframe, chartDate],
-  );
+  const observedAt = Date.parse(active?.time || "");
+  const subnetFresh = snapshotIsFresh(observedAt, fxNow);
+  const chartCandles = useMemo(() => {
+    if (chartDate !== null) return candles;
+    if (showTaoChart) {
+      return withLiveCandle(candles, fxFresh ? taoUsd : 0, timeframe === "1w" || timeframe === "1mo" ? "1d" : timeframe, fxNow);
+    }
+    return subnetChartCandles(candles, timeframe, Number(active?.price_tao || 0), observedAt, fxNow, subnetFresh);
+  }, [candles, showTaoChart, taoUsd, fxFresh, fxNow, active?.price_tao, observedAt, subnetFresh, timeframe, chartDate]);
   const chartBars = useMemo(() => {
     const base = priceBars(chartCandles);
     const rates = chartDate !== null ? chartData.rates : withLiveCandle(chartData.rates, taoUsd, timeframe === "1w" || timeframe === "1mo" ? "1d" : timeframe);
@@ -819,7 +826,13 @@ export function Dashboard({
   const chartHistoryDelayed = chartDate === null && chartNeedsRecentHistory(chartCandles, timeframe);
   const chartRegistration = showTaoChart ? undefined : (registrations as Record<string, {time:string}>)[String(selected)];
   const firstBucket = chartDate === null && !chartBars.length ? firstAvailableBucket(chartRegistration, timeframe, fxNow) : undefined;
-  const chartNote = (chartRegistration ? `Current registration only, since ${chartRegistration.time}. Earlier and boundary-crossing candles excluded; daily history may be unavailable on registration day. · ` : "") + (chartHistoryDelayed ? `HISTORY DELAYED: latest candle ${chartCandles.at(-1)?.time}. Last candle close is not the current quote. · ` : "") + (chartData.notice ? `${chartData.notice} · ` : "") + (timeframe === "1w" || timeframe === "1mo" ? "Calendar candles from daily history · UTC · Current period incomplete · " : "") + (showTaoChart ? (chartData.method === "extended-price" ? "Coinbase recent candles · TaoStats older price history · Historical candle volume unavailable" : chartData.method === "taostats-price" ? "TaoStats historical TAO/USD price candles · Candle volume unavailable" : "Coinbase TAO/USD candles · Volume in TAO")
+  const delayedQuote = !showTaoChart && !subnetFresh;
+  const delayNotice = delayedQuote && chartDate === null
+    ? "Subnet prices delayed. " + (Number.isFinite(observedAt) && observedAt <= fxNow
+      ? "Last update " + new Date(observedAt).toISOString().slice(0, 16).replace("T", " ") + " UTC. " : "")
+      + (currency === "usd" ? "TAO’s dollar price can still change. " : "")
+    : "";
+  const chartNote = delayNotice + (chartRegistration ? `Current registration only, since ${chartRegistration.time}. Earlier and boundary-crossing candles excluded; daily history may be unavailable on registration day. · ` : "") + (chartHistoryDelayed ? `HISTORY DELAYED: latest candle ${chartCandles.at(-1)?.time}. Last candle close is not the current quote. · ` : "") + (chartData.notice ? `${chartData.notice} · ` : "") + (timeframe === "1w" || timeframe === "1mo" ? "Calendar candles from daily history · UTC · Current period incomplete · " : "") + (showTaoChart ? (chartData.method === "extended-price" ? "Coinbase recent candles · TaoStats older price history · Historical candle volume unavailable" : chartData.method === "taostats-price" ? "TaoStats historical TAO/USD price candles · Candle volume unavailable" : "Coinbase TAO/USD candles · Volume in TAO")
     : chartData.method === "provider-node" ? "TaoStats older history + node recent interval prices · Historical USD conversion" : chartData.method === "taostats-alpha" ? `TaoStats candles${currency === "usd" ? ` · USD candles use historical TAO/USD rates; high/low are estimates${missingUsdPeriods > 2 ? ` · ${missingUsdPeriods} periods lack USD quotes; TAO mode retains those subnet candles` : ""}` : " · Alpha/TAO"}`
     : `${chartData.method === "boundary" ? "Interval-boundary prices; wicks and volume are estimates" : "Sampled on-chain prices; volume is estimated"}${currency === "usd" ? " · USD estimates use matching historical TAO/USD candles" : " · Alpha/TAO"}`);
   const totalVolume = finalizedMarketVolume(dailyTrading, fxNow);
@@ -1248,7 +1261,7 @@ export function Dashboard({
                                     })
                                   : money(active?.price_tao, true)}
                               </strong>
-                              <span className={changeClass(active?.change_24h)}>{active?.change_24h == null || showTaoChart ? "" : `${Number(active.change_24h) > 0 ? "+" : ""}${fmt(active.change_24h)}% · 24 Hours`}</span>
+                              <span className={changeClass(active?.change_24h)}>{delayedQuote ? "Price delayed" : active?.change_24h == null || showTaoChart ? "" : `${Number(active.change_24h) > 0 ? "+" : ""}${fmt(active.change_24h)}% · 24 Hours`}</span>
                             </div>
                           </div>
                           <>
