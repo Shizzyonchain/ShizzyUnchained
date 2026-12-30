@@ -1,0 +1,1389 @@
+{
+  "version": 1,
+  "date": "2026-12-30",
+  "title": "Subnet News - December 30, 2026",
+  "coverageStart": "2026-12-29T15:34:24+00:00",
+  "coverageEnd": "2026-12-30T15:14:22.362421+00:00",
+  "summary": "We traced 158,994 TAO to two bridges and checked what stayed on Bittensor. A sixth wallet may explain the recovery figure. Const is aiming to reopen the network at 12:30 p.m. Eastern.",
+  "highlights": [
+    {
+      "headline": "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+      "summary": "Someone moved 229,157 TAO out of five wallets without the owners’ permission. Bittensor stopped confirming transfers at 1:22 a.m. Eastern on Wednesday, December 30.\n\nWe traced about 158,994 TAO to two bridges. Those are services that let people move the value of their TAO to other networks. About 70,161 TAO was still sitting in two accounts on Bittensor when the network stopped. That accounts for nearly all the money. The figures here are rounded. Using the exact amounts, we still have about 1.4 TAO to explain.\n\nBittensor co-founder Jacob Steeves, known as Const, says the team has a fix. His latest target for reopening is 12:30 p.m. Eastern today. At 10:14 a.m. Eastern, Bittensor’s public server still showed no new confirmed blocks. Anyone trying to send TAO on Bittensor still had to wait.\n\nSo was it $33 million or $39 million? Both numbers can describe the same money. For example, multiply 229,157 TAO by $144 and you get about $33 million. Use $170 instead and you get about $39 million. We still don’t know how much the owners will lose in the end.\n\nHere’s the part we could clear up this morning. A draft investigation labeled Taostats and hosted on Hippius traced about 19,090 TAO to an address it couldn’t identify. We matched that address to the vault ForeverMoney lists in its own public records. We then checked all 37 transactions that routed the money there.\n\nThe other bridge, Tao Bridge, received about 139,904 TAO. That’s how we got to 158,994. ForeverMoney says it issued tokens on Base and Robinhood Chain only after receiving deposits. Its public report was still dated 1:26 a.m. Eastern when we checked. We couldn’t verify its latest balances.\n\nHow could people keep trading while Bittensor was frozen? Take the wallet you might have seen with 120,000 TAO. It started with about 12,000 and received another 108,000. It then sent 50,000 to a second wallet, which deposited almost all of that into Tao Bridge.\n\nAbout 95 seconds later, the bridge issued roughly 49,750 wrapped TAO on Ethereum. Wrapped TAO is a token that represents TAO on another network. People could still trade it on Ethereum. Those trades didn’t need a new transfer on Bittensor. Counting each stop as a new theft would count the same money several times.\n\nSo why does Const say about 91,000 TAO was recovered if only 70,161 of the stolen TAO stayed on Bittensor?\n\nThere was a sixth wallet. The draft hosted on Hippius says someone linked all six wallets to the same new key. The sixth still held its money. TraceFast suggested the recovery figure might include that balance.\n\nWe checked the sixth wallet and found about 20,372 TAO. Add that to the 70,161 still in the two receiving accounts and you get about 90,533. That rounds to 91,000. Const hasn’t confirmed which balances he counted.\n\nThe feature involved was meant to protect wallets against future quantum computers. Before someone could change a wallet’s key, software from RISC Zero was supposed to check that they had permission. Const says a flaw in that software let the attacker through. There’s no evidence anyone used a quantum computer.\n\nTAO.com says its wallet and its Intents service were unaffected. It paused staking and transfers during the freeze.\n\nBittensor has proposed reversing the six key changes. That’s like changing the locks back after a break-in. It could give the owners access again. Getting their money back is a separate step.\n\nConst says the team will return the funds it recovered. He also pledged to work toward repaying the rest in TAO over the coming weeks. We haven’t verified any repayments. He directed affected users to inquiry@bittensor.com.",
+      "importance": "high",
+      "status": "verified",
+      "rating": 5,
+      "ratingReason": "The attack stopped transfers across Bittensor. The team has proposed a way to restore access and described how it plans to repay people. Both outcomes matter to anyone who depends on the network.",
+      "technicalDetails": "We checked the six payments listed in the draft against the Finney and archive nodes. Five large payments totaled 229,155.581807043 TAO. The first wallet also sent 0.999 TAO at 10:07 p.m. Eastern on December 29. Counting that earlier payment brings the total to 229,156.580807043 TAO, or 229,157 rounded to the nearest TAO. The sixth wallet is outside that total. The December 30 draft on Hippius, build 3, gives the same transfer total as build 2.\n\nConst estimated about 230,000 TAO moved. His two figures of 91,000 TAO recovered and 159,000 TAO that left Bittensor would add up to 250,000 TAO. TraceFast suggests that these figures count different sets of wallets. Const’s announcement does not say whether he included the sixth wallet.\n\nBoth nodes showed 69,161.30 TAO in the main receiving account and 1,000 TAO in a second account it paid. The sixth wallet had 20,370.59 TAO staked on Bittensor’s root network and about 1 TAO available. We checked the same balances at blocks 9,833,941 and 9,833,943. Using the unrounded amounts gives 90,532.88 TAO. The 1,000 TAO and 1 TAO payments moved funds between accounts. We did not add them to the original six payments. Taoswap estimates 20,701 TAO in the sixth wallet. We found one stake plus the available balance, totaling 20,371.59 TAO. We used that amount. The reason for the difference is unclear.\n\nWe matched 37 successful transactions between the collection address and the vault ForeverMoney lists in its public reserve report. The payments went through an intermediary. We only counted amounts that reached the vault in the same transaction. Four payments from that intermediary had no matching payment from the collection address, so we left them out. The 19,089.98 TAO we counted matches the amount in the draft hosted on Hippius. Taoswap also identified ForeverMoney as the second bridge. The evidence establishes where the deposits went. It doesn’t show that a bridge failed or how much can be recovered.\n\nThe dollar examples use illustrative prices. TraceFast’s earlier estimate of about $39 million covered the five large payments. Its later estimate of about $25 million covers the portion sent to bridges, valued at about $157 per TAO. Those figures overlap.\n\nThe receiving wallet already held 12,000.55 TAO. The largest transfer added 108,063.77 TAO. The balance reached 120,064.32 TAO at 1:09 a.m. Eastern. It fell to 70,064.32 TAO after the 50,000 TAO payment. After four smaller transactions the balance was down another 903.02 TAO, leaving 69,161.30 TAO when the chain stopped. Figures are rounded independently.\n\nThe 50,000 TAO payment passed through an intermediate address. We counted it once. The recipient sent 49,999.9988 TAO to the bridge at 1:14:12 a.m. Ethereum recorded 49,749.998806 wTAO at 1:15:47 a.m.\n\nAcross nine deposits into Tao Bridge, 139,903.91 TAO went in and 139,204.39 wTAO came out. The difference was about 699.52 TAO. We compared the amounts and times with TraceFast’s report. Lookonchain also included 19,049 TAO on other networks in its sale estimate of 7,871 ETH. The Ethereum comparison covers only the wrapped TAO.\n\nThe five large transfers we checked totaled 229,155.58 TAO. One address received 195,013.59 TAO over four payments and sent funds out between deposits. The other received 34,141.99 TAO. Neither the transfers nor the sales establish how much anyone lost.\n\nFour of the five large payments included a public key event. Bittensor recorded a change to the last sender’s key 12 seconds before the largest transfer. OpenTensor says the new wallet system went live in November. Its December 18 announcement covered the wider network upgrade.\n\nBoth public nodes reported version 604 at the last confirmed block. Bittensor’s release notes list two proposed changes. Version 606 would turn off the method used to change these keys. Version 607 would keep it off and remove six invalid key changes recorded between blocks 9,832,964 and 9,833,874. Legitimate accounts using the new keys would continue to work.\n\nThe software list for version 604 includes RISC Zero’s zkVM version 3.1.0. RISC Zero published its warning on December 15 and updated it on December 30. Const linked to that advisory in his 7:15 a.m. Eastern announcement. He said the flaw was unknown when the team first added the software.\n\nTraceFast reported that RISC Zero shut off its old proof checker on Ethereum. Two Ethereum nodes confirmed the pause at 3:24:11 a.m. Eastern in block 26,741,903. That was a separate action from the fix Const announced for Bittensor.\n\nThe wallet from the earlier 7,871 ETH sale later sent about 3,935.67 ETH each to two addresses. Those were onward transfers of ether. We didn’t count them as additional sales.\n\nLookonchain reported that one seller received about $12.36 million in ether, Ethereum’s currency. Two wallets bought wrapped TAO at much lower prices. TraceFast estimated the first buyer was up over $800,000 at 5:46 a.m. Eastern, including the value of what it still held. Lookonchain estimated the second buyer was up about $779,000 at 8:49 a.m. Most of that second gain was still on paper. Neither estimate tells us who controlled the seller’s account.\n\nBy 5:02 a.m. Eastern, the first buyer had received 9,405.91 wrapped TAO and sold 6,534.46 for 486.83 ETH. That left 2,871.45 wrapped TAO at Ethereum block 26,742,391. Lookonchain estimated the buyer was up $787,000 at that point. TraceFast later valued the same position at a different time. The estimates overlap.\n\nAt 5:05 a.m. the buyer sold another 6.34 wrapped TAO. By 5:46 a.m. the 11 purchases had cost the equivalent of 198 ETH and the sales had brought in 487.31 ETH. That left a difference of 289.31 ETH before network costs, plus 2,865.11 wrapped TAO still in the wallet. We checked that balance at block 26,742,607. The buyer’s gain adds nothing to the amount transferred from Bittensor.\n\nOf the buyer’s 9,405.91 wrapped TAO, 5,384.68 arrived in five transactions that also included orders from the earlier seller. For example, at 1:30 a.m. the seller sold 4,444 wrapped TAO. The buyer received 659.71 in that batch. Two other wallets received 527.77 and 131.94. Those three orders accounted for only part of the batch. The transaction doesn’t establish who controlled those wallets.\n\nWe checked the second wallet’s 26 trades on Ethereum. In seven purchases it spent the equivalent of 121 ETH for 7,611.80 wrapped TAO. In 19 sales it got back 120 ETH for 1,674.43 wrapped TAO, before network costs. We verified the remaining 5,937.37 at block 26,743,519. Lookonchain valued the purchases at about $190,000, the sales at $189,000 and the remaining tokens at $780,000. That’s how it arrived at a $779,000 gain.\n\nA third address, starting with 0xaa3f, received 9,487.2855 wrapped TAO in 62 transfers across 58 Ethereum transactions. We checked blocks 26,740,900 through 26,743,644. It started that interval with none and sent none out. Hyperliquid showed a short position equivalent to 13,466.69 TAO at an average entry price of about $158.15. The position was larger than the wrapped TAO balance, and the prices on the two markets can move differently. Those records don’t establish the trader’s intentions or final profit.\n\nTAO.com says Wallet and Intents are unaffected. ForeverMoney’s last reserve report was dated 1:26 a.m. Eastern. We verified 37,096.92 TAO in its vault against 35,335.44 tokens reported on Base and Robinhood Chain. That report was marked stale.\n\nThe team announced the halt at 1:24 a.m. Eastern and said at 1:33 it believed it had identified the problem. At 3:56 a.m. the team said the fix would go through review. At 7:15 a.m. Const said the fix was in place. His earlier announcement gave 7:49 a.m. Eastern as the target for reopening. He edited the same message at 7:54 a.m. to give a new time of 12:30 p.m. Eastern on December 30.\n\nAt 10:14 a.m. Eastern on December 30, the public Finney server still showed block 9,833,943 as the last one produced and 9,833,941 as the last one confirmed. Both had the same block hashes as before the original reopening target.",
+      "sources": [
+        {
+          "label": "Bittensor halt announcement",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587718113036738571"
+        },
+        {
+          "label": "Const on the fix, recovery and repayment plans",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587806310144016587"
+        },
+        {
+          "label": "Our transaction count for both bridges",
+          "url": "https://shizzyunchained.com/evidence/2026-12-30-bridge-transfers.json"
+        },
+        {
+          "label": "ForeverMoney’s published vault address",
+          "url": "https://forevermoney.ai/api/proof-of-reserves"
+        },
+        {
+          "label": "First matched vault deposit",
+          "url": "https://taostats.io/extrinsic/9833260-0008?network=finney"
+        },
+        {
+          "label": "Last matched vault deposit",
+          "url": "https://taostats.io/extrinsic/9833933-0010?network=finney"
+        },
+        {
+          "label": "Taoswap’s independent account",
+          "url": "https://docs.taoswap.org/blog/bittensor-hack-december-2026/"
+        },
+        {
+          "label": "Bittensor’s plan to restore access to six wallets",
+          "url": "https://www.bittensor.com/releases/v607-upgrade"
+        },
+        {
+          "label": "Bittensor’s plan to stop this type of key change",
+          "url": "https://www.bittensor.com/releases/v606-upgrade"
+        },
+        {
+          "label": "Bittensor’s proposed updates",
+          "url": "https://www.bittensor.com/releases"
+        },
+        {
+          "label": "TraceFast on the sixth wallet and the recovery estimate",
+          "url": "https://x.com/tracefast_xyz/status/2138260690393591896"
+        },
+        {
+          "label": "The 1,000 TAO payment to the second account",
+          "url": "https://taostats.io/extrinsic/9833727-0016?network=finney"
+        },
+        {
+          "label": "The 1 TAO payment to the sixth wallet",
+          "url": "https://taostats.io/extrinsic/9833764-0022?network=finney"
+        },
+        {
+          "label": "Lookonchain on the second buyer",
+          "url": "https://x.com/lookonchain/status/2138271199641866288"
+        },
+        {
+          "label": "First batch with both buyers and the seller",
+          "url": "https://etherscan.io/tx/0x0c9cb8fe4f8da3f6ee45a1db90e8efd49dc105c41786a4a97625efe38a7e7b07"
+        },
+        {
+          "label": "Second batch with both buyers and the seller",
+          "url": "https://etherscan.io/tx/0xdb81c2a7a22b709a59d4c67122e30453a5ea44477eec971f6ef53e58498684a9"
+        },
+        {
+          "label": "Second wallet’s last sale before the report",
+          "url": "https://etherscan.io/tx/0x259ee17ecc08a19690a3b60834c9d7451d9b91d349506d031ff776fc950a68ac"
+        },
+        {
+          "label": "RISC Zero’s December 15 warning and December 30 update",
+          "url": "https://github.com/risc0/risc0/security/advisories/GHSA-2hwm-f3w3-mqh4"
+        },
+        {
+          "label": "Software listed in Bittensor release 604",
+          "url": "https://github.com/RaoFoundation/subtensor/blob/v604/Cargo.lock#L15735-L15736"
+        },
+        {
+          "label": "Ethereum pause at 3:24 a.m.",
+          "url": "https://etherscan.io/tx/0xc3e38116c62f2f5c47465ce0f6c28ac7e59bd7b272cdcfbeb946211d6db5bfe6"
+        },
+        {
+          "label": "TraceFast on the timing of the pause",
+          "url": "https://x.com/tracefast_xyz/status/2138236829849563579"
+        },
+        {
+          "label": "TraceFast on the five shared trades",
+          "url": "https://x.com/tracefast_xyz/status/2138225913288413367"
+        },
+        {
+          "label": "Three wallets in one transaction",
+          "url": "https://etherscan.io/tx/0xa6ef4b05bb5bf3b3231356410e37f8d6dc3055102871b4c417602fe37e9c6935"
+        },
+        {
+          "label": "How CoW Swap groups orders",
+          "url": "https://docs.cow.fi/cow-protocol/tutorials/cow-explorer/batch-auction"
+        },
+        {
+          "label": "The 5:05 a.m. sale",
+          "url": "https://etherscan.io/tx/0x4f4c76720396ae913eb869b715268921f6d01607284c73a59e3b59d1eabc2dd0"
+        },
+        {
+          "label": "Lookonchain on the rebound trade",
+          "url": "https://x.com/lookonchain/status/2138214196622073997"
+        },
+        {
+          "label": "First wrapped TAO purchase",
+          "url": "https://etherscan.io/tx/0xc7524f49dabf25a2943e23111c2dcc344bd6a85eb7c3a517d486403132ec6163"
+        },
+        {
+          "label": "First sale after the rebound",
+          "url": "https://etherscan.io/tx/0x58b58f412ea3a608a415388ecb52cd602b191db20c02999b62ca0a9576873493"
+        },
+        {
+          "label": "Draft wallet report hosted on Hippius",
+          "url": "https://s3.hippius.com/rufus/public/reports/pq-migration-drain.html"
+        },
+        {
+          "label": "Earlier payment from the first wallet",
+          "url": "https://taostats.io/extrinsic/9832965-0012?network=finney"
+        },
+        {
+          "label": "Bittensor’s 3:56 a.m. update on the fix",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587756142036131851"
+        },
+        {
+          "label": "Bittensor’s 3:50 a.m. attack and wallet update",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587754869564112932"
+        },
+        {
+          "label": "Team update",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587720344444080139"
+        },
+        {
+          "label": "TAO.com on Wallet, Intents and the halt",
+          "url": "https://x.com/taodotcom/status/2138189389339701432"
+        },
+        {
+          "label": "ForeverMoney’s bridge update",
+          "url": "https://x.com/forevermoney_ai/status/2138187760993177707"
+        },
+        {
+          "label": "ForeverMoney reserve report",
+          "url": "https://docs.forevermoney.ai/proof-of-reserves"
+        },
+        {
+          "label": "Bridge vault on Bittensor",
+          "url": "https://taostats.io/account/5Gv8p6jx8CuVz9dhPvgq5EkNt119r6FV4FjHDv3PgEr1jaws"
+        },
+        {
+          "label": "TraceFast’s Ethereum bridge review",
+          "url": "https://x.com/tracefast_xyz/status/2138192180560666879"
+        },
+        {
+          "label": "Bittensor payment at 1:14 a.m.",
+          "url": "https://taostats.io/extrinsic/9833900-0013?network=finney"
+        },
+        {
+          "label": "Wrapped TAO issued 95 seconds later",
+          "url": "https://etherscan.io/tx/0x542e9ae0d5e00e98112f59f7a1e9df46d73ea128e7fd684b38aea23212104b29"
+        },
+        {
+          "label": "Lookonchain’s block update",
+          "url": "https://x.com/lookonchain/status/2138168591694594350"
+        },
+        {
+          "label": "TraceFast’s wallet and transfer report",
+          "url": "https://x.com/tracefast_xyz/status/2138157417217024213"
+        },
+        {
+          "label": "Largest transfer · block 9,833,875",
+          "url": "https://taostats.io/extrinsic/9833875-0013?network=finney"
+        },
+        {
+          "label": "50,000 TAO sent onward · block 9,833,879",
+          "url": "https://taostats.io/extrinsic/9833879-0013?network=finney"
+        },
+        {
+          "label": "Bittensor wallet update",
+          "url": "https://www.bittensor.com/releases/v500-upgrade"
+        },
+        {
+          "label": "OpenTensor’s December 18 announcement",
+          "url": "https://x.com/opentensor/status/2133937447683977491"
+        },
+        {
+          "label": "Key registration at 1:09:00 a.m.",
+          "url": "https://taostats.io/event/9833874-0338?network=finney"
+        },
+        {
+          "label": "Public key event at 1:09:12 a.m.",
+          "url": "https://taostats.io/event/9833875-0365?network=finney"
+        },
+        {
+          "label": "Block 9,833,943",
+          "url": "https://taostats.io/block/9833943/extrinsics?network=finney"
+        },
+        {
+          "label": "Lookonchain’s sale report",
+          "url": "https://x.com/lookonchain/status/2138166523101618538"
+        },
+        {
+          "label": "First ETH transfer",
+          "url": "https://etherscan.io/tx/0x40187f495db5aac86415806254bab8a210af19be2a201e8a1ac74b6c0d51468d"
+        },
+        {
+          "label": "Second ETH transfer",
+          "url": "https://etherscan.io/tx/0x023be62b1cb35871ba29479a92fdb91ecd20c8dae8d4f1d4984eca011d5f893e"
+        },
+        {
+          "label": "TraceFast’s balance estimate",
+          "url": "https://x.com/tracefast_xyz/status/2138180266174607673"
+        },
+        {
+          "label": "Receiving address on Taostats",
+          "url": "https://taostats.io/account/5FyabsKf7VWC6YWM1DqaZCAuBWYRafoDn4GRZmGZcgTx6ZtL/transactions"
+        },
+        {
+          "label": "Last confirmed block at the pause",
+          "url": "https://taostats.io/block/9833941/extrinsics?network=finney"
+        },
+        {
+          "label": "Lookonchain on the third trader",
+          "url": "https://x.com/lookonchain/status/2138277578188476724"
+        },
+        {
+          "label": "Wrapped TAO transfers on Ethereum",
+          "url": "https://etherscan.io/token/0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44?a=0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233"
+        },
+        {
+          "label": "Hyperliquid position history",
+          "url": "https://hypurrscan.io/address/0xaa3fc3de2a8a8b732ec61216d1be30784fb9a233#perps"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "security",
+        "consequence": "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+        "evidence": "Bittensor halt announcement, Const on the fix, recovery and repayment plans, Our transaction count for both bridges, ForeverMoney’s published vault address, First matched vault deposit, Last matched vault deposit, Taoswap’s independent account",
+        "scope": "Bittensor",
+        "uncertainty": "The reopening time is a target. Account access, repayments, the recovery calculation and final losses remain unconfirmed.",
+        "adjacentRatingReason": "The attack stopped transfers across Bittensor. The team has proposed a way to restore access and described how it plans to repay people. Both outcomes matter to anyone who depends on the network."
+      }
+    }
+  ],
+  "upcomingUnlocks": [],
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "SN51 Lium adds a check for backups too big to fit on a rented computer",
+          "summary": "Lium lets people rent powerful computers for AI work. If you save a project outside the folder set aside for storage, those files can be easy to miss when you move to a different machine.\n\nOn December 30, Lium published code that lets renters back up folders outside that storage area. It also checks whether the new machine has enough room before trying to put the files back.\n\nFor example, if the backup needs 80 gigabytes and the destination only has 50 available, the software can stop the move before it starts. We haven’t confirmed when all renters will get the update.",
+          "rating": 2,
+          "ratingReason": "A practical fix for renters moving work between machines. We have no confirmed rollout date.",
+          "status": "verified",
+          "importance": "informational",
+          "sources": [
+            {
+              "label": "Lium rentals",
+              "url": "https://lium.io"
+            },
+            {
+              "label": "Folders outside the storage area",
+              "url": "https://github.com/Datura-ai/lium-io/commit/ebdb101f6ca2a74ab936900d775bc4e226dfe45e"
+            },
+            {
+              "label": "Space check before restoring",
+              "url": "https://github.com/Datura-ai/lium-io/commit/308ae97cc10f667b10d2352af4e72784aefa82e4"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN51 Lium adds a check for backups too big to fit on a rented computer",
+            "evidence": "Lium rentals, Folders outside the storage area, Space check before restoring",
+            "scope": "SN51",
+            "uncertainty": "Published code alone cannot confirm a successful restore for customers.",
+            "adjacentRatingReason": "A practical fix for renters moving work between machines. We have no confirmed rollout date."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Autonomy",
+      "updates": []
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": [
+        {
+          "headline": "SN120 Affine shows why an AI training payout can still leave a miner out of pocket",
+          "summary": "Affine rewards people who improve a shared AI model. Those contributors, known as miners, pay to submit their work. A submission can cost money even if it never makes it into a test.\n\nOn December 29, Affine published code to compare each miner’s confirmed training rewards with the fees they paid to register and submit work. Say you earn $10 in rewards after paying $12 in fees. You’re already down $2 before paying for the computer.\n\nThe calculation uses current prices. It can give you a different answer from what you actually paid at the time. A separate December 30 update removes jobs that were still showing as waiting even though Affine had already tested or skipped them. We haven’t verified the changes on every live screen.",
+          "rating": 3,
+          "ratingReason": "The new figures could help participants decide whether another submission is worth the cost. Computer rental still has to come out of earnings.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Affine training",
+              "url": "https://www.affine.io"
+            },
+            {
+              "label": "What Affine counts as a fee",
+              "url": "https://github.com/AffineFoundation/affine/commit/e72335fa87f5e1983307e29fee984d3c214c1a3b"
+            },
+            {
+              "label": "Correction to the waiting list",
+              "url": "https://github.com/AffineFoundation/affine/commit/1c3d7a0cc2c16b3404f2953b4925e429f1390d1c"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN120 Affine shows why an AI training payout can still leave a miner out of pocket",
+            "evidence": "Affine training, What Affine counts as a fee, Correction to the waiting list",
+            "scope": "SN120",
+            "uncertainty": "Code published. No claim of live availability for every miner or of actual profits.",
+            "adjacentRatingReason": "The new figures could help participants decide whether another submission is worth the cost. Computer rental still has to come out of earnings."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": []
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "TrajectoryRL",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "Arbos",
+      "updates": [
+        {
+          "headline": "SN66 Arbos raises the share for validators and stakers from 5.62% to 9%",
+          "summary": "Arbos runs a messaging app where people and AI agents can work together. It also decides how to divide the rewards Bittensor gives its subnet.\n\nAt 11:09 p.m. Eastern on December 29, Arbos changed that split. The people who check the network’s work and the people who stake with them now share 9% of the rewards. They previously shared 5.62%.\n\nPicture a batch of 100 reward tokens. Nine now go to that group and Arbos permanently removes the other 91. Before the change, Arbos removed about 94.38. The 9% is the group’s share of each batch. How much an individual gets depends on how the group divides it.",
+          "rating": 3,
+          "ratingReason": "A confirmed change gives validators and stakers a larger share of each batch of subnet rewards.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Arbos",
+              "url": "https://arbos.life"
+            },
+            {
+              "label": "Allocation transaction",
+              "url": "https://taostats.io/extrinsic/9833275-0007?network=finney"
+            },
+            {
+              "label": "Finalized split comparison",
+              "url": "https://shizzyunchained.com/evidence/2026-12-30-etao-index-9833941.json"
+            },
+            {
+              "label": "TensiaBot",
+              "url": "https://x.com/TensiaBot/status/2138125353721680120"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emission",
+            "consequence": "SN66 Arbos raises the share for validators and stakers from 5.62% to 9%",
+            "evidence": "Arbos, Allocation transaction, Finalized split comparison, TensiaBot",
+            "scope": "SN66",
+            "uncertainty": "Individual returns are unknown.",
+            "adjacentRatingReason": "A confirmed change gives validators and stakers a larger share of each batch of subnet rewards."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": [
+        {
+          "headline": "SN42 CADmind says the Bittensor freeze left design jobs waiting for hours",
+          "summary": "You can ask CADmind to turn a description into a design for a 3D printer. Overnight, the software that hands out that work stopped picking up new jobs for hours, according to the team.\n\nThe problem was how CADmind organized two jobs. The same program that handed out design requests also sent results to Bittensor. Once Bittensor stopped confirming transactions, the program got stuck waiting for an answer. Nobody picked up the next request.\n\nCADmind released version 0.6.70 on December 30 to separate those tasks. A computer running the update can keep handing out designs while it waits to report results. Those reports still have to wait for Bittensor to reopen. We haven’t verified how many requests were delayed or when the backlog will clear.",
+          "rating": 4,
+          "ratingReason": "A network outage reached people trying to get design work done. The team documented the interruption and released a fix.",
+          "status": "verified",
+          "importance": "high",
+          "sources": [
+            {
+              "label": "CADmind design service",
+              "url": "https://cadmind.ai"
+            },
+            {
+              "label": "What stopped the jobs",
+              "url": "https://github.com/cadmindai/cadmind-einstein/commit/1e20f2856cd27e8d0f99133cb8b933878726a582"
+            },
+            {
+              "label": "Version 0.6.70",
+              "url": "https://github.com/cadmindai/cadmind-einstein/commit/95e6ff24ae40999235921b6aad101f15b7407e9f"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN42 CADmind says the Bittensor freeze left design jobs waiting for hours",
+            "evidence": "CADmind design service, What stopped the jobs, Version 0.6.70",
+            "scope": "SN42",
+            "uncertainty": "Service recovery and backlog are unconfirmed.",
+            "adjacentRatingReason": "A network outage reached people trying to get design work done. The team documented the interruption and released a fix."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": [
+        {
+          "headline": "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
+          "summary": "Carbon runs contests where people use AI to solve engineering problems. On December 29 the team updated its instructions. A new entry costs 2.25 Gamma, the credits people use to pay for services on Bittensor. The team no longer accepts a new payment by destroying TAO directly.\n\nWe checked the last stretch before Bittensor stopped confirming transactions. From 10:34 a.m. Eastern on December 29 to 1:22 a.m. the next day, we counted 158 purchases of new Gamma credits across the network. Thirty wallet addresses made 100 of those purchases for Carbon, using a combined 9.22 TAO.\n\nThink of loading money onto a transit card. You could load it three times and take ten rides, or you could leave the money there. The records tell us how often those wallets added credits. We can’t tell from that how many people entered a contest or how much Carbon earned.",
+          "rating": 3,
+          "ratingReason": "The records show how often people added credits after the change in entry fees. We have no count of paid entries.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Carbon",
+              "url": "https://carbonphysics.ai"
+            },
+            {
+              "label": "Carbon’s published fees",
+              "url": "https://dashboard.carbonphysics.ai/services.json"
+            },
+            {
+              "label": "Updated entry rules",
+              "url": "https://github.com/carbonphysicsai/Carbon/commit/b0e8ae49455fff093d0c26e464d0eec840f50b9c"
+            },
+            {
+              "label": "All 158 purchases",
+              "url": "https://shizzyunchained.com/evidence/2026-12-30-subnet-events.json"
+            },
+            {
+              "label": "First Carbon transaction in this period",
+              "url": "https://taostats.io/extrinsic/9829608-0016"
+            },
+            {
+              "label": "Last Carbon transaction in this period",
+              "url": "https://taostats.io/extrinsic/9833901-0012"
+            },
+            {
+              "label": "Start of the count",
+              "url": "https://taostats.io/block/9829502"
+            },
+            {
+              "label": "Last confirmed block",
+              "url": "https://taostats.io/block/9833941"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service",
+            "consequence": "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
+            "evidence": "Carbon, Carbon’s published fees, Updated entry rules, All 158 purchases, First Carbon transaction in this period, Last Carbon transaction in this period, Start of the count",
+            "scope": "SN116",
+            "uncertainty": "Wallet addresses may belong to the same person. Credit purchases alone do not establish revenue.",
+            "adjacentRatingReason": "The records show how often people added credits after the change in entry fees. We have no count of paid entries."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": []
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": []
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 141,
+      "name": "TensorArx",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Fuse",
+      "updates": [
+        {
+          "headline": "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%",
+          "summary": "At 1:22 a.m. Eastern on December 30, one Fuse token was worth about two and a half times as much TAO as it did a day earlier. Over those same 24 hours, one token from SN103 Terza Inference bought just over half as much TAO as before.\n\nWhy can the price move so far? Each subnet has a pool where people trade TAO for its token. Fuse started that 24-hour period with about 84 TAO in that pool and ended with about 133. A trade that would barely move the price in a much bigger pool can make a visible difference here.\n\nMeasured in TAO, Fuse rose 155% and Terza fell 45%. In dollars, Fuse rose 138% and Terza fell 49% because TAO itself lost ground. Those numbers stop at the last confirmed block. They don’t tell us what price anyone will get when trading resumes.\n\nFuse changed its name from Optia this week. We couldn’t verify what drove either price move.",
+          "rating": 3,
+          "ratingReason": "Two big swings show how much the choice of currency and the size of the trading pool matter. These are prices from before the freeze.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Prices, reserves and dollar conversion",
+              "url": "https://shizzyunchained.com/evidence/2026-12-30-subnet-market.json"
+            },
+            {
+              "label": "December 29 block",
+              "url": "https://taostats.io/block/9826741"
+            },
+            {
+              "label": "December 30 block",
+              "url": "https://taostats.io/block/9833941"
+            },
+            {
+              "label": "The Fuse announcement",
+              "url": "https://shizzyunchained.com/subnet-news/2026-12-29"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "market",
+            "consequence": "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%",
+            "evidence": "Prices, reserves and dollar conversion, December 29 block, December 30 block, The Fuse announcement",
+            "scope": "SN47",
+            "uncertainty": "No cause established. These prices cannot be treated as current sale quotes.",
+            "adjacentRatingReason": "Two big swings show how much the choice of currency and the size of the trading pool matter. These are prices from before the freeze."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 140,
+      "name": "Honmono",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": [
+        {
+          "headline": "SN137 Prexon puts one AI speed contest on hold and stops rewards for its winners",
+          "summary": "Prexon pays people to find ways to get an AI model to answer faster on the same computer. One of its contests focused on a particular version of Qwen4. On December 29 the team switched that contest off in its software.\n\nThat contest had a 30% share of the competition budget. Prexon says it will burn that share while the contest is off. That means the winners stop earning it and the other competitors don’t get it either.\n\nAnyone who already qualified keeps that record if the contest returns. We haven’t confirmed how much Prexon has burned under this change.",
+          "rating": 3,
+          "ratingReason": "People who qualified can keep that status but lose a source of rewards. The change applies to one contest.",
+          "status": "verified",
+          "importance": "medium",
+          "sources": [
+            {
+              "label": "Prexon speed tests",
+              "url": "https://prexonai.com"
+            },
+            {
+              "label": "The contest setting and reward plan",
+              "url": "https://github.com/prexon-ai/prexon-subnet/commit/c9122437c97922c1d5c8024060921e4a585e6ee4"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "competition",
+            "consequence": "SN137 Prexon puts one AI speed contest on hold and stops rewards for its winners",
+            "evidence": "Prexon speed tests, The contest setting and reward plan",
+            "scope": "SN137",
+            "uncertainty": "The team published the rule. The amount removed under it remains unverified.",
+            "adjacentRatingReason": "People who qualified can keep that status but lose a source of rewards. The change applies to one contest."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 142,
+      "name": "RADiant",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 145,
+      "name": "SN145",
+      "updates": []
+    },
+    {
+      "netuid": 144,
+      "name": "SN144",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    },
+    {
+      "netuid": 146,
+      "name": "SN146",
+      "updates": []
+    },
+    {
+      "netuid": 143,
+      "name": "SN143",
+      "updates": []
+    }
+  ],
+  "ecosystem": [
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "Bittensor added one new spot, SN146, at 7:37 p.m. Eastern on December 29. That’s December 30 at 12:37 a.m. in the network’s UTC records. The registration cost about 127.67 TAO. No project name appeared in the last confirmed record we checked.\n\nRegistering a spot gives a team a place on the network. It doesn’t mean a product is ready for customers.\n\nWe checked all 4,440 blocks from 9,829,502 through 9,833,941. That covers 10:34 a.m. Eastern on December 29 through the freeze at 1:22 a.m. on December 30. We found one registration and no removals or replacements in that stretch. Earlier records still have gaps.",
+      "rating": 2,
+      "ratingReason": "The registration brings the count to 146 subnet slots. The project and its launch plans remain unknown.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "SN146 registration",
+          "url": "https://taostats.io/extrinsic/9832216-0008?network=finney"
+        },
+        {
+          "label": "TensiaBot registration alert",
+          "url": "https://x.com/TensiaBot/status/2138072036048052370"
+        },
+        {
+          "label": "SubnetRadar registration alert",
+          "url": "https://x.com/SubnetRadar/status/2138073081545474545"
+        },
+        {
+          "label": "First block checked",
+          "url": "https://taostats.io/block/9829502"
+        },
+        {
+          "label": "Last block checked",
+          "url": "https://taostats.io/block/9833941"
+        },
+        {
+          "label": "Registration and burns",
+          "url": "https://shizzyunchained.com/evidence/2026-12-30-subnet-events.json"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "registration",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "SN146 registration, TensiaBot registration alert, SubnetRadar registration alert, First block checked, Last block checked, Registration and burns",
+        "scope": "Bittensor",
+        "uncertainty": "One confirmed addition in the stated interval. Older records remain incomplete.",
+        "adjacentRatingReason": "The registration brings the count to 146 subnet slots. The project and its launch plans remain unknown."
+      }
+    },
+    {
+      "headline": "Burns review",
+      "summary": "Five subnets recorded 28 burns of at least 100 tokens each before the freeze. A burn permanently removes tokens from circulation. In this count, each subnet burned its own token, often called alpha.\n\nSN113 Elo removed about 4,697 tokens in one go. SN82 Noah removed about 3,039 across four burns. SN31 rec4ll removed 2,705 across four. SN114 bitts.io removed about 1,664 across twelve, and SN8 Vanta removed about 1,357 across seven.\n\nEach token has its own price. Adding these amounts together would be like adding dollars to yen without converting them first. None of these figures tells you how much TAO was burned.\n\nWe checked the same 4,440 blocks from December 29 through the freeze on December 30. The count leaves out smaller burns and doesn’t cover earlier gaps.",
+      "rating": 2,
+      "ratingReason": "These transactions permanently reduced the supply of five separate subnet tokens. Their effect on prices is unknown.",
+      "status": "verified",
+      "importance": "informational",
+      "sources": [
+        {
+          "label": "All 28 records",
+          "url": "https://shizzyunchained.com/evidence/2026-12-30-subnet-events.json"
+        },
+        {
+          "label": "SN8 burn",
+          "url": "https://taostats.io/extrinsic/9829582-0015"
+        },
+        {
+          "label": "SN113 burn",
+          "url": "https://taostats.io/extrinsic/9829679-0017"
+        },
+        {
+          "label": "SN114 burn",
+          "url": "https://taostats.io/extrinsic/9829796-0011"
+        },
+        {
+          "label": "SN31 burn",
+          "url": "https://taostats.io/extrinsic/9830112-0010"
+        },
+        {
+          "label": "SN82 burn",
+          "url": "https://taostats.io/extrinsic/9831907-0020"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "burns",
+        "consequence": "Burns review",
+        "evidence": "All 28 records, SN8 burn, SN113 burn, SN114 burn, SN31 burn, SN82 burn",
+        "scope": "Bittensor",
+        "uncertainty": "Only individual burns of at least 100 tokens in the stated interval are counted.",
+        "adjacentRatingReason": "These transactions permanently reduced the supply of five separate subnet tokens. Their effect on prices is unknown."
+      }
+    },
+    {
+      "headline": "Bittensor’s new reward rule was off at the freeze, hours after its planned start",
+      "summary": "On Monday, Const told subnet teams to expect a change at 3 p.m. Eastern on Tuesday, December 29. We checked the last confirmed block, more than ten hours after that target. Two Bittensor servers showed the switch for the new rule was off.\n\nThe rule, called Gated Flow, would change how Bittensor ranks subnets for rewards. Imagine two subnets each attract and keep 100 TAO. One has 1,000 TAO in its trading pool. The other has 100,000. The smaller pool would get the better score for bringing in the same amount. It would also take a bigger hit if that money left.\n\nThat ranking helps decide how much each team and its contributors earn. The final check tells us where the switch stood when the network froze. It can’t tell us whether anyone briefly turned it on earlier, or why it was off.",
+      "rating": 3,
+      "ratingReason": "The setting affects how Bittensor ranks subnets for rewards. Checking it helps readers distinguish a scheduled change from one they can see in effect.",
+      "status": "verified",
+      "importance": "medium",
+      "sources": [
+        {
+          "label": "Const’s timing",
+          "url": "https://discord.com/channels/799672011265015819/830075335084474390/1587276084880220374"
+        },
+        {
+          "label": "How the rule works",
+          "url": "https://www.bittensor.com/releases/v600-upgrade"
+        },
+        {
+          "label": "Two readings of the switch",
+          "url": "https://shizzyunchained.com/evidence/2026-12-30-subnet-events.json"
+        },
+        {
+          "label": "Finalized block",
+          "url": "https://taostats.io/block/9833941"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "network",
+        "consequence": "Bittensor’s new reward rule was off at the freeze, hours after its planned start",
+        "evidence": "Const’s timing, How the rule works, Two readings of the switch, Finalized block",
+        "scope": "Bittensor",
+        "uncertainty": "The setting at a single block gives no activation history.",
+        "adjacentRatingReason": "The setting affects how Bittensor ranks subnets for rewards. Checking it helps readers distinguish a scheduled change from one they can see in effect."
+      }
+    }
+  ],
+  "storyOrder": [
+    "Bittensor attack drains 229,157 TAO from five wallets. We traced 158,994 TAO to two bridges",
+    "SN42 CADmind says the Bittensor freeze left design jobs waiting for hours",
+    "SN47 Fuse more than doubled in TAO before trading froze. SN103 fell 45%",
+    "Bittensor’s new reward rule was off at the freeze, hours after its planned start",
+    "SN116 Carbon accounts for 100 of the last 158 Gamma purchases before the freeze",
+    "SN66 Arbos raises the share for validators and stakers from 5.62% to 9%",
+    "SN137 Prexon puts one AI speed contest on hold and stops rewards for its winners",
+    "SN120 Affine shows why an AI training payout can still leave a miner out of pocket",
+    "SN51 Lium adds a check for backups too big to fit on a rented computer",
+    "Subnet registrations and deregistrations",
+    "Burns review"
+  ],
+  "coverage": {
+    "searched": [
+      "Bittensor announcements, finalized blocks, team updates, software releases, public wallet records, project websites, news outlets and the latest available market data."
+    ],
+    "gaps": [
+      "We checked up to the last confirmed block at 1:22 a.m. Eastern on December 30. Subnet prices and activity stop there. TAO continued trading on exchanges. We have not verified the final losses or payments to wallet owners.",
+      "Some team channels, replies, interviews and fund disclosures still need review. The older history of registrations, eTAO reward changes and burns has gaps. We confirmed new Gamma purchases but don’t have a full record of how people spent the credits. Each total covers only its stated period."
+    ]
+  },
+  "publishedAt": "2026-12-30T15:15:00.223442+00:00"
+}
