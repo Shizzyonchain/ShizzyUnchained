@@ -43,7 +43,7 @@ export default function GammaPage() {
     <h2>{config.rows.length} subnets enabled for Gamma on December 31</h2>
     <p>At 9:10 a.m. Eastern, {config.rows.filter(row=>row.providers.length).length} of those subnets listed a service address. A listing tells you where to look. It doesn’t tell you how much people spent.</p>
     <p><strong>Carbon had the most payments. SayGM had the highest total.</strong> Carbon (SN116) recorded 614 charges worth 1,381.50 Gamma. Just four payments on SayGM (SN28) added up to 2,096.65 Gamma.</p>
-    <p>We checked <a href="/evidence/2026-12-31-gamma-charges.json">777 charges across 12 subnets</a> from 1:22 a.m. Eastern on December 30 through 9:46 a.m. on December 31. One wallet can pay repeatedly. These figures cover that period only. <a href="/subnet-news/2026-12-31">Read the December 31 report</a></p>
+    <p>We checked <a href="/evidence/2026-12-31-gamma-charges.json">777 charges across 12 subnets</a> from 1:22 a.m. Eastern on December 30 through 9:46 a.m. on December 31. One wallet can pay repeatedly. These figures cover that period only. <Link href="/subnet-news/2026-12-31">Read the December 31 report</Link></p>
     <details><summary>December 28 to 29 review</summary>
     <p><a href="/evidence/gamma-enabled-9829401.json">December 29 listings</a> included SN57 Roa’s guide for AI agents, 33 service files and two websites.</p>
     <p><strong>December 28 to 29</strong> · We verified <a href="/evidence/gamma-spending-9829401.json">474 spending events</a> across 10 subnets in blocks 9,822,202 through 9,829,401. The busiest were SN116 with 335, SN24 with 83 and SN51 with 25. A wallet can spend more than once. <a href="/evidence/gamma-spending-9822201.json">Previous snapshot</a></p>
