@@ -865,7 +865,35 @@
     {
       "netuid": 135,
       "name": "Layer 1",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN135 Layer 1 adds two types of AI servers and raises its top rate to $44 an hour",
+          "summary": "SN135 Layer 1 pays people in SN135 tokens to put their servers to work running AI. Until December 28, its open program only accepted machines with eight Nvidia B300 chips. Now it also accepts servers with eight B200s or eight H200s.\n\nLayer 1 quotes its rates in dollars for the whole server. It raised the full B300 rate from $40 to $44 an hour. The full rate is $34 an hour for a B200 server and $22 for an H200 server.\n\nLayer 1 takes control of each server it accepts. The first hour earns nothing. The rate climbs in steps until the server passes six straight hours of checks. If it goes offline, the clock starts over when it comes back. The provider keeps what the server already earned.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "More people can qualify to supply computing power, but Layer 1 only has four spots in this program.",
+          "sources": [
+            {
+              "label": "December 28 provider guide",
+              "url": "https://github.com/layer1compute/layer1/blob/ecb252736d585d39a42d2801e16f6993880a2707/providers/PROVIDERS.md"
+            },
+            {
+              "label": "Current rates and server slots",
+              "url": "https://layer1compute.com/api/open/status"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "miner-rules",
+            "consequence": "Operators with two more types of eight-chip servers can qualify. The full B300 server rate rose by $4 an hour.",
+            "evidence": "December 28 provider guide and December 31 public rate check.",
+            "scope": "SN135",
+            "uncertainty": "Open spots change. The stated rates do not establish what each provider received.",
+            "adjacentRatingReason": "More people can qualify to supply computing power, but Layer 1 only has four spots in this program."
+          }
+        }
+      ]
     },
     {
       "netuid": 26,
@@ -1385,6 +1413,7 @@
     "One wallet sold nearly 1,900 TAO worth of SN28 SayGM in 11 minutes",
     "SN66 Arbos now sends a third of its rewards to validators and stakers",
     "SN51 Lium raises the share for computing providers from 60% to 66%",
+    "SN135 Layer 1 adds two types of AI servers and raises its top rate to $44 an hour",
     "SN90 KubeTEE adds GLM-5.4 for private AI work",
     "SN3 Teutonic changes who gets credit when two miners submit the same work",
     "SN120 Affine spells out its 20-minute training limit",
