@@ -1,10 +1,10 @@
 export const youtubeMembershipUrl = "https://www.youtube.com/channel/UCzp_1hHByX_XBnRRJPucEIw/join";
 
 export const latestMemberVideo = {
-  id: "Slfdag0UzcI",
-  title: "TAO Insider: What Matters Today | 12/1/26",
-  meta: "14:42 · Members-only video · December 1 edition",
-  publishedLabel: "December 1 edition",
+  id: "jwmjMZDTfUY",
+  title: "TAO Insider: What Matters Today | 12/30/26",
+  meta: "6:00 · Members-only video · December 30 edition",
+  publishedLabel: "December 30 edition",
   membersOnly: true,
 };
 

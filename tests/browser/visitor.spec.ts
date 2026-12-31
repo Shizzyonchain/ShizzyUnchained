@@ -509,8 +509,9 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/k63l1HwS-nw/);
-  await expect(page.locator(".video-caption")).toContainText("20:17 · Public video · December 28, 2026");
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/z3qHsVtzCw4/);
+  await expect(page.locator(".video-caption")).toContainText("9:57 · Public video · December 30, 2026");
+  await expect(page.locator(".video-library").getByRole("button",{name:/Bounce Over/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Elon Musk Is Watching/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Bittensor vs\. Anthropic/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Why I’m TAO Only/})).toHaveCount(1);
@@ -551,13 +552,14 @@ test("video archive keeps older uploads, member links and completed interviews s
   expect(memberId).toBeTruthy();
   await expect(page.locator(".membership-preview")).toHaveAttribute("href", "https://www.youtube.com/watch?v=" + memberId);
   const search = page.getByRole("searchbox", { name: /Find an episode/ });
-  for (const [term, id] of [["11/13/26", "gksV5Yb8gRI"], ["11/10/26", "Tm55CufIcCM"]]) {
+  for (const [term, id] of [["12/30/26", "jwmjMZDTfUY"], ["12/1/26", "Slfdag0UzcI"], ["11/13/26", "gksV5Yb8gRI"], ["11/10/26", "Tm55CufIcCM"]]) {
     await search.fill(term);
     await uploads.getByRole("button", { name: /Members only/ }).click();
     await expect(page.locator(".member-video-link")).toHaveAttribute("href", "https://www.youtube.com/watch?v=" + id);
     await expect(page.locator(".video-frame iframe")).toHaveCount(0);
   }
   for (const [term, id, shelf] of [
+    ["Bittensor Confirms Attack", "z3qHsVtzCw4", uploads],
     ["Bounce Over", "k63l1HwS-nw", uploads],
     ["KubeTEE", "tMxTUG4sNGQ", replays], ["Crucible Labs", "PUXz-fWrV2I", replays],
     ["Attune SN58", "3i9F3_Ku8Fo", replays], ["Goodbye RESI", "sj4hnxnmQEM", replays],
