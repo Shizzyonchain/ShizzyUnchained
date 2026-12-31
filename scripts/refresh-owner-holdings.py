@@ -67,7 +67,9 @@ def main():
  # ownership, registration, emission and time schemas at 9816432 and 9821873.
  # v604 keeps the StakeInfo API and implementation. All eight storage
  # layouts match between finalized blocks 9821873 and 9833941.
- if runtime not in (484, 490, 494, 495, 497, 508, 601, 602, 603, 604):raise ValueError('Review runtime holdings schema before publishing this version')
+ # v607 retains the v604 StakeInfo API and implementation. The eight
+ # storage layouts match at finalized blocks 9833941 and 9842349.
+ if runtime not in (484, 490, 494, 495, 497, 508, 601, 602, 603, 604, 607):raise ValueError('Review runtime holdings schema before publishing this version')
  timestamp=int(c.query('Timestamp','Now',block_hash=h).value)
  registrations={int(k.value):int(v.value) for k,v in c.query_map('SubtensorModule','NetworkRegisteredAt',block_hash=h)}
  active=sorted(sn for sn in registrations if sn>0)
