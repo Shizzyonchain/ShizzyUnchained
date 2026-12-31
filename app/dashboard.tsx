@@ -16,7 +16,7 @@ import registrations from "./data/market-registrations.json";
 import { registrationHistory, registrationCandles, firstAvailableBucket } from "./lib/registration-history";
 import { SubnetShorts } from "./subnet-shorts";
 import { SubnetHeatMap } from "./subnet-heat-map";
-import { currencyReturns, type FxPoint, type ReturnHistory } from "./lib/currency-returns";
+import { currencyReturns, type FxPoint, type FxHistory, type ReturnHistory } from "./lib/currency-returns";
 import { mergeFxHistory } from "./lib/merge-fx-history";
 import { compareLiquidation, liquidationExplanation, liquidationPercent } from "./lib/liquidation";
 import { taoHeadsCommunity } from "./lib/community";
@@ -352,7 +352,7 @@ export function Dashboard({
   initialRows = [],
   initialTaoUsd = 0,
   initialTaoQuote = null,
-  initialDollarHistory = [],
+  initialDollarHistory = { data: [] },
   initialChart,
   initialCurrency = "usd",
   initialInterval = "1d",
@@ -363,7 +363,7 @@ export function Dashboard({
   initialRows?: ScreenerRow[];
   initialTaoUsd?: number;
   initialTaoQuote?: TaoQuote | null;
-  initialDollarHistory?: FxPoint[];
+  initialDollarHistory?: FxHistory;
   initialChart?: number | "tao";
   initialCurrency?: "usd" | "tao";
   initialInterval?: string;
@@ -384,14 +384,16 @@ export function Dashboard({
   const fxFresh = quoteFresh(taoQuote, fxNow);
   const [sourceRows, setRows] = useState<ScreenerRow[]>(serverRows);
   const rawRows = useMemo(() => sourceRows.map(row => registrationHistory(row, registrations)), [sourceRows]);
-  const [dollarHistory, setDollarHistory] = useState<FxPoint[]>(initialDollarHistory);
+  const [dollarHistory, setDollarHistory] = useState<FxPoint[]>(initialDollarHistory.data);
+  const [dailyFallback, setDailyFallback] = useState(initialDollarHistory.dailyFallback);
   const rows = useMemo(() => rawRows.map(row => {
     const data = { ...row, name: row.name?.trim() || "Unknown" };
     if (!snapshotIsFresh(Date.parse(row.time || ""), fxNow)) {
       return { ...data, change_10m: undefined, change_1h: undefined, change_24h: undefined, change_7d: undefined };
     }
-    return currencyReturns(data, currency, dollarHistory);
-  }), [rawRows, currency, dollarHistory, fxNow]);
+    return currencyReturns(data, currency, dollarHistory, dailyFallback);
+  }), [rawRows, currency, dollarHistory, dailyFallback, fxNow]);
+  const usingDailyBackup = rows.some(row => "dailyFxSource" in row && row.dailyFxSource === "kraken");
   const [dataState, setDataState] = useState<"loading" | "live" | "stale" | "error">(
     "loading",
   );
@@ -628,9 +630,10 @@ export function Dashboard({
         const response = await fetch("/api/tao-history", { signal: AbortSignal.timeout(10_000) });
         if (!response.ok) return;
         const payload = await response.json();
-        if (!cancelled && Array.isArray(payload.data)) setDollarHistory(previous => {
-          return mergeFxHistory(previous, payload.data);
-        });
+        if (!cancelled && Array.isArray(payload.data)) {
+          setDollarHistory(previous => mergeFxHistory(previous, payload.data));
+          setDailyFallback(payload.dailyFallback);
+        }
       } catch { /* Missing or stale rates render as unavailable, never as TAO returns. */ }
       finally { refreshing = false; }
     };
@@ -1118,6 +1121,11 @@ export function Dashboard({
       />
 
       {view === "screener" && <LivestreamBanner />}
+      {usingDailyBackup && !chartPage && (view === "screener" || view === "bubbles") && (
+        <p className="panel" style={{ padding: "0.6rem 1rem", fontSize: "0.875rem" }}>
+          Where Coinbase has a gap, 24h dollar changes use Kraken’s TAO price at both ends of the day.
+        </p>
+      )}
 
       {view === "screener" ? (
         <>

@@ -1,9 +1,23 @@
 import "server-only";
-import type { FxPoint } from "./currency-returns";
-import { recentFxTrades } from "./recent-fx-trades";
+import { rateAt, type FxHistory, type FxPoint } from "./currency-returns";
+import { krakenFxTrades, recentFxTrades } from "./recent-fx-trades";
 import { completeCandleWindow } from "./candle-history";
 
-export async function getTaoHistory(): Promise<FxPoint[]> {
+async function dailyTradePair(now: number): Promise<FxHistory["dailyFallback"]> {
+  const anchor = Math.floor((now - 86400) / 300) * 300;
+  const pair = await Promise.all([true, false].map(async historical => {
+    const url = new URL("https://api.kraken.com/0/public/Trades?pair=TAOUSD");
+    const start = historical ? anchor - 600 : now - 600;
+    if (historical) url.searchParams.set("since", String(start) + "000000000");
+    const response = await fetch(url, { next: { revalidate: historical ? 300 : 10 }, signal: AbortSignal.timeout(2500) });
+    if (!response.ok) throw new Error("TAO/USD trade history unavailable");
+    return krakenFxTrades(await response.json(), start, historical ? anchor + 360 : Date.now() / 1000);
+  }));
+  if (pair.some(window => !window.length)) return undefined;
+  return { source: "kraken", data: pair.flat() };
+}
+
+export async function getTaoHistory(): Promise<FxHistory> {
   const now = Math.floor(Date.now() / 60_000) * 60;
   // Small, cacheable one-minute windows cover current, 10m, 1h, 24h and 7d
   // comparisons without fetching seven days of minute candles on every request.
@@ -35,5 +49,10 @@ export async function getTaoHistory(): Promise<FxPoint[]> {
   for (const result of results) {
     if (result.status === "fulfilled") for (const point of result.value) points.set(point.time, point);
   }
-  return [...points.values()].sort((a, b) => a.time - b.time);
+  const data = [...points.values()].sort((a, b) => a.time - b.time);
+  // Allow for screener snapshots lagging the request by a few minutes.
+  const gap = [0, 60, 120, 180, 240, 300].some(lag => !rateAt(data, now - 86400 - lag));
+  if (!gap) return { data };
+  const dailyFallback = await dailyTradePair(now).catch(() => undefined);
+  return { data, dailyFallback };
 }
