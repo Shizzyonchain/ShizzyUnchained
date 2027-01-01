@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "checkedAt": "2027-01-01T15:30:19.504070+00:00",
+  "checkedAt": "2027-01-01T15:41:26.863439+00:00",
   "coverageStart": "2026-12-31T15:15:00Z",
   "coverageEnd": "2027-01-01T15:15:00Z",
   "dailyWorkflowComplete": false,
@@ -1103,6 +1103,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "mining",
+      "consequence": "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
+      "evidence": "CliqueAI release, How the timer and score reset work",
+      "scope": "SN83",
+      "uncertainty": "One-time reset at each validator’s first start with version 0.0.18 or later. Rollout across the network remains unconfirmed.",
+      "adjacentRatingReason": "The change affects how every competing computer earns its score. Each judge switches over separately."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "competition",
       "consequence": "SN25 UR sets a January 1 start for rewards in places with few users",
       "evidence": "UR notice, Published terms",
@@ -1184,6 +1193,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "mining",
+      "consequence": "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+      "evidence": "Fugal release, How the scoring broke and what changed",
+      "scope": "SN70",
+      "uncertainty": "Release confirmed. No estimate of lost rewards or claim that all validators have upgraded.",
+      "adjacentRatingReason": "The fix protects the chance to earn a reward. The release notes don’t say how many payouts, if any, miners missed."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "emissions",
       "consequence": "SN78 Sentinel gives its owner a bigger share of rewards",
       "evidence": "Sentinel transaction, Tensia alert, Verified split",
@@ -1207,6 +1225,8 @@
       "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
       "SN25 UR sets a January 1 start for rewards in places with few users",
       "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+      "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+      "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
       "SN111 Claims puts SayGM back in its budget",
       "SN78 Sentinel gives its owner a bigger share of rewards",
       "SN35 TTedu spends 100 TAO to buy and burn 5,409 tokens",
@@ -1256,7 +1276,7 @@
     {
       "id": "outlet:alphagap",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "outlet:tao-com",
@@ -1903,7 +1923,7 @@
     {
       "id": "subnet:51",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.299656+00:00"
     },
     {
       "id": "subnet:64",
@@ -1948,7 +1968,7 @@
     {
       "id": "subnet:28",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.751335+00:00"
     },
     {
       "id": "subnet:110",
@@ -1973,7 +1993,7 @@
     {
       "id": "subnet:11",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:34",
@@ -2018,7 +2038,7 @@
     {
       "id": "subnet:114",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:107",
@@ -2078,7 +2098,7 @@
     {
       "id": "subnet:61",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.842420+00:00"
     },
     {
       "id": "subnet:14",
@@ -2093,7 +2113,7 @@
     {
       "id": "subnet:83",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:77",
@@ -2148,7 +2168,7 @@
     {
       "id": "subnet:25",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.388994+00:00"
     },
     {
       "id": "subnet:33",
@@ -2168,7 +2188,7 @@
     {
       "id": "subnet:2",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.202949+00:00"
     },
     {
       "id": "subnet:97",
@@ -2248,7 +2268,7 @@
     {
       "id": "subnet:42",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:90",
@@ -2368,7 +2388,7 @@
     {
       "id": "subnet:127",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:52.124211+00:00"
     },
     {
       "id": "subnet:31",
@@ -2378,7 +2398,7 @@
     {
       "id": "subnet:26",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:123",
@@ -2523,7 +2543,7 @@
     {
       "id": "subnet:76",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:32:51.660768+00:00"
     },
     {
       "id": "subnet:140",
@@ -2538,7 +2558,7 @@
     {
       "id": "subnet:70",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
     },
     {
       "id": "subnet:132",
@@ -3238,13 +3258,15 @@
     }
   ],
   "additionalReview": {
-    "checkedAt": "2027-01-01T15:30:19.504070+00:00",
+    "checkedAt": "2027-01-01T15:41:26.863439+00:00",
     "initialCutoff": "2027-01-01T15:15:00Z",
     "stories": [
       "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
       "SN2 DaniLabs lets Mac owners test its AI software at home",
-      "SN51 Lium fixes a billing problem when one graphics card fails"
+      "SN51 Lium fixes a billing problem when one graphics card fails",
+      "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+      "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade"
     ],
-    "status": "The SN11 release came after the morning cutoff. Its latest available statement at 10:29 a.m. Eastern was for period 27283, ending at block 9849512. This statement used the earlier rules. Lium was found during review of the previous week. The DaniLabs kit is for testing."
+    "status": "Fugal and CliqueAI released changes on January 1. Adoption across all validators is unconfirmed. TrajectoryRL statement 27284 covers work through 10:15 a.m. Eastern, before the release. Previous Lium and DaniLabs checks stand."
   }
 }

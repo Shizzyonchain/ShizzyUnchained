@@ -197,7 +197,7 @@
       "updates": [
         {
           "headline": "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
-          "summary": "TrajectoryRL pays people who supply computing power for AI work. On Friday morning, the team released software that supports a much smaller payout pool for those providers.\n\nUnder the old rules, the full reward budget goes into the pool before deductions. Under the proposed rules, for every 100 tokens in that budget, providers would share 10 based on how much computing power they supplied and for how long. The other 90 would go back to the subnet owner’s account for recycling.\n\nHas the switch happened? The new software accepts both sets of rules. When we checked at 10:29 a.m. Eastern, the latest payment statement we could see still used the old rules. It covered a period that ended at 9:03 a.m., before the software came out. We’ll need a later statement to confirm when payouts change.",
+          "summary": "TrajectoryRL pays people who supply computing power for AI work. On Friday morning, the team released software that supports a much smaller payout pool for those providers.\n\nUnder the old rules, the full reward budget goes into the pool before deductions. Under the proposed rules, for every 100 tokens in that budget, providers would share 10 based on how much computing power they supplied and for how long. The other 90 would go back to the subnet owner’s account for recycling.\n\nWe still haven’t confirmed a change in payouts. At 10:38 a.m. Eastern, the latest payment statement showed the old rules. It covered work through 10:15 a.m., about five minutes before the team released the update.",
           "rating": 3,
           "ratingReason": "Providers can now see how much of the reward budget they would share under the new rules. The timing still needs confirmation.",
           "importance": "medium",
@@ -382,7 +382,35 @@
     {
       "netuid": 83,
       "name": "CliqueAI",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
+          "summary": "Imagine two people taking the same timed test. One gets the questions right away. The other spends the first ten seconds waiting for the file to download. Under CliqueAI’s old rules, the second person had ten fewer seconds to solve the problem.\n\nOn this subnet, computers compete to find the largest group in a network where every member connects directly to every other member. In the January 1 update, each computer gets a locked copy of the puzzle in advance. The clock starts when it gets the key to open it.\n\nEach judge, called a validator, starts every miner’s score at zero the first time it runs the update. That gives miners a fresh start under the same timing rules. After that, restarting the software keeps the new scores.",
+          "rating": 3,
+          "ratingReason": "The change affects how every competing computer earns its score. Each judge switches over separately.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "CliqueAI release",
+              "url": "https://github.com/toptensor/CliqueAI/releases/tag/v0.0.18"
+            },
+            {
+              "label": "How the timer and score reset work",
+              "url": "https://github.com/toptensor/CliqueAI/blob/v0.0.18/docs/mechanism.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining",
+            "consequence": "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
+            "evidence": "CliqueAI release, How the timer and score reset work",
+            "scope": "SN83",
+            "uncertainty": "One-time reset at each validator’s first start with version 0.0.18 or later. Rollout across the network remains unconfirmed.",
+            "adjacentRatingReason": "The change affects how every competing computer earns its score. Each judge switches over separately."
+          }
+        }
+      ]
     },
     {
       "netuid": 23,
@@ -1095,7 +1123,35 @@
     {
       "netuid": 70,
       "name": "Fugal",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+          "summary": "Fugal runs a contest to see who can build the best software for choosing an AI model. A simple question might go to a cheap model. A tough one might be worth paying more to answer.\n\nTo earn a reward, a competitor has to beat the best single model available in the test. Fugal says its software could lose track of which model that was. Once older test results expired, no model had enough scores to qualify. Without that comparison, the contest could end with no winner. The software would then destroy the tokens set aside for those prizes.\n\nOn January 1, Fugal released a fix that keeps the original test results in the count. If no model qualifies, the software can keep using the previous model as the one to beat, as long as it’s still available. The people running the tests need to update their software. Miners can keep using what they have.",
+          "rating": 3,
+          "ratingReason": "The fix protects the chance to earn a reward. The release notes don’t say how many payouts, if any, miners missed.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "Fugal release",
+              "url": "https://github.com/fugal-ai/fugal-subnet/releases/tag/validator-v0.17.4"
+            },
+            {
+              "label": "How the scoring broke and what changed",
+              "url": "https://github.com/fugal-ai/fugal-subnet/blob/validator-v0.17.4/CHANGELOG.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining",
+            "consequence": "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+            "evidence": "Fugal release, How the scoring broke and what changed",
+            "scope": "SN70",
+            "uncertainty": "Release confirmed. No estimate of lost rewards or claim that all validators have upgraded.",
+            "adjacentRatingReason": "The fix protects the chance to earn a reward. The release notes don’t say how many payouts, if any, miners missed."
+          }
+        }
+      ]
     },
     {
       "netuid": 57,
@@ -1411,6 +1467,8 @@
     "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
     "SN25 UR sets a January 1 start for rewards in places with few users",
     "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+    "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
+    "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
     "SN111 Claims puts SayGM back in its budget",
     "SN78 Sentinel gives its owner a bigger share of rewards",
     "SN35 TTedu spends 100 TAO to buy and burn 5,409 tokens",
