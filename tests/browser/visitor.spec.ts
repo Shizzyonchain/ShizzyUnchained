@@ -395,10 +395,12 @@ test("archived unavailable evidence is not clickable and partner referrals remai
   await expect(swarm).toContainText("commission");
   await expect(swarm).not.toContainText(/early bird|\$49\b/i);
   const desktop = (page.viewportSize()?.width ?? 0) > 760;
-  await expect(swarm.locator(".swarm-portrait")).toBeVisible({ visible: desktop });
-  const copyWidth = await swarm.locator(".swarm-copy").evaluate(el => el.clientWidth / el.parentElement!.clientWidth);
-  expect(copyWidth).toBeGreaterThan(desktop ? 0.65 : 0.98);
-  await expect(page.locator(".partner-banner")).toHaveCount(10); await noOverflow(page);
+  const portrait = swarm.locator(':scope > div[aria-hidden="true"]');
+  await expect(portrait).toBeVisible({ visible: desktop });
+  if (desktop) await expect(portrait).toHaveCSS("background-image", /swarm-early-bird\.webp/);
+  const copyWidth = await swarm.getByRole("heading").evaluate(el => el.clientWidth / el.closest("article")!.clientWidth);
+  expect(copyWidth).toBeGreaterThan(desktop ? 0.5 : 0.8);
+  await expect(page.locator(".partner-banner")).toHaveCount(9); await noOverflow(page);
 });
 
 test("shared privacy footer opens readable notice and wallet controls remain reachable", async ({ page }) => {

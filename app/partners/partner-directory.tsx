@@ -1,4 +1,5 @@
 import Image from "next/image";
+import swarm from "./swarm.module.css";
 import yidReferral from "./yid-referral.json";
 import styles from "./yid-referral.module.css";
 
@@ -114,13 +115,13 @@ export function PartnerDirectory() { return (
           </div>
           <div className="partner-grid">
             {partners.map((partner, index) => partner.plans ? (
-              <article id={partner.key} className="partner-banner swarm-feature" key={partner.key} aria-labelledby="swarm-title">
-                <div className="swarm-portrait" aria-hidden="true" />
-                <div className="swarm-copy">
+              <article id={partner.key} className={swarm.card} key={partner.key} aria-labelledby="swarm-title">
+                <div className={swarm.portrait} aria-hidden="true" />
+                <div className={swarm.copy}>
                   <span>{partner.kicker}</span>
                   <h2 id="swarm-title">{partner.name}</h2>
                   <p>{partner.description}</p>
-                  <div className="swarm-plans">
+                  <div className={swarm.plans}>
                     {partner.plans.map(plan => (
                       <a key={plan.label} href={plan.href} target="_blank" rel="sponsored noopener noreferrer">
                         <span>{plan.label} <b>{plan.price}</b></span>
