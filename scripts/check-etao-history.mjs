@@ -1,10 +1,11 @@
 import fs from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
+import {historyThroughBlockTime} from '../app/lib/etao-history.mjs';
 
 export function historyCheck(data, now=Date.now()) {
  const full=data.eventReview;
  const indexed=data.indexedReview;
- const reviewedThrough=indexed?.throughTime ?? full?.throughTime ?? full?.checkedAt;
+ const reviewedThrough=historyThroughBlockTime(full,indexed);
  const time=typeof reviewedThrough==='number'?reviewedThrough:Date.parse(reviewedThrough??'');
  const stale=!Number.isFinite(time)||time>now||now-time>24*3600000;
  return {checkedAt:new Date(now).toISOString(),status:stale?'REPAIR_REQUIRED':'RECENTLY_REVIEWED',

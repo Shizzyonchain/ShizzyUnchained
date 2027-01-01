@@ -1,5 +1,6 @@
 import "server-only";
 import { getCache } from "@vercel/functions";
+import { historyThroughBlockTime } from "./etao-history.mjs";
 import seed from "../data/etao.json";
 import { ss58 } from "./child-hotkey-storage";
 import { decodeEmission, decodeGammaEmission, gammaEmissionPrefix, type GammaAllocation, emissionPrefix, observationIsResolved, type EmissionObservation } from "./etao";
@@ -21,7 +22,7 @@ export async function getEtaoSnapshot(): Promise<EtaoSnapshot> {
 }
 export async function getEtaoPageData() {
   const data = await getEtaoSnapshot();
-  const historyThrough = data.indexedReview?.throughTime ?? data.eventReview.throughTime;
+  const historyThrough = historyThroughBlockTime(data.eventReview, data.indexedReview);
   return {
     data, historyThrough,
     stale: Date.now() - Date.parse(data.checkedAt) > 30 * 60_000,

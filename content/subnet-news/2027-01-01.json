@@ -153,6 +153,41 @@
             "uncertainty": "The longer limit cannot tell us who will win.",
             "adjacentRatingReason": "Every competing team now has three times as long to train an entry."
           }
+        },
+        {
+          "headline": "SN120 Affine cuts its burn rate to set aside 10% for Lium",
+          "summary": "Affine is going to burn fewer of its new tokens so it can pay for computing power from Lium. That’s Subnet 51, where teams can rent the powerful graphics cards they use to train AI.\n\nUntil this morning, Affine burned 65 of every 100 new tokens. At 10:50 a.m. Eastern on January 1, it cut that to 55. It now sets aside the other 10 for Gamma credits it can use on Lium.\n\nThe teams training AI still split 25 tokens. The people checking their work and everyone staking with them still share 10. The owner’s share stays at zero.\n\nThat’s the new budget. We’d need a separate payment record to say how much it actually spent.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "Affine funded the new budget entirely by reducing the share it burns. The shares for miners and stakers stayed the same.",
+          "sources": [
+            {
+              "label": "Affine transaction",
+              "url": "https://taostats.io/extrinsic/9850048-0013?network=finney"
+            },
+            {
+              "label": "Verified split",
+              "url": "https://shizzyunchained.com/evidence/2027-01-01-etao-full-9850107.json"
+            },
+            {
+              "label": "Lium GPU rentals",
+              "url": "https://lium.io/"
+            },
+            {
+              "label": "eTAO changes",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "emissions",
+            "consequence": "SN120 Affine cuts its burn rate to set aside 10% for Lium",
+            "evidence": "Affine transaction, Verified split, Lium GPU rentals, eTAO changes",
+            "scope": "SN120",
+            "uncertainty": "A budget for SN51 does not by itself establish usage or revenue.",
+            "adjacentRatingReason": "Affine funded the new budget entirely by reducing the share it burns. The shares for miners and stakers stayed the same."
+          }
         }
       ]
     },
@@ -1425,7 +1460,7 @@
     },
     {
       "headline": "Subnet registrations and deregistrations",
-      "summary": "Bittensor added a new subnet at 8:02 a.m. Eastern on January 1. The owner put up about 104.69 TAO to register SN147. The slot was still unnamed when we checked.\n\nThat brings the network to 147 active subnets. We found one new registration, no removals and no reused slots in the 7,213 blocks we reviewed.",
+      "summary": "Bittensor added a new subnet at 8:02 a.m. Eastern on January 1. The owner put up about 104.69 TAO to register SN147. The slot was still unnamed when we checked.\n\nThat brings the network to 147 active subnets. We found one new registration, no removals and no reused slots in the 7,577 blocks we reviewed.",
       "importance": "informational",
       "status": "verified",
       "rating": 2,
@@ -1449,7 +1484,7 @@
         },
         {
           "label": "Last block",
-          "url": "https://taostats.io/block/9849743"
+          "url": "https://taostats.io/block/9850107"
         }
       ],
       "ratingAssessment": {
@@ -1465,7 +1500,7 @@
     },
     {
       "headline": "Burns review",
-      "summary": "Five subnets burned their own tokens 30 times between 9:46 a.m. Eastern on December 31 and 9:49 a.m. on January 1. A burn takes those tokens out of circulation for good. We counted burns of at least 100 tokens each.\n\nThe biggest was TTedu’s purchase and burn of about 5,409 tokens, covered above. That counts once. SN114 bitts.io burned about 2,774 of its tokens, SN31 rec4ll burned 900, SN8 Vanta burned about 596 and SN141 TensorArx burned about 464.\n\nEach subnet has its own token. A thousand tokens on one subnet can be worth a different amount than a thousand on another.",
+      "summary": "We counted 32 burns across five subnets between 9:46 a.m. Eastern on December 31 and 11:02 a.m. on January 1. A burn takes tokens out of circulation for good. Each burn had to take out at least 100 tokens on its own to make this list.\n\nThe biggest was TTedu’s purchase and burn of about 5,409 tokens. That counts once. Over the same period, SN114 bitts.io burned about 2,913 of its tokens, SN31 rec4ll burned 900, SN8 Vanta burned about 708 and SN141 TensorArx burned about 464.\n\nEach subnet has its own token. A thousand tokens on one subnet can be worth a different amount than a thousand on another.",
       "importance": "informational",
       "status": "verified",
       "rating": 2,
@@ -1473,7 +1508,7 @@
       "sources": [
         {
           "label": "Burn records",
-          "url": "https://shizzyunchained.com/evidence/2027-01-01-subnet-events.json"
+          "url": "https://shizzyunchained.com/evidence/2027-01-01-subnet-events-9850107.json"
         },
         {
           "label": "TTedu transaction",
@@ -1498,6 +1533,7 @@
     "SN60 Bitsec reviews the software Bittensor used before the theft",
     "SN71 Leadpoet plans to let sales teams run Poet-1 on their own computers",
     "SN120 Affine triples the time miners get to train their AI",
+    "SN120 Affine cuts its burn rate to set aside 10% for Lium",
     "SN105 Beam lets viewers tip a host and pin a message for $5",
     "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
     "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",

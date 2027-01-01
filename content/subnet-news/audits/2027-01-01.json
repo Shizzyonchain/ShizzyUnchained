@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "checkedAt": "2027-01-01T15:52:37.627942+00:00",
+  "checkedAt": "2027-01-01T16:08:15.121748+00:00",
   "coverageStart": "2026-12-31T15:15:00Z",
   "coverageEnd": "2027-01-01T15:15:00Z",
   "dailyWorkflowComplete": false,
@@ -915,38 +915,39 @@
   "chainReviews": {
     "etao": {
       "status": "DONE",
-      "checkedAt": "2027-01-01T15:15:01.318853+00:00",
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00",
       "fromBlock": 9842531,
-      "toBlock": 9849743,
-      "hash": "0x2d43cda6f268f0d5fa2afe8e5cf3a4e9a576f5b8a5fde78ffdb7da231df78c62",
-      "throughTime": "2027-01-01T14:49:12+00:00",
+      "toBlock": 9850107,
+      "hash": "0x5b396ddef7bc88b932e291631a6142b48055c3f219bb2a75ed44b9a2cf02de19",
+      "throughTime": "2027-01-01T16:02:00+00:00",
       "archiveUpdated": true,
       "gaps": [],
-      "evidence": "public/evidence/2027-01-01-etao-full-9849743.json",
-      "priorSegment": "public/evidence/2027-01-01-etao-full-9849508.json",
-      "newsDisposition": "Two changes for SN78 and SN111. Paired Gamma changes were counted once."
+      "evidence": "public/evidence/2027-01-01-etao-full-9850107.json",
+      "priorSegment": "public/evidence/2027-01-01-etao-full-9849743.json",
+      "newsDisposition": "SN78, SN111 and SN120 changed. The two Affine allocation events belong to one transaction."
     },
     "burns": {
       "status": "DONE",
-      "checkedAt": "2027-01-01T15:15:01.318853+00:00",
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00",
       "fromBlock": 9842531,
-      "toBlock": 9849743,
-      "hash": "0x2d43cda6f268f0d5fa2afe8e5cf3a4e9a576f5b8a5fde78ffdb7da231df78c62",
-      "throughTime": "2027-01-01T14:49:12+00:00",
+      "toBlock": 9850107,
+      "hash": "0x5b396ddef7bc88b932e291631a6142b48055c3f219bb2a75ed44b9a2cf02de19",
+      "throughTime": "2027-01-01T16:02:00+00:00",
       "archiveUpdated": true,
       "gaps": [],
-      "evidence": "public/evidence/2027-01-01-subnet-events.json",
-      "newsDisposition": "30 qualifying burns including the one matching purchase for SN35."
+      "evidence": "public/evidence/2027-01-01-subnet-events-9850107.json",
+      "newsDisposition": "32 qualifying burns. SN8 and SN114 are in the updated totals. The SN120 split concerns future tokens and does not count as a transaction burn.",
+      "priorSegment": "public/evidence/2027-01-01-subnet-events.json"
     }
   },
   "registrationReview": {
     "heading": "Subnet registrations and deregistrations",
     "fromBlock": 9842531,
-    "toBlock": 9849743,
-    "hash": "0x2d43cda6f268f0d5fa2afe8e5cf3a4e9a576f5b8a5fde78ffdb7da231df78c62",
-    "blocks": 7213,
+    "toBlock": 9850107,
+    "hash": "0x5b396ddef7bc88b932e291631a6142b48055c3f219bb2a75ed44b9a2cf02de19",
+    "blocks": 7577,
     "startUTC": "2026-12-31T14:46:48+00:00",
-    "endUTC": "2027-01-01T14:49:12+00:00",
+    "endUTC": "2027-01-01T16:02:00+00:00",
     "registered": 1,
     "deregistered": 0,
     "reregistered": 0,
@@ -1219,6 +1220,15 @@
       "scope": "SN78",
       "uncertainty": "An individual staker’s earnings also depend on how many tokens the subnet receives.",
       "adjacentRatingReason": "The change shifts five of every 100 new tokens away from validators and their stakers."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "emissions",
+      "consequence": "SN120 Affine cuts its burn rate to set aside 10% for Lium",
+      "evidence": "Affine transaction, Verified split, Lium GPU rentals, eTAO changes",
+      "scope": "SN120",
+      "uncertainty": "A budget for SN51 does not by itself establish usage or revenue.",
+      "adjacentRatingReason": "Affine funded the new budget entirely by reducing the share it burns. The shares for miners and stakers stayed the same."
     }
   ],
   "editorialReview": {
@@ -1231,6 +1241,7 @@
       "SN60 Bitsec reviews the software Bittensor used before the theft",
       "SN71 Leadpoet plans to let sales teams run Poet-1 on their own computers",
       "SN120 Affine triples the time miners get to train their AI",
+      "SN120 Affine cuts its burn rate to set aside 10% for Lium",
       "SN105 Beam lets viewers tip a host and pin a message for $5",
       "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
       "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
@@ -1935,7 +1946,7 @@
     {
       "id": "subnet:51",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T15:32:51.299656+00:00"
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00"
     },
     {
       "id": "subnet:64",
@@ -1950,7 +1961,7 @@
     {
       "id": "subnet:8",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00"
     },
     {
       "id": "subnet:53",
@@ -1965,7 +1976,7 @@
     {
       "id": "subnet:120",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00"
     },
     {
       "id": "subnet:9",
@@ -2050,7 +2061,7 @@
     {
       "id": "subnet:114",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T15:41:26.863439+00:00"
+      "checkedAt": "2027-01-01T16:08:15.121748+00:00"
     },
     {
       "id": "subnet:107",
@@ -3270,7 +3281,7 @@
     }
   ],
   "additionalReview": {
-    "checkedAt": "2027-01-01T15:52:37.627942+00:00",
+    "checkedAt": "2027-01-01T16:08:15.121748+00:00",
     "initialCutoff": "2027-01-01T15:15:00Z",
     "stories": [
       "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
@@ -3278,8 +3289,16 @@
       "SN51 Lium fixes a billing problem when one graphics card fails",
       "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
       "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
-      "SN136 Livedreams gives its only prize to the AI that ranked second"
+      "SN136 Livedreams gives its only prize to the AI that ranked second",
+      "SN120 Affine cuts its burn rate to set aside 10% for Lium"
     ],
-    "status": "Fugal and CliqueAI released changes on January 1. Adoption across all validators is unconfirmed. TrajectoryRL statement 27284 covers work through 10:15 a.m. Eastern, before the release. Previous Lium and DaniLabs checks stand. Livedreams round one closed at block 9842799. Its winning miner and burn account match the reward split observed at block 9850039."
+    "status": "Fugal and CliqueAI released changes on January 1. Adoption across all validators is unconfirmed. TrajectoryRL statement 27284 covers work through 10:15 a.m. Eastern, before the release. Previous Lium and DaniLabs checks stand. Livedreams round one closed at block 9842799. Its winning miner and burn account match the reward split observed at block 9850039. Follow-up review through block 9850107 at 11:02 a.m. Eastern. Affine added an allocation for Lium. Proxy execution succeeded and the balances in the split add to 100%. No use or change in individual yield inferred. Registration and burn totals updated through the same block.",
+    "chainUpdate": {
+      "through": "2027-01-01T16:02:00+00:00",
+      "block": 9850107,
+      "observedAt": "2027-01-01T16:08:15.121748+00:00",
+      "transaction": "9850048-0013",
+      "effect": "The change took ten percentage points from burn. Validator rewards stayed at 10%, including any applicable Root share within that limit. Historical yields reflect earlier periods."
+    }
   }
 }

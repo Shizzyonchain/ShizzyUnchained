@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2027-01-01T14:50:57.442709+00:00",
-  "block": 9849743,
-  "hash": "0x2d43cda6f268f0d5fa2afe8e5cf3a4e9a576f5b8a5fde78ffdb7da231df78c62",
-  "chainTime": 1798814952000,
+  "checkedAt": "2027-01-01T16:04:54.323010+00:00",
+  "block": 9850107,
+  "hash": "0x5b396ddef7bc88b932e291631a6142b48055c3f219bb2a75ed44b9a2cf02de19",
+  "chainTime": 1798819320000,
   "runtime": 608,
   "source": "Opentensor archive RPC",
   "weights": {
@@ -840,7 +840,7 @@
       "10625324586456701732"
     ],
     "120": [
-      "11990383647911208447",
+      "10145709240540253286",
       "0",
       "0",
       "1844674407370955264",
@@ -5763,6 +5763,38 @@
         }
       ],
       "evidence": "/evidence/2027-01-01-etao-full-9849508.json"
+    },
+    {
+      "netuid": 120,
+      "block": 9850048,
+      "hash": "0xae89a98e3b615b07b6d082b565177760a9caaaa2b6470cefb27edd12f1a883de",
+      "timestamp": 1798818612000,
+      "extrinsic": 13,
+      "eventIndex": 395,
+      "name": "Affine",
+      "registrationBlock": 5749344,
+      "before": [
+        "11990383647911208447",
+        "0",
+        "0",
+        "1844674407370955264",
+        "4611686018427387904"
+      ],
+      "after": [
+        "10145709240540253286",
+        "0",
+        "0",
+        "1844674407370955264",
+        "4611686018427387904"
+      ],
+      "beforeGamma": [],
+      "afterGamma": [
+        {
+          "netuid": 51,
+          "weight": "1844674407370955161"
+        }
+      ],
+      "evidence": "/evidence/2027-01-01-etao-full-9850107.json"
     }
   ],
   "names": {
@@ -6046,15 +6078,15 @@
   },
   "eventReview": {
     "fromBlock": 9326442,
-    "toBlock": 9849743,
-    "finalizedHash": "0x2d43cda6f268f0d5fa2afe8e5cf3a4e9a576f5b8a5fde78ffdb7da231df78c62",
-    "checkedAt": "2027-01-01T14:50:57.442709+00:00",
-    "eventCount": 147,
+    "toBlock": 9850107,
+    "finalizedHash": "0x5b396ddef7bc88b932e291631a6142b48055c3f219bb2a75ed44b9a2cf02de19",
+    "checkedAt": "2027-01-01T16:04:54.323010+00:00",
+    "eventCount": 148,
     "method": "Every finalized block inspected over contiguous archived reviews, including intermediate/reversed changes. Reviewed runtime definitions, positive decoding controls and per-block runtime checks retained. Historical allocation and registration labels preserved.",
     "gaps": [],
     "historyLimit": "This complete interval starts at block 9326442. No complete-event claim is made for earlier history.",
-    "evidence": "/evidence/2027-01-01-etao-full-9849743.json",
-    "throughTime": 1798814952000
+    "evidence": "/evidence/2027-01-01-etao-full-9850107.json",
+    "throughTime": 1798819320000
   },
   "lifecycleResets": [
     {
@@ -6216,6 +6248,12 @@
       {
         "netuid": 51,
         "weight": "922337203685477581"
+      }
+    ],
+    "120": [
+      {
+        "netuid": 51,
+        "weight": "1844674407370955161"
       }
     ],
     "136": [
