@@ -1103,7 +1103,43 @@
     {
       "netuid": 136,
       "name": "Livedreams",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN136 Livedreams gives its only prize to the AI that ranked second",
+          "summary": "Six AI models competed in Livedreams’ first video call contest. The judges asked each model to follow directions on camera and checked things like whether its face moved naturally as it spoke.\n\nThe model at the top of the scoreboard earned nothing. Its closest rival had entered first. To take the lead, the later entry had to win by a wide margin or show a clear advantage across the same ten calls. Its average score was higher, but it missed both tests. The earlier entry won.\n\nEven the winner earned only about 1.2% of the tokens set aside for miners. It struggled to perform the actions the judges requested, and Livedreams capped rewards for the opening round. The team lists the rest of the tokens as burned.\n\nEntries closed on December 31. By January 1, Bittensor’s public records showed the winning account getting a share of rewards. The next round closes at block 9,864,399, expected around January 3.",
+          "rating": 3,
+          "ratingReason": "The first results show what it takes to get paid. A high average alone can leave a later entrant empty-handed.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "LiveCam results",
+              "url": "https://subnet.livedreams.ai/miners"
+            },
+            {
+              "label": "First round scores",
+              "url": "https://arena.livedreams.ai/windows/1/leaderboard.json"
+            },
+            {
+              "label": "Winning model’s report card",
+              "url": "https://arena.livedreams.ai/windows/1/report_cards/5DcaoXjaUQDtDCjEDmo7w7wznygxTEN8WkRGMyKUXN58QKoc.json"
+            },
+            {
+              "label": "How Livedreams breaks ties",
+              "url": "https://github.com/livedreams-sn/livedreams/blob/main/docs/scoring-policy.md"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining",
+            "consequence": "SN136 Livedreams gives its only prize to the AI that ranked second",
+            "evidence": "LiveCam results, First round scores, Winning model’s report card, How Livedreams breaks ties",
+            "scope": "SN136",
+            "uncertainty": "Round one reward allocation. The date of the next cutoff depends on block production.",
+            "adjacentRatingReason": "The first results show what it takes to get paid. A high average alone can leave a later entrant empty-handed."
+          }
+        }
+      ]
     },
     {
       "netuid": 76,
@@ -1466,6 +1502,7 @@
     "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
     "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
     "SN25 UR sets a January 1 start for rewards in places with few users",
+    "SN136 Livedreams gives its only prize to the AI that ranked second",
     "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
     "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
     "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",

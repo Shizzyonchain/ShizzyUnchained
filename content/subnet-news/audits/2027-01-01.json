@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "checkedAt": "2027-01-01T15:41:26.863439+00:00",
+  "checkedAt": "2027-01-01T15:52:37.627942+00:00",
   "coverageStart": "2026-12-31T15:15:00Z",
   "coverageEnd": "2027-01-01T15:15:00Z",
   "dailyWorkflowComplete": false,
@@ -789,11 +789,13 @@
       },
       {
         "netuid": 136,
-        "outcome": "excluded",
-        "reason": "LiveDreams public homepage, no usable repo in identity. No verified new release or incident in hand. Do not infer a catalyst.",
+        "outcome": "covered",
+        "reason": "Livedreams published the first round results. No connection to the market move has been established.",
         "sources": [
           "https://taostats.io/subnets/136",
-          "https://livedreams.ai"
+          "https://livedreams.ai",
+          "https://subnet.livedreams.ai/miners",
+          "https://arena.livedreams.ai/windows/1/leaderboard.json"
         ]
       },
       {
@@ -887,8 +889,8 @@
     },
     {
       "netuid": 136,
-      "outcome": "pending",
-      "reason": "LiveDreams public homepage, no usable repo in identity. No verified new release or incident in hand. Do not infer a catalyst.",
+      "outcome": "covered",
+      "reason": "Livedreams published the first round results. No connection to the market move has been established.",
       "causalityEstablished": false
     },
     {
@@ -1194,6 +1196,15 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "mining",
+      "consequence": "SN136 Livedreams gives its only prize to the AI that ranked second",
+      "evidence": "LiveCam results, First round scores, Winning model’s report card, How Livedreams breaks ties",
+      "scope": "SN136",
+      "uncertainty": "Round one reward allocation. The date of the next cutoff depends on block production.",
+      "adjacentRatingReason": "The first results show what it takes to get paid. A high average alone can leave a later entrant empty-handed."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "mining",
       "consequence": "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
       "evidence": "Fugal release, How the scoring broke and what changed",
       "scope": "SN70",
@@ -1224,6 +1235,7 @@
       "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
       "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
       "SN25 UR sets a January 1 start for rewards in places with few users",
+      "SN136 Livedreams gives its only prize to the AI that ranked second",
       "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
       "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
       "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
@@ -1240,21 +1252,21 @@
     ]
   },
   "inventory": {
-    "IN_PROGRESS": 383,
+    "IN_PROGRESS": 381,
     "BLOCKED": 67,
     "MISSING": 146,
-    "DONE": 6
+    "DONE": 8
   },
   "grokReview": [
     {
       "id": "grok:discovery",
-      "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T14:50:35.140674+00:00"
+      "status": "DONE",
+      "checkedAt": "2027-01-01T15:45:46.435131+00:00"
     },
     {
       "id": "grok:attention",
-      "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T14:50:35.165993+00:00"
+      "status": "DONE",
+      "checkedAt": "2027-01-01T15:45:46.435131+00:00"
     },
     {
       "id": "grok:omissions",
@@ -2538,7 +2550,7 @@
     {
       "id": "subnet:136",
       "status": "IN_PROGRESS",
-      "checkedAt": "2027-01-01T08:37:24.685243+00:00"
+      "checkedAt": "2027-01-01T15:52:37.627942+00:00"
     },
     {
       "id": "subnet:76",
@@ -3258,15 +3270,16 @@
     }
   ],
   "additionalReview": {
-    "checkedAt": "2027-01-01T15:41:26.863439+00:00",
+    "checkedAt": "2027-01-01T15:52:37.627942+00:00",
     "initialCutoff": "2027-01-01T15:15:00Z",
     "stories": [
       "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
       "SN2 DaniLabs lets Mac owners test its AI software at home",
       "SN51 Lium fixes a billing problem when one graphics card fails",
       "SN70 Fugal fixes a scoring problem that could leave every miner unpaid",
-      "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade"
+      "SN83 CliqueAI takes downloads off the clock and resets miner scores on upgrade",
+      "SN136 Livedreams gives its only prize to the AI that ranked second"
     ],
-    "status": "Fugal and CliqueAI released changes on January 1. Adoption across all validators is unconfirmed. TrajectoryRL statement 27284 covers work through 10:15 a.m. Eastern, before the release. Previous Lium and DaniLabs checks stand."
+    "status": "Fugal and CliqueAI released changes on January 1. Adoption across all validators is unconfirmed. TrajectoryRL statement 27284 covers work through 10:15 a.m. Eastern, before the release. Previous Lium and DaniLabs checks stand. Livedreams round one closed at block 9842799. Its winning miner and burn account match the reward split observed at block 9850039."
   }
 }
