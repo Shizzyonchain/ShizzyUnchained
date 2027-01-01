@@ -394,6 +394,10 @@ test("archived unavailable evidence is not clickable and partner referrals remai
   }
   await expect(swarm).toContainText("commission");
   await expect(swarm).not.toContainText(/early bird|\$49\b/i);
+  const desktop = (page.viewportSize()?.width ?? 0) > 760;
+  await expect(swarm.locator(".swarm-portrait")).toBeVisible({ visible: desktop });
+  const copyWidth = await swarm.locator(".swarm-copy").evaluate(el => el.clientWidth / el.parentElement!.clientWidth);
+  expect(copyWidth).toBeGreaterThan(desktop ? 0.65 : 0.98);
   await expect(page.locator(".partner-banner")).toHaveCount(10); await noOverflow(page);
 });
 

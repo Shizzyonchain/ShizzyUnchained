@@ -115,6 +115,7 @@ export function PartnerDirectory() { return (
           <div className="partner-grid">
             {partners.map((partner, index) => partner.plans ? (
               <article id={partner.key} className="partner-banner swarm-feature" key={partner.key} aria-labelledby="swarm-title">
+                <div className="swarm-portrait" aria-hidden="true" />
                 <div className="swarm-copy">
                   <span>{partner.kicker}</span>
                   <h2 id="swarm-title">{partner.name}</h2>
