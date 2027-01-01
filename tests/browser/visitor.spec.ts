@@ -380,7 +380,20 @@ test("archived unavailable evidence is not clickable and partner referrals remai
   await kraken.scrollIntoViewIfNeeded();
   await expect.poll(() => kraken.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
   await expect(page.locator('.partner-note')).toContainText('commission or referral reward');
-  await expect(page.locator('a[href="https://whop.com/swarmai/shizzyearlybird/"]')).toBeVisible();
+  const swarm = page.getByRole("article", { name: "Swarm Inner Circle" });
+  await expect(swarm.getByRole("link")).toHaveCount(2);
+  await expect(page.locator('a[href*="whop.com/"]')).toHaveCount(2);
+  for (const [name, href] of [
+    ["Monthly $69.99", "https://whop.com/checkout/plan_tdbMr6iww3bwi?a=lilacmatrix7d"],
+    ["Yearly $670", "https://whop.com/checkout/plan_eLm8VcX0aVA9t?a=lilacmatrix7d"],
+  ]) {
+    const plan = swarm.getByRole("link", { name, exact: true });
+    await expect(plan).toBeVisible();
+    await expect(plan).toHaveAttribute("href", href);
+    await expect(plan).toHaveAttribute("rel", /sponsored/);
+  }
+  await expect(swarm).toContainText("commission");
+  await expect(swarm).not.toContainText(/early bird|\$49\b/i);
   await expect(page.locator(".partner-banner")).toHaveCount(10); await noOverflow(page);
 });
 

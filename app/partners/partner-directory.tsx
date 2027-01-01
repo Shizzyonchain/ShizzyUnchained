@@ -5,11 +5,13 @@ import styles from "./yid-referral.module.css";
 const partners = [
   {
     key: "swarm",
-    name: "Swarm",
-    kicker: "AI crypto trading community · Shizzy Early Bird",
-    description: "Join Shizzy Unchained’s Swarm community for TAO and AI crypto market research, trade updates, watchlists, and weekly live calls. View the early-bird offer and current availability on Whop.",
-    href: "https://whop.com/swarmai/shizzyearlybird/",
-    cta: "View early-bird offer",
+    name: "Swarm Inner Circle",
+    kicker: "Shizzy Unchained × Swarm",
+    description: "Get my TAO watchlist, live trade alerts, custom AI tools and weekly calls with experienced traders.",
+    plans: [
+      { label: "Monthly", price: "$69.99", href: "https://whop.com/checkout/plan_tdbMr6iww3bwi?a=lilacmatrix7d" },
+      { label: "Yearly", price: "$670", href: "https://whop.com/checkout/plan_eLm8VcX0aVA9t?a=lilacmatrix7d" },
+    ],
   },
   {
     key: "yid",
@@ -111,23 +113,23 @@ export function PartnerDirectory() { return (
             <p>Research smarter, protect your assets, strengthen your privacy, and put your TAO to work with handpicked products from across the ecosystem.</p>
           </div>
           <div className="partner-grid">
-            {partners.map((partner, index) => partner.key === "swarm" ? (
-              <a id="swarm" className="partner-banner swarm-feature" href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name} aria-label="Swarm: view Shizzy’s early-bird offer on Whop">
-                <Image src="/partners/swarm-early-bird.webp" alt="Swarm with Shizzy Unchained: live trade alerts, custom AI tools, my watch list, weekly live calls, and trade with veterans. Early bird $49, reduced from $99." width={1672} height={941} sizes="100vw" priority />
-                <div className="swarm-mobile-copy">
-                  <span className="swarm-mobile-kicker">Shizzy Unchained × Swarm</span>
-                  <h2>SWARM</h2>
-                  <ul>
-                    <li>Live Trade Alerts</li>
-                    <li>Custom AI Tools</li>
-                    <li>My Watch List</li>
-                    <li>Weekly Live Calls</li>
-                    <li>Trade With Veterans</li>
-                  </ul>
-                  <div className="swarm-mobile-price"><span>Early bird</span> <del>$99</del> <strong>$49</strong></div>
-                  <span className="swarm-mobile-cta">View early-bird offer ↗</span>
+            {partners.map((partner, index) => partner.plans ? (
+              <article id={partner.key} className="partner-banner swarm-feature" key={partner.key} aria-labelledby="swarm-title">
+                <div className="swarm-copy">
+                  <span>{partner.kicker}</span>
+                  <h2 id="swarm-title">{partner.name}</h2>
+                  <p>{partner.description}</p>
+                  <div className="swarm-plans">
+                    {partner.plans.map(plan => (
+                      <a key={plan.label} href={plan.href} target="_blank" rel="sponsored noopener noreferrer">
+                        <span>{plan.label} <b>{plan.price}</b></span>
+                        <span aria-hidden="true">↗</span>
+                      </a>
+                    ))}
+                  </div>
+                  <small>I may earn a commission if you join through these links.</small>
                 </div>
-              </a>
+              </article>
             ) : partner.key === "yid" ? (
               <article id="yid" className={styles.card} key={partner.key}>
                 <div className={styles.copy}>
@@ -146,9 +148,7 @@ export function PartnerDirectory() { return (
               <a id={partner.key} className={`partner-banner ${partner.key}`} href={partner.href} target="_blank" rel="sponsored noreferrer" key={partner.name}>
                 <div className="partner-number">{String(index + 1).padStart(2, "0")}</div>
                 <div className="partner-logo" aria-hidden="true">
-                  {partner.key === "swarm" ? (
-                    <span>Swarm</span>
-                  ) : partner.key === "alphachaser" ? (
+                  {partner.key === "alphachaser" ? (
                     <>
                       <Image src="/partners/alphachaser.svg" alt="" width={44} height={44} unoptimized />
                       <span>AlphaChaser.</span>
