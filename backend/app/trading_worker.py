@@ -39,9 +39,11 @@ log = logging.getLogger("shizzy.trading")
 # Finney skipped 605. Versions 606 and 607 change wallet authorization
 # without changing the trade records, units or routing rules.
 # Evidence: public/evidence/2026-12-31-trade-runtime-review.json.
+# v608 restricts contract creation. Trade events and routing are unchanged.
+# Evidence: public/evidence/2027-01-01-trade-runtime-review.json.
 REVIEWED_TRADE_RUNTIMES = frozenset({
     484, 486, 488, 490, 494, 495, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 600, 601, 602, 603, 604,
-    606, 607,
+    606, 607, 608,
 })
 
 
