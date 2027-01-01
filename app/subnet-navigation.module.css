@@ -1,0 +1,53 @@
+/* On phones only the section shortcuts stay pinned as the chart scrolls. */
+.toolbar { display: contents; }
+.projects {
+  display: flex;
+  align-items: center;
+  height: auto;
+  gap: 6px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  padding: 0 0 8px;
+}
+.toolbar .projects a {
+  display: inline-flex;
+  flex: none;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #484848;
+  color: #eee;
+  font: 600 12px/1.3 Arial, sans-serif;
+  white-space: nowrap;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.toolbar .projects a.website { background: #fff; border-color: #fff; color: #101010; font-weight: 700; }
+.toolbar .projects a:hover { background: #282828; color: white; border-color: #888; }
+.toolbar .projects a.website:hover { background: #dedede; color: #111; }
+.toolbar .projects a:focus-visible { outline: 3px solid #409aff; outline-offset: -3px; }
+@media (max-width: 700px) {
+  .projects { gap: 4px; }
+  .toolbar .projects a { padding-inline: 9px; }
+}
+@media (min-width: 1150px) {
+  .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    position: sticky;
+    top: 120px;
+    z-index: 8;
+    background: #090909;
+    border-block: 1px solid #303030;
+    padding-block: 6px;
+    margin-bottom: 12px;
+  }
+  :global(.market-modal) .toolbar { position: static; }
+  .projects { max-width: 48%; padding: 0 14px 0 0; border-right: 1px solid #333; }
+  .toolbar .projects a { min-height: 40px; }
+  .toolbar :global(.subnet-research-nav) { flex: 1; min-width: 0; position: static; border: 0; padding: 0; margin: 0; }
+}

@@ -21,6 +21,8 @@ import { mergeFxHistory } from "./lib/merge-fx-history";
 import { compareLiquidation, liquidationExplanation, liquidationPercent } from "./lib/liquidation";
 import { taoHeadsCommunity } from "./lib/community";
 import { SubnetNewsPanel } from "./subnet-news-panel";
+import { SubnetNavigation } from "./subnet-navigation";
+import { discordUrl } from "./lib/subnet-project-links";
 import { WalletHistory, clearWalletHistoryCache } from "./wallet-history";
 import { SubnetYield } from "./subnet-yield";
 import { SubnetMarketSnapshot } from "./subnet-market-snapshot";
@@ -220,16 +222,6 @@ type ChartHistory = { data: Candle[]; savedAt: number; method: string; done?: bo
 const candleCache = new Map<string, ChartHistory>();
 const candleRequests = new Map<string, Promise<ChartHistory>>();
 const portfolioColors = ["#16d9c4", "#ffb547", "#ff5d73", "#64748b", "#36d66b", "#ff8a4c", "#173766", "#c7e85b", "#40b8ff"];
-
-const safeProjectUrl = (value?: string) => {
-  if (!value) return undefined;
-  try {
-    const url = new URL(value.startsWith("http://") || value.startsWith("https://") ? value : `https://${value}`);
-    return url.protocol === "https:" || url.protocol === "http:" ? url.href : undefined;
-  } catch {
-    return undefined;
-  }
-};
 
 function decodeCompactCandles(rows: unknown[]): Candle[] {
   return rows.flatMap((row) => {
@@ -739,6 +731,7 @@ export function Dashboard({
     : (sortDirection === "desc" ? Number(b[sort] ?? 0) - Number(a[sort] ?? 0) : Number(a[sort] ?? 0) - Number(b[sort] ?? 0))), [rows, query, sort, sortDirection]);
   const hasMarketData = rows.length > 0;
   const active = rows.find((r) => r.netuid === selected) || rows[0];
+  const discordHandle = !showTaoChart && !discordUrl(active?.discord) && active?.discord?.trim();
   const portfolioAssets = useMemo(() => {
     const assets = new Map<string, PortfolioAsset>();
     const add = (key: string, netuid: number | null, name: string, symbol: string, alpha: number, taoValue: number, address: string) => {
@@ -1273,7 +1266,7 @@ export function Dashboard({
                             </div>
                           </div>
                           <>
-                              {!showTaoChart && <nav className="subnet-research-nav" aria-label="Subnet sections"><a href="#subnet-price-chart">Chart</a><a href="#subnet-market-snapshot">Market snapshot ↓</a><a href="#subnet-owner-activity">Owner activity ↓</a><a href="#subnet-recent-news">Recent news ↓</a><a className="subnet-flow-link" href={`https://taoflows.app/flows?subnets=${selected}`} target="_blank" rel="noopener noreferrer" aria-label={`View SN${selected} buys and sells on TaoFlows (opens in a new tab)`}>TaoFlows ↗</a></nav>}
+                              {!showTaoChart && <SubnetNavigation subnet={active} netuid={selected} />}
                               <div id="subnet-price-chart" tabIndex={-1}>
                               <TradingChart firstBucket={firstBucket} assetOptions={[{ value: "tao", label: "TAO · Bittensor" }, ...rawRows.filter(row => row.netuid > 0).sort((a,b) => a.netuid-b.netuid).map(row => ({ value: String(row.netuid), label: `SN${row.netuid} · ${row.name || "Unknown"}` }))]} onAssetChange={asset => asset === "tao" ? openTaoChart() : openSubnetChart(Number(asset))} onLoadEarlier={loadEarlierHistory} earlierLoading={earlierHistory.key === requestedChartKey && earlierHistory.loading} earlierDone={earlierHistory.key === requestedChartKey && earlierHistory.done} earlierError={earlierHistory.key === requestedChartKey ? earlierHistory.error : ""} historySession={requestedChartKey} historicalDate={chartDate} onHistoryDate={setChartDate} assetLabel={showTaoChart ? "TAO · Bittensor" : `SN${selected} · ${active?.name || "Unknown"}`} drawingId={showTaoChart ? "tao" : `sn${selected}`} onCurrencyChange={showTaoChart ? undefined : setCurrency} volumeAvailable={chartData.method !== "provider-node" && chartData.method !== "taostats-price" && chartData.method !== "extended-price"} volumeUnit={chartData.method === "taostats-alpha" ? "alpha" : "TAO"} key={showTaoChart ? "tao" : selected} appearance={appearance} bars={chartBars} currency={chartCurrency} timeframe={timeframe} onTimeframeChange={setTimeframe} loading={chartLoading} error={chartError} note={firstBucket ? "Only complete post-registration intervals are eligible" : chartNote} onRetry={() => { candleCache.delete(`${showTaoChart ? "tao" : selected}:${timeframe}${chartDate === null ? "" : `:${chartDate}`}`); candleCache.delete(`tao:${timeframe}${chartDate === null ? "" : `:${chartDate}`}`); setChartRetry(value => value + 1); }} />
                               </div>
@@ -1302,28 +1295,12 @@ export function Dashboard({
                                   {active.description ? <p>{active.description}</p> : <p className="metadata-empty">The subnet owner has not published a description on-chain yet.</p>}
                                   {active.additional && <details className="subnet-metadata-details"><summary>Full project metadata &amp; links</summary><p className="project-additional">{active.additional}</p></details>}
                                 </div>
-                                <div className="project-links">
-                                  {safeProjectUrl(active.website) && (
-                                    <a href={safeProjectUrl(active.website)} target="_blank" rel="noopener noreferrer">
-                                      Website ↗
-                                    </a>
-                                  )}
-                                  {safeProjectUrl(active.github_repo) && (
-                                    <a href={safeProjectUrl(active.github_repo)} target="_blank" rel="noopener noreferrer">
-                                      GitHub ↗
-                                    </a>
-                                  )}
-                                  {safeProjectUrl(active.discord) && (
-                                    <a href={safeProjectUrl(active.discord)} target="_blank" rel="noopener noreferrer">
-                                      Discord ↗
-                                    </a>
-                                  )}
-                                  {active.contact && (
-                                    <span>
-                                      Contact <b>{active.contact}</b>
-                                    </span>
-                                  )}
-                                </div>
+                                {(active.contact || discordHandle) && (
+                                  <div className="project-links">
+                                    {discordHandle && <span>Discord <b>{discordHandle}</b></span>}
+                                    {active.contact && <span>Contact <b>{active.contact}</b></span>}
+                                  </div>
+                                )}
                               </div>
                           )}
                           {!showTaoChart && active && <SubnetOwner key={active.netuid} netuid={active.netuid} />}

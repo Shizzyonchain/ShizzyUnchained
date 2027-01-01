@@ -177,6 +177,23 @@ test("market search, clear and chart navigation retain useful chart controls", a
   await search(page).fill("SN51");
   await page.getByRole("link", { name: "Smoke Lium SN51", exact: true }).click();
   await expect(page).toHaveURL(/\/charts\/51/);
+  const projects = page.getByRole("navigation", { name: "Subnet project links" });
+  const firstLink = projects.getByRole("link").first();
+  await expect(firstLink).toHaveAccessibleName("Website ↗");
+  await expect(firstLink).toBeInViewport({ ratio: 0.95 });
+  await expect(firstLink).toHaveAttribute("href", "https://lium.example/");
+  await expect(firstLink).toHaveAttribute("target", "_blank");
+  await expect(firstLink).toHaveAttribute("rel", "noopener noreferrer");
+  await expect(projects.getByRole("link", { name: "GitHub ↗" })).toHaveAttribute("href", "https://github.com/example/lium");
+  await expect(projects.getByRole("link", { name: "Discord ↗" })).toHaveAttribute("href", "https://discord.gg/example");
+  await expect(projects.getByRole("link", { name: "Docs ↗" })).toHaveAttribute("href", "https://docs.lium.example/");
+  await expect(projects.getByRole("link", { name: "X ↗" })).toHaveAttribute("href", "https://x.com/test_lium");
+  const sections = page.getByRole("navigation", { name: "Subnet sections" });
+  const websiteBox = (await firstLink.boundingBox())!;
+  const chartBox = (await sections.getByRole("link", { name: "Chart", exact: true }).boundingBox())!;
+  if (isMobile) expect(websiteBox.y + websiteBox.height).toBeLessThanOrEqual(chartBox.y);
+  else expect(Math.abs(websiteBox.y - chartBox.y)).toBeLessThan(3);
+  await expect(sections.getByRole("link", { name: /TaoFlows/ })).toHaveAttribute("href", "https://taoflows.app/flows?subnets=51");
   await expect(page.locator(".chart-plot canvas").first()).toBeVisible();
   await expect(page.locator(".chart-empty")).toHaveCount(0);
   await expect(page.locator(".trading-chart-host")).toHaveAttribute("aria-label", /[1-9]\d* sampled intervals/);
@@ -731,6 +748,15 @@ test("owner activity exposes a month and separates verified burns from trading",
  await panel.getByRole("group",{name:"Owner activity period",exact:true}).getByRole("button",{name:"30D",exact:true}).click();
  await expect(panel.getByText("Last 30 days",{exact:true})).toBeVisible();await expect(panel.getByText("300 α or more",{exact:true}).first()).toBeVisible();await expect(panel.getByText("+400 α",{exact:true}).first()).toBeVisible();await expect(panel).toContainText("partial history");await expect(panel).toContainText("Burns through");
  await noOverflow(page);
+});
+
+test("charts without project links keep section jumps and the TAO chart has neither", async ({ page }) => {
+  await page.goto("/charts/52");
+  await expect(page.getByRole("navigation", { name: "Subnet sections" })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Subnet project links" })).toHaveCount(0);
+  await page.goto("/charts/tao");
+  await expect(page.getByRole("heading", { name: "Bittensor", exact: true })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: /^Subnet (sections|project links)$/ })).toHaveCount(0);
 });
 
 test("subnet research stays compact and preserves advanced metrics without extra owner requests",async({page})=>{
