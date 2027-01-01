@@ -4,7 +4,35 @@
     {
       "netuid": 51,
       "name": "lium.io",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN51 Lium fixes a billing problem when one graphics card fails",
+          "summary": "Lium lets people rent computers with several graphics cards to run AI jobs. A fault in the memory of one card could stop billing for the entire machine, even while the renter kept using the others.\n\nImagine renting a machine with eight cards and losing one. Under the fix Lium released on December 31, billing can continue for the seven that still work if the failed card qualifies for a credit. That way, the provider can still get paid for the computing power the renter is using.\n\nThe developers tested the calculations. They said those tests didn’t cover billing and provider notifications together on a connected machine.",
+          "rating": 2,
+          "ratingReason": "This fixes a specific billing problem for people who rent out multi-card machines.",
+          "importance": "informational",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "Lium release",
+              "url": "https://github.com/Datura-ai/lium-io/releases/tag/executor-v1.242"
+            },
+            {
+              "label": "Billing change and tests",
+              "url": "https://github.com/Datura-ai/lium-io/pull/2765"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product",
+            "consequence": "SN51 Lium fixes a billing problem when one graphics card fails",
+            "evidence": "Lium release, Billing change and tests",
+            "scope": "SN51",
+            "uncertainty": "A software release is not evidence of the amount billed to any individual customer.",
+            "adjacentRatingReason": "This fixes a specific billing problem for people who rent out multi-card machines."
+          }
+        }
+      ]
     },
     {
       "netuid": 64,
@@ -166,7 +194,43 @@
     {
       "netuid": 11,
       "name": "TrajectoryRL",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+          "summary": "TrajectoryRL pays people who supply computing power for AI work. On Friday morning, the team released software that supports a much smaller payout pool for those providers.\n\nUnder the old rules, the full reward budget goes into the pool before deductions. Under the proposed rules, for every 100 tokens in that budget, providers would share 10 based on how much computing power they supplied and for how long. The other 90 would go back to the subnet owner’s account for recycling.\n\nHas the switch happened? The new software accepts both sets of rules. When we checked at 10:29 a.m. Eastern, the latest payment statement we could see still used the old rules. It covered a period that ended at 9:03 a.m., before the software came out. We’ll need a later statement to confirm when payouts change.",
+          "rating": 3,
+          "ratingReason": "Providers can now see how much of the reward budget they would share under the new rules. The timing still needs confirmation.",
+          "importance": "medium",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "SN11 release",
+              "url": "https://github.com/trajectoryRL/trajectoryRL/releases/tag/v1.1.0"
+            },
+            {
+              "label": "When the change applies",
+              "url": "https://github.com/trajectoryRL/trajectoryRL/commit/b1fc5aaca78f6ce053c0c0fb1e1e06649bc61a68"
+            },
+            {
+              "label": "How the team splits rewards",
+              "url": "https://github.com/hanlinai/stator/pull/18"
+            },
+            {
+              "label": "Latest payment statement",
+              "url": "https://provider.stator.io/api/subnet/v1/tempo/latest"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining",
+            "consequence": "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+            "evidence": "SN11 release, When the change applies, How the team splits rewards, Latest payment statement",
+            "scope": "SN11",
+            "uncertainty": "Software support alone does not establish when the new split takes effect.",
+            "adjacentRatingReason": "Providers can now see how much of the reward budget they would share under the new rules. The timing still needs confirmation."
+          }
+        }
+      ]
     },
     {
       "netuid": 34,
@@ -416,7 +480,35 @@
     {
       "netuid": 2,
       "name": "DaniLabs",
-      "updates": []
+      "updates": [
+        {
+          "headline": "SN2 DaniLabs lets Mac owners test its AI software at home",
+          "summary": "If you own a Mac with an Apple chip, you can now try the software DaniLabs uses to run AI jobs. Its new test kit includes a way to check whether your Mac can generate a short video of a red bicycle crossing a sunny street.\n\nThere’s a practical catch. DaniLabs says you’ll need macOS 14 or newer and about 280 gigabytes of free storage for both models. That’s more space than an entire 256 GB drive.\n\nThe test runs on your own machine. You won’t receive jobs from customers or earn rewards for running it. DaniLabs says it still needs to check which computers can handle that work reliably.",
+          "rating": 2,
+          "ratingReason": "Mac owners can try the software now. Paid customer work is still closed to these testers.",
+          "importance": "informational",
+          "status": "verified",
+          "sources": [
+            {
+              "label": "DaniLabs Mac release",
+              "url": "https://github.com/DaniLabsAI/subnet/releases/tag/miner-mac-3f04f97a6fe14b203fea55b9ecfbda1330194662"
+            },
+            {
+              "label": "DaniLabs on SN2",
+              "url": "https://github.com/DaniLabsAI/subnet"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "mining",
+            "consequence": "SN2 DaniLabs lets Mac owners test its AI software at home",
+            "evidence": "DaniLabs Mac release, DaniLabs on SN2",
+            "scope": "SN2",
+            "uncertainty": "The release covers local tests only.",
+            "adjacentRatingReason": "Mac owners can try the software now. Paid customer work is still closed to these testers."
+          }
+        }
+      ]
     },
     {
       "netuid": 92,
@@ -1318,11 +1410,14 @@
     "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
     "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
     "SN25 UR sets a January 1 start for rewards in places with few users",
+    "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
     "SN111 Claims puts SayGM back in its budget",
     "SN78 Sentinel gives its owner a bigger share of rewards",
     "SN35 TTedu spends 100 TAO to buy and burn 5,409 tokens",
     "SN8 Vanta reports a $75,000 TAO purchase and outlines what comes next",
     "SN24 ms.computer takes in the most Gamma while Carbon handles the most payments",
+    "SN2 DaniLabs lets Mac owners test its AI software at home",
+    "SN51 Lium fixes a billing problem when one graphics card fails",
     "SN122 CookingTAO set January 1 for public testing. Can you get in yet?",
     "Subnet registrations and deregistrations",
     "Burns review"

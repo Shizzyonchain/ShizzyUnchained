@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "checkedAt": "2027-01-01T15:15:01.318853+00:00",
+  "checkedAt": "2027-01-01T15:30:19.504070+00:00",
   "coverageStart": "2026-12-31T15:15:00Z",
   "coverageEnd": "2027-01-01T15:15:00Z",
   "dailyWorkflowComplete": false,
@@ -748,12 +748,13 @@
     "decisions": [
       {
         "netuid": 11,
-        "outcome": "excluded",
-        "reason": "TrajectoryRL service page, no fresh dated commit. USD crossed the threshold early while TAO did not. No verified news behind the price.",
+        "outcome": "covered",
+        "reason": "SN11 software now supports a possible payout change. The release came after the earlier price move. The latest statement inspected used the earlier rules. No price cause established.",
         "sources": [
           "https://taostats.io/subnets/11",
           "https://trajrl.com",
-          "https://github.com/trajectoryRL/trajectoryRL"
+          "https://github.com/trajectoryRL/trajectoryRL",
+          "https://github.com/trajectoryRL/trajectoryRL/releases/tag/v1.1.0"
         ]
       },
       {
@@ -862,8 +863,8 @@
   "marketMoveInvestigations": [
     {
       "netuid": 11,
-      "outcome": "pending",
-      "reason": "TrajectoryRL service page, no fresh dated commit. USD crossed the threshold early while TAO did not. No verified news behind the price.",
+      "outcome": "covered",
+      "reason": "SN11 software now supports a possible payout change. The release came after the earlier price move. The latest statement inspected used the earlier rules. No price cause established.",
       "causalityEstablished": false
     },
     {
@@ -1049,6 +1050,15 @@
     {
       "rubricVersion": "2026-11-11",
       "claimType": "product",
+      "consequence": "SN51 Lium fixes a billing problem when one graphics card fails",
+      "evidence": "Lium release, Billing change and tests",
+      "scope": "SN51",
+      "uncertainty": "A software release is not evidence of the amount billed to any individual customer.",
+      "adjacentRatingReason": "This fixes a specific billing problem for people who rent out multi-card machines."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "product",
       "consequence": "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
       "evidence": "December 30 announcement, Chutes on privacy, Model and pricing",
       "scope": "SN64",
@@ -1075,6 +1085,15 @@
     },
     {
       "rubricVersion": "2026-11-11",
+      "claimType": "mining",
+      "consequence": "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+      "evidence": "SN11 release, When the change applies, How the team splits rewards, Latest payment statement",
+      "scope": "SN11",
+      "uncertainty": "Software support alone does not establish when the new split takes effect.",
+      "adjacentRatingReason": "Providers can now see how much of the reward budget they would share under the new rules. The timing still needs confirmation."
+    },
+    {
+      "rubricVersion": "2026-11-11",
       "claimType": "usage",
       "consequence": "SN24 ms.computer takes in the most Gamma while Carbon handles the most payments",
       "evidence": "All 478 payments, Service details, Gamma tracker",
@@ -1090,6 +1109,15 @@
       "scope": "SN25",
       "uncertainty": "The start time is an estimate. No payout has been confirmed.",
       "adjacentRatingReason": "Providers in quieter markets can compete for a reward even when local usage is low."
+    },
+    {
+      "rubricVersion": "2026-11-11",
+      "claimType": "mining",
+      "consequence": "SN2 DaniLabs lets Mac owners test its AI software at home",
+      "evidence": "DaniLabs Mac release, DaniLabs on SN2",
+      "scope": "SN2",
+      "uncertainty": "The release covers local tests only.",
+      "adjacentRatingReason": "Mac owners can try the software now. Paid customer work is still closed to these testers."
     },
     {
       "rubricVersion": "2026-11-11",
@@ -1178,20 +1206,23 @@
       "SN64 Chutes adds Qwen4-Max, with a privacy difference worth knowing",
       "SN32 ItsAI asks detectors to catch the words AI slipped into a human draft",
       "SN25 UR sets a January 1 start for rewards in places with few users",
+      "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
       "SN111 Claims puts SayGM back in its budget",
       "SN78 Sentinel gives its owner a bigger share of rewards",
       "SN35 TTedu spends 100 TAO to buy and burn 5,409 tokens",
       "SN8 Vanta reports a $75,000 TAO purchase and outlines what comes next",
       "SN24 ms.computer takes in the most Gamma while Carbon handles the most payments",
+      "SN2 DaniLabs lets Mac owners test its AI software at home",
+      "SN51 Lium fixes a billing problem when one graphics card fails",
       "SN122 CookingTAO set January 1 for public testing. Can you get in yet?",
       "Subnet registrations and deregistrations",
       "Burns review"
     ]
   },
   "inventory": {
-    "IN_PROGRESS": 365,
-    "BLOCKED": 65,
-    "MISSING": 166,
+    "IN_PROGRESS": 383,
+    "BLOCKED": 67,
+    "MISSING": 146,
     "DONE": 6
   },
   "grokReview": [
@@ -1478,18 +1509,18 @@
     },
     {
       "id": "fund-person:chelsea-wei",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.183295+00:00"
     },
     {
       "id": "fund-person:olaf-carlson-wee",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.281805+00:00"
     },
     {
       "id": "fund-person:tekin-salimi",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.541859+00:00"
     },
     {
       "id": "fund-person:mike-grantis",
@@ -1538,13 +1569,13 @@
     },
     {
       "id": "fund-person:brian-estes",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.368696+00:00"
     },
     {
       "id": "fund-person:brian-dixon",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.455652+00:00"
     },
     {
       "id": "fund-person:david-garcia",
@@ -1603,18 +1634,18 @@
     },
     {
       "id": "fund-person:benoit-robert",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.628121+00:00"
     },
     {
       "id": "fund-person:anand-iyer",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:18:36.779991+00:00"
     },
     {
       "id": "fund-person:anthony-avedissian",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:18:36.870840+00:00"
     },
     {
       "id": "fund-person:andy-chang",
@@ -1623,13 +1654,13 @@
     },
     {
       "id": "fund-person:zach-pandl",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:18:36.603908+00:00"
     },
     {
       "id": "fund-person:michael-zhao",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:18:36.692447+00:00"
     },
     {
       "id": "fund-person:jordan-kotsopoulos",
@@ -1688,8 +1719,8 @@
     },
     {
       "id": "fund-person:evan-auyang",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.717255+00:00"
     }
   ],
   "fundReview": [
@@ -1812,28 +1843,28 @@
   "fundIdentityReview": [
     {
       "id": "fund-identity:arche-capital",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.806925+00:00"
     },
     {
       "id": "fund-identity:republic",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:37.895041+00:00"
     },
     {
       "id": "fund-identity:lvna-capital",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:38.329969+00:00"
     },
     {
       "id": "fund-identity:good-morning-holdings",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:38.417400+00:00"
     },
     {
       "id": "fund-identity:outliers-fund",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:17:38.504251+00:00"
     },
     {
       "id": "fund-identity:dna-fund",
@@ -1852,13 +1883,13 @@
     },
     {
       "id": "fund-identity:northtensor",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:24:15.314445+00:00"
     },
     {
       "id": "fund-identity:hack-vc",
-      "status": "MISSING",
-      "checkedAt": null
+      "status": "IN_PROGRESS",
+      "checkedAt": "2027-01-01T15:24:15.404510+00:00"
     }
   ],
   "partnerReview": [
@@ -2640,7 +2671,8 @@
     },
     {
       "id": "discord:3",
-      "status": "MISSING"
+      "status": "BLOCKED",
+      "checkedAt": "2027-01-01T15:24:15.497647+00:00"
     },
     {
       "id": "discord:28",
@@ -2680,7 +2712,8 @@
     },
     {
       "id": "discord:24",
-      "status": "MISSING"
+      "status": "BLOCKED",
+      "checkedAt": "2027-01-01T15:24:15.584295+00:00"
     },
     {
       "id": "discord:48",
@@ -3203,5 +3236,15 @@
       "id": "discord:147",
       "status": "MISSING"
     }
-  ]
+  ],
+  "additionalReview": {
+    "checkedAt": "2027-01-01T15:30:19.504070+00:00",
+    "initialCutoff": "2027-01-01T15:15:00Z",
+    "stories": [
+      "SN11 TrajectoryRL prepares to cut the miners’ share of rewards to 10%",
+      "SN2 DaniLabs lets Mac owners test its AI software at home",
+      "SN51 Lium fixes a billing problem when one graphics card fails"
+    ],
+    "status": "The SN11 release came after the morning cutoff. Its latest available statement at 10:29 a.m. Eastern was for period 27283, ending at block 9849512. This statement used the earlier rules. Lium was found during review of the previous week. The DaniLabs kit is for testing."
+  }
 }
