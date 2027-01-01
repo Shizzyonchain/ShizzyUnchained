@@ -1,0 +1,1644 @@
+{
+  "checkedAt": "2027-01-01T16:18:17.470137+00:00",
+  "source": "Opentensor archive RPC, finalized chain",
+  "scope": "Targeted check of 21 pending observations. We compared the registration, subnet identity and allocation at registration and at the closing snapshot. The separate full transaction review covers these intervals through block 9,850,107.",
+  "method": "An empty slot can return the default percentages. Registration height and the NetworkAdded event establish when the slot became active. We preserved the actual before and after values for the two replacements. A system event has no extrinsic result.",
+  "allocationEvidence": "/evidence/2027-01-01-etao-full-9850107.json",
+  "reviewed": [
+    {
+      "netuid": 35,
+      "fromBlock": 9485457,
+      "toBlock": 9485532,
+      "registrationBlock": 9485521,
+      "before": {
+        "block": 9485520,
+        "hash": "0xc768fb7b14efd8f151405a85508ec5a9ba46cd818598d2f328369e94cbb0dd9b",
+        "parentHash": "0xaf6f9b291ea2164b12e3551215d69ea03019f4f334f9cdf13e703b6a13155996",
+        "executionRuntime": 490,
+        "time": "2026-11-11T20:46:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [],
+        "url": "https://taostats.io/block/9485520"
+      },
+      "registration": {
+        "block": 9485521,
+        "hash": "0x3b0226c3a047f8ff24b7fca8005523ecfc6509855ede10fedef8a1e7e29c7cc4",
+        "parentHash": "0xc768fb7b14efd8f151405a85508ec5a9ba46cd818598d2f328369e94cbb0dd9b",
+        "executionRuntime": 490,
+        "time": "2026-11-11T20:46:36+00:00",
+        "registration": 9485521,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 218,
+            "extrinsic": null,
+            "name": "NetworkDissolveCleanupCompleted",
+            "attributes": {
+              "netuid": 35
+            },
+            "success": null,
+            "errors": []
+          },
+          {
+            "eventIndex": 288,
+            "extrinsic": null,
+            "name": "NetworkAdded",
+            "attributes": [
+              35,
+              1
+            ],
+            "success": null,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9485521"
+      },
+      "prior": {
+        "block": 9485519,
+        "hash": "0xaf6f9b291ea2164b12e3551215d69ea03019f4f334f9cdf13e703b6a13155996",
+        "parentHash": "0x13d07005f3a66ff894511f01cccd9f7668c308d4ebcb069d0fc333465c26ca4e",
+        "executionRuntime": 490,
+        "time": "2026-11-11T20:46:12+00:00",
+        "registration": 9046691,
+        "identity": "Jacob Robert Steeves",
+        "weights": [
+          "0",
+          "0",
+          "6087425544324152032",
+          "5534023222112865484",
+          "6825295307272534099"
+        ],
+        "gamma": [],
+        "events": [],
+        "url": "https://taostats.io/block/9485519"
+      },
+      "atClose": {
+        "block": 9485532,
+        "hash": "0x0f9ebfea4fc8946c9d1c5b84ecee501e0c58bb5aae7c396a0f2a384fe6f425b6",
+        "parentHash": "0xee15e8b992adc0550e10bf63f7dedceb176984f9429be06a95032f073c121e20",
+        "executionRuntime": 490,
+        "time": "2026-11-11T20:48:48+00:00",
+        "registration": 9485521,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9485532"
+      },
+      "classification": "replacement",
+      "reason": "The previous registration ended at block 9,485,520. The split reset to the default. The replacement registered one block later."
+    },
+    {
+      "netuid": 47,
+      "fromBlock": 9499857,
+      "toBlock": 9499932,
+      "registrationBlock": 9499920,
+      "before": {
+        "block": 9499919,
+        "hash": "0xc404319f64845fcc0a9fb77168ef5b58c83bfd09cb55bdba646745451114cf51",
+        "parentHash": "0x7ed9e604810912f8bbd98d676404cb4ecc1ee6103f60429c35e42286544230ae",
+        "executionRuntime": 490,
+        "time": "2026-11-13T20:46:12+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [],
+        "url": "https://taostats.io/block/9499919"
+      },
+      "registration": {
+        "block": 9499920,
+        "hash": "0x42cd19b21c3e04de491634bfc73ca447def353b5e22c2722b5d8b5eb87c58d4e",
+        "parentHash": "0xc404319f64845fcc0a9fb77168ef5b58c83bfd09cb55bdba646745451114cf51",
+        "executionRuntime": 490,
+        "time": "2026-11-13T20:46:24+00:00",
+        "registration": 9499920,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 201,
+            "extrinsic": null,
+            "name": "NetworkDissolveCleanupCompleted",
+            "attributes": {
+              "netuid": 47
+            },
+            "success": null,
+            "errors": []
+          },
+          {
+            "eventIndex": 271,
+            "extrinsic": null,
+            "name": "NetworkAdded",
+            "attributes": [
+              47,
+              1
+            ],
+            "success": null,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9499920"
+      },
+      "prior": {
+        "block": 9499918,
+        "hash": "0x7ed9e604810912f8bbd98d676404cb4ecc1ee6103f60429c35e42286544230ae",
+        "parentHash": "0x2d19f1f419c116909260b1e4593fdc5c0c203f3af339b823647f9c222a2d31f1",
+        "executionRuntime": 490,
+        "time": "2026-11-13T20:46:00+00:00",
+        "registration": 7340355,
+        "identity": "FG",
+        "weights": [
+          "0",
+          "0",
+          "3320413933267719290",
+          "2324289753287403503",
+          "12802040387154428822"
+        ],
+        "gamma": [],
+        "events": [],
+        "url": "https://taostats.io/block/9499918"
+      },
+      "atClose": {
+        "block": 9499932,
+        "hash": "0x4108d6604f0ae8ea4dd59bc0abaa8a5411809a1408e2dba42845b49d489cfd2a",
+        "parentHash": "0xffa29d75a366fce05345755d2118d2d27d4ce4a2c8e8b8d28d88452ebf4782ca",
+        "executionRuntime": 490,
+        "time": "2026-11-13T20:48:48+00:00",
+        "registration": 9499920,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9499932"
+      },
+      "classification": "replacement",
+      "reason": "The previous registration ended at block 9,499,919. The split reset to the default. The replacement registered one block later."
+    },
+    {
+      "netuid": 129,
+      "fromBlock": 9588330,
+      "toBlock": 9588405,
+      "registrationBlock": 9588339,
+      "before": {
+        "block": 9588338,
+        "hash": "0x0ec22dd90c6dedfecf965d97c2e0d0c9da46d92c9a78063e54e8cf1f392ce7a3",
+        "parentHash": "0xc7f5a05b0ef9284bad80a16d7ed2f7da417ab1f3203faa39ffb973b1c60f3878",
+        "executionRuntime": 497,
+        "time": "2026-11-26T03:35:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9588338"
+      },
+      "registration": {
+        "block": 9588339,
+        "hash": "0xabca6c614c41949de395223b6e65395880175ec3cb53e318c5ab8ee85f1dd4b7",
+        "parentHash": "0x0ec22dd90c6dedfecf965d97c2e0d0c9da46d92c9a78063e54e8cf1f392ce7a3",
+        "executionRuntime": 497,
+        "time": "2026-11-26T03:35:36.001000+00:00",
+        "registration": 9588339,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 290,
+            "extrinsic": 13,
+            "name": "NetworkAdded",
+            "attributes": [
+              129,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9588339"
+      },
+      "atClose": {
+        "block": 9588405,
+        "hash": "0x3d00027a28895f324195a40cd71239c687213e0ba7986f94e0452ba6f9d2f3c3",
+        "parentHash": "0x76a746cf8c4c50eef6ded9ae6847acf94005aacacfea332e5ad5827e56e1e6ae",
+        "executionRuntime": 497,
+        "time": "2026-11-26T03:48:48+00:00",
+        "registration": 9588339,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9588405"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,588,339."
+    },
+    {
+      "netuid": 130,
+      "fromBlock": 9602955,
+      "toBlock": 9603030,
+      "registrationBlock": 9602979,
+      "before": {
+        "block": 9602978,
+        "hash": "0xeac18912a4c394c27469081443690122eae90ad62778df96c7cf19cceb55ff5b",
+        "parentHash": "0x9a904677e3d4cd32df93fe0d37faaee4ae9e4e83ac0071af7830209d986679f2",
+        "executionRuntime": 497,
+        "time": "2026-11-28T04:23:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9602978"
+      },
+      "registration": {
+        "block": 9602979,
+        "hash": "0x2ee183318a326861a81b9c63aa73044ba17d48dd91b93bc93f17fde63e6dca7a",
+        "parentHash": "0xeac18912a4c394c27469081443690122eae90ad62778df96c7cf19cceb55ff5b",
+        "executionRuntime": 497,
+        "time": "2026-11-28T04:23:36+00:00",
+        "registration": 9602979,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 245,
+            "extrinsic": 7,
+            "name": "NetworkAdded",
+            "attributes": [
+              130,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9602979"
+      },
+      "atClose": {
+        "block": 9603030,
+        "hash": "0xd09265605460b6dd8727288f3e9f03f43f1af505512717b752bfbf8911a9c6e7",
+        "parentHash": "0x326f3163a78325cbabef32bb321ff2ac3820154102e4027f553094c582e36b95",
+        "executionRuntime": 497,
+        "time": "2026-11-28T04:33:48+00:00",
+        "registration": 9602979,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9603030"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,602,979."
+    },
+    {
+      "netuid": 131,
+      "fromBlock": 9619680,
+      "toBlock": 9619755,
+      "registrationBlock": 9619721,
+      "before": {
+        "block": 9619720,
+        "hash": "0x9e09db9bc374fc73a005a3893d5278f0b8b9699af49bd16a5fc2b2eb4ffaa75e",
+        "parentHash": "0xc862ba1e3befaec5f6bedd103dfedb07d0fce43d1c499331cd29a41f75dfc611",
+        "executionRuntime": 497,
+        "time": "2026-11-30T12:11:48+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9619720"
+      },
+      "registration": {
+        "block": 9619721,
+        "hash": "0x0eda743fd8cd961e2576e517c7f7d38ddae1dbeaa98cf07b4cbdb0bf4c18ae39",
+        "parentHash": "0x9e09db9bc374fc73a005a3893d5278f0b8b9699af49bd16a5fc2b2eb4ffaa75e",
+        "executionRuntime": 497,
+        "time": "2026-11-30T12:12:00+00:00",
+        "registration": 9619721,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 273,
+            "extrinsic": 23,
+            "name": "NetworkAdded",
+            "attributes": [
+              131,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9619721"
+      },
+      "atClose": {
+        "block": 9619755,
+        "hash": "0x371dd70fb9a18d45f4ec0633a9a0c21f6e9551eaac612c30b16277e207068037",
+        "parentHash": "0x6452a6c5aa2ed33165edb00dc88644bb3a366d32717253c1a08c95a2a0217911",
+        "executionRuntime": 497,
+        "time": "2026-11-30T12:18:48+00:00",
+        "registration": 9619721,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9619755"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,619,721."
+    },
+    {
+      "netuid": 132,
+      "fromBlock": 9633930,
+      "toBlock": 9634005,
+      "registrationBlock": 9633939,
+      "before": {
+        "block": 9633938,
+        "hash": "0x0a9d4b98dc3f9d95f24b5dee7d468725935a6d0c2b58802786a630381ad97f07",
+        "parentHash": "0xf8c774b7dcf34fae3bd12227ddf2dcfa85c9c16fc5c570125c50653a70724267",
+        "executionRuntime": 497,
+        "time": "2026-12-02T11:35:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9633938"
+      },
+      "registration": {
+        "block": 9633939,
+        "hash": "0x2c505103de6b909542437073bc017d5ea3a3c25bbffd0b755f75bda7330ae02d",
+        "parentHash": "0x0a9d4b98dc3f9d95f24b5dee7d468725935a6d0c2b58802786a630381ad97f07",
+        "executionRuntime": 497,
+        "time": "2026-12-02T11:35:36+00:00",
+        "registration": 9633939,
+        "identity": "kitani",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 247,
+            "extrinsic": 6,
+            "name": "NetworkAdded",
+            "attributes": [
+              132,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9633939"
+      },
+      "atClose": {
+        "block": 9634005,
+        "hash": "0xb30f903233096b1c097655d28d0c3cf556d036e66af1d35ebe4bcde7c7033468",
+        "parentHash": "0x941a74a8588b010f0314af02352d1366758d3cede5d61a12aaceadedfa4cf4f4",
+        "executionRuntime": 497,
+        "time": "2026-12-02T11:48:48+00:00",
+        "registration": 9633939,
+        "identity": "kitani",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9634005"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,633,939."
+    },
+    {
+      "netuid": 133,
+      "fromBlock": 9648096,
+      "toBlock": 9648171,
+      "registrationBlock": 9648116,
+      "before": {
+        "block": 9648115,
+        "hash": "0xfa228fd9873b265f5fbe13d53951f1c346699f55e9d95cd05579e23fdb47bd70",
+        "parentHash": "0x07bf8a1785dff25c8ad9d4b78b79716c2c2a2012b40dec932c707a711cec8143",
+        "executionRuntime": 498,
+        "time": "2026-12-04T10:52:36+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9648115"
+      },
+      "registration": {
+        "block": 9648116,
+        "hash": "0x14664a47973e352daa1a2fd994bf70b272e7493e6c5d1e8e8843fcf21b755886",
+        "parentHash": "0xfa228fd9873b265f5fbe13d53951f1c346699f55e9d95cd05579e23fdb47bd70",
+        "executionRuntime": 498,
+        "time": "2026-12-04T10:52:48+00:00",
+        "registration": 9648116,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 251,
+            "extrinsic": 12,
+            "name": "NetworkAdded",
+            "attributes": [
+              133,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9648116"
+      },
+      "atClose": {
+        "block": 9648171,
+        "hash": "0xd145fe0a1164753b2573487723af5929bef3b59bcc9bee3aa199873165ac162f",
+        "parentHash": "0xe7956b44b619d60b330c70ca890a0a5cd4ad4dca0e8933390c8b641654be11f9",
+        "executionRuntime": 498,
+        "time": "2026-12-04T11:03:48+00:00",
+        "registration": 9648116,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9648171"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,648,116."
+    },
+    {
+      "netuid": 134,
+      "fromBlock": 9659945,
+      "toBlock": 9660020,
+      "registrationBlock": 9660010,
+      "before": {
+        "block": 9660009,
+        "hash": "0x88d31c770292a66e3be24bdf3b85eee16ee426d12488608cb60f1ca650a88fb2",
+        "parentHash": "0x59a57ec86f3ab612e81f25bb673e65f9ef9524fb2c46515a3790c196d07c4ce2",
+        "executionRuntime": 498,
+        "time": "2026-12-06T02:31:36+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9660009"
+      },
+      "registration": {
+        "block": 9660010,
+        "hash": "0xc97a677097fd16a1a91d901be532f3f66699f0f4ad8ef8030ab7cb3d7a6bcefc",
+        "parentHash": "0x88d31c770292a66e3be24bdf3b85eee16ee426d12488608cb60f1ca650a88fb2",
+        "executionRuntime": 498,
+        "time": "2026-12-06T02:31:48+00:00",
+        "registration": 9660010,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 228,
+            "extrinsic": 2,
+            "name": "NetworkAdded",
+            "attributes": [
+              134,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9660010"
+      },
+      "atClose": {
+        "block": 9660020,
+        "hash": "0x4a81dd00e775c3a2dcd29de33ced41774f4ac3c68301e53f973f4a4142a5ba7b",
+        "parentHash": "0x859bdd9034392c99af74d6e9e83e04857b22e622125bcec6e0063f72965c761b",
+        "executionRuntime": 498,
+        "time": "2026-12-06T02:33:48.001000+00:00",
+        "registration": 9660010,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9660020"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,660,010."
+    },
+    {
+      "netuid": 135,
+      "fromBlock": 9673218,
+      "toBlock": 9673293,
+      "registrationBlock": 9673267,
+      "before": {
+        "block": 9673266,
+        "hash": "0x15e13e18b88496755d1ed891b5b753cf6d1953a53bcd87d9e2243fb50807c6bb",
+        "parentHash": "0xe347676c32d1fde893c6e92b491fed13aeb36e9f4cec1c9f87f9947bcb7991ab",
+        "executionRuntime": 498,
+        "time": "2026-12-07T22:43:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9673266"
+      },
+      "registration": {
+        "block": 9673267,
+        "hash": "0x7d9b63d0d21511deafdc52b0974301a2479088eca9d4784cf05715f481d96bad",
+        "parentHash": "0x15e13e18b88496755d1ed891b5b753cf6d1953a53bcd87d9e2243fb50807c6bb",
+        "executionRuntime": 498,
+        "time": "2026-12-07T22:43:36+00:00",
+        "registration": 9673267,
+        "identity": "Layer 1",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 246,
+            "extrinsic": 5,
+            "name": "NetworkAdded",
+            "attributes": [
+              135,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9673267"
+      },
+      "atClose": {
+        "block": 9673293,
+        "hash": "0xf85e3ed3feaf7964ccfddd7b84ffe1cb9c2d485579129139d950cb1dac80b7c5",
+        "parentHash": "0x59980c603ae6e9055ccea309f7b3da9cf4cca115bff2e9127647e63fca541d5f",
+        "executionRuntime": 498,
+        "time": "2026-12-07T22:48:48+00:00",
+        "registration": 9673267,
+        "identity": "Layer 1",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9673293"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,673,267."
+    },
+    {
+      "netuid": 136,
+      "fromBlock": 9685743,
+      "toBlock": 9685818,
+      "registrationBlock": 9685809,
+      "before": {
+        "block": 9685808,
+        "hash": "0xc77bbe33f4736331c7a00822ac89944498e8cbd093dec52bb832c6fd39b3ba26",
+        "parentHash": "0x331b50861a859577c463437161f844fe5f27374ffebb97a775e2628548e10da4",
+        "executionRuntime": 499,
+        "time": "2026-12-09T16:31:48+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9685808"
+      },
+      "registration": {
+        "block": 9685809,
+        "hash": "0x7c8d9de8aede5214c6bd3c7465a50fccf6a1dfd5b655fb258ae1c33f5474d40a",
+        "parentHash": "0xc77bbe33f4736331c7a00822ac89944498e8cbd093dec52bb832c6fd39b3ba26",
+        "executionRuntime": 499,
+        "time": "2026-12-09T16:32:00+00:00",
+        "registration": 9685809,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 320,
+            "extrinsic": 25,
+            "name": "NetworkAdded",
+            "attributes": [
+              136,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9685809"
+      },
+      "atClose": {
+        "block": 9685818,
+        "hash": "0xb074058b187165c6c552b149236e162050d7d8f4042843c59c802d5b19739bbf",
+        "parentHash": "0x3bbb215ecf648012934c08328e36109d0a150a6b7b3cc3764df40f60dda649e5",
+        "executionRuntime": 499,
+        "time": "2026-12-09T16:33:48+00:00",
+        "registration": 9685809,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9685818"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,685,809."
+    },
+    {
+      "netuid": 137,
+      "fromBlock": 9703365,
+      "toBlock": 9703439,
+      "registrationBlock": 9703433,
+      "before": {
+        "block": 9703432,
+        "hash": "0xb1c733698dddef6ab60a28922ea6598c0b7a1312f3b4253b63b114cbdfdf52a0",
+        "parentHash": "0xa66ac5634e7730fccde906b278d16d5ecd65c2890bf5b6661a7844cf86756455",
+        "executionRuntime": 502,
+        "time": "2026-12-12T03:17:24+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9703432"
+      },
+      "registration": {
+        "block": 9703433,
+        "hash": "0x444231b43191f114ee9ab64111d16a4855d07ea58b6bc23a79af10535a47a03d",
+        "parentHash": "0xb1c733698dddef6ab60a28922ea6598c0b7a1312f3b4253b63b114cbdfdf52a0",
+        "executionRuntime": 502,
+        "time": "2026-12-12T03:17:36.001000+00:00",
+        "registration": 9703433,
+        "identity": "Prexon",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 269,
+            "extrinsic": 19,
+            "name": "NetworkAdded",
+            "attributes": [
+              137,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9703433"
+      },
+      "atClose": {
+        "block": 9703439,
+        "hash": "0xa5f961770db8d664322b9157680691e10d4f31c86ea2ac5c718d9f2a2a4edf16",
+        "parentHash": "0x7e9dc49c33b65a33acf251c8fca37211de7fadb8561c215b9939f5fe08bd383b",
+        "executionRuntime": 502,
+        "time": "2026-12-12T03:18:48+00:00",
+        "registration": 9703433,
+        "identity": "Prexon",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9703439"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,703,433."
+    },
+    {
+      "netuid": 138,
+      "fromBlock": 9714760,
+      "toBlock": 9714835,
+      "registrationBlock": 9714795,
+      "before": {
+        "block": 9714794,
+        "hash": "0xbd12a7915475d5e0f107996e4d5cb3669927e9065af54d9b9220008a5271217f",
+        "parentHash": "0x07ef362c1417ed16456b5bf59a5e80e5e0394c43fe2519f488e2237c42be3221",
+        "executionRuntime": 502,
+        "time": "2026-12-13T17:10:36.001000+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9714794"
+      },
+      "registration": {
+        "block": 9714795,
+        "hash": "0x99dc7f9623bdc05deddaac1ee42b27f2cd3a13164ce874a7d01dc273248f10e0",
+        "parentHash": "0xbd12a7915475d5e0f107996e4d5cb3669927e9065af54d9b9220008a5271217f",
+        "executionRuntime": 502,
+        "time": "2026-12-13T17:10:48+00:00",
+        "registration": 9714795,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 228,
+            "extrinsic": 2,
+            "name": "NetworkAdded",
+            "attributes": [
+              138,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9714795"
+      },
+      "atClose": {
+        "block": 9714835,
+        "hash": "0x386ee62359536559bde1f061a0c7206e55f2a581970f94b55283fe15677e09e8",
+        "parentHash": "0x08ad0aadeacd981a856afe746353e4d3a51fd89462ec5a3c0267ab5b3e8d795c",
+        "executionRuntime": 502,
+        "time": "2026-12-13T17:18:48+00:00",
+        "registration": 9714795,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9714835"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,714,795."
+    },
+    {
+      "netuid": 139,
+      "fromBlock": 9728333,
+      "toBlock": 9728408,
+      "registrationBlock": 9728335,
+      "before": {
+        "block": 9728334,
+        "hash": "0xef95f837eb4f3a225fa174df39d726a6265b1749c57f4028bcf7fdd4cdd4c134",
+        "parentHash": "0x00325768a95be53bcf6767b36b749d55620915e7b76c79a0cf5c286a520a34d1",
+        "executionRuntime": 502,
+        "time": "2026-12-15T14:19:00.001000+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9728334"
+      },
+      "registration": {
+        "block": 9728335,
+        "hash": "0x0ba31487392c6c0f6af04059f877b491efe251944044ac0775c33e54244fd47b",
+        "parentHash": "0xef95f837eb4f3a225fa174df39d726a6265b1749c57f4028bcf7fdd4cdd4c134",
+        "executionRuntime": 502,
+        "time": "2026-12-15T14:19:12+00:00",
+        "registration": 9728335,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 295,
+            "extrinsic": 29,
+            "name": "NetworkAdded",
+            "attributes": [
+              139,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9728335"
+      },
+      "atClose": {
+        "block": 9728408,
+        "hash": "0x84fff26c8d4bb40da980649ceca035e3337b6e44998acab786e87010c8cb77d7",
+        "parentHash": "0x719a60f7e40456c09abb61aed69a67931e786b8794d4f125efe8afa2fe9327f4",
+        "executionRuntime": 502,
+        "time": "2026-12-15T14:33:48+00:00",
+        "registration": 9728335,
+        "identity": "Tisney",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9728408"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,728,335."
+    },
+    {
+      "netuid": 140,
+      "fromBlock": 9746623,
+      "toBlock": 9746698,
+      "registrationBlock": 9746671,
+      "before": {
+        "block": 9746670,
+        "hash": "0x70cc5a138762f6d310885ea3a686715300563163e702a6cad87766871e5b5ee3",
+        "parentHash": "0x27a9a8a43ab50ce39dd61bdbb4d6dd46dd163b7343f65024a37643c8c19d03e9",
+        "executionRuntime": 508,
+        "time": "2026-12-18T03:28:12+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9746670"
+      },
+      "registration": {
+        "block": 9746671,
+        "hash": "0x7f3c06ae0dd58d200d882e8f40fa761bc454e0b9420f80517eba4245dedecf9b",
+        "parentHash": "0x70cc5a138762f6d310885ea3a686715300563163e702a6cad87766871e5b5ee3",
+        "executionRuntime": 508,
+        "time": "2026-12-18T03:28:24+00:00",
+        "registration": 9746671,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 572,
+            "extrinsic": 14,
+            "name": "NetworkAdded",
+            "attributes": [
+              140,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9746671"
+      },
+      "atClose": {
+        "block": 9746698,
+        "hash": "0x06535ac31c839840da2dafaa8555d84f228bbf6e85af75c03f77ca8373dcea9f",
+        "parentHash": "0xb5e2119b5fa10bd339286b3d410c2703effd2c54e1b35d90bf062c294a4008e3",
+        "executionRuntime": 508,
+        "time": "2026-12-18T03:33:48+00:00",
+        "registration": 9746671,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9746698"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,746,671."
+    },
+    {
+      "netuid": 141,
+      "fromBlock": 9758473,
+      "toBlock": 9758548,
+      "registrationBlock": 9758504,
+      "before": {
+        "block": 9758503,
+        "hash": "0x638552b7e8d7de7885af9b419e8dddd6f2487f2ed3304b3ac94b739580bdffb9",
+        "parentHash": "0x99092f485c03e0c6ac67cccad6a1bcdb14e3ff6ac5a838b24e419bd0e568cb68",
+        "executionRuntime": 600,
+        "time": "2026-12-19T18:54:48+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9758503"
+      },
+      "registration": {
+        "block": 9758504,
+        "hash": "0xfabc628e998f8b7123d20ac8cf18bcc53d0c933c331136ae795be4d4eda903fd",
+        "parentHash": "0x638552b7e8d7de7885af9b419e8dddd6f2487f2ed3304b3ac94b739580bdffb9",
+        "executionRuntime": 600,
+        "time": "2026-12-19T18:55:00+00:00",
+        "registration": 9758504,
+        "identity": "TensorArx",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 490,
+            "extrinsic": 11,
+            "name": "NetworkAdded",
+            "attributes": [
+              141,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9758504"
+      },
+      "atClose": {
+        "block": 9758548,
+        "hash": "0x01a7021a8336fc487a4984650e412310188f5a389fdaa485321e7f4cc8a5e6b7",
+        "parentHash": "0xdf2c5e5514764909784f3cf5ad8a28f7bd5910c7f5153a1515eaeff1f8c5a9c2",
+        "executionRuntime": 600,
+        "time": "2026-12-19T19:03:48+00:00",
+        "registration": 9758504,
+        "identity": "TensorArx",
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9758548"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,758,504."
+    },
+    {
+      "netuid": 142,
+      "fromBlock": 9771148,
+      "toBlock": 9771223,
+      "registrationBlock": 9771191,
+      "before": {
+        "block": 9771190,
+        "hash": "0x1625dfcb0eb4e992794247c5b4accd2a6ba1e542c16642cc55ce6cd0b2a1535b",
+        "parentHash": "0xe7bf6d17baaaf601cbae619851f81678e05d7d2325a8f1af5052e0002ba57cb9",
+        "executionRuntime": 600,
+        "time": "2026-12-21T13:12:12.001000+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9771190"
+      },
+      "registration": {
+        "block": 9771191,
+        "hash": "0x4c59eefe3ec21badbb7644200a8aa2c947ae939716f008cc1cc2c350d0137409",
+        "parentHash": "0x1625dfcb0eb4e992794247c5b4accd2a6ba1e542c16642cc55ce6cd0b2a1535b",
+        "executionRuntime": 600,
+        "time": "2026-12-21T13:12:24+00:00",
+        "registration": 9771191,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 428,
+            "extrinsic": 9,
+            "name": "NetworkAdded",
+            "attributes": [
+              142,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9771191"
+      },
+      "atClose": {
+        "block": 9771223,
+        "hash": "0x9912ef15df12855d68958dfc2923e805be5e72529121eb7ca8e84e3f59620896",
+        "parentHash": "0x89d24b5a40e216be5ff81cc15d8ff6618cbfacadb6bd1020e74287d472b25d8e",
+        "executionRuntime": 600,
+        "time": "2026-12-21T13:18:48+00:00",
+        "registration": 9771191,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9771223"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,771,191."
+    },
+    {
+      "netuid": 143,
+      "fromBlock": 9790873,
+      "toBlock": 9790948,
+      "registrationBlock": 9790938,
+      "before": {
+        "block": 9790937,
+        "hash": "0x66354b28a51d8d637afd3b0048b992fd2ed6f1566f24edf11f3ea8b6feba5d78",
+        "parentHash": "0xbe211452befee173e3e974738d14d6e20b70280f44c045c69a9163394d9bbbcc",
+        "executionRuntime": 602,
+        "time": "2026-12-24T07:01:36+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9790937"
+      },
+      "registration": {
+        "block": 9790938,
+        "hash": "0xe4b410bc2e50c1176173e92b16d5815264ae75fab30aba65630fb92403034222",
+        "parentHash": "0x66354b28a51d8d637afd3b0048b992fd2ed6f1566f24edf11f3ea8b6feba5d78",
+        "executionRuntime": 602,
+        "time": "2026-12-24T07:01:48+00:00",
+        "registration": 9790938,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 494,
+            "extrinsic": 11,
+            "name": "NetworkAdded",
+            "attributes": [
+              143,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9790938"
+      },
+      "atClose": {
+        "block": 9790948,
+        "hash": "0xa813b1c0329c4bab1f78c0803289c908d0098082e1c82804c4140c5aa601846a",
+        "parentHash": "0x621e205076f9bc85114041dd93f308fc87fc81e6266b9b9879a8a975445894d9",
+        "executionRuntime": 602,
+        "time": "2026-12-24T07:03:48+00:00",
+        "registration": 9790938,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9790948"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,790,938."
+    },
+    {
+      "netuid": 144,
+      "fromBlock": 9801673,
+      "toBlock": 9801748,
+      "registrationBlock": 9801739,
+      "before": {
+        "block": 9801738,
+        "hash": "0x9215cdab9b726a5b1b6cc9c7784ec270c2a506e61dcb7f83a3721cf1a9101dc3",
+        "parentHash": "0x362b33b8487a0181aadee372ba957158950e3156bd573524ebfe6b6be1b0bd17",
+        "executionRuntime": 602,
+        "time": "2026-12-25T19:01:48+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9801738"
+      },
+      "registration": {
+        "block": 9801739,
+        "hash": "0x66653fdc1aed45e4daf6cbd22eab3cf6bff4e3958d32c9eca5666239c537450a",
+        "parentHash": "0x9215cdab9b726a5b1b6cc9c7784ec270c2a506e61dcb7f83a3721cf1a9101dc3",
+        "executionRuntime": 602,
+        "time": "2026-12-25T19:02:00+00:00",
+        "registration": 9801739,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 483,
+            "extrinsic": 7,
+            "name": "NetworkAdded",
+            "attributes": [
+              144,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9801739"
+      },
+      "atClose": {
+        "block": 9801748,
+        "hash": "0x4cbbd4a232ce32fba766955c8be9faab34c6b846d3de106f3413a67c3ce10511",
+        "parentHash": "0x9af7f366744bc3cf07191575439cf43178d65049c51eb381d512883ef0575fc3",
+        "executionRuntime": 602,
+        "time": "2026-12-25T19:03:48+00:00",
+        "registration": 9801739,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9801748"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,801,739."
+    },
+    {
+      "netuid": 145,
+      "fromBlock": 9815848,
+      "toBlock": 9815923,
+      "registrationBlock": 9815866,
+      "before": {
+        "block": 9815865,
+        "hash": "0xbb2841966a3c5afbb28ed16812bda5b64b4fbf805bb8f22e83a41cdc94f39672",
+        "parentHash": "0x5fbd19fa81b1b8b4e4882508ded560b46576b902755755abdea45d03fdf2f0b9",
+        "executionRuntime": 602,
+        "time": "2026-12-27T18:07:12+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9815865"
+      },
+      "registration": {
+        "block": 9815866,
+        "hash": "0x4d0905842cc03cda3bb9cce6853ada349376c0bcc53faa269fbfed83ce79acae",
+        "parentHash": "0xbb2841966a3c5afbb28ed16812bda5b64b4fbf805bb8f22e83a41cdc94f39672",
+        "executionRuntime": 602,
+        "time": "2026-12-27T18:07:24+00:00",
+        "registration": 9815866,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 413,
+            "extrinsic": 6,
+            "name": "NetworkAdded",
+            "attributes": [
+              145,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9815866"
+      },
+      "atClose": {
+        "block": 9815923,
+        "hash": "0x0fcebf4a54c42ab8fb2f79e57f3989e0acee88883a6c7741763298af331e25d1",
+        "parentHash": "0xf857c2026713011a14fb1001bd1dca864e531779988441d6f4bfd692931c9df3",
+        "executionRuntime": 602,
+        "time": "2026-12-27T18:18:48+00:00",
+        "registration": 9815866,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9815923"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,815,866."
+    },
+    {
+      "netuid": 146,
+      "fromBlock": 9832198,
+      "toBlock": 9832273,
+      "registrationBlock": 9832216,
+      "before": {
+        "block": 9832215,
+        "hash": "0x73ae473f72df0f484cac4774dc6f04a41f8f83861484c1561d75740526cc4b8e",
+        "parentHash": "0xfa4cefbf1a198b1fc78180ea9aeb0ef466c10072745d4b964dc0fb593a0f59ad",
+        "executionRuntime": 604,
+        "time": "2026-12-30T00:37:12.001000+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9832215"
+      },
+      "registration": {
+        "block": 9832216,
+        "hash": "0x533f53f70c3c20409f5b8a57a406bcc7e374363e3428dfa169ee045ff294f106",
+        "parentHash": "0x73ae473f72df0f484cac4774dc6f04a41f8f83861484c1561d75740526cc4b8e",
+        "executionRuntime": 604,
+        "time": "2026-12-30T00:37:24+00:00",
+        "registration": 9832216,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 413,
+            "extrinsic": 8,
+            "name": "NetworkAdded",
+            "attributes": [
+              146,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9832216"
+      },
+      "atClose": {
+        "block": 9832273,
+        "hash": "0x21289a52bd3bc9253869bdb150a17b27bfca77bbeab2202cff988926c9d54191",
+        "parentHash": "0x0a2a798737ea67467a94c8b34d8771b1d3903d0101494723d10318c4aef06215",
+        "executionRuntime": 604,
+        "time": "2026-12-30T00:48:48+00:00",
+        "registration": 9832216,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9832273"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,832,216."
+    },
+    {
+      "netuid": 147,
+      "fromBlock": 9849141,
+      "toBlock": 9849216,
+      "registrationBlock": 9849207,
+      "before": {
+        "block": 9849206,
+        "hash": "0x1b56e66be2a74acda93d10c6b65a186a360df9b828eb2f2f6dc947c447959c66",
+        "parentHash": "0x114fefc8bae9fabf8a7d3b3bd27a62a508ed3eccd3ecd09b64d624e46a11c81b",
+        "executionRuntime": 608,
+        "time": "2027-01-01T13:01:48.001000+00:00",
+        "registration": 0,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9849206"
+      },
+      "registration": {
+        "block": 9849207,
+        "hash": "0x4abdaf2ac418582309151a791adceb010c1b237fa74406c9d931aeedab3009be",
+        "parentHash": "0x1b56e66be2a74acda93d10c6b65a186a360df9b828eb2f2f6dc947c447959c66",
+        "executionRuntime": 608,
+        "time": "2027-01-01T13:02:00+00:00",
+        "registration": 9849207,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "events": [
+          {
+            "eventIndex": 412,
+            "extrinsic": 7,
+            "name": "NetworkAdded",
+            "attributes": [
+              147,
+              1
+            ],
+            "success": true,
+            "errors": []
+          }
+        ],
+        "url": "https://taostats.io/block/9849207"
+      },
+      "atClose": {
+        "block": 9849216,
+        "hash": "0x8e0da23c4fa7424119522e41a5c644f163f7c57f1ae62da7a20b116de8768467",
+        "parentHash": "0xf68d6cff2a0e211c86b854800a9343258a810cddfa8b5b9152d69ae1f6379ee2",
+        "executionRuntime": 608,
+        "time": "2027-01-01T13:03:48+00:00",
+        "registration": 9849207,
+        "identity": null,
+        "weights": [
+          "0",
+          "0",
+          "3320329489486196244",
+          "7563207292111677685",
+          "7563207292111677686"
+        ],
+        "gamma": [],
+        "url": "https://taostats.io/block/9849216"
+      },
+      "classification": "registration",
+      "reason": "This slot started with the default split when it registered at block 9,849,207."
+    }
+  ]
+}
