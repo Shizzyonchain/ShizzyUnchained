@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getChildHotkeys, getStandaloneValidators } from "../../lib/standalone-validators";
+import { directoryFailure } from "../../lib/validator-source-cache";
 
 const orders = new Set(["rank", "root_rank", "alpha_rank", "active_subnets", "global_nominators", "take", "global_weighted_stake", "global_alpha_stake_as_tao", "weighted_root_stake", "root_stake", "dominance"]);
 const hotkeyPattern = /^[1-9A-HJ-NP-Za-km-z]{46,50}$/;
@@ -29,8 +30,10 @@ export async function GET(request: NextRequest) {
       return NextResponse.json({ data: rows.slice((currentPage - 1) * 200, currentPage * 200), directoryTotal: snapshot.rows.length, hiddenChildren: snapshot.hiddenChildren, childCheck: snapshot.childCheck, pagination: { current_page: currentPage, next_page: currentPage < totalPages ? currentPage + 1 : null, prev_page: currentPage > 1 ? currentPage - 1 : null, total_items: rows.length, total_pages: totalPages }, source: "TaoStats + finalized Finney ParentKeys" }, { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=60" } });
     }
     if (hotkey && (await getChildHotkeys()).hotkeys.includes(hotkey)) return NextResponse.json({ error: "Child validator profiles have been removed. Please use the parent/standalone validator directory." }, { status: 410 });
-  } catch {
-    return NextResponse.json({ error: "The child-validator exclusion check is temporarily unavailable. Please try again." }, { status: 503, headers: { "Cache-Control": "no-store" } });
+  } catch (reason) {
+    const error = hotkey ? "We couldn’t verify the validator’s parent account. Please try again later." : directoryFailure(reason);
+    console.warn("Validator lookup unavailable", error);
+    return NextResponse.json({ error }, { status: 503, headers: { "Cache-Control": "no-store", "Retry-After": "60" } });
   }
   const path = kind === "yield" ? "/v1/validators/yield" : kind === "history" ? `/v1/validators/${hotkey}/history` : "/v1/validators";
   const target = new URL(path, "https://api.taostats.io");

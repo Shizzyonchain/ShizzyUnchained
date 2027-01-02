@@ -5,7 +5,9 @@ import { joinRootBaskets, type RootBasket } from "./root-baskets";
 export const getRootSnapshot = unstable_cache(async () => {
   const key = process.env.TAOSTATS_API_KEY;
   if (!key) throw new Error("Root basket data is not configured.");
-  const [directory, children, baskets] = await Promise.all([getStandaloneValidators(), getChildHotkeys(), (async () => {
+  // Avoid spending a second set of provider requests when the directory is unavailable.
+  const directory = await getStandaloneValidators();
+  const [children, baskets] = await Promise.all([getChildHotkeys(), (async () => {
     const rows: RootBasket[] = [];
     for (let page = 1; page <= 12; page++) {
       const url = new URL("/v1/validators/baskets", "https://api.taostats.io");

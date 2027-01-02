@@ -4,6 +4,30 @@ export type SourcePage<T> = { data: T[]; pagination: { current_page: number; nex
 type Cache = { get(key: string): Promise<unknown>; set(key: string, value: unknown, options: { ttl: number }): Promise<unknown>; delete(key: string): Promise<unknown> };
 type Manifest = { generation: string; pages: number; completedAt: number };
 export const validatorSourceTtl = (path: string) => path === "/v1/validators/yield" ? 2700 : 1800;
+
+// A root request and a cold directory can need the same finalized scan.
+// Share only pending work. The source's own age checks still run on every later read.
+export function shareValidatorRead<T>(read: () => Promise<T>) {
+  let pending: Promise<T> | undefined;
+  return () => {
+    pending ??= Promise.resolve().then(read).finally(() => { pending = undefined; });
+    return pending;
+  };
+}
+
+export function directoryFailure(reason: unknown) {
+  const message = reason instanceof Error ? reason.message : "";
+  if (message.includes("Validator provider rate limited")) {
+    return "TaoStats is limiting requests. The validator list will retry in a minute.";
+  }
+  if (message.includes("being prepared")) {
+    return "The validator list is updating. This page will check again in a minute.";
+  }
+  if (/Child-hotkey|ParentKeys|Validator relationship|chain cache reference/.test(message)) {
+    return "We couldn’t verify which validator accounts belong to a parent. The list will retry in a minute.";
+  }
+  return "We couldn’t refresh the validator list. This page will check again in a minute.";
+}
 export async function cachedValidatorCollection<T>(cache: Cache, identity: string, ttl: number, read: (page: number) => Promise<SourcePage<T>>, now = Date.now): Promise<T[]> {
   const prefix = `source:${identity}`;
   async function completed(manifest: Manifest) {

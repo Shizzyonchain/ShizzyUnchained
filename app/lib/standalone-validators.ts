@@ -5,6 +5,7 @@ import { getCache } from "@vercel/functions";
 import { packChildIndex, unpackChildIndex } from "./child-hotkey-cache";
 import { scanChildHotkeys } from "./child-hotkey-storage";
 import { validatorCollection } from "./validator-provider-source";
+import { shareValidatorRead } from "./validator-source-cache";
 import type { Validator } from "./validator-types";
 
 const getPackedChildHotkeys = unstable_cache(async () => {
@@ -12,7 +13,7 @@ const getPackedChildHotkeys = unstable_cache(async () => {
   return packChildIndex(await scanChildHotkeys(endpoint));
 }, ["finalized-child-hotkeys-compact-v3"], { revalidate: 1800 });
 
-export async function getChildHotkeys() {
+export const getChildHotkeys = shareValidatorRead(async () => {
   const cache = getCache({ namespace: "finalized-validator-family-v1" });
   const previous = await cache.get("complete") as ReturnType<typeof packChildIndex> | undefined;
   const age = previous ? Date.now() - Date.parse(previous.checkedAt) : Infinity;
@@ -38,7 +39,7 @@ export async function getChildHotkeys() {
     if (usable) return unpackChildIndex(previous);
     throw error;
   }
-}
+});
 
 const readStandaloneValidators = unstable_cache(async () => {
   const key = process.env.TAOSTATS_API_KEY;

@@ -1,6 +1,21 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cachedValidatorCollection, validatorSourceTtl } from '../app/lib/validator-source-cache.ts';
+import { cachedValidatorCollection, validatorSourceTtl, shareValidatorRead, directoryFailure } from '../app/lib/validator-source-cache.ts';
+test('overlapping parent lookups share a scan and a failure does not poison later reads',async()=>{
+ let calls=0;
+ const get=shareValidatorRead(async()=>{if(++calls===1)throw Error('offline');return calls;});
+ const first=get(), second=get();
+ assert.equal(first,second);
+ await assert.rejects(first,/offline/);
+ assert.deepEqual(await Promise.all([get(),get()]),[2,2]);
+ assert.equal(await get(),3);
+});
+test('directory distinguishes rate limits, busy sources and parent checks without exposing raw errors',()=>{
+ assert.match(directoryFailure(Error('Validator provider rate limited; previous recommendations retained.')),/TaoStats/);
+ assert.match(directoryFailure(Error('Shared validator sources are being prepared')),/updating/);
+ assert.match(directoryFailure(Error('Unexpected ParentKeys storage shape')),/parent/);
+ assert.doesNotMatch(directoryFailure(Error('internal request details')),/internal|parent|TaoStats/);
+});
 function fixture() {
  let time=1000000, calls=0; const data=new Map();
  const cache={async get(k){const v=data.get(k);return v&&v.until>time?v.value:undefined;},async set(k,value,{ttl}){data.set(k,{value,until:time+ttl*1000});},async delete(k){data.delete(k);}};
