@@ -2,7 +2,7 @@ import Activity from "./activity";
 import type { Metadata } from "next";
 import Link from "next/link";
 import data from "../../data/gamma.json";
-import config from "../../../public/evidence/gamma-enabled-9849526.json";
+import config from "../../../public/evidence/gamma-enabled-9856694.json";
 import activity from "../../data/gamma-activity.json";
 import { withSocialMetadata } from "../../lib/social-metadata";
 import { SubnetNewsHeader } from "../subnet-news-header";
@@ -40,10 +40,16 @@ export default function GammaPage() {
   <h2>Provider directory and historical reviews</h2>
   <p className={styles.note}>Archived activity through {displayDate}, {displayTime} Eastern. Use the tracker above for current totals.</p>
   <section className={styles.explainer}>
-    <h2>{config.rows.length} subnets enabled for Gamma on January 1</h2>
-    <p>At 9:05 a.m. Eastern, {config.rows.filter(row=>row.providers.length).length} of those subnets listed a service address. A listing tells you where to look. It doesn’t tell you how much people spent.</p>
+    <h2>{config.rows.length} subnets enabled for Gamma on January 2</h2>
+    <p>At 8:59 a.m. Eastern, {config.rows.filter(row=>row.providers.length).length} of those subnets listed a service address. A listing tells you where to look. It doesn’t tell you how much people spent.</p>
+    <p>Bitsec.ai (SN60) switched on Gamma. It hasn’t listed a service address on the network yet.</p>
+    <p><strong>People spent the most credits on Lium, which rents out computing power.</strong> Its 37 payments added up to 28,411.67 Gamma. Two of those payments accounted for 24,716.36 Gamma. Carbon (SN116) handled more payments than any other subnet, with 186 totaling 418.50 Gamma.</p>
+    <p>We counted <a href="/evidence/2027-01-02-gamma-charges.json">335 payments across 10 subnets</a> from 9:06 a.m. Eastern on January 1 through 8:59 a.m. on January 2. This measures credits spent. One person can make several payments, and the records don’t tell us how much money each business kept.</p>
+    <details><summary>December 31 to January 1 review</summary>
     <p><strong>Carbon recorded the most payments. ms.computer received the largest total.</strong> Carbon (SN116) recorded 345 payments totaling 776.25 Gamma. On ms.computer (SN24), 86 payments added up to 1,234.63 Gamma.</p>
     <p>We verified <a href="/evidence/2027-01-01-gamma-charges.json">478 payments across eight subnets</a> from 9:46 a.m. Eastern on December 31 to 9:05 a.m. on January 1. One wallet can make many payments, so we can’t tell how many people used each service.</p>
+    <p><a href="/evidence/gamma-enabled-9849526.json">January 1 settings</a></p>
+    </details>
     <details><summary>December 30 to 31 review</summary>
     <p><strong>Carbon had the most payments. SayGM had the highest total.</strong> Carbon (SN116) recorded 614 charges worth 1,381.50 Gamma. Just four payments on SayGM (SN28) added up to 2,096.65 Gamma.</p>
     <p>We checked <a href="/evidence/2026-12-31-gamma-charges.json">777 charges across 12 subnets</a> from 1:22 a.m. Eastern on December 30 through 9:46 a.m. on December 31. One wallet can pay repeatedly. These figures cover that period only. <Link href="/subnet-news/2026-12-31">Read the December 31 report</Link></p>
@@ -54,7 +60,7 @@ export default function GammaPage() {
     </details>
     <details><summary>See the enabled subnets and their listings</summary>
       <ul>{config.rows.map(row=><li key={row.netuid}>SN{row.netuid} · {row.name} · {row.providers.length ? "Service listed" : "No service listed"}</li>)}</ul>
-      <a href="/evidence/gamma-enabled-9849526.json">View settings at block {config.block.toLocaleString("en-US")}</a>
+      <a href="/evidence/gamma-enabled-9856694.json">View settings at block {config.block.toLocaleString("en-US")}</a>
     </details>
     <p>Activity, balances and provider profiles below reflect the earlier review on {displayDate}. Newer activity appears in the tracker above.</p>
   </section>
