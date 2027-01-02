@@ -1,0 +1,1318 @@
+{
+  "date": "2027-01-02",
+  "subnets": [
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "updates": [
+        {
+          "headline": "Two payments to SN51 Lium account for three quarters of Gamma spending",
+          "summary": "Gamma credits let people prepay for services on Bittensor. Between Friday morning and Saturday morning, people spent about 32,345 credits across ten subnets. Two payments to Lium alone accounted for about 24,716 of those credits, or roughly three quarters of the total.\n\nLium rents out computing power on SN51. On January 1, one account used 100 TAO to buy about 14,840 credits. The same account spent that amount in the next block. That was the biggest payment in the period we checked. Counting the purchase as a second payment would double the figure.\n\nLium recorded 37 payments worth about 28,412 credits altogether. That total includes the two big payments.\n\nCarbon on SN116 handled far more payments, 186, but those added up to just 418.50 credits. The busiest service by payment count can look very different from the one where people spend the most.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "One customer can make several payments. The records show credits spent, leaving the number of customers and the money each business kept unknown.",
+          "sources": [
+            {
+              "label": "Credit purchase",
+              "url": "https://taostats.io/extrinsic/9851578-0013?network=finney"
+            },
+            {
+              "label": "Payment records",
+              "url": "https://shizzyunchained.com/evidence/2027-01-02-gamma-charges.json"
+            },
+            {
+              "label": "Largest payment",
+              "url": "https://taostats.io/extrinsic/9851579-0008?network=finney"
+            },
+            {
+              "label": "Second payment",
+              "url": "https://taostats.io/extrinsic/9850270-0007?network=finney"
+            },
+            {
+              "label": "Lium",
+              "url": "https://lium.io/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service-usage",
+            "consequence": "Two payments to SN51 Lium account for three quarters of Gamma spending",
+            "evidence": "Credit purchase, Payment records, Largest payment, Second payment, Lium",
+            "scope": "SN51",
+            "uncertainty": "Credit purchases excluded. No conversion into company sales.",
+            "adjacentRatingReason": "One customer can make several payments. The records show credits spent, leaving the number of customers and the money each business kept unknown."
+          },
+          "technicalDetails": "January 1 at 9:06 a.m. through January 2 at 8:59 a.m. Eastern. We counted 335 confirmed payments. Buying credits and spending the same credits are separate steps. Only spending counts here."
+        }
+      ]
+    },
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "updates": []
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "updates": []
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "updates": []
+    },
+    {
+      "netuid": 53,
+      "name": "engy",
+      "updates": []
+    },
+    {
+      "netuid": 44,
+      "name": "Autonomy",
+      "updates": [
+        {
+          "headline": "Autonomy wants miners to beat its own AI agent, yuBot",
+          "summary": "How would you tell if one AI agent could run a store better than another? Autonomy, the team behind SN44, plans to put its own agent, yuBot, through every contest in its BotBench testing program. That gives competitors a score to beat on the same task.\n\nOne example shows how the team measures success. In a simulated convenience store, it counted how often a person had to step in over two weeks. Without camera help, the average was about 32 times. When the team simulated a system that could recognize 95% of what happened, that fell to fewer than two.\n\nThe researchers chose that 95% figure for the experiment. They still need to find out how well a real camera system would do in a real store.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "A common test gives competing agents a point of comparison. The team has yet to show who beats yuBot under those rules.",
+          "sources": [
+            {
+              "label": "Autonomy’s plan",
+              "url": "https://x.com/webuildautonomy/status/2139096591143162162"
+            },
+            {
+              "label": "Store simulation",
+              "url": "https://atnm.ai/report/store-with-cameras"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "announced-plan",
+            "consequence": "Autonomy wants miners to beat its own AI agent, yuBot",
+            "evidence": "Autonomy’s plan, Store simulation",
+            "scope": "SN44",
+            "uncertainty": "No completed yuBot contest or real-world result claimed.",
+            "adjacentRatingReason": "A common test gives competing agents a point of comparison. The team has yet to show who beats yuBot under those rules."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 120,
+      "name": "Affine",
+      "updates": []
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "updates": []
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "updates": [
+        {
+          "headline": "Teutonic adds a check for near copies of another miner’s work",
+          "summary": "On SN3, different miners help train the same AI. Teutonic tries to measure what each one adds before assigning credit.\n\nImagine two people turn in nearly the same improvement, but one makes a few small changes. Code published overnight adds a check for updates that point the model in almost exactly the same direction. The software can flag them as duplicates even when the files differ.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "The team added a test for partial copies. Similarity by itself can’t tell us whether someone copied on purpose.",
+          "sources": [
+            {
+              "label": "Code and test",
+              "url": "https://github.com/unarbos/teutonic/commit/6217ea73dd4e347fd0e6b5a19d782f34d2813c88"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "code-change",
+            "consequence": "Teutonic adds a check for near copies of another miner’s work",
+            "evidence": "Code and test",
+            "scope": "SN3",
+            "uncertainty": "Published code. Network rollout unconfirmed.",
+            "adjacentRatingReason": "The team added a test for partial copies. Similarity by itself can’t tell us whether someone copied on purpose."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 28,
+      "name": "SayGM",
+      "updates": []
+    },
+    {
+      "netuid": 110,
+      "name": "Green Compute",
+      "updates": []
+    },
+    {
+      "netuid": 75,
+      "name": "Hippius",
+      "updates": []
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "updates": []
+    },
+    {
+      "netuid": 68,
+      "name": "NOVA",
+      "updates": []
+    },
+    {
+      "netuid": 11,
+      "name": "Stator",
+      "updates": [
+        {
+          "headline": "TrajRL is now Stator. Where does 90% of its miner budget go?",
+          "summary": "If you were looking for TrajRL on Bittensor this morning, it’s now called Stator. The team behind subnet 11 rents out computers where AI agents can run programs. The team says people already using the service don’t need to change anything.\n\nYesterday we reported that Stator planned to change how much it pays the people supplying those computers. Now we can see the new split in the team’s own numbers.\n\nFor every 100 tokens in the budget for that work, the providers share 10. Stator sets aside the other 90 for recycling. Those tokens can come back into circulation later. That’s different from burning them permanently.",
+          "importance": "high",
+          "status": "verified",
+          "rating": 4,
+          "ratingReason": "Providers can now see what portion of the budget they’re competing for. An individual provider’s payment still depends on its work.",
+          "sources": [
+            {
+              "label": "Name change",
+              "url": "https://x.com/stator_io/status/2139045093327966506"
+            },
+            {
+              "label": "Network record",
+              "url": "https://taostats.io/extrinsic/9850451-0023?network=finney"
+            },
+            {
+              "label": "Stator",
+              "url": "https://stator.io/"
+            },
+            {
+              "label": "Code change",
+              "url": "https://github.com/hanlinai/stator/commit/5695c8bfb9c42c0d2106bcf900ca9544b9eb7fa8"
+            },
+            {
+              "label": "Provider report",
+              "url": "https://provider.stator.io/api/subnet/v1/tempo/latest"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "substantive-identity-change",
+            "consequence": "TrajRL is now Stator. Where does 90% of its miner budget go?",
+            "evidence": "Name change, Network record, Stator, Code change, Provider report",
+            "scope": "SN11",
+            "uncertainty": "Budget allocation. No individual payouts inferred.",
+            "adjacentRatingReason": "A confirmed change affects the entire group of providers on SN11. It applies to this subnet alone."
+          },
+          "technicalDetails": "Provider report for period 27,303, ending at block 9,856,732. The 10% applies to the miner budget, not every token issued by the subnet."
+        }
+      ]
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "updates": []
+    },
+    {
+      "netuid": 93,
+      "name": "Bitcast",
+      "updates": []
+    },
+    {
+      "netuid": 5,
+      "name": "Hone",
+      "updates": []
+    },
+    {
+      "netuid": 24,
+      "name": "ms.computer",
+      "updates": []
+    },
+    {
+      "netuid": 48,
+      "name": "Quantum Compute",
+      "updates": []
+    },
+    {
+      "netuid": 39,
+      "name": "Kokoah",
+      "updates": []
+    },
+    {
+      "netuid": 114,
+      "name": "bitts.io",
+      "updates": []
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "updates": []
+    },
+    {
+      "netuid": 62,
+      "name": "Ridges",
+      "updates": []
+    },
+    {
+      "netuid": 107,
+      "name": "Minos",
+      "updates": []
+    },
+    {
+      "netuid": 41,
+      "name": "Almanac",
+      "updates": []
+    },
+    {
+      "netuid": 52,
+      "name": "Dojo",
+      "updates": []
+    },
+    {
+      "netuid": 17,
+      "name": "404—GEN",
+      "updates": [
+        {
+          "headline": "SN17 turns a watercolor island into a game you can play with friends",
+          "summary": "404 is the team behind Bittensor’s subnet 17. It builds tools that help artists create 3D scenes. On January 1, the team showed how it used those tools to give its new game, Tidegarden, the look of a watercolor painting.\n\nYou build an island with friends and try to survive the tides. In one scene, lanterns rise over a small village on the water. The buildings, sky and reflections all look painted. The team says the scene runs in 3D inside a web browser.\n\n404 also shared a link to try the game. We opened the start screen. We haven’t tested a multiplayer session.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "You can see the look the team was going for in the footage and open the same project yourself. The demo leaves open how much work the artists did by hand.",
+          "sources": [
+            {
+              "label": "Gameplay footage",
+              "url": "https://x.com/404gen_/status/2139078613731311633"
+            },
+            {
+              "label": "Team invitation",
+              "url": "https://x.com/404gen_/status/2139078731088245110"
+            },
+            {
+              "label": "Tidegarden",
+              "url": "https://tidegarden.404.xyz/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-demo",
+            "consequence": "SN17 turns a watercolor island into a game you can play with friends",
+            "evidence": "Gameplay footage, Team invitation, Tidegarden",
+            "scope": "SN17",
+            "uncertainty": "Footage and landing page reviewed. No attribution of the entire scene to automated generation.",
+            "adjacentRatingReason": "You can see the look the team was going for in the footage and open the same project yourself. The demo leaves open how much work the artists did by hand."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 80,
+      "name": "OpenRoboto",
+      "updates": []
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "updates": []
+    },
+    {
+      "netuid": 66,
+      "name": "Arbos",
+      "updates": []
+    },
+    {
+      "netuid": 15,
+      "name": "ORO",
+      "updates": []
+    },
+    {
+      "netuid": 124,
+      "name": "Swarm",
+      "updates": []
+    },
+    {
+      "netuid": 112,
+      "name": "THOR",
+      "updates": []
+    },
+    {
+      "netuid": 74,
+      "name": "Gittensor",
+      "updates": []
+    },
+    {
+      "netuid": 14,
+      "name": "Cacheon",
+      "updates": []
+    },
+    {
+      "netuid": 95,
+      "name": "Actual",
+      "updates": []
+    },
+    {
+      "netuid": 61,
+      "name": "RedTeam",
+      "updates": []
+    },
+    {
+      "netuid": 83,
+      "name": "CliqueAI",
+      "updates": [
+        {
+          "headline": "CliqueAI raises the size of its puzzles to 10,000 points",
+          "summary": "Imagine a room full of people. Can you find the largest group where everyone knows everyone else? That’s the kind of puzzle miners solve on SN83. A point represents a person and a line between two points represents a connection.\n\nCliqueAI’s January 1 software release can handle puzzles with up to 10,000 points. It also adds a way for a validator to recover if it stops submitting scores.",
+          "importance": "informational",
+          "status": "verified",
+          "rating": 2,
+          "ratingReason": "The release raises the size limit. We don’t yet know how often miners will see puzzles that large.",
+          "sources": [
+            {
+              "label": "Version 0.0.19",
+              "url": "https://github.com/toptensor/CliqueAI/releases/tag/v0.0.19"
+            },
+            {
+              "label": "Code changes",
+              "url": "https://github.com/toptensor/CliqueAI/commit/8e6d7079fcdb902dab690775ec0306ea25393268"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "code-change",
+            "consequence": "CliqueAI raises the size of its puzzles to 10,000 points",
+            "evidence": "Version 0.0.19, Code changes",
+            "scope": "SN83",
+            "uncertainty": "Published release, adoption unverified.",
+            "adjacentRatingReason": "The release raises the size limit. We don’t yet know how often miners will see puzzles that large."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 81,
+      "name": "Reliquary",
+      "updates": []
+    },
+    {
+      "netuid": 77,
+      "name": "Liquidity",
+      "updates": []
+    },
+    {
+      "netuid": 23,
+      "name": "Trishool",
+      "updates": []
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "updates": []
+    },
+    {
+      "netuid": 54,
+      "name": "Yanez",
+      "updates": []
+    },
+    {
+      "netuid": 50,
+      "name": "Synth",
+      "updates": []
+    },
+    {
+      "netuid": 10,
+      "name": "Pareton",
+      "updates": []
+    },
+    {
+      "netuid": 63,
+      "name": "Enigma",
+      "updates": []
+    },
+    {
+      "netuid": 104,
+      "name": "TAOstatus",
+      "updates": []
+    },
+    {
+      "netuid": 30,
+      "name": "Endure Network",
+      "updates": []
+    },
+    {
+      "netuid": 25,
+      "name": "UR",
+      "updates": []
+    },
+    {
+      "netuid": 33,
+      "name": "SN33",
+      "updates": []
+    },
+    {
+      "netuid": 60,
+      "name": "Bitsec.ai",
+      "updates": [
+        {
+          "headline": "Why SN60 Bitsec cut its validator limit from 64 to one",
+          "summary": "Bitsec uses Bittensor to look for security problems in software. People called miners do the work. Validators judge what they submit, and those scores help decide who earns rewards.\n\nOn January 1, Bitsec lowered the maximum number of validators from 64 to one. That leaves room for one account to score submissions. We don’t know how many of the 64 places were in use.\n\nWhy make that change? John Yu, who works on Bitsec, says it costs money to have several validators run the same checks over and over. He wants to use that money for more detailed tests.\n\nThere was a second change that lasted just over seven hours. Bitsec briefly switched off the feature that keeps scores hidden until validators reveal them. Yu said the change was temporary. We checked the network and confirmed the feature came back on at 9:23 p.m. Eastern that night.\n\nBitsec also turned on Gamma, Bittensor’s system for prepaid service credits. At our morning check, the team hadn’t yet listed a service address on the network where customers could spend them.",
+          "importance": "high",
+          "status": "verified",
+          "rating": 4,
+          "ratingReason": "A second validator can no longer submit a competing set of scores under this limit. Miners have a direct reason to follow how Bitsec scores their submissions.",
+          "sources": [
+            {
+              "label": "Gamma activation",
+              "url": "https://taostats.io/extrinsic/9850228-0015?network=finney"
+            },
+            {
+              "label": "Validator limit",
+              "url": "https://taostats.io/extrinsic/9851122-0011?network=finney"
+            },
+            {
+              "label": "John Yu on costs",
+              "url": "https://x.com/yubrew/status/2139183831827861938"
+            },
+            {
+              "label": "Yu on the temporary change",
+              "url": "https://x.com/yubrew/status/2139184200473624740"
+            },
+            {
+              "label": "Service directory",
+              "url": "https://shizzyunchained.com/evidence/gamma-enabled-9856694.json"
+            },
+            {
+              "label": "Scoring setting restored",
+              "url": "https://taostats.io/extrinsic/9853213-0008?network=finney"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "network-rules",
+            "consequence": "Why SN60 Bitsec cut its validator limit from 64 to one",
+            "evidence": "Gamma activation, Validator limit, John Yu on costs, Yu on the temporary change, Service directory, Scoring setting restored",
+            "scope": "SN60",
+            "uncertainty": "The limit is a maximum. No loss of 63 active operators assumed.",
+            "adjacentRatingReason": "The rule applies across SN60. It leaves the rules on other subnets unchanged."
+          },
+          "technicalDetails": "The limit changed at block 9,851,122. The separate setting that lets validators commit to scores before revealing them was turned off at block 9,851,008 and back on at 9,853,213. We checked both settings again at block 9,856,856."
+        }
+      ]
+    },
+    {
+      "netuid": 2,
+      "name": "DaniLabs",
+      "updates": []
+    },
+    {
+      "netuid": 85,
+      "name": "Vidaio",
+      "updates": []
+    },
+    {
+      "netuid": 97,
+      "name": "Ingot",
+      "updates": []
+    },
+    {
+      "netuid": 79,
+      "name": "MVTRX",
+      "updates": []
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "updates": []
+    },
+    {
+      "netuid": 92,
+      "name": "REAX",
+      "updates": []
+    },
+    {
+      "netuid": 32,
+      "name": "ItsAI",
+      "updates": []
+    },
+    {
+      "netuid": 12,
+      "name": "Horde",
+      "updates": []
+    },
+    {
+      "netuid": 58,
+      "name": "Attune",
+      "updates": []
+    },
+    {
+      "netuid": 43,
+      "name": "Graphite",
+      "updates": []
+    },
+    {
+      "netuid": 128,
+      "name": "ByteLeap",
+      "updates": []
+    },
+    {
+      "netuid": 88,
+      "name": "Investing",
+      "updates": []
+    },
+    {
+      "netuid": 89,
+      "name": "InfiniteQuant",
+      "updates": []
+    },
+    {
+      "netuid": 37,
+      "name": "Aurelius",
+      "updates": []
+    },
+    {
+      "netuid": 111,
+      "name": "Claims",
+      "updates": []
+    },
+    {
+      "netuid": 21,
+      "name": "AdTAO",
+      "updates": []
+    },
+    {
+      "netuid": 22,
+      "name": "Desearch",
+      "updates": []
+    },
+    {
+      "netuid": 42,
+      "name": "CADmind",
+      "updates": []
+    },
+    {
+      "netuid": 90,
+      "name": "KubeTEE",
+      "updates": []
+    },
+    {
+      "netuid": 6,
+      "name": "Numinous",
+      "updates": []
+    },
+    {
+      "netuid": 46,
+      "name": "Instant",
+      "updates": []
+    },
+    {
+      "netuid": 29,
+      "name": "hoτfloaτ",
+      "updates": []
+    },
+    {
+      "netuid": 117,
+      "name": "everyframe.studio",
+      "updates": []
+    },
+    {
+      "netuid": 121,
+      "name": "sundae_bar",
+      "updates": []
+    },
+    {
+      "netuid": 116,
+      "name": "Carbon",
+      "updates": []
+    },
+    {
+      "netuid": 105,
+      "name": "Beam",
+      "updates": [
+        {
+          "headline": "Beam shows how to ask an AI agent to move a data set",
+          "summary": "Say you need to move a large set of files before starting an AI training job. You want a message when all the files arrive so you can start the next step.\n\nBeam, the team behind SN105, says agents running Hermes or OpenClaw can request the transfer and check whether it finished. Beam’s instructions show developers how to start a transfer and wait for confirmation.",
+          "importance": "informational",
+          "status": "verified",
+          "rating": 2,
+          "ratingReason": "The team described the workflow on January 2. We checked the instructions but haven’t run an end-to-end transfer with either agent.",
+          "sources": [
+            {
+              "label": "Beam announcement",
+              "url": "https://x.com/b1m_ai/status/2139359228552991143"
+            },
+            {
+              "label": "Developer instructions",
+              "url": "https://docs.b1m.ai/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "team-description",
+            "consequence": "Beam shows how to ask an AI agent to move a data set",
+            "evidence": "Beam announcement, Developer instructions",
+            "scope": "SN105",
+            "uncertainty": "No independent deployment test or new partnership inferred.",
+            "adjacentRatingReason": "The team described the workflow on January 2. We checked the instructions but haven’t run an end-to-end transfer with either agent."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 72,
+      "name": "coldev",
+      "updates": []
+    },
+    {
+      "netuid": 101,
+      "name": "Tag101",
+      "updates": []
+    },
+    {
+      "netuid": 71,
+      "name": "Leadpoet",
+      "updates": []
+    },
+    {
+      "netuid": 38,
+      "name": "ChronoLLM",
+      "updates": []
+    },
+    {
+      "netuid": 73,
+      "name": "Elenost",
+      "updates": []
+    },
+    {
+      "netuid": 27,
+      "name": "Komms",
+      "updates": []
+    },
+    {
+      "netuid": 45,
+      "name": "AlphaRidge.ai",
+      "updates": []
+    },
+    {
+      "netuid": 20,
+      "name": "Witness",
+      "updates": []
+    },
+    {
+      "netuid": 35,
+      "name": "TTedu",
+      "updates": []
+    },
+    {
+      "netuid": 69,
+      "name": "Herald",
+      "updates": []
+    },
+    {
+      "netuid": 65,
+      "name": "True Performance Network",
+      "updates": []
+    },
+    {
+      "netuid": 106,
+      "name": "Nodexo",
+      "updates": []
+    },
+    {
+      "netuid": 118,
+      "name": "HeyDitto",
+      "updates": [
+        {
+          "headline": "SN118 HeyDitto more than triples the share for validators and stakers",
+          "summary": "HeyDitto runs SN118, a project that helps AI assistants remember decisions across different apps. On January 1, it changed how it divides the tokens it issues.\n\nImagine the subnet issues 100 tokens. The people who check the work and those who stake with them now share 41, up from 12. Where do those extra 29 come from? HeyDitto burns 17 instead of 45, freeing up 28. The miners who do the work get 24 instead of 25, freeing up one more.\n\nThe owner’s share stays at 18. Add the four shares together and you get 100.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "A larger share of a reward pool won’t tell you what one person earns. That also depends on how many people share it and how much they stake.",
+          "sources": [
+            {
+              "label": "Reward change",
+              "url": "https://taostats.io/extrinsic/9851482-0009?network=finney"
+            },
+            {
+              "label": "Network alert",
+              "url": "https://x.com/TensiaBot/status/2139098723825205721"
+            },
+            {
+              "label": "HeyDitto",
+              "url": "https://heyditto.ai/"
+            },
+            {
+              "label": "Verified split",
+              "url": "https://shizzyunchained.com/subnet-news/etao"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "allocation-change",
+            "consequence": "SN118 HeyDitto more than triples the share for validators and stakers",
+            "evidence": "Reward change, Network alert, HeyDitto, Verified split",
+            "scope": "SN118",
+            "uncertainty": "No estimate of investor returns.",
+            "adjacentRatingReason": "A larger share of a reward pool won’t tell you what one person earns. That also depends on how many people share it and how much they stake."
+          },
+          "technicalDetails": "Block 9,851,482, transaction 9. Both entries record the same change. Recycling stayed at zero."
+        }
+      ]
+    },
+    {
+      "netuid": 55,
+      "name": "NIOME",
+      "updates": []
+    },
+    {
+      "netuid": 135,
+      "name": "Layer 1",
+      "updates": []
+    },
+    {
+      "netuid": 127,
+      "name": "Zils",
+      "updates": []
+    },
+    {
+      "netuid": 26,
+      "name": "Pocket",
+      "updates": []
+    },
+    {
+      "netuid": 31,
+      "name": "rec4ll",
+      "updates": []
+    },
+    {
+      "netuid": 123,
+      "name": "MANTIS",
+      "updates": []
+    },
+    {
+      "netuid": 82,
+      "name": "Noah",
+      "updates": []
+    },
+    {
+      "netuid": 125,
+      "name": "Refinery",
+      "updates": []
+    },
+    {
+      "netuid": 94,
+      "name": "Cathedral",
+      "updates": [
+        {
+          "headline": "How 2,000 three-minute jobs can cost $1 on SN94 Cathedral",
+          "summary": "If an AI assistant needs a computer for three minutes, do you pay for three minutes or a whole hour? On January 2, Cathedral showed what that difference can mean when you run the same job thousands of times.\n\nCathedral rents out computers on SN94 and bills by the second. The computer in its example costs one cent an hour. Run 2,000 jobs for three minutes each and you’ve used 100 hours. At that rate, the computing time costs $1.\n\nThat’s the cost of the work. To pay for it, you’d have to put at least $5 on the account. Cathedral also says a computer you pause manually still runs up a bill at the full rate. When the computer goes to sleep automatically, Cathedral stops charging for computing time.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "Short jobs add up. The example assumes you only use those three minutes each time and leave no paid computer waiting between jobs.",
+          "sources": [
+            {
+              "label": "Cathedral’s example",
+              "url": "https://x.com/cathedralhq/status/2139375417056518524"
+            },
+            {
+              "label": "Rates and billing",
+              "url": "https://cathedral.computer/pricing/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "service-pricing",
+            "consequence": "How 2,000 three-minute jobs can cost $1 on SN94 Cathedral",
+            "evidence": "Cathedral’s example, Rates and billing",
+            "scope": "SN94",
+            "uncertainty": "Example using the published rate. No independent test or claim of a new price.",
+            "adjacentRatingReason": "Short jobs add up. The example assumes you only use those three minutes each time and leave no paid computer waiting between jobs."
+          },
+          "technicalDetails": "The example uses two virtual processors and 4 GiB of memory. The $1 figure excludes any extras. The team checked its comparison on January 1."
+        }
+      ]
+    },
+    {
+      "netuid": 98,
+      "name": "NeverPlayAlone",
+      "updates": []
+    },
+    {
+      "netuid": 113,
+      "name": "Elo",
+      "updates": []
+    },
+    {
+      "netuid": 100,
+      "name": "Cortex",
+      "updates": []
+    },
+    {
+      "netuid": 99,
+      "name": "Axonry",
+      "updates": []
+    },
+    {
+      "netuid": 84,
+      "name": "Soren",
+      "updates": []
+    },
+    {
+      "netuid": 87,
+      "name": "Provenonce",
+      "updates": []
+    },
+    {
+      "netuid": 36,
+      "name": "Weir",
+      "updates": []
+    },
+    {
+      "netuid": 126,
+      "name": "Attelier",
+      "updates": []
+    },
+    {
+      "netuid": 91,
+      "name": "cascade",
+      "updates": []
+    },
+    {
+      "netuid": 67,
+      "name": "Harnyx",
+      "updates": []
+    },
+    {
+      "netuid": 115,
+      "name": "MoirAI",
+      "updates": []
+    },
+    {
+      "netuid": 119,
+      "name": "CapabilityForge Next",
+      "updates": []
+    },
+    {
+      "netuid": 102,
+      "name": "ConnitoAI",
+      "updates": []
+    },
+    {
+      "netuid": 47,
+      "name": "Fuse",
+      "updates": [
+        {
+          "headline": "When does Fuse give you the $5 invite credit?",
+          "summary": "Fuse is a private AI chat service on SN47. On January 1, the team explained how the credit works when someone invites a friend to try the service.\n\nIf a friend signs up through your link, Fuse says they start with $5 in credits. You get your own $5 in credits once they start using the service. Sending the invitation alone doesn’t earn you anything.",
+          "importance": "informational",
+          "status": "verified",
+          "rating": 2,
+          "ratingReason": "The two credits arrive at different points. Both go toward using Fuse.",
+          "sources": [
+            {
+              "label": "Fuse announcement",
+              "url": "https://x.com/fuse_ai/status/2139097579904455052"
+            },
+            {
+              "label": "Service details",
+              "url": "https://usefuse.io/"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-terms",
+            "consequence": "When does Fuse give you the $5 invite credit?",
+            "evidence": "Fuse announcement, Service details",
+            "scope": "SN47",
+            "uncertainty": "Terms as announced by Fuse. No referral link or independent redemption test.",
+            "adjacentRatingReason": "The two credits arrive at different points. Both go toward using Fuse."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 49,
+      "name": "Nepher Robotics",
+      "updates": []
+    },
+    {
+      "netuid": 130,
+      "name": "Atlas",
+      "updates": []
+    },
+    {
+      "netuid": 122,
+      "name": "CookingTAO",
+      "updates": [
+        {
+          "headline": "SN122 CookingTAO opens its public beta. When do charges stop?",
+          "summary": "When we checked yesterday morning, CookingTAO was still showing an upgrade notice. At 12:53 p.m. Eastern on January 1, the team behind SN122 announced that anyone could try the beta. The website now shows how to get started.\n\nYou can rent a computer and run code in your browser. Say you want to test a program that competes for rewards on Bittensor. You can pick a machine, try the program and stop the machine when you’re done.\n\nA dollar buys 100 credits. The cost depends on the computer you choose, and the clock runs by the second. Stopping the machine ends that charge. Your backed-up files can still count toward storage.",
+          "importance": "high",
+          "status": "verified",
+          "rating": 4,
+          "ratingReason": "People can now check prices and start setting up a project. We checked the public site and instructions without buying time on a machine.",
+          "sources": [
+            {
+              "label": "Beta announcement",
+              "url": "https://x.com/CookingTao_/status/2139057396504989848"
+            },
+            {
+              "label": "Product and pricing",
+              "url": "https://cookingtao.com/"
+            },
+            {
+              "label": "Getting started",
+              "url": "https://cookingtao.com/docs"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "product-launch",
+            "consequence": "SN122 CookingTAO opens its public beta. When do charges stop?",
+            "evidence": "Beta announcement, Product and pricing, Getting started",
+            "scope": "SN122",
+            "uncertainty": "Public access announced, no paid test or count of users.",
+            "adjacentRatingReason": "The team opened the platform to the public. A beta gives no measure of adoption."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 86,
+      "name": "RacksDock",
+      "updates": []
+    },
+    {
+      "netuid": 141,
+      "name": "TensorArx",
+      "updates": []
+    },
+    {
+      "netuid": 96,
+      "name": "Verathos",
+      "updates": []
+    },
+    {
+      "netuid": 131,
+      "name": "Unidroid",
+      "updates": []
+    },
+    {
+      "netuid": 40,
+      "name": "Ralph",
+      "updates": []
+    },
+    {
+      "netuid": 136,
+      "name": "Livedreams",
+      "updates": []
+    },
+    {
+      "netuid": 76,
+      "name": "Ormas",
+      "updates": [
+        {
+          "headline": "Ormas says its own AI coding team finished four jobs for $1.95",
+          "summary": "Ormas lets developers hand coding jobs to AI workers. On January 1, the SN76 team showed what happened when it gave those workers four tasks on its own private software.\n\nThe team says all four passed the first check and the system combined the changes so a developer could review them together.\n\nOrmas allowed up to $12 for the whole job. It says the final cost was $1.95, including $1.23 for the worker. The $12 was the spending limit.",
+          "importance": "medium",
+          "status": "verified",
+          "rating": 3,
+          "ratingReason": "The team shared the cost breakdown for its own test. A different coding job could take more work or cost more, and this example tells us nothing about outside sales.",
+          "sources": [
+            {
+              "label": "Test and receipt",
+              "url": "https://x.com/OrmasAI/status/2139160567365718428"
+            },
+            {
+              "label": "Cost breakdown",
+              "url": "https://x.com/OrmasAI/status/2139160570616050111"
+            },
+            {
+              "label": "Test limits",
+              "url": "https://x.com/OrmasAI/status/2139160572256039054"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "reported-test",
+            "consequence": "Ormas says its own AI coding team finished four jobs for $1.95",
+            "evidence": "Test and receipt, Cost breakdown, Test limits",
+            "scope": "SN76",
+            "uncertainty": "Team-reported internal example only.",
+            "adjacentRatingReason": "The team shared the cost breakdown for its own test. A different coding job could take more work or cost more, and this example tells us nothing about outside sales."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 140,
+      "name": "Honmono",
+      "updates": []
+    },
+    {
+      "netuid": 129,
+      "name": "Microtensor",
+      "updates": []
+    },
+    {
+      "netuid": 70,
+      "name": "Fugal",
+      "updates": []
+    },
+    {
+      "netuid": 57,
+      "name": "Roa",
+      "updates": []
+    },
+    {
+      "netuid": 132,
+      "name": "kitani",
+      "updates": []
+    },
+    {
+      "netuid": 7,
+      "name": "Tensorader",
+      "updates": []
+    },
+    {
+      "netuid": 133,
+      "name": "signet",
+      "updates": []
+    },
+    {
+      "netuid": 108,
+      "name": "ChipForge",
+      "updates": []
+    },
+    {
+      "netuid": 59,
+      "name": "SN59",
+      "updates": [
+        {
+          "headline": "SN59 lost 61% against TAO in a single block",
+          "summary": "At 3:23 p.m. Eastern on January 1, someone traded about 161,583 SN59 tokens for nearly 259 TAO. In the same batch of confirmed transactions, the price of one SN59 token fell from roughly 0.00256 TAO to 0.00100 TAO.\n\nHow can one trade make such a difference? Buyers and sellers trade against a shared pool. When someone sells a large number of subnet tokens, they put those tokens into the pool and take TAO out. That leaves less TAO available for the next seller.\n\nBy January 2 at 10:08 a.m. Eastern, SN59 was down about 72% against TAO over 24 hours. That figure already includes the 61% drop. The transactions don’t tell us why anyone sold.",
+          "importance": "high",
+          "status": "verified",
+          "rating": 4,
+          "ratingReason": "Both prices come from confirmed network records. For anyone selling a large position, the price on the screen can be very different from what the trade actually pays.",
+          "sources": [
+            {
+              "label": "First withdrawal",
+              "url": "https://taostats.io/extrinsic/9851413-0007?network=finney"
+            },
+            {
+              "label": "Later withdrawal",
+              "url": "https://taostats.io/extrinsic/9852754-0009?network=finney"
+            },
+            {
+              "label": "Pool history",
+              "url": "https://shizzyunchained.com/evidence/2027-01-02-subnet-events.json"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "market-move",
+            "consequence": "SN59 lost 61% against TAO in a single block",
+            "evidence": "First withdrawal, Later withdrawal, Pool history",
+            "scope": "SN59",
+            "uncertainty": "No attribution of identity or motive.",
+            "adjacentRatingReason": "A large single-block price move is material for holders. No evidence of a network-wide problem."
+          },
+          "technicalDetails": "Block 9,851,413 on January 1 at 20:23:12 UTC. The later withdrawal at block 9,852,754 returned about 17.85 TAO. The 24-hour comparison uses prices in TAO through block 9,857,040."
+        }
+      ]
+    },
+    {
+      "netuid": 139,
+      "name": "Tisney",
+      "updates": []
+    },
+    {
+      "netuid": 103,
+      "name": "Terza Inference",
+      "updates": []
+    },
+    {
+      "netuid": 134,
+      "name": "Chain Insights",
+      "updates": []
+    },
+    {
+      "netuid": 78,
+      "name": "Sentinel",
+      "updates": [
+        {
+          "headline": "Sentinel adds a way to stop recurring jobs when you erase a chat",
+          "summary": "Suppose you asked an AI assistant for a report every Friday. You might expect the reports to stop when you erase the conversation.\n\nSentinel’s January 1 code update adds those scheduled jobs to the list of things its chat cleanup tool removes. The tool checks that the conversation was deleted before it cleans up the related files and tasks.",
+          "importance": "informational",
+          "status": "verified",
+          "rating": 2,
+          "ratingReason": "Scheduled work can outlive a chat. The change appears in the published code, and availability depends on which version the operator runs.",
+          "sources": [
+            {
+              "label": "Sentinel update",
+              "url": "https://github.com/Ayoshiss/sentinel-subnet/commit/f8be418a55a416c1d7c7bc7057c735d97b0ab91f"
+            }
+          ],
+          "ratingAssessment": {
+            "rubricVersion": "2026-11-11",
+            "claimType": "code-change",
+            "consequence": "Sentinel adds a way to stop recurring jobs when you erase a chat",
+            "evidence": "Sentinel update",
+            "scope": "SN78",
+            "uncertainty": "No universal rollout or privacy guarantee.",
+            "adjacentRatingReason": "Scheduled work can outlive a chat. The change appears in the published code, and availability depends on which version the operator runs."
+          }
+        }
+      ]
+    },
+    {
+      "netuid": 137,
+      "name": "Prexon AI",
+      "updates": []
+    },
+    {
+      "netuid": 16,
+      "name": "SN16",
+      "updates": []
+    },
+    {
+      "netuid": 142,
+      "name": "RADiant",
+      "updates": []
+    },
+    {
+      "netuid": 138,
+      "name": "SN138",
+      "updates": []
+    },
+    {
+      "netuid": 145,
+      "name": "SN145",
+      "updates": []
+    },
+    {
+      "netuid": 144,
+      "name": "SN144",
+      "updates": []
+    },
+    {
+      "netuid": 109,
+      "name": "SN109",
+      "updates": []
+    },
+    {
+      "netuid": 146,
+      "name": "SN146",
+      "updates": []
+    },
+    {
+      "netuid": 143,
+      "name": "SN143",
+      "updates": []
+    },
+    {
+      "netuid": 147,
+      "name": "SN147",
+      "updates": []
+    }
+  ],
+  "version": 1,
+  "title": "Subnet News - January 2, 2027",
+  "coverageStart": "2027-01-01T15:15:00Z",
+  "coverageEnd": "2027-01-02T15:15:00Z",
+  "summary": "Bitsec explains why it cut its validator limit from 64 to one. TrajRL becomes Stator, SN59 falls 61% in a single block and CookingTAO opens its beta.",
+  "highlights": [],
+  "upcomingUnlocks": [],
+  "ecosystem": [
+    {
+      "headline": "Subnet registrations and deregistrations",
+      "summary": "We checked 6,826 consecutive blocks of confirmed transactions from January 1 at 11:02 a.m. to January 2 at 9:47 a.m. Eastern. During that time, no new subnet registered, no existing subnet lost its slot and nobody registered a previously used slot again.\n\nIf you saw Stator appear in the list, that was TrajRL changing its name. It kept the same place on the network, SN11. There are still gaps in the older records.",
+      "importance": "informational",
+      "status": "verified",
+      "rating": 2,
+      "ratingReason": "A team can change its name while keeping the same slot. Following the number helps distinguish a rebrand from a new project.",
+      "sources": [
+        {
+          "label": "Review interval",
+          "url": "https://shizzyunchained.com/evidence/2027-01-02-subnet-events.json"
+        },
+        {
+          "label": "First block",
+          "url": "https://taostats.io/block/9850108"
+        },
+        {
+          "label": "Last block",
+          "url": "https://taostats.io/block/9856933"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "chain-review",
+        "consequence": "Subnet registrations and deregistrations",
+        "evidence": "Review interval, First block, Last block",
+        "scope": "Bittensor",
+        "uncertainty": "Counts apply to the stated interval only.",
+        "adjacentRatingReason": "A team can change its name while keeping the same slot. Following the number helps distinguish a rebrand from a new project."
+      },
+      "technicalDetails": "Blocks 9,850,108 to 9,856,933. From 2027-01-01 16:02:12 UTC through 2027-01-02 14:47:12 UTC. Registrations 0, deregistrations 0, re-registrations 0."
+    },
+    {
+      "headline": "Burns review",
+      "summary": "Three subnets permanently removed their own tokens from circulation in 25 transactions that met our reporting threshold. We counted burns of at least 100 tokens at a time between January 1 at 11:02 a.m. and January 2 at 9:47 a.m. Eastern.\n\nSN114 bitts.io burned about 2,635 of its tokens. SN8 Vanta burned about 1,045 and SN31 rec4ll burned 600. Each project has its own token with its own price, so adding those numbers together would tell you very little.",
+      "importance": "informational",
+      "status": "verified",
+      "rating": 2,
+      "ratingReason": "These figures track each subnet’s token. The network tracks permanent TAO burns separately.",
+      "sources": [
+        {
+          "label": "Confirmed burns",
+          "url": "https://shizzyunchained.com/evidence/2027-01-02-subnet-events.json"
+        },
+        {
+          "label": "TAO burn tracker",
+          "url": "https://shizzyunchained.com/subnet-news/tao-burn"
+        }
+      ],
+      "ratingAssessment": {
+        "rubricVersion": "2026-11-11",
+        "claimType": "chain-review",
+        "consequence": "Burns review",
+        "evidence": "Confirmed burns, TAO burn tracker",
+        "scope": "Bittensor",
+        "uncertainty": "Only individual confirmed events above the stated threshold.",
+        "adjacentRatingReason": "These figures track each subnet’s token. The network tracks permanent TAO burns separately."
+      }
+    }
+  ],
+  "storyOrder": [
+    "Why SN60 Bitsec cut its validator limit from 64 to one",
+    "TrajRL is now Stator. Where does 90% of its miner budget go?",
+    "SN59 lost 61% against TAO in a single block",
+    "SN122 CookingTAO opens its public beta. When do charges stop?",
+    "SN118 HeyDitto more than triples the share for validators and stakers",
+    "Two payments to SN51 Lium account for three quarters of Gamma spending",
+    "Ormas says its own AI coding team finished four jobs for $1.95",
+    "Autonomy wants miners to beat its own AI agent, yuBot",
+    "Teutonic adds a check for near copies of another miner’s work",
+    "How 2,000 three-minute jobs can cost $1 on SN94 Cathedral",
+    "SN17 turns a watercolor island into a game you can play with friends",
+    "CliqueAI raises the size of its puzzles to 10,000 points",
+    "Beam shows how to ask an AI agent to move a data set",
+    "Sentinel adds a way to stop recurring jobs when you erase a chat",
+    "When does Fuse give you the $5 invite credit?",
+    "Subnet registrations and deregistrations",
+    "Burns review"
+  ],
+  "coverage": {
+    "searched": [
+      "Team announcements, public replies, software releases, service documentation and confirmed Bittensor transactions."
+    ],
+    "gaps": [
+      "We couldn’t review every Discord channel, reply or video. Some older records and leads still need checking. Our Gamma figures come from confirmed payments in the period shown. The live tracker has been running behind."
+    ]
+  },
+  "publishedAt": "2027-01-02T15:15:00.634574+00:00"
+}
