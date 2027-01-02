@@ -1,10 +1,11 @@
 import {getCache} from "@vercel/functions";
-import seed from "../../../data/gamma-checkpoint.json";
-import directory from "../../../../public/evidence/gamma-enabled-9829401.json";
+import seed from "../../../data/gamma-current.json";
+import directory from "../../../../public/evidence/gamma-enabled-9856694.json";
 import {getInitialMarkets} from "../../../lib/market-data";
 import {responseCoalescer} from "../../../lib/request-protection";
 import {client} from "../../../lib/tao-burn";
 import {checkpoint} from "../../../lib/gamma-chain";
+import {maxRecentBlocks,recentEvents} from "../../../lib/gamma-recent";
 import {advance,collect,report,type Ledger,type Page} from "../../../lib/gamma-ledger";
 
 export const maxDuration=60;
@@ -39,6 +40,22 @@ async function read(){
   const reader=client(archive,signal);
   const head=await checkpoint(reader);
   if(head.block===last.block && head.hash===last.hash)return last;
+  // A short finalized interval can be verified from Finney itself even when
+  // the external event index is throttled. Never persist a partial scan.
+  const base=last;
+  if(head.block>base.block && head.block-base.block<=maxRecentBlocks){
+    try {
+      const live=client(process.env.SUBTENSOR_HTTP_URL || "https://entrypoint-finney.opentensor.ai",signal);
+      const next=advance(base,head,await recentEvents(live,base,head));
+      if(next.block>last.block){
+        last=next;
+        await cache().set("latest",next,{ttl}).catch(()=>undefined);
+      }
+      return last;
+    } catch {
+      console.warn("Gamma direct check incomplete. Trying the finalized event index.");
+    }
+  }
   // Require evidence that the event index has finalized later blocks before closing this range.
   const witness=(await indexed(head.block+1,head.block+10,"",1,signal)).data[0];
   if(witness?.finalized!==true || !(witness.block_number>head.block && witness.block_number<=head.block+10))
