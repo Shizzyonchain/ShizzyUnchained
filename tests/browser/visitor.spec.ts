@@ -545,8 +545,8 @@ test("canceled Carbon stream stays out of upcoming, recent videos and replays", 
   await expect(replays.getByRole("button",{name:/Engineer the Real World/})).toHaveCount(0);
   await expect(replays.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(1);
   await expect(upcoming.getByRole("button",{name:/AI on Your Terms/})).toHaveCount(0);
-  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/z3qHsVtzCw4/);
-  await expect(page.locator(".video-caption")).toContainText("9:57 · Public video · December 30, 2026");
+  await expect(page.locator(".video-frame iframe")).toHaveAttribute("src",/kkAABx0rW7I/);
+  await expect(page.locator(".video-caption")).toContainText("19:22 · Public video · December 31, 2026");
   await expect(page.locator(".video-library").getByRole("button",{name:/Bounce Over/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Elon Musk Is Watching/})).toHaveCount(1);
   await expect(page.locator(".video-library").getByRole("button",{name:/Bittensor vs\. Anthropic/})).toHaveCount(1);
@@ -595,6 +595,7 @@ test("video archive keeps older uploads, member links and completed interviews s
     await expect(page.locator(".video-frame iframe")).toHaveCount(0);
   }
   for (const [term, id, shelf] of [
+    ["Will Everyone Get Their TAO Back?", "kkAABx0rW7I", uploads],
     ["Bittensor Confirms Attack", "z3qHsVtzCw4", uploads],
     ["Bounce Over", "k63l1HwS-nw", uploads],
     ["KubeTEE", "tMxTUG4sNGQ", replays], ["Crucible Labs", "PUXz-fWrV2I", replays],

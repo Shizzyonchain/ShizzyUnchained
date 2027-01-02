@@ -23,6 +23,7 @@ const attuneReplay: ChannelVideo = {
 
 // Keep permanent entries independent of the rotating membership promotion.
 const channelVideos: ChannelVideo[] = [
+  { id: "kkAABx0rW7I", title: "Bittensor Hack Update | Will Everyone Get Their TAO Back?", meta: "19:22 · Public video · December 31, 2026", tags: ["TAO recovery", "Bittensor hack", "reimbursement"] },
   { id: "jwmjMZDTfUY", title: "TAO Insider: What Matters Today | 12/30/26", meta: "6:00 · Members-only video · December 30 edition", membersOnly: true },
   { id: "z3qHsVtzCw4", title: "Bittensor Confirms Attack | TAO Transfers Frozen, Team Plans a Fix", meta: "9:57 · Public video · December 30, 2026", tags: ["Bittensor halt", "TAO transfers", "Bittensor hack"] },
   { id: "k63l1HwS-nw", title: "Bittensor (TAO) Bounce Over? Can We Still Hit $300 in 30 Days?", meta: "20:17 · Public video · December 28, 2026", tags: ["TAO price", "subnet longs and shorts", "Gamma", "TAO burns", "SN3", "Teutonic", "SN64", "Chutes", "SN4", "Targon", "SN28", "SayGM", "SN75", "Hippius", "Hermes", "SN92", "REAX"] },
